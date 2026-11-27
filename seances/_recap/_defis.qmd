@@ -1,0 +1,128 @@
+<!-- PARCOURS DÉFI DE LA SÉANCE RÉCAPITULATIVE : un seul modèle (iode 131) suivi à travers les séances 5 à 8, en autonomie.
+     Format des défis (voir seances/seance08/_defis.qmd) : titre « Exercice|Défi|niveau|séance(s) » (numéro D.1, D.2… automatique),
+     un onglet « Indice » (une phrase complète), puis « Réponse ». Difficulté croissante : D.1 et D.3 accessibles,
+     D.2, D.4 et D.5 corsés (méthode non indiquée, cas général). Faisable SANS calculatrice.
+     Hors notions d'IMSV-9 (variations sur un intervalle, optimisation, approximation) : seulement taux, limite, tangente, dérivée.
+     >>> À VÉRIFIER : référence de la demi-vie de l'iode 131 (note de bas de page). <<< -->
+
+::: {.callout-note appearance="simple"}
+Ce parcours est **optionnel**. Il suit un seul modèle à travers les séances 5 à 8 : chaque défi reprend les outils d'une séance et les applique à la même situation. Les premiers défis sont accessibles, les derniers demandent un choix de méthode que l'énoncé n'indique pas. Chaque défi propose un seul indice et la réponse finale, sans solution rédigée : c'est à toi de construire le raisonnement et de contrôler ta réponse.
+:::
+
+## Le modèle
+
+En médecine nucléaire, on administre de l'iode 131 pour traiter certaines maladies de la thyroïde. Sa demi-vie vaut environ $8$ jours.[^iode131] Un patient reçoit une dose dont l'activité vaut $800$ MBq. On néglige l'élimination par l'organisme et on modélise l'activité, en MBq, par
+$$
+A(t) = 800 \cdot 2^{-t/8},
+$$
+où $t$ est le temps écoulé depuis l'administration, en jours.
+
+[^iode131]: Valeur arrondie : la demi-vie tabulée de l'iode 131 vaut $8{,}02$ jours (Laboratoire National Henri Becquerel, *Table de radionucléides*, fiche I-131). L'activité administrée est une valeur choisie.
+
+::: {.callout-caution .exo title="Exercice|Défi|1|S5 · S6"}
+(a) Calcule $A(0)$, $A(8)$ et $A(24)$.
+(b) Quel domaine a du sens pour $A$ dans ce contexte ? Quelle est l'image de $A$ sur ce domaine ?
+(c) Au bout de combien de jours l'activité devient-elle inférieure à $50$ MBq ?
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice
+
+Pour (c), écris $50$ comme $800$ divisé par une puissance de $2$.
+
+## Réponse
+
+(a) $A(0) = 800$ MBq, $A(8) = 400$ MBq et $A(24) = 100$ MBq.
+(b) Dans le contexte, $t \in [0,\,+\infty[$ ; l'image de $A$ sur ce domaine est $]0,\,800]$.
+(c) $A(t) < 50$ équivaut à $2^{t/8} > 16 = 2^{4}$, donc à $t > 32$ : l'activité passe sous $50$ MBq après $32$ jours.
+
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Défi|2|S6"}
+(a) Écris $A(t)$ sous la forme $800\,e^{kt}$, avec la valeur exacte de $k$.
+(b) Un second patient reçoit un autre radio-isotope. Son activité, en MBq, est modélisée par $B(t) = 3200 \cdot 2^{-t/4}$ (valeurs choisies). Quelle est la demi-vie de cet isotope ? À quel instant les deux activités sont-elles égales, et que vaut alors l'activité ?
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice
+
+Divise les deux membres de $A(t) = B(t)$ par $800 \cdot 2^{-t/4}$, puis regroupe les puissances de $2$.
+
+## Réponse
+
+(a) $2^{-t/8} = e^{-\frac{t}{8}\ln(2)}$, donc $k = -\dfrac{\ln(2)}{8}$.
+(b) La demi-vie vaut $4$ jours. L'égalité $A(t) = B(t)$ donne $2^{t/8} = 4$, donc $t = 16$ jours, et l'activité vaut alors $A(16) = B(16) = 200$ MBq.
+
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Défi|1|S7"}
+(a) Calcule $\Delta_{[0,8]}(A)$, $\Delta^{rel}_{[0,8]}(A)$ et $T_{[0,8]}(A)$, avec leurs unités, puis les mêmes grandeurs sur $[8,\,16]$. Que remarques-tu ?
+(b) Détermine $\lim\limits_{t \to +\infty} A(t)$. Interprète ce résultat sur le graphe de $A$, puis dans le contexte.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice
+
+Compare chaque variation absolue à la valeur de $A$ au début de l'intervalle.
+
+## Réponse
+
+(a) Sur $[0,\,8]$ : $\Delta_{[0,8]}(A) = -400$ MBq, $\Delta^{rel}_{[0,8]}(A) = -50\,\%$ et $T_{[0,8]}(A) = -50$ MBq/jour. Sur $[8,\,16]$ : $-200$ MBq, $-50\,\%$ et $-25$ MBq/jour. La variation relative est la même sur chaque intervalle de $8$ jours, alors que la variation absolue est divisée par $2$.
+(b) $\lim\limits_{t \to +\infty} A(t) = 0$ : la droite d'équation $y = 0$ est une asymptote horizontale au graphe de $A$. L'activité devient négligeable sans jamais s'annuler.
+
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Défi|2|S8"}
+On donne $\ln(2) \approx 0{,}69$.
+
+(a) Calcule $A'(t)$ et écris son unité.
+(b) Calcule $A'(16)$. Contrôle ta réponse en la comparant aux taux moyens $T_{[8,16]}(A)$ et $T_{[16,24]}(A)$.
+(c) Quelle demi-vie devrait avoir un isotope pour que, à activité égale, son activité diminue deux fois plus vite que celle de l'iode 131 ?
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice
+
+Écris $2^{-t/8} = e^{-\frac{\ln(2)}{8}t}$ avant de dériver, puis repère le lien entre $A'(t)$ et $A(t)$.
+
+## Réponse
+
+(a) $A'(t) = -\dfrac{\ln(2)}{8} \cdot A(t) = -100\ln(2) \cdot 2^{-t/8}$, en MBq/jour.
+(b) $A'(16) = -100 \cdot 0{,}69 \cdot \dfrac{1}{4} = -17{,}25$ MBq/jour. On a $T_{[8,16]}(A) = -25$ et $T_{[16,24]}(A) = -12{,}5$ MBq/jour : $A'(16)$ est compris entre les deux, ce qui est cohérent avec une décroissance qui ralentit.
+(c) Pour un modèle $A_0 \cdot 2^{-t/T}$, de demi-vie $T$, on a $A'(t) = -\dfrac{\ln(2)}{T} \cdot A(t)$. À activité égale, le taux est deux fois plus grand en valeur absolue si $T = 4$ jours.
+
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Défi|3|S7 · S8"}
+On donne $\ln(2) \approx 0{,}69$.
+
+(a) Écris l'équation de la tangente au graphe de $A$ au point d'abscisse $0$. À quel instant cette tangente coupe-t-elle l'axe du temps ?
+(b) Montre que, pour tout $t_0 \geq 0$, la tangente au graphe de $A$ au point d'abscisse $t_0$ coupe l'axe du temps en $t_0 + \dfrac{8}{\ln(2)}$. Interprète ce résultat dans le contexte.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice
+
+Dans l'équation de la tangente, mets $A(t_0)$ en évidence.
+
+## Réponse
+
+(a) $A'(0) = -100\ln(2) \approx -69$ MBq/jour, donc la tangente a pour équation $y = 800 - 100\ln(2)\,t \approx 800 - 69\,t$. Elle coupe l'axe du temps en $t = \dfrac{8}{\ln(2)} \approx 11{,}6$ jours.
+(b) La tangente a pour équation $y = A(t_0)\left(1 - \dfrac{\ln(2)}{8}(t - t_0)\right)$, qui s'annule pour $t - t_0 = \dfrac{8}{\ln(2)}$. Si l'activité continuait à diminuer au rythme de l'instant $t_0$, elle s'annulerait environ $11{,}6$ jours plus tard, quel que soit $t_0$.
+
+:::
+:::

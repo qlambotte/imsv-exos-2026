@@ -22,6 +22,9 @@ Séances à venir — le tableau PROGRAMME ci-dessous liste les séances pas enc
 en ligne ; elles apparaissent en grisé, sans lien, jusqu'à ce que leur deck
 slides/seanceNN/ existe (le deck a alors priorité).
 
+Séance récapitulative — dossier recap/ (non numéroté) : une carte en tête de
+l'onglet « Séances », qui pointe vers son deck.
+
 Remédiations — dossiers remed_*/. Par deck :
   - le thème vient de `subtitle:` ("Thème : Les vecteurs", sans « (séance N) »
     ni « · annexe … ») ;
@@ -124,6 +127,14 @@ def find_seances():
                 "remeds": [],
             })
     return found
+
+
+def find_recap():
+    """Deck de la séance récapitulative (dossier recap/, non numéroté), ou None."""
+    d = os.path.join(ROOT, "recap")
+    for qmd in decks(d):
+        return href(d, qmd)
+    return None
 
 
 def find_remeds():
@@ -273,6 +284,12 @@ def render(seances, remeds):
     # Onglet Séances
     gauche, droite = deux_colonnes(groupes(seances))
     p_seances = f'<div class="cols">{colonne(gauche)}{colonne(droite)}</div>'
+    recap = find_recap()
+    if recap:                      # séance récapitulative : carte en tête de l'onglet Séances
+        p_seances = (f'<a class="accueil" href="{esc(recap)}">'
+                     f'<span class="i">↻</span><span><b>Séance récapitulative</b>'
+                     f'<span> · séries d\'entraînement sur l\'analyse (séances 5 à 8)</span></span>'
+                     f'<span class="go2">▶ Slides</span></a>') + p_seances
 
     # Onglet Remédiations : rangées par mois de la séance reprise
     gs = [(lab, [(r, s) for s in ss for r in s["remeds"]]) for lab, ss in groupes(seances)]

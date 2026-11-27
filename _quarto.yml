@@ -73,6 +73,10 @@ book:
         - seances/seance08/supplementaires.qmd
         - seances/seance08/defis.qmd
         - seances/seance08/institution.qmd
+    #OFFRC# - part: seances/recap/index.qmd
+      #OFFRC# chapters:
+        #OFFRC# - seances/recap/series.qmd
+        #OFFRC# - seances/recap/defis.qmd
     - part: seances/methode.qmd
       chapters:
         - seances/methodes/seance01.qmd

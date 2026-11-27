@@ -1,0 +1,8 @@
+---
+title: "Défis"
+subtitle: "Séance récapitulative · un modèle à travers les séances 5 à 8"
+filters:
+  - ../../exercice.lua
+---
+
+{{< include _defis.qmd >}}

@@ -1,0 +1,4 @@
+# corrige-exos: false → page Séries : QCM sans explications (absentes du HTML).
+# Passer à true après la séance pour publier les explications, puis quarto render.
+# (corrige.py ne gère que les séances numérotées : modifier ce fichier à la main.)
+corrige-exos: false

@@ -1,0 +1,26 @@
+---
+title: "Séries"
+subtitle: "Séance récapitulative · séances 5 à 8"
+filters:
+  - ../../exercice.lua
+---
+
+Chaque séance est reprise en une série de trois exercices, et la série finale porte sur une situation à modéliser. Une série bonus, à la fin de la page, reprend les séances 1 à 4. Pour chaque question, coche une réponse, sans calculatrice. À la fin d'une série, clique sur **Valider la série** : chaque réponse s'affiche en vert si elle est bonne, en rouge sinon. Note tes erreurs et la séance dont elles viennent : c'est ta liste de travail.
+
+::: {.content-visible when-meta="corrige-exos"}
+Après validation, une explication s'affiche sous chaque question : pourquoi la bonne réponse est juste, et d'où vient chaque mauvaise réponse.
+:::
+
+{{< include _series.qmd >}}
+
+```{=html}
+<script>
+// QCM cliquables : js/qcm.js, chargé par rapport à la racine du site (comme js/annot.js).
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  var s = document.createElement('script');
+  s.src = (m ? m.getAttribute('content') : '') + 'js/qcm.js';
+  document.body.appendChild(s);
+})();
+</script>
+```

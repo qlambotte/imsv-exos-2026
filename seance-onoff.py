@@ -8,6 +8,7 @@ d'affichage dans le tableau d'accueil (« à relire », « en construction »…
     python3 seance-onoff.py 2 on --garder-statut     # remet en ligne, garde l'étiquette (vue prof du deploy)
     python3 seance-onoff.py 2 statut "à relire"      # change juste l'étiquette
     python3 seance-onoff.py 2 statut prête           # efface l'étiquette (redevient « en ligne »)
+    python3 seance-onoff.py recap off                # séance récapitulative (non numérotée) : off / on
 
 Le dossier des slides (slides/seanceNN <-> slides/_seanceNN) suit le même interrupteur :
 une séance hors ligne n'est ni dans le livre ni dans /slides (visible seulement dans /prof/slides).
@@ -50,9 +51,12 @@ GARDER = "--garder-statut" in sys.argv
 args = [a for a in sys.argv[1:] if a != "--garder-statut"]
 if len(args) < 2 or args[1] not in ("off", "on", "statut"):
     sys.exit('Usage : python3 seance-onoff.py <numéro> <on|off|statut> [étiquette] [--garder-statut]')
-num, action = int(args[0]), args[1]
+RECAP = args[0] == "recap"        # séance récapitulative : dossiers seances/recap et slides/recap, sans statut
+if RECAP and args[1] == "statut":
+    sys.exit("La séance récapitulative n'a pas d'étiquette de statut : utilise on ou off.")
+num, action = (None, args[1]) if RECAP else (int(args[0]), args[1])
 label = args[2] if len(args) > 2 else None
-nn = f"{num:02d}"
+nn = "RC" if RECAP else f"{num:02d}"
 
 if action == "statut":
     set_statut(num, label if label is not None else "")
@@ -62,13 +66,15 @@ if action == "statut":
 YML, MARK = "_quarto.yml", f"#OFF{nn}# "
 paths = [f"seances/seance{nn}", f"seances/methodes/seance{nn}.qmd", f"seances/feuille-seance{nn}.qmd",
          f"slides/seance{nn}"]   # le(s) deck(s) de la séance suivent le même interrupteur
+if RECAP:
+    paths = ["seances/recap", "slides/recap"]
 for p in paths:
     d, b = os.path.split(p); u = os.path.join(d, "_" + b)
     if action == "off" and os.path.exists(p): os.rename(p, u); print(f"hors ligne : {p} -> {u}")
     if action == "on"  and os.path.exists(u): os.rename(u, p); print(f"en ligne  : {u} -> {p}")
 
 lines = open(YML, encoding="utf-8").read().splitlines()
-part_re = re.compile(rf"^(\s*)- part:\s*seances/seance{nn}/index\.qmd\s*$")
+part_re = re.compile(rf"^(\s*)- part:\s*seances/{'recap' if RECAP else 'seance' + nn}/index\.qmd\s*$")
 meth_re = re.compile(rf"^\s*- seances/methodes/seance{nn}\.qmd\s*$")
 if action == "off":
     res, i = [], 0
@@ -86,7 +92,10 @@ if action == "off":
 else:
     lines = [l.replace(MARK, "", 1) for l in lines]
 open(YML, "w", encoding="utf-8").write("\n".join(lines) + "\n")
-print(f"_quarto.yml : séance {nn} {'commentée (hors ligne)' if action == 'off' else 'réactivée'}.")
+print(f"_quarto.yml : séance {'récapitulative' if RECAP else nn} {'commentée (hors ligne)' if action == 'off' else 'réactivée'}.")
+if RECAP:
+    print("→ lance maintenant : quarto render  (ou ./deploy.sh tout)")
+    sys.exit(0)
 
 if action == "off":
     if label is not None:

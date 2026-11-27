@@ -129,6 +129,7 @@ build_view(){   # $1 = student|prof ; $2 = sous-dossier de destination ("" ou "p
         n=$(basename "$d" | sed 's/^_seance0*//')
         python3 seance-onoff.py "$n" on --garder-statut >/dev/null   # garde l'étiquette « en construction »…
       done
+      [ -d seances/_recap ] && python3 seance-onoff.py recap on >/dev/null   # séance récapitulative hors ligne
       # site-url sous /prof pour des liens cohérents dans la vue prof
       sed -i 's#imsv-exos-2026/"#imsv-exos-2026/prof/"#' _quarto.yml
     fi
@@ -150,11 +151,11 @@ fi
 # seulement par lien direct.
 #
 # Deux vues, comme pour le livre :
-#   /slides        = decks des séances EN LIGNE (slides/seanceNN) + remédiations
+#   /slides        = decks des séances EN LIGNE (slides/seanceNN) + remédiations + séance récapitulative
 #   /prof/slides   = TOUS les decks, y compris ceux hors ligne (slides/_seanceNN, activés
 #                    dans le worktree de rendu uniquement ; ton arbre n'est pas touché)
 #
-# Chaque deck slides/seanceNN/<nom>.qmd ou slides/remed_*/<nom>.qmd (hors fragments _*.qmd) est découvert et
+# Chaque deck slides/seanceNN/<nom>.qmd, slides/remed_*/<nom>.qmd ou slides/recap/<nom>.qmd (hors fragments _*.qmd) est découvert et
 # rendu automatiquement : ajouter une séance n'implique de toucher ni ce script,
 # ni index.html (regénéré à chaque déploiement par make-index.py).
 # Un deck n'est re-rendu que si lui-même, ses fragments, ses images ou les fichiers qu'il cite
@@ -170,6 +171,7 @@ build_slides(){   # $1 = student|prof ; $2 = dossier de destination
       [ -d "$d" ] || continue
       mv "$d" "$wt/slides/${d##*/_}"      # _seanceNN -> seanceNN (worktree seulement)
     done
+    [ -d "$wt/slides/_recap" ] && mv "$wt/slides/_recap" "$wt/slides/recap"   # séance récapitulative hors ligne
   fi
   ( cd "$wt" && python3 incremental.py slides --view "$mode" --dest "$dest" )
   git worktree remove --force "$wt"

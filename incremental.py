@@ -802,7 +802,8 @@ def referenced_paths(start_files, depth: int = 3):
 def slide_decks():
     slides = ROOT / "slides"
     decks = []
-    for pat in ("seance[0-9][0-9]/*.qmd", "remed_*/*.qmd"):   # mêmes motifs que l'ancien deploy.sh
+    for pat in ("seance[0-9][0-9]/*.qmd", "remed_*/*.qmd",    # mêmes motifs que l'ancien deploy.sh
+                "recap/*.qmd"):                                # + la séance récapitulative (non numérotée)
         for q in sorted(slides.glob(pat)):
             if not q.name.startswith("_"):                       # _*.qmd = fragments
                 decks.append(q)

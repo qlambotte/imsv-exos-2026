@@ -1,0 +1,27 @@
+---
+title: "Séance récapitulative"
+subtitle: "IMSV · Introduction Mathématique aux Sciences de la Vie"
+description: "Séance récapitulative : séries d'entraînement sur l'analyse (séances 5 à 8)"
+---
+
+<!-- Séance NON numérotée : seances.lua (tableau d'accueil) et incremental.py (PDF) ne bouclent que sur
+     seances/seanceNN, elle n'y apparaît donc pas. Pas de PDF pour cette séance. -->
+
+::: {.seance-meta}
+**Thème.** Reprise de l'analyse, des séances 5 à 8, en séries d'exercices : fonctions et représentations, modèles, variations, limites et dérivées, calcul différentiel.
+:::
+
+## Le principe
+
+Cette séance reprend l'analyse, des séances 5 à 8, en **séries** d'exercices : une série par séance, puis une série finale sur une situation à modéliser. Pour chaque série, tu résous les exercices sur papier, seul·e et sans calculatrice, puis tu votes sur Wooclap et on corrige ensemble.
+
+Note sur ta feuille chaque erreur et la séance dont elle vient : c'est ta liste de travail pour la suite.
+
+## Le parcours de la séance
+
+1. **[Séries](series.qmd)** — les exercices de la séance, en QCM à cocher : tu les refais à tête reposée et tu vois tout de suite si ta réponse est juste. Une série bonus reprend aussi les séances 1 à 4.
+2. **[Défis](defis.qmd)** — un parcours optionnel, en autonomie : un seul modèle suivi à travers les séances 5 à 8.
+
+## Après la séance
+
+Pour chaque séance où tu t'es trompé·e, refais les **exercices supplémentaires** et remplis la grille d'**auto-évaluation** de la page Institutionnalisation. Les remédiations reprennent aussi chaque thème, avec un QCM, les notions clés et des exercices de renforcement.
