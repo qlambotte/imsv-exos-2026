@@ -445,6 +445,70 @@ def deps_from_trace(tp: TraceParser) -> dict | None:
     return {"read": read, "exists": exists, "absent": absent}
 
 
+# Quand Quarto rend UN fichier d'un projet (livre ou slides/), il parcourt tout le projet et lit chaque
+# document (.qmd, .md… et, côté slides, les .py) : la trace les enregistre comme dépendances, si bien qu'une
+# retouche dans une séance invaliderait les PDF et les decks de toutes les autres. On ne garde donc, parmi
+# les documents tracés, que ceux du produit (règle `keep`) et ce qu'ils incluent, de proche en proche
+# ({{< include … >}} ou chemin « ../… »). Les autres fichiers tracés (filtres, thèmes, scripts, images…)
+# restent tous des dépendances.
+SCAN_BOOK = (".qmd", ".md", ".ipynb", ".rmd")
+SCAN_SLIDES = SCAN_BOOK + (".py",)
+INCLUDE_RE = re.compile(r"\{\{<\s*include\s+([^\s>]+)\s*>\}\}")
+
+
+def include_closure(rels) -> set:
+    """Fichiers du dépôt inclus (include Quarto ou « ../… ») par ces fichiers, de proche en proche."""
+    seen, stack = set(rels), list(rels)
+    while stack:
+        r = stack.pop()
+        p = ROOT / r
+        try:
+            text = p.read_text(encoding="utf-8", errors="ignore") if p.stat().st_size < 4_000_000 else ""
+        except OSError:
+            continue
+        cands = []
+        for m in INCLUDE_RE.finditer(text):
+            inc = m.group(1).strip("\"'")
+            cands += [ROOT / inc.lstrip("/")] if inc.startswith("/") else [p.parent / inc, ROOT / inc]
+        cands += [p.parent / m.group(1) for m in REF_RE.finditer(text)]
+        for c in cands:
+            try:
+                c = c.resolve()
+            except OSError:
+                continue
+            if c.is_file() and c.is_relative_to(ROOT):
+                cr = c.relative_to(ROOT).as_posix()
+                if cr not in seen:
+                    seen.add(cr)
+                    stack.append(cr)
+    return seen
+
+
+def narrow_deps(deps, scan):
+    """Retire des dépendances tracées les documents lus seulement par le parcours du projet.
+    `scan` = (extensions des documents, keep(chemin) -> bool) ou None (aucun filtrage)."""
+    if not deps or not scan:
+        return deps
+    exts, keep = scan
+
+    def doc(r):
+        return r.lower().endswith(exts)
+
+    closure = include_closure([r for r in deps["read"] if doc(r) and keep(r)])
+
+    def ok(r):
+        return not doc(r) or keep(r) or r in closure
+
+    read = {r: v for r, v in deps["read"].items() if ok(r)}
+    absent = [r for r in deps["absent"] if ok(r)]
+    # Un dossier dont on a seulement constaté l'existence (parcours du projet) n'est une dépendance que
+    # s'il contient une dépendance gardée. Sinon, les vues étudiant et prof, qui ne voient pas les mêmes
+    # dossiers (_seanceNN, _recap renommés côté prof), s'invalideraient mutuellement le cache.
+    anc = {"/".join(r.split("/")[:k]) for r in list(read) + absent for k in range(1, r.count("/") + 1)}
+    exists = {r: v for r, v in deps["exists"].items() if (r in anc if v == "dir" else ok(r))}
+    return {"read": read, "exists": exists, "absent": absent}
+
+
 def deps_problem(deps: dict) -> str | None:
     """Première dépendance enregistrée qui a changé, ou None si tout est identique."""
     for r, dg in deps["read"].items():
@@ -558,8 +622,8 @@ class Cache:
         self.root = root
         self.reason = ""   # pourquoi le dernier lookup a échoué, quand c'est instructif
 
-    def lookup(self, name: str, key: str):
-        """-> (dossier des fichiers, {chemin relatif: taille}) ou None."""
+    def lookup(self, name: str, key: str, scan=None):
+        """-> (dossier des fichiers, {chemin relatif: taille}) ou None. `scan` : cf. narrow_deps."""
         self.reason = ""
         if os.environ.get("IMSV_FORCE") == "1":
             self.reason = "forcé"
@@ -579,7 +643,7 @@ class Cache:
             self.reason = "construit auparavant sans traçage"   # on le refait, cette fois tracé
             return None
         if manifest.get("deps"):   # dépendances tracées au moment du build : toujours identiques ?
-            bad = deps_problem(manifest["deps"])
+            bad = deps_problem(narrow_deps(manifest["deps"], scan))
             if bad:
                 self.reason = f"dépendance modifiée : {bad}"
                 return None
@@ -633,13 +697,14 @@ def restore(src_dir: Path, rels, dest: Path) -> None:
 
 
 def cached_unit(cache: Cache, name: str, label: str, key: str, *, build_base: Path,
-                dest_base: Path, collect, build, on_hit=None, announce: str = "") -> None:
+                dest_base: Path, collect, build, on_hit=None, announce: str = "", scan=None) -> None:
     """Un produit : si `key` est en cache → recopie dans dest_base ; sinon build() puis rangement.
     build() renvoie la durée, ou (durée, dépendances tracées). collect() liste, après build, les
     fichiers produits (relatifs à build_base). `announce` : si non vide, ligne « rendu en cours »
-    affichée avant un build (pour les builds longs, comme les slides)."""
+    affichée avant un build (pour les builds longs, comme les slides). `scan` : documents à garder
+    parmi les dépendances tracées (cf. narrow_deps)."""
     cat = CATS.get(name.split("-")[0], name.split("-")[0])
-    hit = cache.lookup(name, key)
+    hit = cache.lookup(name, key, scan)
     if hit:
         files_dir, files = hit
         if on_hit:
@@ -656,7 +721,7 @@ def cached_unit(cache: Cache, name: str, label: str, key: str, *, build_base: Pa
     if isinstance(res, tuple):
         dt, deps = res
         trace = "ok" if deps else ("failed" if deps is False else "off")
-        deps = deps or None
+        deps = narrow_deps(deps or None, scan)
     else:
         dt, deps, trace = res, None, "n/a"   # produit non tracé (site)
     rels = collect()
@@ -708,6 +773,7 @@ def assets(cache: Cache, warn_orphans: bool = False) -> None:
 
         cached_unit(cache, f"pdf-{s}", f"PDF {s}", k.digest(), build_base=ROOT, dest_base=ROOT,
                     collect=lambda s=s: pdf_files(f"{s}-"), on_hit=on_hit,
+                    scan=(SCAN_BOOK, lambda r, s=s: s in r),
                     build=lambda s=s: build_cmd(["bash", "build-pdf.sh", s], ROOT, f"build-pdf.sh {s}", env))
 
     # --- 2) feuilles à compléter : une par séance en ligne + la vierge (build-methodes.sh) -------
@@ -727,6 +793,7 @@ def assets(cache: Cache, warn_orphans: bool = False) -> None:
         cached_unit(cache, f"feuille-{b}", f"feuille {b}", k.digest(), build_base=ROOT,
                     dest_base=ROOT,
                     collect=lambda b=b: [f"pdf/{b}.pdf"] if (pdf / f"{b}.pdf").is_file() else [],
+                    scan=(SCAN_BOOK, lambda r, t=(f"seance{m.group(1)}" if m else b): t in r),
                     build=lambda b=b: build_cmd(["bash", "build-methodes.sh", b], ROOT,
                                           f"build-methodes.sh {b}", env))
 
@@ -745,6 +812,7 @@ def assets(cache: Cache, warn_orphans: bool = False) -> None:
         cached_unit(cache, f"methodes-{s}", f"méthodes {s}", k.digest(), build_base=ROOT,
                     dest_base=ROOT,
                     collect=lambda s=s: [f"pdf/methodes-{s}.pdf"] if (pdf / f"methodes-{s}.pdf").is_file() else [],
+                    scan=(SCAN_BOOK, lambda r, s=s: s in r),
                     build=lambda s=s: build_cmd(["bash", "build-boite.sh", s], ROOT,
                                           f"build-boite.sh {s}", env))
 
@@ -863,9 +931,17 @@ def slides(cache: Cache, dest: Path) -> None:
                     out += sorted(p.relative_to(sl).as_posix() for p in aux.rglob("*") if p.is_file())
             return out
 
+        def keep_doc(r: str, own=dir_rel + "/", q=q) -> bool:
+            """Documents propres au deck : lui-même et les fragments _* de son dossier."""
+            if not r.startswith(own) or "/" in r[len(own):]:
+                return False
+            name = r[len(own):]
+            return (name == q.name or name.startswith("_")) and not name.endswith(".py")
+
         tag = f"slides [{i}/{len(decks)}] {stem_rel}"
         cached_unit(cache, "slide-" + stem_rel.replace("/", "__"), tag,
                     k.digest(), build_base=sl, dest_base=dest, collect=collect, announce=tag,
+                    scan=(SCAN_SLIDES, keep_doc),
                     build=lambda rel_sl=rel_sl: build_cmd(["quarto", "render", rel_sl], sl,
                                                           f"quarto render slides/{rel_sl}"))
     run(["python3", "slides/make-index.py", dest / "index.html"], ROOT, "slides/make-index.py")

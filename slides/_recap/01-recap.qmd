@@ -27,7 +27,11 @@ format:
 
 <!-- Les slides des séries (énoncé, bonnes réponses, détail de chaque exercice) viennent de _corrections.qmd,
      GÉNÉRÉ par make-wooclap.py depuis wooclap-recap.md (source unique, avec l'import Wooclap et la page du site).
-     L'analyse des mauvaises réponses n'est pas dans les slides : elle est publiée sur le site après la séance. -->
+     L'analyse des mauvaises réponses n'est pas dans les slides : elle est publiée sur le site après la séance.
+     MINUTAGE (100 min utiles = 2 h - pause 10 min - marge 10 min ; ~3 min 30 par question) :
+       accueil 3 min · séries 1 à 4 : ~18 min chacune (5 questions) · série finale : ~14 min (4 questions).
+       Pause après la série 2. En retard : sauter la série finale, elle est sur le site. -->
+
 
 ## Déroulé {#start .smaller}
 

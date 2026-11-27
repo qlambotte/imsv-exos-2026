@@ -39,19 +39,20 @@ def parse(path):
     series, s, e, q = [], None, None, None
     for line in open(path, encoding="utf-8").read().splitlines():
         hs = re.match(r"^# Série (\S+) — (.+)$", line)
-        he = re.match(r"^## (E\S+) — (.+)$", line)
-        hq = re.match(r"^### \((\w)\) — (.+) \((.+)\)\s*$", line)
+        he = re.match(r"^## (E\S+) — (.+?)( \[site\])?\s*$", line)
+        hq = re.match(r"^### \((\w)\) — (.+) \((.+)\)( \[site\])?\s*$", line)
         if hs:
             s = {"num": hs.group(1), "titre": hs.group(2).strip(), "exos": []}
             series.append(s)
             e = q = None
         elif he and s is not None:
-            e = {"id": he.group(1), "titre": he.group(2).strip(), "contexte": [], "questions": []}
+            e = {"id": he.group(1), "titre": he.group(2).strip(), "contexte": [], "questions": [],
+                 "site": bool(he.group(3))}
             s["exos"].append(e)
             q = None
         elif hq and e is not None:
             q = {"lettre": hq.group(1), "titre": hq.group(2).strip(), "obj": hq.group(3).strip(),
-                 "enonce": [], "choix": []}
+                 "enonce": [], "choix": [], "site": bool(hq.group(4))}
             e["questions"].append(q)
         elif e is not None and line.startswith("> "):
             (q["enonce"] if q else e["contexte"]).append(line[2:].strip())
@@ -88,6 +89,26 @@ def numeroter(series):
                 rang += 1
 
 
+def en_seance(series):
+    """[(série, [(exercice, [question…])…])…] : ce qui est fait en séance (sans les [site]),
+    les questions restantes étant renumérotées (a), (b)… dans q["ls"]."""
+    out = []
+    for s in series:
+        if s["num"] in SITE_SEUL:
+            continue
+        exos = []
+        for e in s["exos"]:
+            qs = [q for q in e["questions"] if not q["site"]]
+            if e["site"] or not qs:
+                continue
+            for i, q in enumerate(qs):
+                q["ls"] = "abcdefgh"[i]
+            exos.append((e, qs))
+        if exos:
+            out.append((s, exos))
+    return out
+
+
 def wooclap_tex(s):
     return s.replace(r"\dfrac", r"\frac").replace(r"\limits", "")
 
@@ -97,12 +118,10 @@ def write_xlsx(series):
     ws = wb.active
     ws.title = "Questions"
     ws.append(["Type", "Title", "Correct", "Choice", "Choice", "Choice", "Choice"])
-    for s in series:
-        if s["num"] in SITE_SEUL:
-            continue
-        for e in s["exos"]:
-            for q in e["questions"]:
-                titre = f"{e['id']}({q['lettre']}). " + (e["contexte"] + " " if e["contexte"] else "") + q["enonce"]
+    for s, exos in en_seance(series):
+        for e, qs in exos:
+            for q in qs:
+                titre = f"{e['id']}({q['ls']}). " + (e["contexte"] + " " if e["contexte"] else "") + q["enonce"]
                 ws.append(["MCQ", wooclap_tex(titre), q["correct"]] + [wooclap_tex(c[1]) for c in q["ordre"]])
     wb.save(XLSX)
 
@@ -116,33 +135,31 @@ def serie_label(s):
 
 def write_deck(series):
     out = [GEN]
-    for s in series:
-        if s["num"] in SITE_SEUL:
-            continue
+    for s, exos in en_seance(series):
         sid = "serie-" + s["num"].lower()
-        nq = sum(len(e["questions"]) for e in s["exos"])
+        nq = sum(len(qs) for _, qs in exos)
         out.append(f"# {serie_label(s)} {{#{sid} .divider background-color=\"#14304a\"}}\n\n")
         out.append(f"<p class=\"serie-theme\">{s['titre']}</p>\n\n")
-        out.append(f"<p class=\"serie-consigne\">{len(s['exos'])} exercice{'s' if len(s['exos']) > 1 else ''} · {nq} questions · "
+        out.append(f"<p class=\"serie-consigne\">{len(exos)} exercice{'s' if len(exos) > 1 else ''} · {nq} questions · "
                    "sur papier, puis vote sur Wooclap</p>\n\n")
-        for e in s["exos"]:
+        for e, qs in exos:
             base = "ex-" + e["id"].lower().replace(".", "-")
             # 1. énoncé
             out.append(f"## {e['id']} · {e['titre']} {{#{base} .smaller}}\n\n")
             if e["contexte"]:
                 out.append(f"::: {{.ctx}}\n{e['contexte']}\n:::\n\n")
-            for q in e["questions"]:
-                out.append(f"::: {{.qq}}\n**({q['lettre']})** {q['enonce']}\n\n")
+            for q in qs:
+                out.append(f"::: {{.qq}}\n**({q['ls']})** {q['enonce']}\n\n")
                 out.append("::: {.ch}\n" + "".join(f"[{LETTRES[i]}]{{.lt}} {c[1]}\n\n" for i, c in enumerate(q["ordre"]))
                            + ":::\n:::\n\n")
             # 2. bonnes réponses
             out.append(f"## {e['id']} · réponses {{#{base}-rep .smaller}}\n\n")
-            for q in e["questions"]:
-                out.append(f"::: {{.rq}}\n**({q['lettre']})** [{LETTRES[q['correct'] - 1]}]{{.lt}} {q['bon'][1]}\n:::\n\n")
+            for q in qs:
+                out.append(f"::: {{.rq}}\n**({q['ls']})** [{LETTRES[q['correct'] - 1]}]{{.lt}} {q['bon'][1]}\n:::\n\n")
             # 3. détail
             out.append(f"## {e['id']} · détail {{#{base}-det .smaller}}\n\n")
-            for q in e["questions"]:
-                out.append(f"::: {{.dq}}\n**({q['lettre']})** {q['bon'][2]}\n:::\n\n")
+            for q in qs:
+                out.append(f"::: {{.dq}}\n**({q['ls']})** {q['bon'][2]}\n:::\n\n")
     open(DECK, "w", encoding="utf-8").write("".join(out))
 
 

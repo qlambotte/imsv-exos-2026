@@ -4,7 +4,7 @@
 
 <p class="serie-theme">Fonctions et représentations (séance 5)</p>
 
-<p class="serie-consigne">3 exercices · 7 questions · sur papier, puis vote sur Wooclap</p>
+<p class="serie-consigne">2 exercices · 5 questions · sur papier, puis vote sur Wooclap</p>
 
 ## E1.1 · Domaine et signe {#ex-e1-1 .smaller}
 
@@ -141,67 +141,11 @@ Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
 **(c)** De $y = 2x - 6$, on tire $x = \dfrac{y + 6}{2}$, puis on renomme la variable. Contrôle : $f^{-1}\big(f(1)\big) = f^{-1}(-4) = 1$.
 :::
 
-## E1.3 · Image et injectivité {#ex-e1-3 .smaller}
-
-::: {.ctx}
-Soit $f(x) = x^{2} - 2x + 3$, définie sur $\mathbb{R}$.
-:::
-
-::: {.qq}
-**(a)** Quelle est l'image de $f$ ?
-
-::: {.ch}
-[A]{.lt} $\mathbb{R}$
-
-[B]{.lt} $[2,\,+\infty[$
-
-[C]{.lt} $[3,\,+\infty[$
-
-[D]{.lt} $]2,\,+\infty[$
-
-:::
-:::
-
-::: {.qq}
-**(b)** Sur lequel de ces ensembles $f$ est-elle injective ?
-
-::: {.ch}
-[A]{.lt} $\mathbb{R}$
-
-[B]{.lt} $[0,\,+\infty[$
-
-[C]{.lt} $[1,\,+\infty[$
-
-[D]{.lt} $[-1,\,3]$
-
-:::
-:::
-
-## E1.3 · réponses {#ex-e1-3-rep .smaller}
-
-::: {.rq}
-**(a)** [B]{.lt} $[2,\,+\infty[$
-:::
-
-::: {.rq}
-**(b)** [C]{.lt} $[1,\,+\infty[$
-:::
-
-## E1.3 · détail {#ex-e1-3-det .smaller}
-
-::: {.dq}
-**(a)** $f(x) = (x - 1)^{2} + 2$. Un carré est positif, donc $f(x) \geq 2$, et la valeur $2$ est atteinte en $x = 1$.
-:::
-
-::: {.dq}
-**(b)** Sur $[1,\,+\infty[$, $f(x) = (x - 1)^{2} + 2$ est strictement croissante : deux réels différents ont des images différentes.
-:::
-
 # Série 2 {#serie-2 .divider background-color="#14304a"}
 
 <p class="serie-theme">Modèles polynomiaux, exponentiels, logarithmiques et périodiques (séance 6)</p>
 
-<p class="serie-consigne">3 exercices · 8 questions · sur papier, puis vote sur Wooclap</p>
+<p class="serie-consigne">2 exercices · 5 questions · sur papier, puis vote sur Wooclap</p>
 
 ## E2.1 · Une culture de bactéries {#ex-e2-1 .smaller}
 
@@ -318,21 +262,6 @@ Sur une journée, la température corporelle d'une personne oscille entre $36{,}
 :::
 :::
 
-::: {.qq}
-**(c)** Que prévoit ce modèle à $10$ h ?
-
-::: {.ch}
-[A]{.lt} $37$ °C
-
-[B]{.lt} $37{,}5$ °C
-
-[C]{.lt} $36{,}5$ °C
-
-[D]{.lt} $37{,}25$ °C
-
-:::
-:::
-
 ## E2.2 · réponses {#ex-e2-2-rep .smaller}
 
 ::: {.rq}
@@ -341,10 +270,6 @@ Sur une journée, la température corporelle d'une personne oscille entre $36{,}
 
 ::: {.rq}
 **(b)** [D]{.lt} $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t - 16)\right)$
-:::
-
-::: {.rq}
-**(c)** [A]{.lt} $37$ °C
 :::
 
 ## E2.2 · détail {#ex-e2-2-det .smaller}
@@ -357,67 +282,11 @@ Sur une journée, la température corporelle d'une personne oscille entre $36{,}
 **(b)** La période vaut $24$ h, donc $\dfrac{2\pi}{P} = \dfrac{\pi}{12}$. Le cosinus vaut $1$ quand $t - 16 = 0$ : le maximum est atteint à $16$ h.
 :::
 
-::: {.dq}
-**(c)** $T(10) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12} \cdot (-6)\right) = 37 + 0{,}5\cos\left(-\dfrac{\pi}{2}\right) = 37$.
-:::
-
-## E2.3 · Exponentielles et logarithmes {#ex-e2-3 .smaller}
-
-::: {.qq}
-**(a)** Que vaut $\log_{2}(32) - \log_{10}(0{,}01)$ ?
-
-::: {.ch}
-[A]{.lt} $3$
-
-[B]{.lt} $7$
-
-[C]{.lt} $16$
-
-[D]{.lt} $5$
-
-:::
-:::
-
-::: {.qq}
-**(b)** Quelle est la solution de $e^{2x} = 5$ ?
-
-::: {.ch}
-[A]{.lt} $x = \ln\left(\dfrac{5}{2}\right)$
-
-[B]{.lt} $x = \ln(5) - 2$
-
-[C]{.lt} $x = \dfrac{\ln(5)}{2}$
-
-[D]{.lt} $x = 2\ln(5)$
-
-:::
-:::
-
-## E2.3 · réponses {#ex-e2-3-rep .smaller}
-
-::: {.rq}
-**(a)** [B]{.lt} $7$
-:::
-
-::: {.rq}
-**(b)** [C]{.lt} $x = \dfrac{\ln(5)}{2}$
-:::
-
-## E2.3 · détail {#ex-e2-3-det .smaller}
-
-::: {.dq}
-**(a)** $\log_{2}(32) = 5$ car $2^{5} = 32$, et $\log_{10}(0{,}01) = -2$ car $10^{-2} = 0{,}01$. Donc $5 - (-2) = 7$.
-:::
-
-::: {.dq}
-**(b)** On applique $\ln$ aux deux membres : $2x = \ln(5)$.
-:::
-
 # Série 3 {#serie-3 .divider background-color="#14304a"}
 
 <p class="serie-theme">Variations, limites et dérivées (séance 7)</p>
 
-<p class="serie-consigne">3 exercices · 8 questions · sur papier, puis vote sur Wooclap</p>
+<p class="serie-consigne">2 exercices · 5 questions · sur papier, puis vote sur Wooclap</p>
 
 ## E3.1 · Une population qui croît {#ex-e3-1 .smaller}
 
@@ -505,22 +374,7 @@ Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
 :::
 
 ::: {.qq}
-**(a)** Que vaut $\lim\limits_{x \to 3^+} f(x)$ ?
-
-::: {.ch}
-[A]{.lt} $-\infty$
-
-[B]{.lt} $7$
-
-[C]{.lt} $+\infty$
-
-[D]{.lt} $2$
-
-:::
-:::
-
-::: {.qq}
-**(b)** Que vaut $\lim\limits_{x \to +\infty} f(x)$ ?
+**(a)** Que vaut $\lim\limits_{x \to +\infty} f(x)$ ?
 
 ::: {.ch}
 [A]{.lt} $+\infty$
@@ -535,7 +389,7 @@ Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
 :::
 
 ::: {.qq}
-**(c)** Quelles sont les asymptotes au graphe de $f$ ?
+**(b)** Quelles sont les asymptotes au graphe de $f$ ?
 
 ::: {.ch}
 [A]{.lt} Les droites d'équations $x = 3$ et $y = 2$
@@ -552,92 +406,28 @@ Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
 ## E3.2 · réponses {#ex-e3-2-rep .smaller}
 
 ::: {.rq}
-**(a)** [C]{.lt} $+\infty$
+**(a)** [D]{.lt} $2$
 :::
 
 ::: {.rq}
-**(b)** [D]{.lt} $2$
-:::
-
-::: {.rq}
-**(c)** [A]{.lt} Les droites d'équations $x = 3$ et $y = 2$
+**(b)** [A]{.lt} Les droites d'équations $x = 3$ et $y = 2$
 :::
 
 ## E3.2 · détail {#ex-e3-2-det .smaller}
 
 ::: {.dq}
-**(a)** Quand $x$ tend vers $3$ par la droite, le numérateur tend vers $7$, et le dénominateur tend vers $0$ en restant strictement positif.
+**(a)** On met $x$ en évidence : $f(x) = \dfrac{2 + \frac{1}{x}}{1 - \frac{3}{x}}$, qui tend vers $\dfrac{2}{1}$.
 :::
 
 ::: {.dq}
-**(b)** On met $x$ en évidence : $f(x) = \dfrac{2 + \frac{1}{x}}{1 - \frac{3}{x}}$, qui tend vers $\dfrac{2}{1}$.
-:::
-
-::: {.dq}
-**(c)** La limite infinie en $3$ donne l'asymptote verticale $x = 3$, et la limite $2$ en $+\infty$ donne l'asymptote horizontale $y = 2$.
-:::
-
-## E3.3 · Vitesse et accélération {#ex-e3-3 .smaller}
-
-::: {.ctx}
-La position d'un objet est $s(t) = 3t^{2} + 2t$, en mètres, où $t$ est le temps en secondes.
-:::
-
-::: {.qq}
-**(a)** Que vaut la vitesse $s'(1)$ ?
-
-::: {.ch}
-[A]{.lt} $5$ m
-
-[B]{.lt} $8$ m/s
-
-[C]{.lt} $6$ m/s
-
-[D]{.lt} $5$ m/s
-
-:::
-:::
-
-::: {.qq}
-**(b)** Que vaut l'accélération $s''(t)$ ?
-
-::: {.ch}
-[A]{.lt} $6t + 2$ m/s
-
-[B]{.lt} $3$ m/s²
-
-[C]{.lt} $6$ m/s²
-
-[D]{.lt} $0$ m/s²
-
-:::
-:::
-
-## E3.3 · réponses {#ex-e3-3-rep .smaller}
-
-::: {.rq}
-**(a)** [B]{.lt} $8$ m/s
-:::
-
-::: {.rq}
-**(b)** [C]{.lt} $6$ m/s²
-:::
-
-## E3.3 · détail {#ex-e3-3-det .smaller}
-
-::: {.dq}
-**(a)** $s'(t) = 6t + 2$, donc $s'(1) = 8$.
-:::
-
-::: {.dq}
-**(b)** $s'(t) = 6t + 2$ est la vitesse, et sa dérivée $s''(t) = 6$ est l'accélération, constante.
+**(b)** La limite infinie en $3$ donne l'asymptote verticale $x = 3$, et la limite $2$ en $+\infty$ donne l'asymptote horizontale $y = 2$.
 :::
 
 # Série 4 {#serie-4 .divider background-color="#14304a"}
 
 <p class="serie-theme">Calcul différentiel (séance 8)</p>
 
-<p class="serie-consigne">3 exercices · 8 questions · sur papier, puis vote sur Wooclap</p>
+<p class="serie-consigne">2 exercices · 5 questions · sur papier, puis vote sur Wooclap</p>
 
 ## E4.1 · Dériver selon la structure {#ex-e4-1 .smaller}
 
@@ -714,85 +504,6 @@ La position d'un objet est $s(t) = 3t^{2} + 2t$, en mètres, où $t$ est le temp
 **(c)** La fonction intérieure est $x^{2}$, de dérivée $2x$. La dérivée de $\cos$ est $-\sin$ : $f'(x) = -\sin(x^{2}) \cdot 2x$.
 :::
 
-## E4.2 · Une racine composée {#ex-e4-2 .smaller}
-
-::: {.ctx}
-Soit $f(x) = \sqrt{x^{2} + 9}$.
-:::
-
-::: {.qq}
-**(a)** Que vaut $f'(x)$ ?
-
-::: {.ch}
-[A]{.lt} $\dfrac{1}{2\sqrt{x^{2} + 9}}$
-
-[B]{.lt} $\dfrac{2x}{\sqrt{x^{2} + 9}}$
-
-[C]{.lt} $\dfrac{x}{\sqrt{x^{2} + 9}}$
-
-[D]{.lt} $\sqrt{2x}$
-
-:::
-:::
-
-::: {.qq}
-**(b)** Que vaut $f'(4)$ ?
-
-::: {.ch}
-[A]{.lt} $\dfrac{1}{10}$
-
-[B]{.lt} $\dfrac{8}{5}$
-
-[C]{.lt} $5$
-
-[D]{.lt} $\dfrac{4}{5}$
-
-:::
-:::
-
-::: {.qq}
-**(c)** Quel est le domaine de $f'$ ?
-
-::: {.ch}
-[A]{.lt} $\mathbb{R}$
-
-[B]{.lt} $\mathbb{R}^{+}_0$
-
-[C]{.lt} $\mathbb{R} \setminus \{-3,\,3\}$
-
-[D]{.lt} $\mathbb{R}^{+}$
-
-:::
-:::
-
-## E4.2 · réponses {#ex-e4-2-rep .smaller}
-
-::: {.rq}
-**(a)** [C]{.lt} $\dfrac{x}{\sqrt{x^{2} + 9}}$
-:::
-
-::: {.rq}
-**(b)** [D]{.lt} $\dfrac{4}{5}$
-:::
-
-::: {.rq}
-**(c)** [A]{.lt} $\mathbb{R}$
-:::
-
-## E4.2 · détail {#ex-e4-2-det .smaller}
-
-::: {.dq}
-**(a)** La fonction intérieure $x^{2} + 9$ a pour dérivée $2x$, et $\left(\sqrt{y}\right)' = \dfrac{1}{2\sqrt{y}}$ : $f'(x) = \dfrac{2x}{2\sqrt{x^{2} + 9}}$.
-:::
-
-::: {.dq}
-**(b)** $f'(4) = \dfrac{4}{\sqrt{16 + 9}} = \dfrac{4}{5}$.
-:::
-
-::: {.dq}
-**(c)** $x^{2} + 9 \geq 9 > 0$ pour tout réel $x$ : la racine est définie et le dénominateur de $f'(x)$ ne s'annule jamais.
-:::
-
 ## E4.3 · Une cellule qui grossit {#ex-e4-3 .smaller}
 
 ::: {.ctx}
@@ -853,7 +564,7 @@ Le rayon $r$ d'une cellule sphérique augmente de $0{,}1$ µm par minute. Son vo
 
 <p class="serie-theme">Une situation à modéliser</p>
 
-<p class="serie-consigne">1 exercice · 6 questions · sur papier, puis vote sur Wooclap</p>
+<p class="serie-consigne">1 exercice · 4 questions · sur papier, puis vote sur Wooclap</p>
 
 ## EF.1 · L'élimination d'un médicament {#ex-ef-1 .smaller}
 
@@ -892,22 +603,7 @@ Juste après une injection, la concentration d'un médicament dans le sang vaut 
 :::
 
 ::: {.qq}
-**(c)** À partir de quand la concentration est-elle inférieure à $5$ mg/L ?
-
-::: {.ch}
-[A]{.lt} Après $4$ heures
-
-[B]{.lt} Après $16$ heures
-
-[C]{.lt} Après $64$ heures
-
-[D]{.lt} Après $7{,}5$ heures
-
-:::
-:::
-
-::: {.qq}
-**(d)** Que vaut $T_{[0,4]}(C)$ ?
+**(c)** Que vaut $T_{[0,4]}(C)$ ?
 
 ::: {.ch}
 [A]{.lt} $-40$ mg/L par heure
@@ -922,22 +618,7 @@ Juste après une injection, la concentration d'un médicament dans le sang vaut 
 :::
 
 ::: {.qq}
-**(e)** Que dit le modèle à long terme ?
-
-::: {.ch}
-[A]{.lt} La concentration s'annule après $8$ heures.
-
-[B]{.lt} La droite d'équation $y = 80$ est une asymptote horizontale.
-
-[C]{.lt} Le graphe de $C$ n'a pas d'asymptote.
-
-[D]{.lt} $\lim\limits_{t \to +\infty} C(t) = 0$ : la droite d'équation $y = 0$ est une asymptote horizontale.
-
-:::
-:::
-
-::: {.qq}
-**(f)** Que vaut $C'(4)$ ?
+**(d)** Que vaut $C'(4)$ ?
 
 ::: {.ch}
 [A]{.lt} Environ $-6{,}9$ mg/L par heure
@@ -962,19 +643,11 @@ Juste après une injection, la concentration d'un médicament dans le sang vaut 
 :::
 
 ::: {.rq}
-**(c)** [B]{.lt} Après $16$ heures
+**(c)** [C]{.lt} $-10$ mg/L par heure
 :::
 
 ::: {.rq}
-**(d)** [C]{.lt} $-10$ mg/L par heure
-:::
-
-::: {.rq}
-**(e)** [D]{.lt} $\lim\limits_{t \to +\infty} C(t) = 0$ : la droite d'équation $y = 0$ est une asymptote horizontale.
-:::
-
-::: {.rq}
-**(f)** [A]{.lt} Environ $-6{,}9$ mg/L par heure
+**(d)** [A]{.lt} Environ $-6{,}9$ mg/L par heure
 :::
 
 ## EF.1 · détail {#ex-ef-1-det .smaller}
@@ -988,18 +661,10 @@ Juste après une injection, la concentration d'un médicament dans le sang vaut 
 :::
 
 ::: {.dq}
-**(c)** $80 \cdot 2^{-t/4} < 5$ équivaut à $2^{t/4} > 16 = 2^{4}$, donc à $\dfrac{t}{4} > 4$, c'est-à-dire $t > 16$.
+**(c)** $T_{[0,4]}(C) = \dfrac{C(4) - C(0)}{4 - 0} = \dfrac{40 - 80}{4} = -10$.
 :::
 
 ::: {.dq}
-**(d)** $T_{[0,4]}(C) = \dfrac{C(4) - C(0)}{4 - 0} = \dfrac{40 - 80}{4} = -10$.
-:::
-
-::: {.dq}
-**(e)** $2^{-t/4} = \dfrac{1}{2^{t/4}}$ tend vers $0$ quand $t$ tend vers $+\infty$. La concentration devient négligeable sans jamais s'annuler.
-:::
-
-::: {.dq}
-**(f)** $C(t) = 80\,e^{-\frac{\ln(2)}{4}t}$, donc $C'(t) = -\dfrac{\ln(2)}{4} \cdot C(t)$. Avec $C(4) = 40$ : $C'(4) = -\dfrac{0{,}69}{4} \cdot 40 = -6{,}9$.
+**(d)** $C(t) = 80\,e^{-\frac{\ln(2)}{4}t}$, donc $C'(t) = -\dfrac{\ln(2)}{4} \cdot C(t)$. Avec $C(4) = 40$ : $C'(4) = -\dfrac{0{,}69}{4} \cdot 40 = -6{,}9$.
 :::
 

@@ -1,6 +1,8 @@
 # Wooclap — Séance récapitulative : séries d'entraînement sur l'analyse (séances 5 à 8)
 
-Un événement Wooclap, 37 questions **QCM à réponse unique**, réparties en cinq séries : une série par séance (de la séance 5 à la séance 8), de trois exercices en contexte et sept ou huit questions, puis une série finale de six questions sur une seule situation. Pour chaque série : environ 15 minutes de travail sur papier et de vote, puis environ 7 minutes de correction. Les distracteurs correspondent aux erreurs classiques. Tout se fait sans calculatrice.
+Un événement Wooclap, 24 questions **QCM à réponse unique**, réparties en cinq séries : une série par séance (de la séance 5 à la séance 8), de deux exercices en contexte et cinq questions, puis une série finale de quatre questions sur une seule situation. Budget : 100 minutes utiles (2 h moins la pause et une marge), soit environ 3 min 30 par question (travail sur papier, vote, correction de la bonne réponse et du détail).
+
+**Séance ou site.** Un exercice ou une question marqué `[site]` (en fin de titre) n'est que sur le site : le script le retire de l'import Wooclap et des slides, et renumérote les questions restantes (a), (b)… Le site garde tout (37 questions), plus la série bonus. Les distracteurs correspondent aux erreurs classiques. Tout se fait sans calculatrice.
 
 **Source unique.** Ce fichier alimente, via `python3 make-wooclap.py` (à lancer dans ce dossier) :
 
@@ -93,7 +95,7 @@ Aucune question ne comporte de figure.
 - ( ) $f^{-1}(x) = 2x + 6$
   - On a changé les signes au lieu d'isoler $x$ : $f^{-1}\big(f(1)\big)$ vaudrait $2 \cdot (-4) + 6 = -2 \neq 1$.
 
-## E1.3 — Image et injectivité
+## E1.3 — Image et injectivité [site]
 
 > Soit $f(x) = x^{2} - 2x + 3$, définie sur $\mathbb{R}$.
 
@@ -200,7 +202,7 @@ Aucune question ne comporte de figure.
 - ( ) $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t + 16)\right)$
   - Erreur de signe sur le décalage : le maximum doit être atteint en $t = 16$.
 
-### (c) — Valeur du modèle (S6 · O7)
+### (c) — Valeur du modèle (S6 · O7) [site]
 
 > Que prévoit ce modèle à $10$ h ?
 
@@ -213,7 +215,7 @@ Aucune question ne comporte de figure.
 - ( ) $37{,}25$ °C
   - On a pris $\cos\left(-\dfrac{\pi}{2}\right) = \dfrac{1}{2}$ : c'est $\cos\left(\dfrac{\pi}{3}\right)$ qui vaut $\dfrac{1}{2}$.
 
-## E2.3 — Exponentielles et logarithmes
+## E2.3 — Exponentielles et logarithmes [site]
 
 ### (a) — Bases et logarithmes (S6 · O3)
 
@@ -292,7 +294,7 @@ Aucune question ne comporte de figure.
 
 > Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
 
-### (a) — Limite à droite (S7 · O3)
+### (a) — Limite à droite (S7 · O3) [site]
 
 > Que vaut $\lim\limits_{x \to 3^+} f(x)$ ?
 
@@ -331,7 +333,7 @@ Aucune question ne comporte de figure.
 - ( ) La droite d'équation $x = 3$ seulement
   - La limite finie en $+\infty$ donne aussi une asymptote horizontale.
 
-## E3.3 — Vitesse et accélération
+## E3.3 — Vitesse et accélération [site]
 
 > La position d'un objet est $s(t) = 3t^{2} + 2t$, en mètres, où $t$ est le temps en secondes.
 
@@ -406,7 +408,7 @@ Aucune question ne comporte de figure.
 - ( ) $2x\sin(x^{2})$
   - Erreur de signe : la dérivée de $\cos$ est $-\sin$.
 
-## E4.2 — Une racine composée
+## E4.2 — Une racine composée [site]
 
 > Soit $f(x) = \sqrt{x^{2} + 9}$.
 
@@ -513,7 +515,7 @@ Aucune question ne comporte de figure.
 - ( ) $-40$ mg/L
   - C'est le résultat du modèle linéaire $80 - 10t$ : une concentration ne peut pas être négative.
 
-### (c) — Résoudre une inéquation (S5 · O1)
+### (c) — Résoudre une inéquation (S5 · O1) [site]
 
 > À partir de quand la concentration est-elle inférieure à $5$ mg/L ?
 
@@ -539,7 +541,7 @@ Aucune question ne comporte de figure.
 - ( ) $10$ mg/L par heure
   - Erreur de signe : la concentration diminue.
 
-### (e) — Limite et asymptote (S7 · O5)
+### (e) — Limite et asymptote (S7 · O5) [site]
 
 > Que dit le modèle à long terme ?
 
