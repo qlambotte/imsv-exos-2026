@@ -130,6 +130,7 @@ build_view(){   # $1 = student|prof ; $2 = sous-dossier de destination ("" ou "p
         python3 seance-onoff.py "$n" on --garder-statut >/dev/null   # garde l'étiquette « en construction »…
       done
       [ -d seances/_recap ] && python3 seance-onoff.py recap on >/dev/null   # séance récapitulative hors ligne
+      [ -e seances/recap/_s1-s4.qmd ] && python3 seance-onoff.py recap-s1-s4 on >/dev/null   # sa page S1–S4
       # site-url sous /prof pour des liens cohérents dans la vue prof
       sed -i 's#imsv-exos-2026/"#imsv-exos-2026/prof/"#' _quarto.yml
     fi

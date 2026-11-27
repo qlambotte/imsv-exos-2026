@@ -1,0 +1,442 @@
+<!-- FICHIER GÉNÉRÉ par slides/recap/make-wooclap.py depuis wooclap-recap.md : ne pas éditer. -->
+
+## Langage et raisonnement (séance 1)
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S1"}
+**Langage et raisonnement.** 
+
+::: {.qcm-q data-correct="2"}
+**(a)** Quelle est la négation de $\forall\, x \in \mathbb{R},\ x^{2} \geq 0$ ?
+
+::: {.qcm-choix}
+- $\forall\, x \in \mathbb{R},\ x^{2} < 0$
+- $\exists\, x \in \mathbb{R},\ x^{2} < 0$
+- $\exists\, x \in \mathbb{R},\ x^{2} \leq 0$
+- $\exists\, x \in \mathbb{R},\ x^{2} \geq 0$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\forall\, x \in \mathbb{R},\ x^{2} < 0$ — **Faux.** Le quantificateur n'a pas changé. Pour contredire « pour tout », il suffit d'un seul $x$.
+- $\exists\, x \in \mathbb{R},\ x^{2} < 0$ — **Bonne réponse.** La négation échange $\forall$ et $\exists$, et nie la propriété : le contraire de $x^{2} \geq 0$ est $x^{2} < 0$.
+- $\exists\, x \in \mathbb{R},\ x^{2} \leq 0$ — **Faux.** Le contraire de $\geq$ est $<$, pas $\leq$ : l'égalité $x^{2} = 0$ ne contredit pas $x^{2} \geq 0$.
+- $\exists\, x \in \mathbb{R},\ x^{2} \geq 0$ — **Faux.** Seul le quantificateur a changé. La propriété doit aussi être niée.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(b)** Quelle proposition est équivalente à $\lnot(\alpha \lor \beta)$ ?
+
+::: {.qcm-choix}
+- $\lnot\alpha \lor \lnot\beta$
+- $\lnot\alpha \lor \beta$
+- $\lnot\alpha \land \lnot\beta$
+- $\alpha \land \beta$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\lnot\alpha \lor \lnot\beta$ — **Faux.** C'est la négation de $\alpha \land \beta$. Le connecteur doit changer.
+- $\lnot\alpha \lor \beta$ — **Faux.** Seule $\alpha$ a été niée, et le connecteur n'a pas changé.
+- $\lnot\alpha \land \lnot\beta$ — **Bonne réponse.** Nier « $\alpha$ ou $\beta$ », c'est dire qu'aucune des deux n'est vraie : le $\lor$ devient un $\land$ et chaque proposition est niée.
+- $\alpha \land \beta$ — **Faux.** Le connecteur a changé, mais les propositions n'ont pas été niées.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(c)** Pour l'affirmation « pour tout naturel $n$, $n^{2} + n$ est pair », on vérifie qu'elle est vraie pour $n = 1$, $n = 2$ et $n = 3$. Qu'a-t-on fait ?
+
+::: {.qcm-choix}
+- On a démontré l'affirmation.
+- On a réfuté l'affirmation.
+- On n'a rien appris sur l'affirmation.
+- On a donné des exemples, pas une preuve.
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- On a démontré l'affirmation — **Faux.** Une affirmation « pour tout » ne se démontre pas par des exemples, aussi nombreux soient-ils.
+- On a réfuté l'affirmation — **Faux.** Réfuter demande un contre-exemple : une valeur de $n$ pour laquelle $n^{2} + n$ est impair. On n'en a trouvé aucune.
+- On n'a rien appris sur l'affirmation — **Faux.** Les exemples ne prouvent rien, mais ils rendent l'affirmation plausible et peuvent suggérer une preuve.
+- On a donné des exemples, pas une preuve — **Bonne réponse.** Trois cas vérifiés ne disent rien des autres naturels. Une preuve traite un $n$ quelconque, par exemple en écrivant $n^{2} + n = n(n + 1)$, produit de deux naturels consécutifs.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(d)** L'affirmation $\forall\, x \in \mathbb{R},\ x^{2} > x$ est fausse. Quelle valeur de $x$ est un contre-exemple ?
+
+::: {.qcm-choix}
+- $x = \dfrac{1}{2}$
+- $x = -\dfrac{1}{2}$
+- $x = 2$
+- $x = -1$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $x = \dfrac{1}{2}$ — **Bonne réponse.** $\left(\dfrac{1}{2}\right)^{2} = \dfrac{1}{4}$, qui n'est pas strictement supérieur à $\dfrac{1}{2}$.
+- $x = -\dfrac{1}{2}$ — **Faux.** $\left(-\dfrac{1}{2}\right)^{2} = \dfrac{1}{4} > -\dfrac{1}{2}$ : l'affirmation est vraie pour cette valeur.
+- $x = 2$ — **Faux.** $2^{2} = 4 > 2$ : l'affirmation est vraie pour cette valeur.
+- $x = -1$ — **Faux.** $(-1)^{2} = 1 > -1$ : l'affirmation est vraie pour cette valeur.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+
+## Calcul fiable et trigonométrie (séance 2)
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S2"}
+**Calcul fiable et trigonométrie.** 
+
+::: {.qcm-q data-correct="2"}
+**(a)** Que vaut $\dfrac{2^{3} \cdot 2^{-5}}{2^{-4}}$ ?
+
+::: {.qcm-choix}
+- $\dfrac{1}{64}$
+- $4$
+- $\dfrac{1}{4}$
+- $16$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\dfrac{1}{64}$ — **Faux.** On a soustrait $4$ au lieu de $-4$ : $2^{3 - 5 - 4} = 2^{-6}$. Diviser par $2^{-4}$ revient à multiplier par $2^{4}$.
+- $4$ — **Bonne réponse.** $2^{3 + (-5) - (-4)} = 2^{2} = 4$.
+- $\dfrac{1}{4}$ — **Faux.** On a oublié le dénominateur : $2^{3 - 5} = 2^{-2}$.
+- $16$ — **Faux.** Le signe de $-5$ s'est perdu : $2^{3 + 5 - 4} = 2^{4}$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(b)** Que vaut $0{,}4\,\%$ de $250$ ?
+
+::: {.qcm-choix}
+- $100$
+- $10$
+- $1$
+- $0{,}1$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $100$ — **Faux.** On a calculé $0{,}4 \cdot 250$, c'est-à-dire $40\,\%$ de $250$.
+- $10$ — **Faux.** C'est $4\,\%$ de $250$ : un facteur $10$ de trop.
+- $1$ — **Bonne réponse.** $0{,}4\,\% = \dfrac{0{,}4}{100} = 0{,}004$, et $0{,}004 \cdot 250 = 1$.
+- $0{,}1$ — **Faux.** C'est $0{,}04\,\%$ de $250$ : un facteur $10$ de moins.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(c)** Une cellule mesure environ $10$ µm de diamètre. Combien de cellules faut-il aligner pour couvrir $1$ cm ?
+
+::: {.qcm-choix}
+- $100$
+- $10\,000$
+- $100\,000$
+- $1000$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $100$ — **Faux.** On a pris $1$ cm $= 10^{3}$ µm. Or $1$ mm $= 1000$ µm, et $1$ cm $= 10$ mm.
+- $10\,000$ — **Faux.** C'est le nombre de micromètres dans $1$ cm : il faut encore diviser par le diamètre d'une cellule.
+- $100\,000$ — **Faux.** On a converti $1$ m $= 10^{6}$ µm au lieu de $1$ cm.
+- $1000$ — **Bonne réponse.** $1$ cm $= 10$ mm $= 10^{4}$ µm, et $\dfrac{10^{4}}{10} = 10^{3}$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(d)** Que vaut $\cos\left(\dfrac{2\pi}{3}\right)$ ?
+
+::: {.qcm-choix}
+- $-\dfrac{1}{2}$
+- $\dfrac{1}{2}$
+- $-\dfrac{\sqrt{3}}{2}$
+- $\dfrac{\sqrt{3}}{2}$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $-\dfrac{1}{2}$ — **Bonne réponse.** $\dfrac{2\pi}{3}$ est dans le deuxième quadrant, où le cosinus est négatif. L'angle associé est $\dfrac{\pi}{3}$, de cosinus $\dfrac{1}{2}$.
+- $\dfrac{1}{2}$ — **Faux.** La valeur absolue est bonne, mais le cosinus est négatif dans le deuxième quadrant.
+- $-\dfrac{\sqrt{3}}{2}$ — **Faux.** C'est $\cos\left(\dfrac{5\pi}{6}\right)$ : on a confondu $\dfrac{\pi}{3}$ et $\dfrac{\pi}{6}$.
+- $\dfrac{\sqrt{3}}{2}$ — **Faux.** C'est $\sin\left(\dfrac{2\pi}{3}\right)$ : on a lu l'ordonnée au lieu de l'abscisse.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(e)** Que vaut $\sin\left(\dfrac{\pi}{6}\right) + \cos\left(\dfrac{\pi}{3}\right)$ ?
+
+::: {.qcm-choix}
+- $\sqrt{3}$
+- $1$
+- $\dfrac{1 + \sqrt{3}}{2}$
+- $\dfrac{1}{2}$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\sqrt{3}$ — **Faux.** On a pris $\dfrac{\sqrt{3}}{2}$ pour les deux valeurs : c'est $\cos\left(\dfrac{\pi}{6}\right)$ et $\sin\left(\dfrac{\pi}{3}\right)$.
+- $1$ — **Bonne réponse.** $\sin\left(\dfrac{\pi}{6}\right) = \dfrac{1}{2}$ et $\cos\left(\dfrac{\pi}{3}\right) = \dfrac{1}{2}$.
+- $\dfrac{1 + \sqrt{3}}{2}$ — **Faux.** Une des deux valeurs est fausse : relis-les sur le cercle trigonométrique.
+- $\dfrac{1}{2}$ — **Faux.** On n'a compté qu'un des deux termes.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+
+## Équations, proportions et géométrie analytique (séance 3)
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S3"}
+**Équations, proportions et géométrie analytique.** 
+
+::: {.qcm-q data-correct="3"}
+**(a)** Quelle est la solution de $3(x - 2) = x + 4$ ?
+
+::: {.qcm-choix}
+- $x = 3$
+- $x = 10$
+- $x = 5$
+- $x = -1$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $x = 3$ — **Faux.** Le $3$ n'a pas été distribué : $3x - 2 = x + 4$ donne $2x = 6$.
+- $x = 10$ — **Faux.** On s'est arrêté à $2x = 10$ sans diviser par $2$.
+- $x = 5$ — **Bonne réponse.** $3x - 6 = x + 4$, donc $2x = 10$.
+- $x = -1$ — **Faux.** En passant $-6$ dans l'autre membre, on a gardé son signe : $2x = 4 - 6$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(b)** Quelles sont les solutions de $-2x + 1 > 7$ ?
+
+::: {.qcm-choix}
+- $x > -3$
+- $x < 3$
+- $x < -4$
+- $x < -3$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $x > -3$ — **Faux.** On a divisé par $-2$ sans changer le sens de l'inégalité.
+- $x < 3$ — **Faux.** Erreur de signe dans la division : $\dfrac{6}{-2} = -3$.
+- $x < -4$ — **Faux.** On a ajouté $1$ au lieu de le soustraire : $-2x > 8$.
+- $x < -3$ — **Bonne réponse.** $-2x > 6$, puis on divise par $-2$, qui est négatif : le sens de l'inégalité change.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(c)** Quelle est l'équation de la droite passant par $(1, 2)$ et $(3, 8)$ ?
+
+::: {.qcm-choix}
+- $y = 3x - 1$
+- $y = 3x + 2$
+- $y = \dfrac{1}{3}x + \dfrac{5}{3}$
+- $y = 6x - 4$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $y = 3x - 1$ — **Bonne réponse.** La pente vaut $\dfrac{8 - 2}{3 - 1} = 3$. La droite passe par $(1, 2)$, donc l'ordonnée à l'origine vaut $2 - 3 \cdot 1 = -1$.
+- $y = 3x + 2$ — **Faux.** On a pris l'ordonnée du premier point comme ordonnée à l'origine. Or $(1, 2)$ n'est pas sur l'axe vertical.
+- $y = \dfrac{1}{3}x + \dfrac{5}{3}$ — **Faux.** Le quotient est inversé : la pente est la variation de $y$ divisée par la variation de $x$.
+- $y = 6x - 4$ — **Faux.** On a oublié de diviser par la variation de $x$, qui vaut $2$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(d)** Quelles sont les solutions de $2x^{2} - 3x + 1 = 0$ ?
+
+::: {.qcm-choix}
+- $-\dfrac{1}{2}$ et $-1$
+- $\dfrac{1}{2}$ et $1$
+- $1$ et $2$
+- Aucune solution réelle
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $-\dfrac{1}{2}$ et $-1$ — **Faux.** Erreur sur le signe de $b$ : $b = -3$, donc $-b = 3$.
+- $\dfrac{1}{2}$ et $1$ — **Bonne réponse.** $\Delta = (-3)^{2} - 4 \cdot 2 \cdot 1 = 1$, donc $x = \dfrac{3 \pm 1}{4}$.
+- $1$ et $2$ — **Faux.** On a divisé par $a$ au lieu de $2a$ : $\dfrac{3 \pm 1}{2}$.
+- Aucune solution réelle — **Faux.** $\Delta = 1 > 0$. On a sans doute calculé $-3^{2} = -9$ au lieu de $(-3)^{2} = 9$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(e)** Quelle est la solution du système formé par $x + y = 7$ et $x - y = 1$ ?
+
+::: {.qcm-choix}
+- $x = 3$ et $y = 4$
+- $x = 8$ et $y = -1$
+- $x = 4$ et $y = 3$
+- $x = 4$ et $y = -3$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $x = 3$ et $y = 4$ — **Faux.** Les valeurs sont échangées : $3 - 4 = -1$, pas $1$.
+- $x = 8$ et $y = -1$ — **Faux.** On s'est arrêté à $2x = 8$ sans diviser par $2$.
+- $x = 4$ et $y = 3$ — **Bonne réponse.** En additionnant les équations, $2x = 8$. Puis $y = 7 - 4$.
+- $x = 4$ et $y = -3$ — **Faux.** Erreur de signe sur $y$ : $4 + (-3) = 1$, pas $7$.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+
+## Vecteurs et systèmes de coordonnées (séance 4)
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S4"}
+**Vecteurs et systèmes de coordonnées.** 
+
+::: {.qcm-q data-correct="4"}
+**(a)** Soit $\vec u = (2, -1)$ et $\vec v = (1, 3)$. Que vaut $2\vec u - \vec v$ ?
+
+::: {.qcm-choix}
+- $(5, 1)$
+- $(3, -4)$
+- $(-3, 5)$
+- $(3, -5)$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $(5, 1)$ — **Faux.** On a additionné : $(4 + 1, -2 + 3)$.
+- $(3, -4)$ — **Faux.** Le facteur $2$ n'a été appliqué qu'à la première composante : $(4 - 1, -1 - 3)$.
+- $(-3, 5)$ — **Faux.** C'est $\vec v - 2\vec u$ : l'ordre de la soustraction est inversé.
+- $(3, -5)$ — **Bonne réponse.** $2\vec u = (4, -2)$, puis $(4 - 1, -2 - 3)$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(b)** Soit $\vec u = (2, -1)$ et $\vec v = (1, 3)$. Que vaut $\vec u \cdot \vec v$ ?
+
+::: {.qcm-choix}
+- $-1$
+- $(2, -3)$
+- $5$
+- $7$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $-1$ — **Bonne réponse.** $2 \cdot 1 + (-1) \cdot 3 = 2 - 3 = -1$.
+- $(2, -3)$ — **Faux.** Le produit scalaire est un nombre, pas un vecteur : on additionne les produits des composantes.
+- $5$ — **Faux.** Erreur de signe : $(-1) \cdot 3 = -3$.
+- $7$ — **Faux.** On a multiplié les composantes en croix : $2 \cdot 3 - (-1) \cdot 1$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(c)** Que vaut $\left\Vert \vec w \right\Vert$ pour $\vec w = (3, -4)$ ?
+
+::: {.qcm-choix}
+- $7$
+- $5$
+- $-1$
+- $25$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $7$ — **Faux.** On a additionné les valeurs absolues des composantes.
+- $5$ — **Bonne réponse.** $\left\Vert \vec w \right\Vert = \sqrt{3^{2} + (-4)^{2}} = \sqrt{25}$.
+- $-1$ — **Faux.** On a additionné les composantes. Une norme n'est jamais négative.
+- $25$ — **Faux.** On a oublié la racine carrée.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(d)** Que vaut $(1, 0, 0) \times (0, 1, 0)$ ?
+
+::: {.qcm-choix}
+- $0$
+- $(0, 0, -1)$
+- $(0, 0, 1)$
+- $(1, 1, 0)$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $0$ — **Faux.** C'est le produit scalaire de ces deux vecteurs. Le produit vectoriel est un vecteur.
+- $(0, 0, -1)$ — **Faux.** C'est $(0, 1, 0) \times (1, 0, 0)$ : échanger les facteurs change le sens du résultat.
+- $(0, 0, 1)$ — **Bonne réponse.** Les composantes valent $0 \cdot 0 - 0 \cdot 1 = 0$, $0 \cdot 0 - 1 \cdot 0 = 0$ et $1 \cdot 1 - 0 \cdot 0 = 1$. Le résultat est orthogonal aux deux vecteurs.
+- $(1, 1, 0)$ — **Faux.** On a additionné les deux vecteurs.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(e)** Pour quelle valeur de $k$ les vecteurs $(2, k)$ et $(3, -6)$ sont-ils orthogonaux ?
+
+::: {.qcm-choix}
+- $k = -4$
+- $k = -1$
+- $k = 0$
+- $k = 1$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $k = -4$ — **Faux.** C'est la valeur pour laquelle les vecteurs sont colinéaires, pas orthogonaux.
+- $k = -1$ — **Faux.** Erreur de signe : $k \cdot (-6) = -6k$.
+- $k = 0$ — **Faux.** $(2, 0) \cdot (3, -6) = 6 \neq 0$.
+- $k = 1$ — **Bonne réponse.** Le produit scalaire doit être nul : $2 \cdot 3 + k \cdot (-6) = 6 - 6k = 0$.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+

@@ -13,13 +13,13 @@ description: "Séance récapitulative : séries d'entraînement sur l'analyse (s
 
 ## Le principe
 
-Cette séance reprend l'analyse, des séances 5 à 8, en **séries** d'exercices : une série par séance, puis une série finale sur une situation à modéliser. Pour chaque série, tu résous les exercices sur papier, seul·e et sans calculatrice, puis tu votes sur Wooclap et on corrige ensemble.
+Cette séance reprend l'analyse, des séances 5 à 8, en **séries** d'exercices : une série par séance, puis une série finale sur une situation à modéliser. Pour chaque série, tu résous les exercices sur papier, seul·e et sans calculatrice, et tu réponds sur Wooclap au fur et à mesure ; ensuite, on corrige ensemble.
 
 Note sur ta feuille chaque erreur et la séance dont elle vient : c'est ta liste de travail pour la suite.
 
 ## Le parcours de la séance
 
-1. **[Séries](series.qmd)** — les exercices de la séance, en QCM à cocher : tu les refais à tête reposée et tu vois tout de suite si ta réponse est juste. Une série bonus reprend aussi les séances 1 à 4.
+1. **[Récap S5–S8](series.qmd)** — les exercices de la séance, en QCM à cocher : tu les refais à tête reposée et tu vois tout de suite si ta réponse est juste.
 2. **[Défis](defis.qmd)** — un parcours optionnel, en autonomie : un seul modèle suivi à travers les séances 5 à 8.
 
 ## Après la séance

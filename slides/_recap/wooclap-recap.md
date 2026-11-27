@@ -2,19 +2,19 @@
 
 Un événement Wooclap, 24 questions **QCM à réponse unique**, réparties en cinq séries : une série par séance (de la séance 5 à la séance 8), de deux exercices en contexte et cinq questions, puis une série finale de quatre questions sur une seule situation. Budget : 100 minutes utiles (2 h moins la pause et une marge), soit environ 3 min 30 par question (travail sur papier, vote, correction de la bonne réponse et du détail).
 
-**Séance ou site.** Un exercice ou une question marqué `[site]` (en fin de titre) n'est que sur le site : le script le retire de l'import Wooclap et des slides, et renumérote les questions restantes (a), (b)… Le site garde tout (37 questions), plus la série bonus. Les distracteurs correspondent aux erreurs classiques. Tout se fait sans calculatrice.
+**Séance ou site.** Un exercice ou une question marqué `[site]` (en fin de titre) n'est que sur le site : le script le retire de l'import Wooclap et des slides, et renumérote les questions restantes (a), (b)… Sur le site, chaque série reprend la version de la séance, puis les questions `[site]` dans une section « Pour aller plus loin ». Les distracteurs correspondent aux erreurs classiques. Tout se fait sans calculatrice.
 
 **Source unique.** Ce fichier alimente, via `python3 make-wooclap.py` (à lancer dans ce dossier) :
 
-- `wooclap-recap-import.xlsx` : l'import Wooclap (la bonne réponse change de position d'une question à l'autre ; le contexte de l'exercice est repris dans chaque question) ;
-- `_corrections.qmd` : les slides (énoncé, bonnes réponses, détail), incluses dans `01-recap.qmd` ;
-- `../../seances/recap/_series.qmd` : les séries sur le site, en QCM à cocher ; l'analyse de chaque réponse n'y apparaît que si `corrige-exos: true` (dans `seances/recap/_metadata.yml`).
+- `wooclap-recap-import.xlsx` : l'import Wooclap complet, et `wooclap-recap-serie-*.xlsx` : un import par série, pour un événement par série en mode autonome (la bonne réponse change de position d'une question à l'autre ; le contexte de l'exercice est repris dans chaque question) ;
+- `_corrections.qmd` : les slides, incluses dans `01-recap.qmd` ; pour chaque série, tous les énoncés (pendant le travail), puis, exercice par exercice, les bonnes réponses et le détail ;
+- `../../seances/recap/_series.qmd` (page « Récap S5–S8 ») et `_series-s1-s4.qmd` (page « Récap S1–S4 ») : les séries sur le site, en QCM à cocher ; l'analyse de chaque réponse n'y apparaît que si `corrige-exos: true` (dans `seances/recap/_metadata.yml`).
 
 Ne pas éditer ces trois fichiers à la main : corriger ici, puis relancer le script.
 
 **Format.** `# Série k — Thème (séance N)` ; `## Ek.n — Titre de l'exercice`, suivi éventuellement du contexte commun (lignes `> `) ; `### (x) — Titre court (Sx · Oy)`, suivi de la question (lignes `> `) et des quatre choix (`- (X)` pour la bonne réponse, `- ( )` sinon). Chaque choix est suivi d'une sous-puce : pour la bonne réponse, le détail de la résolution (montré sur les slides et sur le site) ; pour les autres, l'origine de l'erreur (sur le site seulement, après la séance).
 
-La **série bonus** (séances 1 à 4) n'existe que sur le site : le script ne la met ni dans l'import Wooclap ni dans les slides, qui se contentent de l'annoncer à la fin. La version précédente en huit manches est gardée dans `archive-manches-s5-s8.md`.
+Les **séries B1 à B4** (séances 1 à 4) n'existent que sur le site, sur une page à part (« Récap S1–S4 »), publiée en fin de séance : le script ne les met ni dans l'import Wooclap ni dans les slides, qui se contentent de les annoncer à la fin. La version précédente en huit manches est gardée dans `archive-manches-s5-s8.md`.
 
 Aucune question ne comporte de figure.
 
@@ -569,7 +569,7 @@ Aucune question ne comporte de figure.
 
 ---
 
-# Série bonus — Les séances 1 à 4
+# Série B1 — Langage et raisonnement (séance 1)
 
 ## EB.1 — Langage et raisonnement
 
@@ -624,6 +624,10 @@ Aucune question ne comporte de figure.
   - $2^{2} = 4 > 2$ : l'affirmation est vraie pour cette valeur.
 - ( ) $x = -1$
   - $(-1)^{2} = 1 > -1$ : l'affirmation est vraie pour cette valeur.
+
+---
+
+# Série B2 — Calcul fiable et trigonométrie (séance 2)
 
 ## EB.2 — Calcul fiable et trigonométrie
 
@@ -692,6 +696,10 @@ Aucune question ne comporte de figure.
 - ( ) $\dfrac{1}{2}$
   - On n'a compté qu'un des deux termes.
 
+---
+
+# Série B3 — Équations, proportions et géométrie analytique (séance 3)
+
 ## EB.3 — Équations, proportions et géométrie analytique
 
 ### (a) — Équation du premier degré (S3 · O2)
@@ -758,6 +766,10 @@ Aucune question ne comporte de figure.
   - On s'est arrêté à $2x = 8$ sans diviser par $2$.
 - ( ) $x = 4$ et $y = -3$
   - Erreur de signe sur $y$ : $4 + (-3) = 1$, pas $7$.
+
+---
+
+# Série B4 — Vecteurs et systèmes de coordonnées (séance 4)
 
 ## EB.4 — Vecteurs et systèmes de coordonnées
 

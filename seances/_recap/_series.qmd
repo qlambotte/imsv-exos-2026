@@ -114,6 +114,16 @@
 
 :::
 
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+
+### Pour aller plus loin
+
+::: {.qcm}
+
 ::: {.callout-caution .exo title="Exercice|Entraînement|1|S5"}
 **Image et injectivité.** Soit $f(x) = x^{2} - 2x + 3$, définie sur $\mathbb{R}$.
 
@@ -277,8 +287,23 @@
 :::
 :::
 
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+
+### Pour aller plus loin
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S6"}
+**Température corporelle au cours d'une journée.** Sur une journée, la température corporelle d'une personne oscille entre $36{,}5$ °C, atteinte à $4$ h, et $37{,}5$ °C, atteinte à $16$ h (valeurs choisies). On la modélise par $T(t) = M + A\cos\left(\dfrac{2\pi}{P}(t - h)\right)$, où $t$ est l'heure de la journée et $P$ la période.
+
 ::: {.qcm-q data-correct="1"}
-**(c)** Que prévoit ce modèle à $10$ h ?
+**(a)** Que prévoit ce modèle à $10$ h ?
 
 ::: {.qcm-choix}
 - $37$ °C
@@ -422,28 +447,8 @@
 ::: {.callout-caution .exo title="Exercice|Entraînement|1|S7"}
 **Limites et asymptotes.** Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
 
-::: {.qcm-q data-correct="3"}
-**(a)** Que vaut $\lim\limits_{x \to 3^+} f(x)$ ?
-
-::: {.qcm-choix}
-- $-\infty$
-- $7$
-- $+\infty$
-- $2$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $-\infty$ — **Faux.** C'est la limite à gauche : pour $x < 3$, le dénominateur est négatif.
-- $7$ — **Faux.** $7$ est la limite du numérateur seul.
-- $+\infty$ — **Bonne réponse.** Quand $x$ tend vers $3$ par la droite, le numérateur tend vers $7$, et le dénominateur tend vers $0$ en restant strictement positif.
-- $2$ — **Faux.** C'est la limite en $+\infty$.
-:::
-:::
-:::
-
 ::: {.qcm-q data-correct="4"}
-**(b)** Que vaut $\lim\limits_{x \to +\infty} f(x)$ ?
+**(a)** Que vaut $\lim\limits_{x \to +\infty} f(x)$ ?
 
 ::: {.qcm-choix}
 - $+\infty$
@@ -463,7 +468,7 @@
 :::
 
 ::: {.qcm-q data-correct="1"}
-**(c)** Quelles sont les asymptotes au graphe de $f$ ?
+**(b)** Quelles sont les asymptotes au graphe de $f$ ?
 
 ::: {.qcm-choix}
 - Les droites d'équations $x = 3$ et $y = 2$
@@ -478,6 +483,41 @@
 - Les droites d'équations $x = 2$ et $y = 3$ — **Faux.** Les équations sont échangées : l'asymptote verticale est là où le dénominateur s'annule.
 - Les droites d'équations $x = 3$ et $x = -\dfrac{1}{2}$ — **Faux.** En $-\dfrac{1}{2}$, c'est le numérateur qui s'annule : $f\left(-\dfrac{1}{2}\right) = 0$.
 - La droite d'équation $x = 3$ seulement — **Faux.** La limite finie en $+\infty$ donne aussi une asymptote horizontale.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+
+### Pour aller plus loin
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S7"}
+**Limites et asymptotes.** Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
+
+::: {.qcm-q data-correct="3"}
+**(a)** Que vaut $\lim\limits_{x \to 3^+} f(x)$ ?
+
+::: {.qcm-choix}
+- $-\infty$
+- $7$
+- $+\infty$
+- $2$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $-\infty$ — **Faux.** C'est la limite à gauche : pour $x < 3$, le dénominateur est négatif.
+- $7$ — **Faux.** $7$ est la limite du numérateur seul.
+- $+\infty$ — **Bonne réponse.** Quand $x$ tend vers $3$ par la droite, le numérateur tend vers $7$, et le dénominateur tend vers $0$ en restant strictement positif.
+- $2$ — **Faux.** C'est la limite en $+\infty$.
 :::
 :::
 :::
@@ -605,6 +645,61 @@
 :::
 
 ::: {.callout-caution .exo title="Exercice|Entraînement|1|S8"}
+**Une cellule qui grossit.** Le rayon $r$ d'une cellule sphérique augmente de $0{,}1$ µm par minute. Son volume vaut $V = \dfrac{4}{3}\pi r^{3}$.
+
+::: {.qcm-q data-correct="2"}
+**(a)** Quelle expression donne la vitesse d'augmentation du volume, $V'(t)$ ?
+
+::: {.qcm-choix}
+- $4\pi r^{2}$
+- $4\pi r^{2} \cdot r'(t)$
+- $4\pi r^{2} + r'(t)$
+- $\dfrac{4}{3}\pi\big(r'(t)\big)^{3}$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $4\pi r^{2}$ — **Faux.** C'est la dérivée de $V$ par rapport à $r$. Il manque le facteur $r'(t)$.
+- $4\pi r^{2} \cdot r'(t)$ — **Bonne réponse.** $V$ dépend de $t$ à travers $r$ : par la chain rule, $V'(t) = \dfrac{4}{3}\pi \cdot 3r^{2} \cdot r'(t)$.
+- $4\pi r^{2} + r'(t)$ — **Faux.** La chain rule multiplie par la dérivée de la fonction intérieure, elle ne l'ajoute pas.
+- $\dfrac{4}{3}\pi\big(r'(t)\big)^{3}$ — **Faux.** On a remplacé $r$ par $r'(t)$ au lieu de dériver.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(b)** À quelle vitesse le volume augmente-t-il quand $r = 5$ µm ?
+
+::: {.qcm-choix}
+- $100\pi$ µm³/min
+- $10\pi$ µm/min
+- $10\pi$ µm³/min
+- $\dfrac{50}{3}\pi$ µm³/min
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $100\pi$ µm³/min — **Faux.** On a oublié de multiplier par $r'(t) = 0{,}1$ µm/min.
+- $10\pi$ µm/min — **Faux.** La valeur est bonne, mais l'unité est fausse : un volume par minute s'exprime en µm³/min.
+- $10\pi$ µm³/min — **Bonne réponse.** $V'(t) = 4\pi \cdot 5^{2} \cdot 0{,}1 = 10\pi$ µm³/min.
+- $\dfrac{50}{3}\pi$ µm³/min — **Faux.** On a multiplié $V$ par $0{,}1$ sans dériver.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+
+### Pour aller plus loin
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S8"}
 **Une racine composée.** Soit $f(x) = \sqrt{x^{2} + 9}$.
 
 ::: {.qcm-q data-correct="3"}
@@ -669,51 +764,6 @@
 
 :::
 
-::: {.callout-caution .exo title="Exercice|Entraînement|1|S8"}
-**Une cellule qui grossit.** Le rayon $r$ d'une cellule sphérique augmente de $0{,}1$ µm par minute. Son volume vaut $V = \dfrac{4}{3}\pi r^{3}$.
-
-::: {.qcm-q data-correct="2"}
-**(a)** Quelle expression donne la vitesse d'augmentation du volume, $V'(t)$ ?
-
-::: {.qcm-choix}
-- $4\pi r^{2}$
-- $4\pi r^{2} \cdot r'(t)$
-- $4\pi r^{2} + r'(t)$
-- $\dfrac{4}{3}\pi\big(r'(t)\big)^{3}$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $4\pi r^{2}$ — **Faux.** C'est la dérivée de $V$ par rapport à $r$. Il manque le facteur $r'(t)$.
-- $4\pi r^{2} \cdot r'(t)$ — **Bonne réponse.** $V$ dépend de $t$ à travers $r$ : par la chain rule, $V'(t) = \dfrac{4}{3}\pi \cdot 3r^{2} \cdot r'(t)$.
-- $4\pi r^{2} + r'(t)$ — **Faux.** La chain rule multiplie par la dérivée de la fonction intérieure, elle ne l'ajoute pas.
-- $\dfrac{4}{3}\pi\big(r'(t)\big)^{3}$ — **Faux.** On a remplacé $r$ par $r'(t)$ au lieu de dériver.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="3"}
-**(b)** À quelle vitesse le volume augmente-t-il quand $r = 5$ µm ?
-
-::: {.qcm-choix}
-- $100\pi$ µm³/min
-- $10\pi$ µm/min
-- $10\pi$ µm³/min
-- $\dfrac{50}{3}\pi$ µm³/min
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $100\pi$ µm³/min — **Faux.** On a oublié de multiplier par $r'(t) = 0{,}1$ µm/min.
-- $10\pi$ µm/min — **Faux.** La valeur est bonne, mais l'unité est fausse : un volume par minute s'exprime en µm³/min.
-- $10\pi$ µm³/min — **Bonne réponse.** $V'(t) = 4\pi \cdot 5^{2} \cdot 0{,}1 = 10\pi$ µm³/min.
-- $\dfrac{50}{3}\pi$ µm³/min — **Faux.** On a multiplié $V$ par $0{,}1$ sans dériver.
-:::
-:::
-:::
-
-:::
-
 ```{=html}
 <div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
 ```
@@ -724,7 +774,7 @@
 
 ::: {.qcm}
 
-::: {.callout-caution .exo title="Exercice|Entraînement|2|S5 · S6 · S7 · S8"}
+::: {.callout-caution .exo title="Exercice|Entraînement|2|S6 · S7 · S8"}
 **L'élimination d'un médicament.** Juste après une injection, la concentration d'un médicament dans le sang vaut $80$ mg/L. Elle est ensuite divisée par $2$ toutes les $4$ heures (valeurs choisies). On note $C(t)$ la concentration, en mg/L, $t$ heures après l'injection. On donne $\ln(2) \approx 0{,}69$.
 
 ::: {.qcm-q data-correct="4"}
@@ -767,28 +817,8 @@
 :::
 :::
 
-::: {.qcm-q data-correct="2"}
-**(c)** À partir de quand la concentration est-elle inférieure à $5$ mg/L ?
-
-::: {.qcm-choix}
-- Après $4$ heures
-- Après $16$ heures
-- Après $64$ heures
-- Après $7{,}5$ heures
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- Après $4$ heures — **Faux.** $4$ est le nombre de demi-vies nécessaires, pas le nombre d'heures.
-- Après $16$ heures — **Bonne réponse.** $80 \cdot 2^{-t/4} < 5$ équivaut à $2^{t/4} > 16 = 2^{4}$, donc à $\dfrac{t}{4} > 4$, c'est-à-dire $t > 16$.
-- Après $64$ heures — **Faux.** On a multiplié le facteur $16$ par $4$. C'est l'exposant de $2$, ici $4$, qu'il faut multiplier par $4$.
-- Après $7{,}5$ heures — **Faux.** C'est le résultat du modèle linéaire $80 - 10t$.
-:::
-:::
-:::
-
 ::: {.qcm-q data-correct="3"}
-**(d)** Que vaut $T_{[0,4]}(C)$ ?
+**(c)** Que vaut $T_{[0,4]}(C)$ ?
 
 ::: {.qcm-choix}
 - $-40$ mg/L par heure
@@ -807,28 +837,8 @@
 :::
 :::
 
-::: {.qcm-q data-correct="4"}
-**(e)** Que dit le modèle à long terme ?
-
-::: {.qcm-choix}
-- La concentration s'annule après $8$ heures.
-- La droite d'équation $y = 80$ est une asymptote horizontale.
-- Le graphe de $C$ n'a pas d'asymptote.
-- $\lim\limits_{t \to +\infty} C(t) = 0$ : la droite d'équation $y = 0$ est une asymptote horizontale.
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- La concentration s'annule après $8$ heures — **Faux.** Le modèle ne s'annule jamais : après $8$ heures, il reste $20$ mg/L. On a raisonné comme si la diminution était linéaire.
-- La droite d'équation $y = 80$ est une asymptote horizontale — **Faux.** $80$ est la valeur initiale, pas la limite en $+\infty$.
-- Le graphe de $C$ n'a pas d'asymptote — **Faux.** La limite finie en $+\infty$ donne une asymptote horizontale.
-- $\lim\limits_{t \to +\infty} C(t) = 0$ : la droite d'équation $y = 0$ est une asymptote horizontale — **Bonne réponse.** $2^{-t/4} = \dfrac{1}{2^{t/4}}$ tend vers $0$ quand $t$ tend vers $+\infty$. La concentration devient négligeable sans jamais s'annuler.
-:::
-:::
-:::
-
 ::: {.qcm-q data-correct="1"}
-**(f)** Que vaut $C'(4)$ ?
+**(d)** Que vaut $C'(4)$ ?
 
 ::: {.qcm-choix}
 - Environ $-6{,}9$ mg/L par heure
@@ -855,404 +865,49 @@
 
 :::
 
-## Série bonus — Les séances 1 à 4
+### Pour aller plus loin
 
 ::: {.qcm}
 
-::: {.callout-caution .exo title="Exercice|Entraînement|1|S1"}
-**Langage et raisonnement.** 
+::: {.callout-caution .exo title="Exercice|Entraînement|2|S5 · S7"}
+**L'élimination d'un médicament.** Juste après une injection, la concentration d'un médicament dans le sang vaut $80$ mg/L. Elle est ensuite divisée par $2$ toutes les $4$ heures (valeurs choisies). On note $C(t)$ la concentration, en mg/L, $t$ heures après l'injection. On donne $\ln(2) \approx 0{,}69$.
 
 ::: {.qcm-q data-correct="2"}
-**(a)** Quelle est la négation de $\forall\, x \in \mathbb{R},\ x^{2} \geq 0$ ?
+**(a)** À partir de quand la concentration est-elle inférieure à $5$ mg/L ?
 
 ::: {.qcm-choix}
-- $\forall\, x \in \mathbb{R},\ x^{2} < 0$
-- $\exists\, x \in \mathbb{R},\ x^{2} < 0$
-- $\exists\, x \in \mathbb{R},\ x^{2} \leq 0$
-- $\exists\, x \in \mathbb{R},\ x^{2} \geq 0$
+- Après $4$ heures
+- Après $16$ heures
+- Après $64$ heures
+- Après $7{,}5$ heures
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
-- $\forall\, x \in \mathbb{R},\ x^{2} < 0$ — **Faux.** Le quantificateur n'a pas changé. Pour contredire « pour tout », il suffit d'un seul $x$.
-- $\exists\, x \in \mathbb{R},\ x^{2} < 0$ — **Bonne réponse.** La négation échange $\forall$ et $\exists$, et nie la propriété : le contraire de $x^{2} \geq 0$ est $x^{2} < 0$.
-- $\exists\, x \in \mathbb{R},\ x^{2} \leq 0$ — **Faux.** Le contraire de $\geq$ est $<$, pas $\leq$ : l'égalité $x^{2} = 0$ ne contredit pas $x^{2} \geq 0$.
-- $\exists\, x \in \mathbb{R},\ x^{2} \geq 0$ — **Faux.** Seul le quantificateur a changé. La propriété doit aussi être niée.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="3"}
-**(b)** Quelle proposition est équivalente à $\lnot(\alpha \lor \beta)$ ?
-
-::: {.qcm-choix}
-- $\lnot\alpha \lor \lnot\beta$
-- $\lnot\alpha \lor \beta$
-- $\lnot\alpha \land \lnot\beta$
-- $\alpha \land \beta$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $\lnot\alpha \lor \lnot\beta$ — **Faux.** C'est la négation de $\alpha \land \beta$. Le connecteur doit changer.
-- $\lnot\alpha \lor \beta$ — **Faux.** Seule $\alpha$ a été niée, et le connecteur n'a pas changé.
-- $\lnot\alpha \land \lnot\beta$ — **Bonne réponse.** Nier « $\alpha$ ou $\beta$ », c'est dire qu'aucune des deux n'est vraie : le $\lor$ devient un $\land$ et chaque proposition est niée.
-- $\alpha \land \beta$ — **Faux.** Le connecteur a changé, mais les propositions n'ont pas été niées.
+- Après $4$ heures — **Faux.** $4$ est le nombre de demi-vies nécessaires, pas le nombre d'heures.
+- Après $16$ heures — **Bonne réponse.** $80 \cdot 2^{-t/4} < 5$ équivaut à $2^{t/4} > 16 = 2^{4}$, donc à $\dfrac{t}{4} > 4$, c'est-à-dire $t > 16$.
+- Après $64$ heures — **Faux.** On a multiplié le facteur $16$ par $4$. C'est l'exposant de $2$, ici $4$, qu'il faut multiplier par $4$.
+- Après $7{,}5$ heures — **Faux.** C'est le résultat du modèle linéaire $80 - 10t$.
 :::
 :::
 :::
 
 ::: {.qcm-q data-correct="4"}
-**(c)** Pour l'affirmation « pour tout naturel $n$, $n^{2} + n$ est pair », on vérifie qu'elle est vraie pour $n = 1$, $n = 2$ et $n = 3$. Qu'a-t-on fait ?
+**(b)** Que dit le modèle à long terme ?
 
 ::: {.qcm-choix}
-- On a démontré l'affirmation.
-- On a réfuté l'affirmation.
-- On n'a rien appris sur l'affirmation.
-- On a donné des exemples, pas une preuve.
+- La concentration s'annule après $8$ heures.
+- La droite d'équation $y = 80$ est une asymptote horizontale.
+- Le graphe de $C$ n'a pas d'asymptote.
+- $\lim\limits_{t \to +\infty} C(t) = 0$ : la droite d'équation $y = 0$ est une asymptote horizontale.
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
-- On a démontré l'affirmation — **Faux.** Une affirmation « pour tout » ne se démontre pas par des exemples, aussi nombreux soient-ils.
-- On a réfuté l'affirmation — **Faux.** Réfuter demande un contre-exemple : une valeur de $n$ pour laquelle $n^{2} + n$ est impair. On n'en a trouvé aucune.
-- On n'a rien appris sur l'affirmation — **Faux.** Les exemples ne prouvent rien, mais ils rendent l'affirmation plausible et peuvent suggérer une preuve.
-- On a donné des exemples, pas une preuve — **Bonne réponse.** Trois cas vérifiés ne disent rien des autres naturels. Une preuve traite un $n$ quelconque, par exemple en écrivant $n^{2} + n = n(n + 1)$, produit de deux naturels consécutifs.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="1"}
-**(d)** L'affirmation $\forall\, x \in \mathbb{R},\ x^{2} > x$ est fausse. Quelle valeur de $x$ est un contre-exemple ?
-
-::: {.qcm-choix}
-- $x = \dfrac{1}{2}$
-- $x = -\dfrac{1}{2}$
-- $x = 2$
-- $x = -1$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $x = \dfrac{1}{2}$ — **Bonne réponse.** $\left(\dfrac{1}{2}\right)^{2} = \dfrac{1}{4}$, qui n'est pas strictement supérieur à $\dfrac{1}{2}$.
-- $x = -\dfrac{1}{2}$ — **Faux.** $\left(-\dfrac{1}{2}\right)^{2} = \dfrac{1}{4} > -\dfrac{1}{2}$ : l'affirmation est vraie pour cette valeur.
-- $x = 2$ — **Faux.** $2^{2} = 4 > 2$ : l'affirmation est vraie pour cette valeur.
-- $x = -1$ — **Faux.** $(-1)^{2} = 1 > -1$ : l'affirmation est vraie pour cette valeur.
-:::
-:::
-:::
-
-:::
-
-::: {.callout-caution .exo title="Exercice|Entraînement|1|S2"}
-**Calcul fiable et trigonométrie.** 
-
-::: {.qcm-q data-correct="2"}
-**(a)** Que vaut $\dfrac{2^{3} \cdot 2^{-5}}{2^{-4}}$ ?
-
-::: {.qcm-choix}
-- $\dfrac{1}{64}$
-- $4$
-- $\dfrac{1}{4}$
-- $16$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $\dfrac{1}{64}$ — **Faux.** On a soustrait $4$ au lieu de $-4$ : $2^{3 - 5 - 4} = 2^{-6}$. Diviser par $2^{-4}$ revient à multiplier par $2^{4}$.
-- $4$ — **Bonne réponse.** $2^{3 + (-5) - (-4)} = 2^{2} = 4$.
-- $\dfrac{1}{4}$ — **Faux.** On a oublié le dénominateur : $2^{3 - 5} = 2^{-2}$.
-- $16$ — **Faux.** Le signe de $-5$ s'est perdu : $2^{3 + 5 - 4} = 2^{4}$.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="3"}
-**(b)** Que vaut $0{,}4\,\%$ de $250$ ?
-
-::: {.qcm-choix}
-- $100$
-- $10$
-- $1$
-- $0{,}1$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $100$ — **Faux.** On a calculé $0{,}4 \cdot 250$, c'est-à-dire $40\,\%$ de $250$.
-- $10$ — **Faux.** C'est $4\,\%$ de $250$ : un facteur $10$ de trop.
-- $1$ — **Bonne réponse.** $0{,}4\,\% = \dfrac{0{,}4}{100} = 0{,}004$, et $0{,}004 \cdot 250 = 1$.
-- $0{,}1$ — **Faux.** C'est $0{,}04\,\%$ de $250$ : un facteur $10$ de moins.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="4"}
-**(c)** Une cellule mesure environ $10$ µm de diamètre. Combien de cellules faut-il aligner pour couvrir $1$ cm ?
-
-::: {.qcm-choix}
-- $100$
-- $10\,000$
-- $100\,000$
-- $1000$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $100$ — **Faux.** On a pris $1$ cm $= 10^{3}$ µm. Or $1$ mm $= 1000$ µm, et $1$ cm $= 10$ mm.
-- $10\,000$ — **Faux.** C'est le nombre de micromètres dans $1$ cm : il faut encore diviser par le diamètre d'une cellule.
-- $100\,000$ — **Faux.** On a converti $1$ m $= 10^{6}$ µm au lieu de $1$ cm.
-- $1000$ — **Bonne réponse.** $1$ cm $= 10$ mm $= 10^{4}$ µm, et $\dfrac{10^{4}}{10} = 10^{3}$.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="1"}
-**(d)** Que vaut $\cos\left(\dfrac{2\pi}{3}\right)$ ?
-
-::: {.qcm-choix}
-- $-\dfrac{1}{2}$
-- $\dfrac{1}{2}$
-- $-\dfrac{\sqrt{3}}{2}$
-- $\dfrac{\sqrt{3}}{2}$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $-\dfrac{1}{2}$ — **Bonne réponse.** $\dfrac{2\pi}{3}$ est dans le deuxième quadrant, où le cosinus est négatif. L'angle associé est $\dfrac{\pi}{3}$, de cosinus $\dfrac{1}{2}$.
-- $\dfrac{1}{2}$ — **Faux.** La valeur absolue est bonne, mais le cosinus est négatif dans le deuxième quadrant.
-- $-\dfrac{\sqrt{3}}{2}$ — **Faux.** C'est $\cos\left(\dfrac{5\pi}{6}\right)$ : on a confondu $\dfrac{\pi}{3}$ et $\dfrac{\pi}{6}$.
-- $\dfrac{\sqrt{3}}{2}$ — **Faux.** C'est $\sin\left(\dfrac{2\pi}{3}\right)$ : on a lu l'ordonnée au lieu de l'abscisse.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="2"}
-**(e)** Que vaut $\sin\left(\dfrac{\pi}{6}\right) + \cos\left(\dfrac{\pi}{3}\right)$ ?
-
-::: {.qcm-choix}
-- $\sqrt{3}$
-- $1$
-- $\dfrac{1 + \sqrt{3}}{2}$
-- $\dfrac{1}{2}$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $\sqrt{3}$ — **Faux.** On a pris $\dfrac{\sqrt{3}}{2}$ pour les deux valeurs : c'est $\cos\left(\dfrac{\pi}{6}\right)$ et $\sin\left(\dfrac{\pi}{3}\right)$.
-- $1$ — **Bonne réponse.** $\sin\left(\dfrac{\pi}{6}\right) = \dfrac{1}{2}$ et $\cos\left(\dfrac{\pi}{3}\right) = \dfrac{1}{2}$.
-- $\dfrac{1 + \sqrt{3}}{2}$ — **Faux.** Une des deux valeurs est fausse : relis-les sur le cercle trigonométrique.
-- $\dfrac{1}{2}$ — **Faux.** On n'a compté qu'un des deux termes.
-:::
-:::
-:::
-
-:::
-
-::: {.callout-caution .exo title="Exercice|Entraînement|1|S3"}
-**Équations, proportions et géométrie analytique.** 
-
-::: {.qcm-q data-correct="3"}
-**(a)** Quelle est la solution de $3(x - 2) = x + 4$ ?
-
-::: {.qcm-choix}
-- $x = 3$
-- $x = 10$
-- $x = 5$
-- $x = -1$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $x = 3$ — **Faux.** Le $3$ n'a pas été distribué : $3x - 2 = x + 4$ donne $2x = 6$.
-- $x = 10$ — **Faux.** On s'est arrêté à $2x = 10$ sans diviser par $2$.
-- $x = 5$ — **Bonne réponse.** $3x - 6 = x + 4$, donc $2x = 10$.
-- $x = -1$ — **Faux.** En passant $-6$ dans l'autre membre, on a gardé son signe : $2x = 4 - 6$.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="4"}
-**(b)** Quelles sont les solutions de $-2x + 1 > 7$ ?
-
-::: {.qcm-choix}
-- $x > -3$
-- $x < 3$
-- $x < -4$
-- $x < -3$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $x > -3$ — **Faux.** On a divisé par $-2$ sans changer le sens de l'inégalité.
-- $x < 3$ — **Faux.** Erreur de signe dans la division : $\dfrac{6}{-2} = -3$.
-- $x < -4$ — **Faux.** On a ajouté $1$ au lieu de le soustraire : $-2x > 8$.
-- $x < -3$ — **Bonne réponse.** $-2x > 6$, puis on divise par $-2$, qui est négatif : le sens de l'inégalité change.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="1"}
-**(c)** Quelle est l'équation de la droite passant par $(1, 2)$ et $(3, 8)$ ?
-
-::: {.qcm-choix}
-- $y = 3x - 1$
-- $y = 3x + 2$
-- $y = \dfrac{1}{3}x + \dfrac{5}{3}$
-- $y = 6x - 4$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $y = 3x - 1$ — **Bonne réponse.** La pente vaut $\dfrac{8 - 2}{3 - 1} = 3$. La droite passe par $(1, 2)$, donc l'ordonnée à l'origine vaut $2 - 3 \cdot 1 = -1$.
-- $y = 3x + 2$ — **Faux.** On a pris l'ordonnée du premier point comme ordonnée à l'origine. Or $(1, 2)$ n'est pas sur l'axe vertical.
-- $y = \dfrac{1}{3}x + \dfrac{5}{3}$ — **Faux.** Le quotient est inversé : la pente est la variation de $y$ divisée par la variation de $x$.
-- $y = 6x - 4$ — **Faux.** On a oublié de diviser par la variation de $x$, qui vaut $2$.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="2"}
-**(d)** Quelles sont les solutions de $2x^{2} - 3x + 1 = 0$ ?
-
-::: {.qcm-choix}
-- $-\dfrac{1}{2}$ et $-1$
-- $\dfrac{1}{2}$ et $1$
-- $1$ et $2$
-- Aucune solution réelle
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $-\dfrac{1}{2}$ et $-1$ — **Faux.** Erreur sur le signe de $b$ : $b = -3$, donc $-b = 3$.
-- $\dfrac{1}{2}$ et $1$ — **Bonne réponse.** $\Delta = (-3)^{2} - 4 \cdot 2 \cdot 1 = 1$, donc $x = \dfrac{3 \pm 1}{4}$.
-- $1$ et $2$ — **Faux.** On a divisé par $a$ au lieu de $2a$ : $\dfrac{3 \pm 1}{2}$.
-- Aucune solution réelle — **Faux.** $\Delta = 1 > 0$. On a sans doute calculé $-3^{2} = -9$ au lieu de $(-3)^{2} = 9$.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="3"}
-**(e)** Quelle est la solution du système formé par $x + y = 7$ et $x - y = 1$ ?
-
-::: {.qcm-choix}
-- $x = 3$ et $y = 4$
-- $x = 8$ et $y = -1$
-- $x = 4$ et $y = 3$
-- $x = 4$ et $y = -3$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $x = 3$ et $y = 4$ — **Faux.** Les valeurs sont échangées : $3 - 4 = -1$, pas $1$.
-- $x = 8$ et $y = -1$ — **Faux.** On s'est arrêté à $2x = 8$ sans diviser par $2$.
-- $x = 4$ et $y = 3$ — **Bonne réponse.** En additionnant les équations, $2x = 8$. Puis $y = 7 - 4$.
-- $x = 4$ et $y = -3$ — **Faux.** Erreur de signe sur $y$ : $4 + (-3) = 1$, pas $7$.
-:::
-:::
-:::
-
-:::
-
-::: {.callout-caution .exo title="Exercice|Entraînement|1|S4"}
-**Vecteurs et systèmes de coordonnées.** 
-
-::: {.qcm-q data-correct="4"}
-**(a)** Soit $\vec u = (2, -1)$ et $\vec v = (1, 3)$. Que vaut $2\vec u - \vec v$ ?
-
-::: {.qcm-choix}
-- $(5, 1)$
-- $(3, -4)$
-- $(-3, 5)$
-- $(3, -5)$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $(5, 1)$ — **Faux.** On a additionné : $(4 + 1, -2 + 3)$.
-- $(3, -4)$ — **Faux.** Le facteur $2$ n'a été appliqué qu'à la première composante : $(4 - 1, -1 - 3)$.
-- $(-3, 5)$ — **Faux.** C'est $\vec v - 2\vec u$ : l'ordre de la soustraction est inversé.
-- $(3, -5)$ — **Bonne réponse.** $2\vec u = (4, -2)$, puis $(4 - 1, -2 - 3)$.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="1"}
-**(b)** Soit $\vec u = (2, -1)$ et $\vec v = (1, 3)$. Que vaut $\vec u \cdot \vec v$ ?
-
-::: {.qcm-choix}
-- $-1$
-- $(2, -3)$
-- $5$
-- $7$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $-1$ — **Bonne réponse.** $2 \cdot 1 + (-1) \cdot 3 = 2 - 3 = -1$.
-- $(2, -3)$ — **Faux.** Le produit scalaire est un nombre, pas un vecteur : on additionne les produits des composantes.
-- $5$ — **Faux.** Erreur de signe : $(-1) \cdot 3 = -3$.
-- $7$ — **Faux.** On a multiplié les composantes en croix : $2 \cdot 3 - (-1) \cdot 1$.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="2"}
-**(c)** Que vaut $\left\Vert \vec w \right\Vert$ pour $\vec w = (3, -4)$ ?
-
-::: {.qcm-choix}
-- $7$
-- $5$
-- $-1$
-- $25$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $7$ — **Faux.** On a additionné les valeurs absolues des composantes.
-- $5$ — **Bonne réponse.** $\left\Vert \vec w \right\Vert = \sqrt{3^{2} + (-4)^{2}} = \sqrt{25}$.
-- $-1$ — **Faux.** On a additionné les composantes. Une norme n'est jamais négative.
-- $25$ — **Faux.** On a oublié la racine carrée.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="3"}
-**(d)** Que vaut $(1, 0, 0) \times (0, 1, 0)$ ?
-
-::: {.qcm-choix}
-- $0$
-- $(0, 0, -1)$
-- $(0, 0, 1)$
-- $(1, 1, 0)$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $0$ — **Faux.** C'est le produit scalaire de ces deux vecteurs. Le produit vectoriel est un vecteur.
-- $(0, 0, -1)$ — **Faux.** C'est $(0, 1, 0) \times (1, 0, 0)$ : échanger les facteurs change le sens du résultat.
-- $(0, 0, 1)$ — **Bonne réponse.** Les composantes valent $0 \cdot 0 - 0 \cdot 1 = 0$, $0 \cdot 0 - 1 \cdot 0 = 0$ et $1 \cdot 1 - 0 \cdot 0 = 1$. Le résultat est orthogonal aux deux vecteurs.
-- $(1, 1, 0)$ — **Faux.** On a additionné les deux vecteurs.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="4"}
-**(e)** Pour quelle valeur de $k$ les vecteurs $(2, k)$ et $(3, -6)$ sont-ils orthogonaux ?
-
-::: {.qcm-choix}
-- $k = -4$
-- $k = -1$
-- $k = 0$
-- $k = 1$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $k = -4$ — **Faux.** C'est la valeur pour laquelle les vecteurs sont colinéaires, pas orthogonaux.
-- $k = -1$ — **Faux.** Erreur de signe : $k \cdot (-6) = -6k$.
-- $k = 0$ — **Faux.** $(2, 0) \cdot (3, -6) = 6 \neq 0$.
-- $k = 1$ — **Bonne réponse.** Le produit scalaire doit être nul : $2 \cdot 3 + k \cdot (-6) = 6 - 6k = 0$.
+- La concentration s'annule après $8$ heures — **Faux.** Le modèle ne s'annule jamais : après $8$ heures, il reste $20$ mg/L. On a raisonné comme si la diminution était linéaire.
+- La droite d'équation $y = 80$ est une asymptote horizontale — **Faux.** $80$ est la valeur initiale, pas la limite en $+\infty$.
+- Le graphe de $C$ n'a pas d'asymptote — **Faux.** La limite finie en $+\infty$ donne une asymptote horizontale.
+- $\lim\limits_{t \to +\infty} C(t) = 0$ : la droite d'équation $y = 0$ est une asymptote horizontale — **Bonne réponse.** $2^{-t/4} = \dfrac{1}{2^{t/4}}$ tend vers $0$ quand $t$ tend vers $+\infty$. La concentration devient négligeable sans jamais s'annuler.
 :::
 :::
 :::

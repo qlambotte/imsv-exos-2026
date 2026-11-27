@@ -4,7 +4,7 @@
 
 <p class="serie-theme">Fonctions et représentations (séance 5)</p>
 
-<p class="serie-consigne">2 exercices · 5 questions · sur papier, puis vote sur Wooclap</p>
+<p class="serie-consigne">2 exercices · 5 questions · travaille sur papier et réponds sur Wooclap à ton rythme</p>
 
 ## E1.1 · Domaine et signe {#ex-e1-1 .smaller}
 
@@ -40,26 +40,6 @@ Soit $f(x) = \dfrac{\sqrt{x - 2}}{x - 5}$.
 [D]{.lt} $[2,\,+\infty[ \setminus \{5\}$
 
 :::
-:::
-
-## E1.1 · réponses {#ex-e1-1-rep .smaller}
-
-::: {.rq}
-**(a)** [A]{.lt} $[2,\,+\infty[ \setminus \{5\}$
-:::
-
-::: {.rq}
-**(b)** [B]{.lt} $]5,\,+\infty[$
-:::
-
-## E1.1 · détail {#ex-e1-1-det .smaller}
-
-::: {.dq}
-**(a)** La racine impose $x - 2 \geq 0$, c'est-à-dire $x \geq 2$. Le dénominateur impose $x - 5 \neq 0$, c'est-à-dire $x \neq 5$.
-:::
-
-::: {.dq}
-**(b)** Sur le domaine, le numérateur $\sqrt{x - 2}$ est positif, et nul seulement en $2$. Le signe de $f$ est donc celui du dénominateur $x - 5$, strictement positif pour $x > 5$.
 :::
 
 ## E1.2 · Composer et inverser {#ex-e1-2 .smaller}
@@ -113,6 +93,30 @@ Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
 :::
 :::
 
+## Série 1 · correction {#serie-1-corr .center}
+
+Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.
+
+## E1.1 · réponses {#ex-e1-1-rep .smaller}
+
+::: {.rq}
+**(a)** [A]{.lt} $[2,\,+\infty[ \setminus \{5\}$
+:::
+
+::: {.rq}
+**(b)** [B]{.lt} $]5,\,+\infty[$
+:::
+
+## E1.1 · détail {#ex-e1-1-det .smaller}
+
+::: {.dq}
+**(a)** La racine impose $x - 2 \geq 0$, c'est-à-dire $x \geq 2$. Le dénominateur impose $x - 5 \neq 0$, c'est-à-dire $x \neq 5$.
+:::
+
+::: {.dq}
+**(b)** Sur le domaine, le numérateur $\sqrt{x - 2}$ est positif, et nul seulement en $2$. Le signe de $f$ est donc celui du dénominateur $x - 5$, strictement positif pour $x > 5$.
+:::
+
 ## E1.2 · réponses {#ex-e1-2-rep .smaller}
 
 ::: {.rq}
@@ -145,7 +149,7 @@ Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
 
 <p class="serie-theme">Modèles polynomiaux, exponentiels, logarithmiques et périodiques (séance 6)</p>
 
-<p class="serie-consigne">2 exercices · 5 questions · sur papier, puis vote sur Wooclap</p>
+<p class="serie-consigne">2 exercices · 5 questions · travaille sur papier et réponds sur Wooclap à ton rythme</p>
 
 ## E2.1 · Une culture de bactéries {#ex-e2-1 .smaller}
 
@@ -198,34 +202,6 @@ Une culture compte $500$ bactéries au départ, et son effectif double toutes le
 :::
 :::
 
-## E2.1 · réponses {#ex-e2-1-rep .smaller}
-
-::: {.rq}
-**(a)** [D]{.lt} $N(t) = 500 \cdot 2^{t/3}$
-:::
-
-::: {.rq}
-**(b)** [A]{.lt} $8000$
-:::
-
-::: {.rq}
-**(c)** [B]{.lt} $21$
-:::
-
-## E2.1 · détail {#ex-e2-1-det .smaller}
-
-::: {.dq}
-**(a)** Après $t$ heures, l'effectif a doublé $\dfrac{t}{3}$ fois. Contrôle : $N(3) = 1000$ et $N(6) = 2000$.
-:::
-
-::: {.dq}
-**(b)** $12$ heures font $4$ doublements : $N(12) = 500 \cdot 2^{4} = 8000$.
-:::
-
-::: {.dq}
-**(c)** $500 \cdot 2^{t/3} = 64\,000$ donne $2^{t/3} = 128 = 2^{7}$, donc $\dfrac{t}{3} = 7$.
-:::
-
 ## E2.2 · Température corporelle au cours d'une journée {#ex-e2-2 .smaller}
 
 ::: {.ctx}
@@ -262,6 +238,38 @@ Sur une journée, la température corporelle d'une personne oscille entre $36{,}
 :::
 :::
 
+## Série 2 · correction {#serie-2-corr .center}
+
+Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.
+
+## E2.1 · réponses {#ex-e2-1-rep .smaller}
+
+::: {.rq}
+**(a)** [D]{.lt} $N(t) = 500 \cdot 2^{t/3}$
+:::
+
+::: {.rq}
+**(b)** [A]{.lt} $8000$
+:::
+
+::: {.rq}
+**(c)** [B]{.lt} $21$
+:::
+
+## E2.1 · détail {#ex-e2-1-det .smaller}
+
+::: {.dq}
+**(a)** Après $t$ heures, l'effectif a doublé $\dfrac{t}{3}$ fois. Contrôle : $N(3) = 1000$ et $N(6) = 2000$.
+:::
+
+::: {.dq}
+**(b)** $12$ heures font $4$ doublements : $N(12) = 500 \cdot 2^{4} = 8000$.
+:::
+
+::: {.dq}
+**(c)** $500 \cdot 2^{t/3} = 64\,000$ donne $2^{t/3} = 128 = 2^{7}$, donc $\dfrac{t}{3} = 7$.
+:::
+
 ## E2.2 · réponses {#ex-e2-2-rep .smaller}
 
 ::: {.rq}
@@ -286,7 +294,7 @@ Sur une journée, la température corporelle d'une personne oscille entre $36{,}
 
 <p class="serie-theme">Variations, limites et dérivées (séance 7)</p>
 
-<p class="serie-consigne">2 exercices · 5 questions · sur papier, puis vote sur Wooclap</p>
+<p class="serie-consigne">2 exercices · 5 questions · travaille sur papier et réponds sur Wooclap à ton rythme</p>
 
 ## E3.1 · Une population qui croît {#ex-e3-1 .smaller}
 
@@ -339,34 +347,6 @@ Une population, en milliers d'individus, est modélisée par $N(t) = 2t^{2} + 10
 :::
 :::
 
-## E3.1 · réponses {#ex-e3-1-rep .smaller}
-
-::: {.rq}
-**(a)** [D]{.lt} $8$ milliers d'individus par an
-:::
-
-::: {.rq}
-**(b)** [A]{.lt} $4$ milliers d'individus par an
-:::
-
-::: {.rq}
-**(c)** [B]{.lt} $y = 4t + 8$
-:::
-
-## E3.1 · détail {#ex-e3-1-det .smaller}
-
-::: {.dq}
-**(a)** $T_{[1,3]}(N) = \dfrac{N(3) - N(1)}{3 - 1} = \dfrac{28 - 12}{2} = 8$.
-:::
-
-::: {.dq}
-**(b)** $\dfrac{N(1 + h) - N(1)}{h} = \dfrac{2(1 + h)^{2} - 2}{h} = \dfrac{4h + 2h^{2}}{h} = 4 + 2h$, qui tend vers $4$ quand $h$ tend vers $0$.
-:::
-
-::: {.dq}
-**(c)** La tangente passe par $(1, 12)$ avec la pente $N'(1) = 4$ : $y = 12 + 4(t - 1) = 4t + 8$.
-:::
-
 ## E3.2 · Limites et asymptotes {#ex-e3-2 .smaller}
 
 ::: {.ctx}
@@ -403,6 +383,38 @@ Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
 :::
 :::
 
+## Série 3 · correction {#serie-3-corr .center}
+
+Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.
+
+## E3.1 · réponses {#ex-e3-1-rep .smaller}
+
+::: {.rq}
+**(a)** [D]{.lt} $8$ milliers d'individus par an
+:::
+
+::: {.rq}
+**(b)** [A]{.lt} $4$ milliers d'individus par an
+:::
+
+::: {.rq}
+**(c)** [B]{.lt} $y = 4t + 8$
+:::
+
+## E3.1 · détail {#ex-e3-1-det .smaller}
+
+::: {.dq}
+**(a)** $T_{[1,3]}(N) = \dfrac{N(3) - N(1)}{3 - 1} = \dfrac{28 - 12}{2} = 8$.
+:::
+
+::: {.dq}
+**(b)** $\dfrac{N(1 + h) - N(1)}{h} = \dfrac{2(1 + h)^{2} - 2}{h} = \dfrac{4h + 2h^{2}}{h} = 4 + 2h$, qui tend vers $4$ quand $h$ tend vers $0$.
+:::
+
+::: {.dq}
+**(c)** La tangente passe par $(1, 12)$ avec la pente $N'(1) = 4$ : $y = 12 + 4(t - 1) = 4t + 8$.
+:::
+
 ## E3.2 · réponses {#ex-e3-2-rep .smaller}
 
 ::: {.rq}
@@ -427,7 +439,7 @@ Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
 
 <p class="serie-theme">Calcul différentiel (séance 8)</p>
 
-<p class="serie-consigne">2 exercices · 5 questions · sur papier, puis vote sur Wooclap</p>
+<p class="serie-consigne">2 exercices · 5 questions · travaille sur papier et réponds sur Wooclap à ton rythme</p>
 
 ## E4.1 · Dériver selon la structure {#ex-e4-1 .smaller}
 
@@ -476,34 +488,6 @@ Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
 :::
 :::
 
-## E4.1 · réponses {#ex-e4-1-rep .smaller}
-
-::: {.rq}
-**(a)** [D]{.lt} $3$
-:::
-
-::: {.rq}
-**(b)** [A]{.lt} $\dfrac{1 - x^{2}}{(x^{2} + 1)^{2}}$
-:::
-
-::: {.rq}
-**(c)** [B]{.lt} $-2x\sin(x^{2})$
-:::
-
-## E4.1 · détail {#ex-e4-1-det .smaller}
-
-::: {.dq}
-**(a)** $f'(x) = 2x\,e^{x - 1} + x^{2}\,e^{x - 1}$, et $e^{1 - 1} = 1$ : $f'(1) = 2 + 1 = 3$.
-:::
-
-::: {.dq}
-**(b)** $f'(x) = \dfrac{1 \cdot (x^{2} + 1) - x \cdot 2x}{(x^{2} + 1)^{2}} = \dfrac{1 - x^{2}}{(x^{2} + 1)^{2}}$.
-:::
-
-::: {.dq}
-**(c)** La fonction intérieure est $x^{2}$, de dérivée $2x$. La dérivée de $\cos$ est $-\sin$ : $f'(x) = -\sin(x^{2}) \cdot 2x$.
-:::
-
 ## E4.3 · Une cellule qui grossit {#ex-e4-3 .smaller}
 
 ::: {.ctx}
@@ -540,6 +524,38 @@ Le rayon $r$ d'une cellule sphérique augmente de $0{,}1$ µm par minute. Son vo
 :::
 :::
 
+## Série 4 · correction {#serie-4-corr .center}
+
+Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.
+
+## E4.1 · réponses {#ex-e4-1-rep .smaller}
+
+::: {.rq}
+**(a)** [D]{.lt} $3$
+:::
+
+::: {.rq}
+**(b)** [A]{.lt} $\dfrac{1 - x^{2}}{(x^{2} + 1)^{2}}$
+:::
+
+::: {.rq}
+**(c)** [B]{.lt} $-2x\sin(x^{2})$
+:::
+
+## E4.1 · détail {#ex-e4-1-det .smaller}
+
+::: {.dq}
+**(a)** $f'(x) = 2x\,e^{x - 1} + x^{2}\,e^{x - 1}$, et $e^{1 - 1} = 1$ : $f'(1) = 2 + 1 = 3$.
+:::
+
+::: {.dq}
+**(b)** $f'(x) = \dfrac{1 \cdot (x^{2} + 1) - x \cdot 2x}{(x^{2} + 1)^{2}} = \dfrac{1 - x^{2}}{(x^{2} + 1)^{2}}$.
+:::
+
+::: {.dq}
+**(c)** La fonction intérieure est $x^{2}$, de dérivée $2x$. La dérivée de $\cos$ est $-\sin$ : $f'(x) = -\sin(x^{2}) \cdot 2x$.
+:::
+
 ## E4.3 · réponses {#ex-e4-3-rep .smaller}
 
 ::: {.rq}
@@ -564,7 +580,7 @@ Le rayon $r$ d'une cellule sphérique augmente de $0{,}1$ µm par minute. Son vo
 
 <p class="serie-theme">Une situation à modéliser</p>
 
-<p class="serie-consigne">1 exercice · 4 questions · sur papier, puis vote sur Wooclap</p>
+<p class="serie-consigne">1 exercice · 4 questions · travaille sur papier et réponds sur Wooclap à ton rythme</p>
 
 ## EF.1 · L'élimination d'un médicament {#ex-ef-1 .smaller}
 
@@ -631,6 +647,10 @@ Juste après une injection, la concentration d'un médicament dans le sang vaut 
 
 :::
 :::
+
+## Série finale · correction {#serie-finale-corr .center}
+
+Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.
 
 ## EF.1 · réponses {#ex-ef-1-rep .smaller}
 

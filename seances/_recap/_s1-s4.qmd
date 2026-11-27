@@ -1,0 +1,29 @@
+---
+title: "Récap S1–S4"
+subtitle: "Séance récapitulative · séances 1 à 4"
+filters:
+  - ../../exercice.lua
+---
+
+<!-- Page « Récap S1–S4 » : publiée à la fin de la séance (python3 seance-onoff.py recap-s1-s4 on).
+     Hors ligne, le fichier s'appelle _s1-s4.qmd (ignoré par Quarto) et sa ligne de _quarto.yml est commentée. -->
+
+Chaque séance de 1 à 4 est reprise en une série de questions. Pour chaque question, coche une réponse, sans calculatrice. À la fin d'une série, clique sur **Valider la série** : chaque réponse s'affiche en vert si elle est bonne, en rouge sinon.
+
+::: {.content-visible when-meta="corrige-exos"}
+Après validation, une explication s'affiche sous chaque question : pourquoi la bonne réponse est juste, et d'où vient chaque mauvaise réponse.
+:::
+
+{{< include _series-s1-s4.qmd >}}
+
+```{=html}
+<script>
+// QCM cliquables : js/qcm.js, chargé par rapport à la racine du site (comme js/annot.js).
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  var s = document.createElement('script');
+  s.src = (m ? m.getAttribute('content') : '') + 'js/qcm.js';
+  document.body.appendChild(s);
+})();
+</script>
+```

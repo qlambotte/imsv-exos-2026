@@ -28,9 +28,27 @@ format:
 <!-- Les slides des séries (énoncé, bonnes réponses, détail de chaque exercice) viennent de _corrections.qmd,
      GÉNÉRÉ par make-wooclap.py depuis wooclap-recap.md (source unique, avec l'import Wooclap et la page du site).
      L'analyse des mauvaises réponses n'est pas dans les slides : elle est publiée sur le site après la séance.
-     MINUTAGE (100 min utiles = 2 h - pause 10 min - marge 10 min ; ~3 min 30 par question) :
-       accueil 3 min · séries 1 à 4 : ~18 min chacune (5 questions) · série finale : ~14 min (4 questions).
-       Pause après la série 2. En retard : sauter la série finale, elle est sur le site. -->
+     DÉROULÉ (100 min utiles = 2 h - pause 10 min - marge 10 min). Un événement Wooclap par série
+     (wooclap-recap-serie-*.xlsx), en mode autonome : les étudiant·es travaillent sur papier et répondent
+     au fur et à mesure ; le vote se fait pendant le travail. Puis correction : résultats Wooclap, bonne
+     réponse, détail (≈ 1 min 30 par question ; > 80 % de bonnes réponses : la réponse seule, 30 s ;
+     < 50 % : le détail, 2 à 3 min).
+       0:00–0:03     accueil, connexion à l'événement de la série 1
+       0:03–0:12     série 1 (S5), travail et vote : lecture 1 · E1.1 (a) 1:30, (b) 2 · E1.2 (a) 1, (b) 2, (c) 1:30
+       0:12–0:19:30  série 1, correction (5 × 1:30)
+       0:19:30–0:29  série 2 (S6), travail et vote : E2.1 (a) 1:30, (b) 1, (c) 2 · E2.2 lecture 1, (a) 1:30, (b) 2:30
+       0:29–0:37     série 2, correction (5 × 1:30 + passage à l'événement suivant)
+       0:37–0:46:30  série 3 (S7), travail et vote : lecture 1 · E3.1 (a) 1:30, (b) 3, (c) 1:30 · E3.2 (a) 1:30, (b) 1
+       0:46:30–0:54:30 série 3, correction (insister sur le quotient différentiel)
+       0:54:30–1:04:30 PAUSE
+       1:04:30–1:12:30 série 4 (S8), travail et vote : E4.1 (a) 1:30, (b) 2, (c) 1 · E4.3 lecture 0:30, (a) 1:30, (b) 1
+       1:12:30–1:20  série 4, correction (5 × 1:30)
+       1:20–1:28     série finale, travail et vote : lecture 1:30 · (a) 1:30, (b) 1, (c) 2, (d) 2
+       1:28–1:34     série finale, correction (4 × 1:30)
+       1:34–1:37     clôture : « Ce que tu fais de tes erreurs », annonce de la page Récap S1–S4
+       1:37–2:00     marge (23 min) : pour les corrections qui débordent, pas pour ajouter des questions
+     Points de contrôle : série 2 non finie à 0:37, ou série 4 non finie à 1:20 → sauter la série finale
+     (elle est sur le site). -->
 
 
 ## Déroulé {#start .smaller}
@@ -51,9 +69,8 @@ format:
 
 Aujourd'hui, on reprend l'analyse, des séances 5 à 8, en **séries d'exercices** : une série par séance, puis une série finale sur une situation à modéliser. Pour chaque série :
 
-1. tu résous les exercices **sur papier**, seul·e, sans calculatrice ;
-2. tu votes sur **Wooclap** ;
-3. on corrige ensemble : la bonne réponse, puis le détail.
+1. tu résous les exercices **sur papier**, seul·e, sans calculatrice, et tu réponds sur **Wooclap** au fur et à mesure, à ton rythme ;
+2. on corrige ensemble : les résultats, la bonne réponse, puis le détail.
 
 <table class="deroule"><thead><tr><th>Série</th><th>Thème</th></tr></thead><tbody>
 <tr><td><a href="#/serie-1">1</a></td><td>Fonctions et représentations (séance 5)</td></tr>
@@ -74,14 +91,14 @@ Aujourd'hui, on reprend l'analyse, des séances 5 à 8, en **séries d'exercices
 
 Reprends ta feuille et regarde **dans quelles séries** tu t'es trompé·e.
 
-- Les séries d'aujourd'hui sont sur le site, page **Séance récapitulative**, en QCM à cocher. Après la séance, tu y trouveras aussi pourquoi chaque mauvaise réponse est fausse.
+- Les séries d'aujourd'hui sont sur le site, page **Séance récapitulative › Récap S5–S8**, en QCM à cocher, avec d'autres questions pour aller plus loin. Après la séance, tu y trouveras aussi pourquoi chaque mauvaise réponse est fausse.
 - Pour chaque séance concernée, refais les **exercices supplémentaires**, puis remplis la grille d'**auto-évaluation** de la page Institutionnalisation.
 - Les **remédiations** reprennent chaque thème avec un QCM, les notions clés et des exercices de renforcement.
 - Si les séries t'ont paru faciles, essaie le **parcours défi** : un seul modèle, suivi à travers les séances 5 à 8.
 
 ## Bonus : les séances 1 à 4 {.smaller}
 
-Sur le site, page **Séance récapitulative › Séries**, une **série bonus** reprend les quatre premières séances en QCM à cocher :
+Sur le site, une nouvelle page, **Séance récapitulative › Récap S1–S4**, reprend les quatre premières séances en QCM à cocher :
 
 - langage et raisonnement ;
 - calcul fiable et trigonométrie ;

@@ -1,11 +1,11 @@
 ---
-title: "Séries"
+title: "Récap S5–S8"
 subtitle: "Séance récapitulative · séances 5 à 8"
 filters:
   - ../../exercice.lua
 ---
 
-Chaque séance est reprise en une série de trois exercices, et la série finale porte sur une situation à modéliser. Une série bonus, à la fin de la page, reprend les séances 1 à 4. Pour chaque question, coche une réponse, sans calculatrice. À la fin d'une série, clique sur **Valider la série** : chaque réponse s'affiche en vert si elle est bonne, en rouge sinon. Note tes erreurs et la séance dont elles viennent : c'est ta liste de travail.
+Les séances 5 à 8 sont reprises en une série d'exercices chacune, et la série finale porte sur une situation à modéliser. Sous chaque série, la section « Pour aller plus loin » propose d'autres questions pour t'entraîner. Pour chaque question, coche une réponse, sans calculatrice. À la fin d'une série, clique sur **Valider la série** : chaque réponse s'affiche en vert si elle est bonne, en rouge sinon. Note tes erreurs et la séance dont elles viennent : c'est ta liste de travail.
 
 ::: {.content-visible when-meta="corrige-exos"}
 Après validation, une explication s'affiche sous chaque question : pourquoi la bonne réponse est juste, et d'où vient chaque mauvaise réponse.
