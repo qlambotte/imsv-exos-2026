@@ -1057,7 +1057,7 @@ Quentin Lambotte · FMPB · UMONS
 </section>
 <section class="slide level2">
 
-<!-- Les slides des séries (énoncé, bonnes réponses, détail de chaque exercice) viennent de _corrections.qmd,
+<!-- Les slides des séries (titre et minuteur, puis par question : énoncé, pause, bonne réponse, pause, détail) viennent de _corrections.qmd,
      GÉNÉRÉ par make-wooclap.py depuis wooclap-recap.md (source unique, avec l'import Wooclap et la page du site).
      L'analyse des mauvaises réponses n'est pas dans les slides : elle est publiée sur le site après la séance.
      DÉROULÉ (100 min utiles = 2 h - pause 10 min - marge 10 min). Un événement Wooclap par série
@@ -1082,82 +1082,28 @@ Quentin Lambotte · FMPB · UMONS
      Points de contrôle : série 2 non finie à 0:37, ou série 4 non finie à 1:20 → sauter la série finale
      (elle est sur le site). -->
 </section>
-<section id="start" class="slide level2 smaller">
-<h2>Déroulé</h2>
+<section id="start" class="slide level2">
+<h2>Aujourd’hui</h2>
 <style>
-.serie-theme{font-size:1.2em;font-weight:600;margin-top:1em}
+.serie-theme{font-size:1.2em;font-weight:600;margin-top:.6em}
 .serie-consigne{font-size:.75em;opacity:.85}
-.reveal table.deroule{font-size:.62em}
 .ctx{font-size:.85em;background:#f2f7ff;border-left:4px solid #1f5fbf;padding:.3em .7em;margin-bottom:.5em}
-.qq{font-size:.78em;margin:.35em 0}
+.qq{font-size:.82em;margin:.35em 0}
 .qq p{margin:.15em 0}
-.ch{display:grid;grid-template-columns:1fr 1fr;column-gap:1.4em;row-gap:.1em;font-size:.92em;margin-left:1.4em}
+.ch{display:grid;grid-template-columns:1fr 1fr;column-gap:1.4em;row-gap:.1em;font-size:.95em;margin-left:1.4em}
 .ch p{margin:0}
 .lt{display:inline-block;min-width:1.5em;font-weight:700;color:#1f5fbf}
-.rq{font-size:.9em;margin:.5em 0}
-.dq{font-size:.78em;margin:.5em 0;line-height:1.45}
+.rq{font-size:.85em;margin:.6em 0 .3em;padding:.25em .7em;background:#eef7f0;border-left:4px solid #2e7d46}
+.dq{font-size:.75em;margin:.3em 0;line-height:1.45}
 </style>
-<p>Aujourd’hui, on reprend l’analyse, des séances 5 à 8, en <strong>séries d’exercices</strong> : une série par séance, puis une série finale sur une situation à modéliser. Pour chaque série :</p>
-<ol type="1">
-<li>tu résous les exercices <strong>sur papier</strong>, seul·e, sans calculatrice, et tu réponds sur <strong>Wooclap</strong> au fur et à mesure, à ton rythme ;</li>
-<li>on corrige ensemble : les résultats, la bonne réponse, puis le détail.</li>
-</ol>
-<table class="deroule">
-<thead>
-<tr>
-<th>
-Série
-</th>
-<th>
-Thème
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-<a href="#/serie-1">1</a>
-</td>
-<td>
-Fonctions et représentations (séance 5)
-</td>
-</tr>
-<tr>
-<td>
-<a href="#/serie-2">2</a>
-</td>
-<td>
-Modèles polynomiaux, exponentiels, logarithmiques et périodiques (séance 6)
-</td>
-</tr>
-<tr>
-<td>
-<a href="#/serie-3">3</a>
-</td>
-<td>
-Variations, limites et dérivées (séance 7)
-</td>
-</tr>
-<tr>
-<td>
-<a href="#/serie-4">4</a>
-</td>
-<td>
-Calcul différentiel (séance 8)
-</td>
-</tr>
-<tr>
-<td>
-<a href="#/serie-finale">Finale</a>
-</td>
-<td>
-Une situation à modéliser
-</td>
-</tr>
-</tbody>
-</table>
+<p>Quatre séries sur les séances 5 à 8, puis une série finale.</p>
+<ul>
+<li>Tu travailles <strong>sur papier</strong>, sans calculatrice.</li>
+<li>Tu réponds sur <strong>Wooclap</strong> au fur et à mesure.</li>
+<li>On corrige ensemble.</li>
+</ul>
 <!-- >>> À COMPLÉTER : code de l'événement Wooclap <<< -->
-<p><strong>Wooclap :</strong> code à venir · Note sur ta feuille chaque erreur et sa séance : c’est ta liste de travail.</p>
+<p><strong>Wooclap :</strong> code à venir</p>
 <!-- FICHIER GÉNÉRÉ par slides/recap/make-wooclap.py depuis wooclap-recap.md : ne pas éditer. -->
 </section>
 <section>
@@ -1167,11 +1113,98 @@ Une situation à modéliser
 Fonctions et représentations (séance 5)
 </p>
 <p class="serie-consigne">
-2 exercices · 5 questions · travaille sur papier et réponds sur Wooclap à ton rythme
+5 questions · 9 min · sur papier, réponses sur Wooclap au fur et à mesure
 </p>
+<div class="minuteur" data-minutes="9">
+<!-- MINUTEUR RÉUTILISABLE, même présentation que celui de l'échauffement (−1 min · Démarrer · +1 min · Réinitialiser).
+     Usage, dans une slide d'un deck de slides/_seanceNN/ :
+
+         ::: {.minuteur data-minutes="2"}
+         {{< include ../seance01/_minuteur.md >}}
+         :::
+
+     - data-minutes : durée (2 si absent). Le chiffre devient orange sous 30 s, rouge à zéro.
+     - data-son="oui" : bip à la fin (silencieux par défaut depuis le sondage d'octobre 2026).
+     - data-auto="oui" : démarre tout seul dès qu'on arrive sur la slide (par exemple pour la pause).
+     - Remis à zéro quand on quitte la slide. Styles : classes .et-* de seance01/theme.scss (.et-box).
+     Ce fichier est un bloc HTML brut : ne pas y mettre de ligne markdown. -->
+<style>
+@keyframes et-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+</style>
+<div class="et-timer"><div class="et-box">
+  <div class="et-row">
+    <button class="et-btn mn-minus" type="button" aria-label="Retirer une minute">−1 min</button>
+    <div class="et-display mn-display">02:00</div>
+    <button class="et-btn mn-plus" type="button" aria-label="Ajouter une minute">+1 min</button>
+  </div>
+  <div class="et-row">
+    <button class="et-btn et-primary mn-toggle" type="button">Démarrer</button>
+    <button class="et-btn mn-reset" type="button" aria-label="Réinitialiser">↺ Réinitialiser</button>
+  </div>
+</div></div>
+<script>
+(function () {
+  if (window.__minuteurInit) return; window.__minuteurInit = true;
+  var audioCtx = null;
+  function beep() {
+    try {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      var t0 = audioCtx.currentTime;
+      [0, 0.35].forEach(function (o) {
+        var osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+        osc.type = 'sine'; osc.frequency.value = 880;
+        g.gain.setValueAtTime(0.0001, t0 + o);
+        g.gain.exponentialRampToValueAtTime(0.3, t0 + o + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, t0 + o + 0.28);
+        osc.connect(g); g.connect(audioCtx.destination); osc.start(t0 + o); osc.stop(t0 + o + 0.3);
+      });
+    } catch (e) {}
+  }
+  function fmt(s) { s = Math.max(0, s); var m = Math.floor(s / 60), r = s % 60; return (m < 10 ? '0' : '') + m + ':' + (r < 10 ? '0' : '') + r; }
+  function init(host) {
+    if (host.__mn) return; var root = host.querySelector('.et-box'); if (!root) return; host.__mn = true;
+    var DEFAULT = Math.round((parseFloat(host.getAttribute('data-minutes')) || 2) * 60);
+    var display = root.querySelector('.mn-display'), toggle = root.querySelector('.mn-toggle');
+    var section = host.closest('section'), remaining = DEFAULT, running = false, iv = null;
+    function render() {
+      display.textContent = fmt(remaining);
+      display.classList.toggle('et-warn', running && remaining <= 30 && remaining > 0);
+      display.classList.toggle('et-done', remaining === 0);
+    }
+    function stop() { running = false; toggle.textContent = remaining > 0 ? 'Reprendre' : 'Démarrer'; if (iv) { clearInterval(iv); iv = null; } }
+    function start() {
+      if (running) return;
+      try { if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)(); if (audioCtx.state === 'suspended') audioCtx.resume(); } catch (e) {}
+      if (remaining <= 0) remaining = DEFAULT;
+      render(); running = true; toggle.textContent = 'Pause';
+      iv = setInterval(function () { remaining -= 1; if (remaining <= 0) { remaining = 0; stop(); if (host.getAttribute('data-son') === 'oui') beep(); } render(); }, 1000);
+    }
+    function reset() { stop(); remaining = DEFAULT; toggle.textContent = 'Démarrer'; render(); }
+    toggle.addEventListener('click', function () { running ? stop() : start(); });
+    root.querySelector('.mn-minus').addEventListener('click', function () { remaining = Math.max(0, remaining - 60); render(); if (remaining === 0) stop(); });
+    root.querySelector('.mn-plus').addEventListener('click', function () { remaining += 60; render(); });
+    root.querySelector('.mn-reset').addEventListener('click', reset);
+    render();
+    (function watch() {
+      if (!window.Reveal || !Reveal.on) { setTimeout(watch, 300); return; }
+      var auto = host.getAttribute('data-auto') === 'oui';
+      function here() { return section && section.classList.contains('present'); }
+      Reveal.on('slidechanged', function () { if (!here()) reset(); else if (auto) { reset(); start(); } });
+      if (auto) {
+        if (Reveal.isReady && Reveal.isReady()) { if (here()) start(); }
+        else Reveal.on('ready', function () { if (here()) start(); });
+      }
+    })();
+  }
+  function all() { Array.prototype.forEach.call(document.querySelectorAll('.minuteur'), init); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', all); else all();
+  setTimeout(all, 500);
+})();
+</script>
+</div>
 </section>
-<section id="ex-e1-1" class="slide level2 smaller">
-<h2>E1.1 · Domaine et signe</h2>
+<section id="q-e1-1-a" class="slide level2 smaller">
+<h2>E1.1 (a) · Domaine</h2>
 <div class="ctx">
 <p>Soit <span class="math inline">f(x) = \dfrac{\sqrt{x - 2}}{x - 5}</span>.</p>
 </div>
@@ -1184,6 +1217,22 @@ Fonctions et représentations (séance 5)
 <p><span class="lt">D</span> <span class="math inline">\mathbb{R} \setminus \{5\}</span></p>
 </div>
 </div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">A</span> <span class="math inline">[2,\,+\infty[ \setminus \{5\}</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p>La racine impose <span class="math inline">x - 2 \geq 0</span>, c’est-à-dire <span class="math inline">x \geq 2</span>. Le dénominateur impose <span class="math inline">x - 5 \neq 0</span>, c’est-à-dire <span class="math inline">x \neq 5</span>.</p>
+</div>
+</div>
+</section>
+<section id="q-e1-1-b" class="slide level2 smaller">
+<h2>E1.1 (b) · Étude de signe</h2>
+<div class="ctx">
+<p>Soit <span class="math inline">f(x) = \dfrac{\sqrt{x - 2}}{x - 5}</span>.</p>
+</div>
 <div class="qq">
 <p><strong>(b)</strong> Sur quel ensemble <span class="math inline">f</span> est-elle strictement positive ?</p>
 <div class="ch">
@@ -1193,9 +1242,19 @@ Fonctions et représentations (séance 5)
 <p><span class="lt">D</span> <span class="math inline">[2,\,+\infty[ \setminus \{5\}</span></p>
 </div>
 </div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">B</span> <span class="math inline">]5,\,+\infty[</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p>Sur le domaine, le numérateur <span class="math inline">\sqrt{x - 2}</span> est positif, et nul seulement en <span class="math inline">2</span>. Le signe de <span class="math inline">f</span> est donc celui du dénominateur <span class="math inline">x - 5</span>, strictement positif pour <span class="math inline">x &gt; 5</span>.</p>
+</div>
+</div>
 </section>
-<section id="ex-e1-2" class="slide level2 smaller">
-<h2>E1.2 · Composer et inverser</h2>
+<section id="q-e1-2-a" class="slide level2 smaller">
+<h2>E1.2 (a) · Composée</h2>
 <div class="ctx">
 <p>Soit <span class="math inline">f(x) = 2x - 6</span> et <span class="math inline">g(x) = x^{2}</span>, définies sur <span class="math inline">\mathbb{R}</span>.</p>
 </div>
@@ -1208,6 +1267,22 @@ Fonctions et représentations (séance 5)
 <p><span class="lt">D</span> <span class="math inline">4x^{2} - 36</span></p>
 </div>
 </div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">C</span> <span class="math inline">(2x - 6)^{2}</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p><span class="math inline">(g \circ f)(x) = g\big(f(x)\big)</span> : on applique d’abord <span class="math inline">f</span>, puis on élève le résultat au carré.</p>
+</div>
+</div>
+</section>
+<section id="q-e1-2-b" class="slide level2 smaller">
+<h2>E1.2 (b) · Équation avec une composée</h2>
+<div class="ctx">
+<p>Soit <span class="math inline">f(x) = 2x - 6</span> et <span class="math inline">g(x) = x^{2}</span>, définies sur <span class="math inline">\mathbb{R}</span>.</p>
+</div>
 <div class="qq">
 <p><strong>(b)</strong> Quelles sont les solutions de <span class="math inline">(g \circ f)(x) = 4</span> ?</p>
 <div class="ch">
@@ -1216,6 +1291,22 @@ Fonctions et représentations (séance 5)
 <p><span class="lt">C</span> <span class="math inline">5</span></p>
 <p><span class="lt">D</span> <span class="math inline">2</span> et <span class="math inline">4</span></p>
 </div>
+</div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">D</span> <span class="math inline">2</span> et <span class="math inline">4</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p><span class="math inline">(2x - 6)^{2} = 4</span> équivaut à <span class="math inline">2x - 6 = 2</span> ou <span class="math inline">2x - 6 = -2</span>, donc à <span class="math inline">x = 4</span> ou <span class="math inline">x = 2</span>.</p>
+</div>
+</div>
+</section>
+<section id="q-e1-2-c" class="slide level2 smaller">
+<h2>E1.2 (c) · Réciproque</h2>
+<div class="ctx">
+<p>Soit <span class="math inline">f(x) = 2x - 6</span> et <span class="math inline">g(x) = x^{2}</span>, définies sur <span class="math inline">\mathbb{R}</span>.</p>
 </div>
 <div class="qq">
 <p><strong>(c)</strong> Quelle est la réciproque de <span class="math inline">f</span> ?</p>
@@ -1226,51 +1317,15 @@ Fonctions et représentations (séance 5)
 <p><span class="lt">D</span> <span class="math inline">f^{-1}(x) = 2x + 6</span></p>
 </div>
 </div>
-</section>
-<section id="serie-1-corr" class="slide level2 center">
-<h2>Série 1 · correction</h2>
-<p>Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.</p>
-</section>
-<section id="ex-e1-1-rep" class="slide level2 smaller">
-<h2>E1.1 · réponses</h2>
+<div class="fragment">
 <div class="rq">
-<p><strong>(a)</strong> <span class="lt">A</span> <span class="math inline">[2,\,+\infty[ \setminus \{5\}</span></p>
+<p><strong>Bonne réponse :</strong> <span class="lt">A</span> <span class="math inline">f^{-1}(x) = \dfrac{x + 6}{2}</span></p>
 </div>
-<div class="rq">
-<p><strong>(b)</strong> <span class="lt">B</span> <span class="math inline">]5,\,+\infty[</span></p>
 </div>
-</section>
-<section id="ex-e1-1-det" class="slide level2 smaller">
-<h2>E1.1 · détail</h2>
+<div class="fragment">
 <div class="dq">
-<p><strong>(a)</strong> La racine impose <span class="math inline">x - 2 \geq 0</span>, c’est-à-dire <span class="math inline">x \geq 2</span>. Le dénominateur impose <span class="math inline">x - 5 \neq 0</span>, c’est-à-dire <span class="math inline">x \neq 5</span>.</p>
+<p>De <span class="math inline">y = 2x - 6</span>, on tire <span class="math inline">x = \dfrac{y + 6}{2}</span>, puis on renomme la variable. Contrôle : <span class="math inline">f^{-1}\big(f(1)\big) = f^{-1}(-4) = 1</span>.</p>
 </div>
-<div class="dq">
-<p><strong>(b)</strong> Sur le domaine, le numérateur <span class="math inline">\sqrt{x - 2}</span> est positif, et nul seulement en <span class="math inline">2</span>. Le signe de <span class="math inline">f</span> est donc celui du dénominateur <span class="math inline">x - 5</span>, strictement positif pour <span class="math inline">x &gt; 5</span>.</p>
-</div>
-</section>
-<section id="ex-e1-2-rep" class="slide level2 smaller">
-<h2>E1.2 · réponses</h2>
-<div class="rq">
-<p><strong>(a)</strong> <span class="lt">C</span> <span class="math inline">(2x - 6)^{2}</span></p>
-</div>
-<div class="rq">
-<p><strong>(b)</strong> <span class="lt">D</span> <span class="math inline">2</span> et <span class="math inline">4</span></p>
-</div>
-<div class="rq">
-<p><strong>(c)</strong> <span class="lt">A</span> <span class="math inline">f^{-1}(x) = \dfrac{x + 6}{2}</span></p>
-</div>
-</section>
-<section id="ex-e1-2-det" class="slide level2 smaller">
-<h2>E1.2 · détail</h2>
-<div class="dq">
-<p><strong>(a)</strong> <span class="math inline">(g \circ f)(x) = g\big(f(x)\big)</span> : on applique d’abord <span class="math inline">f</span>, puis on élève le résultat au carré.</p>
-</div>
-<div class="dq">
-<p><strong>(b)</strong> <span class="math inline">(2x - 6)^{2} = 4</span> équivaut à <span class="math inline">2x - 6 = 2</span> ou <span class="math inline">2x - 6 = -2</span>, donc à <span class="math inline">x = 4</span> ou <span class="math inline">x = 2</span>.</p>
-</div>
-<div class="dq">
-<p><strong>(c)</strong> De <span class="math inline">y = 2x - 6</span>, on tire <span class="math inline">x = \dfrac{y + 6}{2}</span>, puis on renomme la variable. Contrôle : <span class="math inline">f^{-1}\big(f(1)\big) = f^{-1}(-4) = 1</span>.</p>
 </div>
 </section></section>
 <section>
@@ -1280,11 +1335,98 @@ Fonctions et représentations (séance 5)
 Modèles polynomiaux, exponentiels, logarithmiques et périodiques (séance 6)
 </p>
 <p class="serie-consigne">
-2 exercices · 5 questions · travaille sur papier et réponds sur Wooclap à ton rythme
+5 questions · 9 min 30 · sur papier, réponses sur Wooclap au fur et à mesure
 </p>
+<div class="minuteur" data-minutes="9.5">
+<!-- MINUTEUR RÉUTILISABLE, même présentation que celui de l'échauffement (−1 min · Démarrer · +1 min · Réinitialiser).
+     Usage, dans une slide d'un deck de slides/_seanceNN/ :
+
+         ::: {.minuteur data-minutes="2"}
+         {{< include ../seance01/_minuteur.md >}}
+         :::
+
+     - data-minutes : durée (2 si absent). Le chiffre devient orange sous 30 s, rouge à zéro.
+     - data-son="oui" : bip à la fin (silencieux par défaut depuis le sondage d'octobre 2026).
+     - data-auto="oui" : démarre tout seul dès qu'on arrive sur la slide (par exemple pour la pause).
+     - Remis à zéro quand on quitte la slide. Styles : classes .et-* de seance01/theme.scss (.et-box).
+     Ce fichier est un bloc HTML brut : ne pas y mettre de ligne markdown. -->
+<style>
+@keyframes et-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+</style>
+<div class="et-timer"><div class="et-box">
+  <div class="et-row">
+    <button class="et-btn mn-minus" type="button" aria-label="Retirer une minute">−1 min</button>
+    <div class="et-display mn-display">02:00</div>
+    <button class="et-btn mn-plus" type="button" aria-label="Ajouter une minute">+1 min</button>
+  </div>
+  <div class="et-row">
+    <button class="et-btn et-primary mn-toggle" type="button">Démarrer</button>
+    <button class="et-btn mn-reset" type="button" aria-label="Réinitialiser">↺ Réinitialiser</button>
+  </div>
+</div></div>
+<script>
+(function () {
+  if (window.__minuteurInit) return; window.__minuteurInit = true;
+  var audioCtx = null;
+  function beep() {
+    try {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      var t0 = audioCtx.currentTime;
+      [0, 0.35].forEach(function (o) {
+        var osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+        osc.type = 'sine'; osc.frequency.value = 880;
+        g.gain.setValueAtTime(0.0001, t0 + o);
+        g.gain.exponentialRampToValueAtTime(0.3, t0 + o + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, t0 + o + 0.28);
+        osc.connect(g); g.connect(audioCtx.destination); osc.start(t0 + o); osc.stop(t0 + o + 0.3);
+      });
+    } catch (e) {}
+  }
+  function fmt(s) { s = Math.max(0, s); var m = Math.floor(s / 60), r = s % 60; return (m < 10 ? '0' : '') + m + ':' + (r < 10 ? '0' : '') + r; }
+  function init(host) {
+    if (host.__mn) return; var root = host.querySelector('.et-box'); if (!root) return; host.__mn = true;
+    var DEFAULT = Math.round((parseFloat(host.getAttribute('data-minutes')) || 2) * 60);
+    var display = root.querySelector('.mn-display'), toggle = root.querySelector('.mn-toggle');
+    var section = host.closest('section'), remaining = DEFAULT, running = false, iv = null;
+    function render() {
+      display.textContent = fmt(remaining);
+      display.classList.toggle('et-warn', running && remaining <= 30 && remaining > 0);
+      display.classList.toggle('et-done', remaining === 0);
+    }
+    function stop() { running = false; toggle.textContent = remaining > 0 ? 'Reprendre' : 'Démarrer'; if (iv) { clearInterval(iv); iv = null; } }
+    function start() {
+      if (running) return;
+      try { if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)(); if (audioCtx.state === 'suspended') audioCtx.resume(); } catch (e) {}
+      if (remaining <= 0) remaining = DEFAULT;
+      render(); running = true; toggle.textContent = 'Pause';
+      iv = setInterval(function () { remaining -= 1; if (remaining <= 0) { remaining = 0; stop(); if (host.getAttribute('data-son') === 'oui') beep(); } render(); }, 1000);
+    }
+    function reset() { stop(); remaining = DEFAULT; toggle.textContent = 'Démarrer'; render(); }
+    toggle.addEventListener('click', function () { running ? stop() : start(); });
+    root.querySelector('.mn-minus').addEventListener('click', function () { remaining = Math.max(0, remaining - 60); render(); if (remaining === 0) stop(); });
+    root.querySelector('.mn-plus').addEventListener('click', function () { remaining += 60; render(); });
+    root.querySelector('.mn-reset').addEventListener('click', reset);
+    render();
+    (function watch() {
+      if (!window.Reveal || !Reveal.on) { setTimeout(watch, 300); return; }
+      var auto = host.getAttribute('data-auto') === 'oui';
+      function here() { return section && section.classList.contains('present'); }
+      Reveal.on('slidechanged', function () { if (!here()) reset(); else if (auto) { reset(); start(); } });
+      if (auto) {
+        if (Reveal.isReady && Reveal.isReady()) { if (here()) start(); }
+        else Reveal.on('ready', function () { if (here()) start(); });
+      }
+    })();
+  }
+  function all() { Array.prototype.forEach.call(document.querySelectorAll('.minuteur'), init); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', all); else all();
+  setTimeout(all, 500);
+})();
+</script>
+</div>
 </section>
-<section id="ex-e2-1" class="slide level2 smaller">
-<h2>E2.1 · Une culture de bactéries</h2>
+<section id="q-e2-1-a" class="slide level2 smaller">
+<h2>E2.1 (a) · Modélisation</h2>
 <div class="ctx">
 <p>Une culture compte <span class="math inline">500</span> bactéries au départ, et son effectif double toutes les <span class="math inline">3</span> heures. On note <span class="math inline">N(t)</span> l’effectif après <span class="math inline">t</span> heures.</p>
 </div>
@@ -1297,6 +1439,22 @@ Modèles polynomiaux, exponentiels, logarithmiques et périodiques (séance 6)
 <p><span class="lt">D</span> <span class="math inline">N(t) = 500 \cdot 2^{t/3}</span></p>
 </div>
 </div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">D</span> <span class="math inline">N(t) = 500 \cdot 2^{t/3}</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p>Après <span class="math inline">t</span> heures, l’effectif a doublé <span class="math inline">\dfrac{t}{3}</span> fois. Contrôle : <span class="math inline">N(3) = 1000</span> et <span class="math inline">N(6) = 2000</span>.</p>
+</div>
+</div>
+</section>
+<section id="q-e2-1-b" class="slide level2 smaller">
+<h2>E2.1 (b) · Calcul d’effectif</h2>
+<div class="ctx">
+<p>Une culture compte <span class="math inline">500</span> bactéries au départ, et son effectif double toutes les <span class="math inline">3</span> heures. On note <span class="math inline">N(t)</span> l’effectif après <span class="math inline">t</span> heures.</p>
+</div>
 <div class="qq">
 <p><strong>(b)</strong> Combien de bactéries compte-t-on après <span class="math inline">12</span> heures ?</p>
 <div class="ch">
@@ -1305,6 +1463,22 @@ Modèles polynomiaux, exponentiels, logarithmiques et périodiques (séance 6)
 <p><span class="lt">C</span> <span class="math inline">4000</span></p>
 <p><span class="lt">D</span> <span class="math inline">6000</span></p>
 </div>
+</div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">A</span> <span class="math inline">8000</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p><span class="math inline">12</span> heures font <span class="math inline">4</span> doublements : <span class="math inline">N(12) = 500 \cdot 2^{4} = 8000</span>.</p>
+</div>
+</div>
+</section>
+<section id="q-e2-1-c" class="slide level2 smaller">
+<h2>E2.1 (c) · Résoudre une équation exponentielle</h2>
+<div class="ctx">
+<p>Une culture compte <span class="math inline">500</span> bactéries au départ, et son effectif double toutes les <span class="math inline">3</span> heures. On note <span class="math inline">N(t)</span> l’effectif après <span class="math inline">t</span> heures.</p>
 </div>
 <div class="qq">
 <p><strong>(c)</strong> Au bout de combien d’heures la culture compte-t-elle <span class="math inline">64\,000</span> bactéries ?</p>
@@ -1315,9 +1489,19 @@ Modèles polynomiaux, exponentiels, logarithmiques et périodiques (séance 6)
 <p><span class="lt">D</span> <span class="math inline">42</span></p>
 </div>
 </div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">B</span> <span class="math inline">21</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p><span class="math inline">500 \cdot 2^{t/3} = 64\,000</span> donne <span class="math inline">2^{t/3} = 128 = 2^{7}</span>, donc <span class="math inline">\dfrac{t}{3} = 7</span>.</p>
+</div>
+</div>
 </section>
-<section id="ex-e2-2" class="slide level2 smaller">
-<h2>E2.2 · Température corporelle au cours d’une journée</h2>
+<section id="q-e2-2-a" class="slide level2 smaller">
+<h2>E2.2 (a) · Paramètres</h2>
 <div class="ctx">
 <p>Sur une journée, la température corporelle d’une personne oscille entre <span class="math inline">36{,}5</span> °C, atteinte à <span class="math inline">4</span> h, et <span class="math inline">37{,}5</span> °C, atteinte à <span class="math inline">16</span> h (valeurs choisies). On la modélise par <span class="math inline">T(t) = M + A\cos\left(\dfrac{2\pi}{P}(t - h)\right)</span>, où <span class="math inline">t</span> est l’heure de la journée et <span class="math inline">P</span> la période.</p>
 </div>
@@ -1330,6 +1514,22 @@ Modèles polynomiaux, exponentiels, logarithmiques et périodiques (séance 6)
 <p><span class="lt">D</span> <span class="math inline">M = 37{,}5</span> et <span class="math inline">A = 0{,}5</span></p>
 </div>
 </div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">C</span> <span class="math inline">M = 37</span> et <span class="math inline">A = 0{,}5</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p><span class="math inline">M</span> est la valeur moyenne <span class="math inline">\dfrac{36{,}5 + 37{,}5}{2} = 37</span>, et <span class="math inline">A</span> est l’écart entre le maximum et la valeur moyenne : <span class="math inline">37{,}5 - 37 = 0{,}5</span>.</p>
+</div>
+</div>
+</section>
+<section id="q-e2-2-b" class="slide level2 smaller">
+<h2>E2.2 (b) · Modélisation</h2>
+<div class="ctx">
+<p>Sur une journée, la température corporelle d’une personne oscille entre <span class="math inline">36{,}5</span> °C, atteinte à <span class="math inline">4</span> h, et <span class="math inline">37{,}5</span> °C, atteinte à <span class="math inline">16</span> h (valeurs choisies). On la modélise par <span class="math inline">T(t) = M + A\cos\left(\dfrac{2\pi}{P}(t - h)\right)</span>, où <span class="math inline">t</span> est l’heure de la journée et <span class="math inline">P</span> la période.</p>
+</div>
 <div class="qq">
 <p><strong>(b)</strong> Quel modèle convient ?</p>
 <div class="ch">
@@ -1339,51 +1539,15 @@ Modèles polynomiaux, exponentiels, logarithmiques et périodiques (séance 6)
 <p><span class="lt">D</span> <span class="math inline">T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t - 16)\right)</span></p>
 </div>
 </div>
-</section>
-<section id="serie-2-corr" class="slide level2 center">
-<h2>Série 2 · correction</h2>
-<p>Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.</p>
-</section>
-<section id="ex-e2-1-rep" class="slide level2 smaller">
-<h2>E2.1 · réponses</h2>
+<div class="fragment">
 <div class="rq">
-<p><strong>(a)</strong> <span class="lt">D</span> <span class="math inline">N(t) = 500 \cdot 2^{t/3}</span></p>
+<p><strong>Bonne réponse :</strong> <span class="lt">D</span> <span class="math inline">T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t - 16)\right)</span></p>
 </div>
-<div class="rq">
-<p><strong>(b)</strong> <span class="lt">A</span> <span class="math inline">8000</span></p>
 </div>
-<div class="rq">
-<p><strong>(c)</strong> <span class="lt">B</span> <span class="math inline">21</span></p>
-</div>
-</section>
-<section id="ex-e2-1-det" class="slide level2 smaller">
-<h2>E2.1 · détail</h2>
+<div class="fragment">
 <div class="dq">
-<p><strong>(a)</strong> Après <span class="math inline">t</span> heures, l’effectif a doublé <span class="math inline">\dfrac{t}{3}</span> fois. Contrôle : <span class="math inline">N(3) = 1000</span> et <span class="math inline">N(6) = 2000</span>.</p>
+<p>La période vaut <span class="math inline">24</span> h, donc <span class="math inline">\dfrac{2\pi}{P} = \dfrac{\pi}{12}</span>. Le cosinus vaut <span class="math inline">1</span> quand <span class="math inline">t - 16 = 0</span> : le maximum est atteint à <span class="math inline">16</span> h.</p>
 </div>
-<div class="dq">
-<p><strong>(b)</strong> <span class="math inline">12</span> heures font <span class="math inline">4</span> doublements : <span class="math inline">N(12) = 500 \cdot 2^{4} = 8000</span>.</p>
-</div>
-<div class="dq">
-<p><strong>(c)</strong> <span class="math inline">500 \cdot 2^{t/3} = 64\,000</span> donne <span class="math inline">2^{t/3} = 128 = 2^{7}</span>, donc <span class="math inline">\dfrac{t}{3} = 7</span>.</p>
-</div>
-</section>
-<section id="ex-e2-2-rep" class="slide level2 smaller">
-<h2>E2.2 · réponses</h2>
-<div class="rq">
-<p><strong>(a)</strong> <span class="lt">C</span> <span class="math inline">M = 37</span> et <span class="math inline">A = 0{,}5</span></p>
-</div>
-<div class="rq">
-<p><strong>(b)</strong> <span class="lt">D</span> <span class="math inline">T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t - 16)\right)</span></p>
-</div>
-</section>
-<section id="ex-e2-2-det" class="slide level2 smaller">
-<h2>E2.2 · détail</h2>
-<div class="dq">
-<p><strong>(a)</strong> <span class="math inline">M</span> est la valeur moyenne <span class="math inline">\dfrac{36{,}5 + 37{,}5}{2} = 37</span>, et <span class="math inline">A</span> est l’écart entre le maximum et la valeur moyenne : <span class="math inline">37{,}5 - 37 = 0{,}5</span>.</p>
-</div>
-<div class="dq">
-<p><strong>(b)</strong> La période vaut <span class="math inline">24</span> h, donc <span class="math inline">\dfrac{2\pi}{P} = \dfrac{\pi}{12}</span>. Le cosinus vaut <span class="math inline">1</span> quand <span class="math inline">t - 16 = 0</span> : le maximum est atteint à <span class="math inline">16</span> h.</p>
 </div>
 </section></section>
 <section>
@@ -1393,11 +1557,98 @@ Modèles polynomiaux, exponentiels, logarithmiques et périodiques (séance 6)
 Variations, limites et dérivées (séance 7)
 </p>
 <p class="serie-consigne">
-2 exercices · 5 questions · travaille sur papier et réponds sur Wooclap à ton rythme
+5 questions · 9 min 30 · sur papier, réponses sur Wooclap au fur et à mesure
 </p>
+<div class="minuteur" data-minutes="9.5">
+<!-- MINUTEUR RÉUTILISABLE, même présentation que celui de l'échauffement (−1 min · Démarrer · +1 min · Réinitialiser).
+     Usage, dans une slide d'un deck de slides/_seanceNN/ :
+
+         ::: {.minuteur data-minutes="2"}
+         {{< include ../seance01/_minuteur.md >}}
+         :::
+
+     - data-minutes : durée (2 si absent). Le chiffre devient orange sous 30 s, rouge à zéro.
+     - data-son="oui" : bip à la fin (silencieux par défaut depuis le sondage d'octobre 2026).
+     - data-auto="oui" : démarre tout seul dès qu'on arrive sur la slide (par exemple pour la pause).
+     - Remis à zéro quand on quitte la slide. Styles : classes .et-* de seance01/theme.scss (.et-box).
+     Ce fichier est un bloc HTML brut : ne pas y mettre de ligne markdown. -->
+<style>
+@keyframes et-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+</style>
+<div class="et-timer"><div class="et-box">
+  <div class="et-row">
+    <button class="et-btn mn-minus" type="button" aria-label="Retirer une minute">−1 min</button>
+    <div class="et-display mn-display">02:00</div>
+    <button class="et-btn mn-plus" type="button" aria-label="Ajouter une minute">+1 min</button>
+  </div>
+  <div class="et-row">
+    <button class="et-btn et-primary mn-toggle" type="button">Démarrer</button>
+    <button class="et-btn mn-reset" type="button" aria-label="Réinitialiser">↺ Réinitialiser</button>
+  </div>
+</div></div>
+<script>
+(function () {
+  if (window.__minuteurInit) return; window.__minuteurInit = true;
+  var audioCtx = null;
+  function beep() {
+    try {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      var t0 = audioCtx.currentTime;
+      [0, 0.35].forEach(function (o) {
+        var osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+        osc.type = 'sine'; osc.frequency.value = 880;
+        g.gain.setValueAtTime(0.0001, t0 + o);
+        g.gain.exponentialRampToValueAtTime(0.3, t0 + o + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, t0 + o + 0.28);
+        osc.connect(g); g.connect(audioCtx.destination); osc.start(t0 + o); osc.stop(t0 + o + 0.3);
+      });
+    } catch (e) {}
+  }
+  function fmt(s) { s = Math.max(0, s); var m = Math.floor(s / 60), r = s % 60; return (m < 10 ? '0' : '') + m + ':' + (r < 10 ? '0' : '') + r; }
+  function init(host) {
+    if (host.__mn) return; var root = host.querySelector('.et-box'); if (!root) return; host.__mn = true;
+    var DEFAULT = Math.round((parseFloat(host.getAttribute('data-minutes')) || 2) * 60);
+    var display = root.querySelector('.mn-display'), toggle = root.querySelector('.mn-toggle');
+    var section = host.closest('section'), remaining = DEFAULT, running = false, iv = null;
+    function render() {
+      display.textContent = fmt(remaining);
+      display.classList.toggle('et-warn', running && remaining <= 30 && remaining > 0);
+      display.classList.toggle('et-done', remaining === 0);
+    }
+    function stop() { running = false; toggle.textContent = remaining > 0 ? 'Reprendre' : 'Démarrer'; if (iv) { clearInterval(iv); iv = null; } }
+    function start() {
+      if (running) return;
+      try { if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)(); if (audioCtx.state === 'suspended') audioCtx.resume(); } catch (e) {}
+      if (remaining <= 0) remaining = DEFAULT;
+      render(); running = true; toggle.textContent = 'Pause';
+      iv = setInterval(function () { remaining -= 1; if (remaining <= 0) { remaining = 0; stop(); if (host.getAttribute('data-son') === 'oui') beep(); } render(); }, 1000);
+    }
+    function reset() { stop(); remaining = DEFAULT; toggle.textContent = 'Démarrer'; render(); }
+    toggle.addEventListener('click', function () { running ? stop() : start(); });
+    root.querySelector('.mn-minus').addEventListener('click', function () { remaining = Math.max(0, remaining - 60); render(); if (remaining === 0) stop(); });
+    root.querySelector('.mn-plus').addEventListener('click', function () { remaining += 60; render(); });
+    root.querySelector('.mn-reset').addEventListener('click', reset);
+    render();
+    (function watch() {
+      if (!window.Reveal || !Reveal.on) { setTimeout(watch, 300); return; }
+      var auto = host.getAttribute('data-auto') === 'oui';
+      function here() { return section && section.classList.contains('present'); }
+      Reveal.on('slidechanged', function () { if (!here()) reset(); else if (auto) { reset(); start(); } });
+      if (auto) {
+        if (Reveal.isReady && Reveal.isReady()) { if (here()) start(); }
+        else Reveal.on('ready', function () { if (here()) start(); });
+      }
+    })();
+  }
+  function all() { Array.prototype.forEach.call(document.querySelectorAll('.minuteur'), init); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', all); else all();
+  setTimeout(all, 500);
+})();
+</script>
+</div>
 </section>
-<section id="ex-e3-1" class="slide level2 smaller">
-<h2>E3.1 · Une population qui croît</h2>
+<section id="q-e3-1-a" class="slide level2 smaller">
+<h2>E3.1 (a) · Taux de variation moyen</h2>
 <div class="ctx">
 <p>Une population, en milliers d’individus, est modélisée par <span class="math inline">N(t) = 2t^{2} + 10</span>, où <span class="math inline">t</span> est le temps en années.</p>
 </div>
@@ -1410,6 +1661,22 @@ Variations, limites et dérivées (séance 7)
 <p><span class="lt">D</span> <span class="math inline">8</span> milliers d’individus par an</p>
 </div>
 </div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">D</span> <span class="math inline">8</span> milliers d’individus par an</p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p><span class="math inline">T_{[1,3]}(N) = \dfrac{N(3) - N(1)}{3 - 1} = \dfrac{28 - 12}{2} = 8</span>.</p>
+</div>
+</div>
+</section>
+<section id="q-e3-1-b" class="slide level2 smaller">
+<h2>E3.1 (b) · Dérivée par le quotient différentiel</h2>
+<div class="ctx">
+<p>Une population, en milliers d’individus, est modélisée par <span class="math inline">N(t) = 2t^{2} + 10</span>, où <span class="math inline">t</span> est le temps en années.</p>
+</div>
 <div class="qq">
 <p><strong>(b)</strong> Que vaut <span class="math inline">N&#39;(1)</span> ?</p>
 <div class="ch">
@@ -1418,6 +1685,22 @@ Variations, limites et dérivées (séance 7)
 <p><span class="lt">C</span> <span class="math inline">2</span> milliers d’individus par an</p>
 <p><span class="lt">D</span> <span class="math inline">8</span> milliers d’individus par an</p>
 </div>
+</div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">A</span> <span class="math inline">4</span> milliers d’individus par an</p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p><span class="math inline">\dfrac{N(1 + h) - N(1)}{h} = \dfrac{2(1 + h)^{2} - 2}{h} = \dfrac{4h + 2h^{2}}{h} = 4 + 2h</span>, qui tend vers <span class="math inline">4</span> quand <span class="math inline">h</span> tend vers <span class="math inline">0</span>.</p>
+</div>
+</div>
+</section>
+<section id="q-e3-1-c" class="slide level2 smaller">
+<h2>E3.1 (c) · Tangente</h2>
+<div class="ctx">
+<p>Une population, en milliers d’individus, est modélisée par <span class="math inline">N(t) = 2t^{2} + 10</span>, où <span class="math inline">t</span> est le temps en années.</p>
 </div>
 <div class="qq">
 <p><strong>(c)</strong> Quelle est l’équation de la tangente au graphe de <span class="math inline">N</span> au point d’abscisse <span class="math inline">1</span> ?</p>
@@ -1428,9 +1711,19 @@ Variations, limites et dérivées (séance 7)
 <p><span class="lt">D</span> <span class="math inline">y = 12t</span></p>
 </div>
 </div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">B</span> <span class="math inline">y = 4t + 8</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p>La tangente passe par <span class="math inline">(1, 12)</span> avec la pente <span class="math inline">N&#39;(1) = 4</span> : <span class="math inline">y = 12 + 4(t - 1) = 4t + 8</span>.</p>
+</div>
+</div>
 </section>
-<section id="ex-e3-2" class="slide level2 smaller">
-<h2>E3.2 · Limites et asymptotes</h2>
+<section id="q-e3-2-a" class="slide level2 smaller">
+<h2>E3.2 (a) · Limite à l’infini</h2>
 <div class="ctx">
 <p>Soit <span class="math inline">f(x) = \dfrac{2x + 1}{x - 3}</span>, pour <span class="math inline">x \neq 3</span>.</p>
 </div>
@@ -1443,6 +1736,22 @@ Variations, limites et dérivées (séance 7)
 <p><span class="lt">D</span> <span class="math inline">2</span></p>
 </div>
 </div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">D</span> <span class="math inline">2</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p>On met <span class="math inline">x</span> en évidence : <span class="math inline">f(x) = \dfrac{2 + \frac{1}{x}}{1 - \frac{3}{x}}</span>, qui tend vers <span class="math inline">\dfrac{2}{1}</span>.</p>
+</div>
+</div>
+</section>
+<section id="q-e3-2-b" class="slide level2 smaller">
+<h2>E3.2 (b) · Asymptotes</h2>
+<div class="ctx">
+<p>Soit <span class="math inline">f(x) = \dfrac{2x + 1}{x - 3}</span>, pour <span class="math inline">x \neq 3</span>.</p>
+</div>
 <div class="qq">
 <p><strong>(b)</strong> Quelles sont les asymptotes au graphe de <span class="math inline">f</span> ?</p>
 <div class="ch">
@@ -1452,51 +1761,15 @@ Variations, limites et dérivées (séance 7)
 <p><span class="lt">D</span> La droite d’équation <span class="math inline">x = 3</span> seulement</p>
 </div>
 </div>
-</section>
-<section id="serie-3-corr" class="slide level2 center">
-<h2>Série 3 · correction</h2>
-<p>Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.</p>
-</section>
-<section id="ex-e3-1-rep" class="slide level2 smaller">
-<h2>E3.1 · réponses</h2>
+<div class="fragment">
 <div class="rq">
-<p><strong>(a)</strong> <span class="lt">D</span> <span class="math inline">8</span> milliers d’individus par an</p>
+<p><strong>Bonne réponse :</strong> <span class="lt">A</span> Les droites d’équations <span class="math inline">x = 3</span> et <span class="math inline">y = 2</span></p>
 </div>
-<div class="rq">
-<p><strong>(b)</strong> <span class="lt">A</span> <span class="math inline">4</span> milliers d’individus par an</p>
 </div>
-<div class="rq">
-<p><strong>(c)</strong> <span class="lt">B</span> <span class="math inline">y = 4t + 8</span></p>
-</div>
-</section>
-<section id="ex-e3-1-det" class="slide level2 smaller">
-<h2>E3.1 · détail</h2>
+<div class="fragment">
 <div class="dq">
-<p><strong>(a)</strong> <span class="math inline">T_{[1,3]}(N) = \dfrac{N(3) - N(1)}{3 - 1} = \dfrac{28 - 12}{2} = 8</span>.</p>
+<p>La limite infinie en <span class="math inline">3</span> donne l’asymptote verticale <span class="math inline">x = 3</span>, et la limite <span class="math inline">2</span> en <span class="math inline">+\infty</span> donne l’asymptote horizontale <span class="math inline">y = 2</span>.</p>
 </div>
-<div class="dq">
-<p><strong>(b)</strong> <span class="math inline">\dfrac{N(1 + h) - N(1)}{h} = \dfrac{2(1 + h)^{2} - 2}{h} = \dfrac{4h + 2h^{2}}{h} = 4 + 2h</span>, qui tend vers <span class="math inline">4</span> quand <span class="math inline">h</span> tend vers <span class="math inline">0</span>.</p>
-</div>
-<div class="dq">
-<p><strong>(c)</strong> La tangente passe par <span class="math inline">(1, 12)</span> avec la pente <span class="math inline">N&#39;(1) = 4</span> : <span class="math inline">y = 12 + 4(t - 1) = 4t + 8</span>.</p>
-</div>
-</section>
-<section id="ex-e3-2-rep" class="slide level2 smaller">
-<h2>E3.2 · réponses</h2>
-<div class="rq">
-<p><strong>(a)</strong> <span class="lt">D</span> <span class="math inline">2</span></p>
-</div>
-<div class="rq">
-<p><strong>(b)</strong> <span class="lt">A</span> Les droites d’équations <span class="math inline">x = 3</span> et <span class="math inline">y = 2</span></p>
-</div>
-</section>
-<section id="ex-e3-2-det" class="slide level2 smaller">
-<h2>E3.2 · détail</h2>
-<div class="dq">
-<p><strong>(a)</strong> On met <span class="math inline">x</span> en évidence : <span class="math inline">f(x) = \dfrac{2 + \frac{1}{x}}{1 - \frac{3}{x}}</span>, qui tend vers <span class="math inline">\dfrac{2}{1}</span>.</p>
-</div>
-<div class="dq">
-<p><strong>(b)</strong> La limite infinie en <span class="math inline">3</span> donne l’asymptote verticale <span class="math inline">x = 3</span>, et la limite <span class="math inline">2</span> en <span class="math inline">+\infty</span> donne l’asymptote horizontale <span class="math inline">y = 2</span>.</p>
 </div>
 </section></section>
 <section>
@@ -1506,11 +1779,98 @@ Variations, limites et dérivées (séance 7)
 Calcul différentiel (séance 8)
 </p>
 <p class="serie-consigne">
-2 exercices · 5 questions · travaille sur papier et réponds sur Wooclap à ton rythme
+5 questions · 8 min · sur papier, réponses sur Wooclap au fur et à mesure
 </p>
+<div class="minuteur" data-minutes="8">
+<!-- MINUTEUR RÉUTILISABLE, même présentation que celui de l'échauffement (−1 min · Démarrer · +1 min · Réinitialiser).
+     Usage, dans une slide d'un deck de slides/_seanceNN/ :
+
+         ::: {.minuteur data-minutes="2"}
+         {{< include ../seance01/_minuteur.md >}}
+         :::
+
+     - data-minutes : durée (2 si absent). Le chiffre devient orange sous 30 s, rouge à zéro.
+     - data-son="oui" : bip à la fin (silencieux par défaut depuis le sondage d'octobre 2026).
+     - data-auto="oui" : démarre tout seul dès qu'on arrive sur la slide (par exemple pour la pause).
+     - Remis à zéro quand on quitte la slide. Styles : classes .et-* de seance01/theme.scss (.et-box).
+     Ce fichier est un bloc HTML brut : ne pas y mettre de ligne markdown. -->
+<style>
+@keyframes et-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+</style>
+<div class="et-timer"><div class="et-box">
+  <div class="et-row">
+    <button class="et-btn mn-minus" type="button" aria-label="Retirer une minute">−1 min</button>
+    <div class="et-display mn-display">02:00</div>
+    <button class="et-btn mn-plus" type="button" aria-label="Ajouter une minute">+1 min</button>
+  </div>
+  <div class="et-row">
+    <button class="et-btn et-primary mn-toggle" type="button">Démarrer</button>
+    <button class="et-btn mn-reset" type="button" aria-label="Réinitialiser">↺ Réinitialiser</button>
+  </div>
+</div></div>
+<script>
+(function () {
+  if (window.__minuteurInit) return; window.__minuteurInit = true;
+  var audioCtx = null;
+  function beep() {
+    try {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      var t0 = audioCtx.currentTime;
+      [0, 0.35].forEach(function (o) {
+        var osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+        osc.type = 'sine'; osc.frequency.value = 880;
+        g.gain.setValueAtTime(0.0001, t0 + o);
+        g.gain.exponentialRampToValueAtTime(0.3, t0 + o + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, t0 + o + 0.28);
+        osc.connect(g); g.connect(audioCtx.destination); osc.start(t0 + o); osc.stop(t0 + o + 0.3);
+      });
+    } catch (e) {}
+  }
+  function fmt(s) { s = Math.max(0, s); var m = Math.floor(s / 60), r = s % 60; return (m < 10 ? '0' : '') + m + ':' + (r < 10 ? '0' : '') + r; }
+  function init(host) {
+    if (host.__mn) return; var root = host.querySelector('.et-box'); if (!root) return; host.__mn = true;
+    var DEFAULT = Math.round((parseFloat(host.getAttribute('data-minutes')) || 2) * 60);
+    var display = root.querySelector('.mn-display'), toggle = root.querySelector('.mn-toggle');
+    var section = host.closest('section'), remaining = DEFAULT, running = false, iv = null;
+    function render() {
+      display.textContent = fmt(remaining);
+      display.classList.toggle('et-warn', running && remaining <= 30 && remaining > 0);
+      display.classList.toggle('et-done', remaining === 0);
+    }
+    function stop() { running = false; toggle.textContent = remaining > 0 ? 'Reprendre' : 'Démarrer'; if (iv) { clearInterval(iv); iv = null; } }
+    function start() {
+      if (running) return;
+      try { if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)(); if (audioCtx.state === 'suspended') audioCtx.resume(); } catch (e) {}
+      if (remaining <= 0) remaining = DEFAULT;
+      render(); running = true; toggle.textContent = 'Pause';
+      iv = setInterval(function () { remaining -= 1; if (remaining <= 0) { remaining = 0; stop(); if (host.getAttribute('data-son') === 'oui') beep(); } render(); }, 1000);
+    }
+    function reset() { stop(); remaining = DEFAULT; toggle.textContent = 'Démarrer'; render(); }
+    toggle.addEventListener('click', function () { running ? stop() : start(); });
+    root.querySelector('.mn-minus').addEventListener('click', function () { remaining = Math.max(0, remaining - 60); render(); if (remaining === 0) stop(); });
+    root.querySelector('.mn-plus').addEventListener('click', function () { remaining += 60; render(); });
+    root.querySelector('.mn-reset').addEventListener('click', reset);
+    render();
+    (function watch() {
+      if (!window.Reveal || !Reveal.on) { setTimeout(watch, 300); return; }
+      var auto = host.getAttribute('data-auto') === 'oui';
+      function here() { return section && section.classList.contains('present'); }
+      Reveal.on('slidechanged', function () { if (!here()) reset(); else if (auto) { reset(); start(); } });
+      if (auto) {
+        if (Reveal.isReady && Reveal.isReady()) { if (here()) start(); }
+        else Reveal.on('ready', function () { if (here()) start(); });
+      }
+    })();
+  }
+  function all() { Array.prototype.forEach.call(document.querySelectorAll('.minuteur'), init); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', all); else all();
+  setTimeout(all, 500);
+})();
+</script>
+</div>
 </section>
-<section id="ex-e4-1" class="slide level2 smaller">
-<h2>E4.1 · Dériver selon la structure</h2>
+<section id="q-e4-1-a" class="slide level2 smaller">
+<h2>E4.1 (a) · Règle de Leibniz</h2>
 <div class="qq">
 <p><strong>(a)</strong> Soit <span class="math inline">f(x) = x^{2}\,e^{x - 1}</span>. Que vaut <span class="math inline">f&#39;(1)</span> ?</p>
 <div class="ch">
@@ -1520,6 +1880,19 @@ Calcul différentiel (séance 8)
 <p><span class="lt">D</span> <span class="math inline">3</span></p>
 </div>
 </div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">D</span> <span class="math inline">3</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p><span class="math inline">f&#39;(x) = 2x\,e^{x - 1} + x^{2}\,e^{x - 1}</span>, et <span class="math inline">e^{1 - 1} = 1</span> : <span class="math inline">f&#39;(1) = 2 + 1 = 3</span>.</p>
+</div>
+</div>
+</section>
+<section id="q-e4-1-b" class="slide level2 smaller">
+<h2>E4.1 (b) · Règle du quotient</h2>
 <div class="qq">
 <p><strong>(b)</strong> Que vaut la dérivée de <span class="math inline">f(x) = \dfrac{x}{x^{2} + 1}</span> ?</p>
 <div class="ch">
@@ -1529,6 +1902,19 @@ Calcul différentiel (séance 8)
 <p><span class="lt">D</span> <span class="math inline">\dfrac{1 - x^{2}}{x^{2} + 1}</span></p>
 </div>
 </div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">A</span> <span class="math inline">\dfrac{1 - x^{2}}{(x^{2} + 1)^{2}}</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p><span class="math inline">f&#39;(x) = \dfrac{1 \cdot (x^{2} + 1) - x \cdot 2x}{(x^{2} + 1)^{2}} = \dfrac{1 - x^{2}}{(x^{2} + 1)^{2}}</span>.</p>
+</div>
+</div>
+</section>
+<section id="q-e4-1-c" class="slide level2 smaller">
+<h2>E4.1 (c) · Chain rule</h2>
 <div class="qq">
 <p><strong>(c)</strong> Que vaut la dérivée de <span class="math inline">f(x) = \cos(x^{2})</span> ?</p>
 <div class="ch">
@@ -1538,9 +1924,19 @@ Calcul différentiel (séance 8)
 <p><span class="lt">D</span> <span class="math inline">2x\sin(x^{2})</span></p>
 </div>
 </div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">B</span> <span class="math inline">-2x\sin(x^{2})</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p>La fonction intérieure est <span class="math inline">x^{2}</span>, de dérivée <span class="math inline">2x</span>. La dérivée de <span class="math inline">\cos</span> est <span class="math inline">-\sin</span> : <span class="math inline">f&#39;(x) = -\sin(x^{2}) \cdot 2x</span>.</p>
+</div>
+</div>
 </section>
-<section id="ex-e4-3" class="slide level2 smaller">
-<h2>E4.3 · Une cellule qui grossit</h2>
+<section id="q-e4-3-a" class="slide level2 smaller">
+<h2>E4.3 (a) · Taux composé</h2>
 <div class="ctx">
 <p>Le rayon <span class="math inline">r</span> d’une cellule sphérique augmente de <span class="math inline">0{,}1</span> µm par minute. Son volume vaut <span class="math inline">V = \dfrac{4}{3}\pi r^{3}</span>.</p>
 </div>
@@ -1553,6 +1949,22 @@ Calcul différentiel (séance 8)
 <p><span class="lt">D</span> <span class="math inline">\dfrac{4}{3}\pi\big(r&#39;(t)\big)^{3}</span></p>
 </div>
 </div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">B</span> <span class="math inline">4\pi r^{2} \cdot r&#39;(t)</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p><span class="math inline">V</span> dépend de <span class="math inline">t</span> à travers <span class="math inline">r</span> : par la chain rule, <span class="math inline">V&#39;(t) = \dfrac{4}{3}\pi \cdot 3r^{2} \cdot r&#39;(t)</span>.</p>
+</div>
+</div>
+</section>
+<section id="q-e4-3-b" class="slide level2 smaller">
+<h2>E4.3 (b) · Valeur du taux</h2>
+<div class="ctx">
+<p>Le rayon <span class="math inline">r</span> d’une cellule sphérique augmente de <span class="math inline">0{,}1</span> µm par minute. Son volume vaut <span class="math inline">V = \dfrac{4}{3}\pi r^{3}</span>.</p>
+</div>
 <div class="qq">
 <p><strong>(b)</strong> À quelle vitesse le volume augmente-t-il quand <span class="math inline">r = 5</span> µm ?</p>
 <div class="ch">
@@ -1562,51 +1974,15 @@ Calcul différentiel (séance 8)
 <p><span class="lt">D</span> <span class="math inline">\dfrac{50}{3}\pi</span> µm³/min</p>
 </div>
 </div>
-</section>
-<section id="serie-4-corr" class="slide level2 center">
-<h2>Série 4 · correction</h2>
-<p>Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.</p>
-</section>
-<section id="ex-e4-1-rep" class="slide level2 smaller">
-<h2>E4.1 · réponses</h2>
+<div class="fragment">
 <div class="rq">
-<p><strong>(a)</strong> <span class="lt">D</span> <span class="math inline">3</span></p>
+<p><strong>Bonne réponse :</strong> <span class="lt">C</span> <span class="math inline">10\pi</span> µm³/min</p>
 </div>
-<div class="rq">
-<p><strong>(b)</strong> <span class="lt">A</span> <span class="math inline">\dfrac{1 - x^{2}}{(x^{2} + 1)^{2}}</span></p>
 </div>
-<div class="rq">
-<p><strong>(c)</strong> <span class="lt">B</span> <span class="math inline">-2x\sin(x^{2})</span></p>
-</div>
-</section>
-<section id="ex-e4-1-det" class="slide level2 smaller">
-<h2>E4.1 · détail</h2>
+<div class="fragment">
 <div class="dq">
-<p><strong>(a)</strong> <span class="math inline">f&#39;(x) = 2x\,e^{x - 1} + x^{2}\,e^{x - 1}</span>, et <span class="math inline">e^{1 - 1} = 1</span> : <span class="math inline">f&#39;(1) = 2 + 1 = 3</span>.</p>
+<p><span class="math inline">V&#39;(t) = 4\pi \cdot 5^{2} \cdot 0{,}1 = 10\pi</span> µm³/min.</p>
 </div>
-<div class="dq">
-<p><strong>(b)</strong> <span class="math inline">f&#39;(x) = \dfrac{1 \cdot (x^{2} + 1) - x \cdot 2x}{(x^{2} + 1)^{2}} = \dfrac{1 - x^{2}}{(x^{2} + 1)^{2}}</span>.</p>
-</div>
-<div class="dq">
-<p><strong>(c)</strong> La fonction intérieure est <span class="math inline">x^{2}</span>, de dérivée <span class="math inline">2x</span>. La dérivée de <span class="math inline">\cos</span> est <span class="math inline">-\sin</span> : <span class="math inline">f&#39;(x) = -\sin(x^{2}) \cdot 2x</span>.</p>
-</div>
-</section>
-<section id="ex-e4-3-rep" class="slide level2 smaller">
-<h2>E4.3 · réponses</h2>
-<div class="rq">
-<p><strong>(a)</strong> <span class="lt">B</span> <span class="math inline">4\pi r^{2} \cdot r&#39;(t)</span></p>
-</div>
-<div class="rq">
-<p><strong>(b)</strong> <span class="lt">C</span> <span class="math inline">10\pi</span> µm³/min</p>
-</div>
-</section>
-<section id="ex-e4-3-det" class="slide level2 smaller">
-<h2>E4.3 · détail</h2>
-<div class="dq">
-<p><strong>(a)</strong> <span class="math inline">V</span> dépend de <span class="math inline">t</span> à travers <span class="math inline">r</span> : par la chain rule, <span class="math inline">V&#39;(t) = \dfrac{4}{3}\pi \cdot 3r^{2} \cdot r&#39;(t)</span>.</p>
-</div>
-<div class="dq">
-<p><strong>(b)</strong> <span class="math inline">V&#39;(t) = 4\pi \cdot 5^{2} \cdot 0{,}1 = 10\pi</span> µm³/min.</p>
 </div>
 </section></section>
 <section>
@@ -1616,11 +1992,98 @@ Calcul différentiel (séance 8)
 Une situation à modéliser
 </p>
 <p class="serie-consigne">
-1 exercice · 4 questions · travaille sur papier et réponds sur Wooclap à ton rythme
+4 questions · 8 min · sur papier, réponses sur Wooclap au fur et à mesure
 </p>
+<div class="minuteur" data-minutes="8">
+<!-- MINUTEUR RÉUTILISABLE, même présentation que celui de l'échauffement (−1 min · Démarrer · +1 min · Réinitialiser).
+     Usage, dans une slide d'un deck de slides/_seanceNN/ :
+
+         ::: {.minuteur data-minutes="2"}
+         {{< include ../seance01/_minuteur.md >}}
+         :::
+
+     - data-minutes : durée (2 si absent). Le chiffre devient orange sous 30 s, rouge à zéro.
+     - data-son="oui" : bip à la fin (silencieux par défaut depuis le sondage d'octobre 2026).
+     - data-auto="oui" : démarre tout seul dès qu'on arrive sur la slide (par exemple pour la pause).
+     - Remis à zéro quand on quitte la slide. Styles : classes .et-* de seance01/theme.scss (.et-box).
+     Ce fichier est un bloc HTML brut : ne pas y mettre de ligne markdown. -->
+<style>
+@keyframes et-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+</style>
+<div class="et-timer"><div class="et-box">
+  <div class="et-row">
+    <button class="et-btn mn-minus" type="button" aria-label="Retirer une minute">−1 min</button>
+    <div class="et-display mn-display">02:00</div>
+    <button class="et-btn mn-plus" type="button" aria-label="Ajouter une minute">+1 min</button>
+  </div>
+  <div class="et-row">
+    <button class="et-btn et-primary mn-toggle" type="button">Démarrer</button>
+    <button class="et-btn mn-reset" type="button" aria-label="Réinitialiser">↺ Réinitialiser</button>
+  </div>
+</div></div>
+<script>
+(function () {
+  if (window.__minuteurInit) return; window.__minuteurInit = true;
+  var audioCtx = null;
+  function beep() {
+    try {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      var t0 = audioCtx.currentTime;
+      [0, 0.35].forEach(function (o) {
+        var osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+        osc.type = 'sine'; osc.frequency.value = 880;
+        g.gain.setValueAtTime(0.0001, t0 + o);
+        g.gain.exponentialRampToValueAtTime(0.3, t0 + o + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, t0 + o + 0.28);
+        osc.connect(g); g.connect(audioCtx.destination); osc.start(t0 + o); osc.stop(t0 + o + 0.3);
+      });
+    } catch (e) {}
+  }
+  function fmt(s) { s = Math.max(0, s); var m = Math.floor(s / 60), r = s % 60; return (m < 10 ? '0' : '') + m + ':' + (r < 10 ? '0' : '') + r; }
+  function init(host) {
+    if (host.__mn) return; var root = host.querySelector('.et-box'); if (!root) return; host.__mn = true;
+    var DEFAULT = Math.round((parseFloat(host.getAttribute('data-minutes')) || 2) * 60);
+    var display = root.querySelector('.mn-display'), toggle = root.querySelector('.mn-toggle');
+    var section = host.closest('section'), remaining = DEFAULT, running = false, iv = null;
+    function render() {
+      display.textContent = fmt(remaining);
+      display.classList.toggle('et-warn', running && remaining <= 30 && remaining > 0);
+      display.classList.toggle('et-done', remaining === 0);
+    }
+    function stop() { running = false; toggle.textContent = remaining > 0 ? 'Reprendre' : 'Démarrer'; if (iv) { clearInterval(iv); iv = null; } }
+    function start() {
+      if (running) return;
+      try { if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)(); if (audioCtx.state === 'suspended') audioCtx.resume(); } catch (e) {}
+      if (remaining <= 0) remaining = DEFAULT;
+      render(); running = true; toggle.textContent = 'Pause';
+      iv = setInterval(function () { remaining -= 1; if (remaining <= 0) { remaining = 0; stop(); if (host.getAttribute('data-son') === 'oui') beep(); } render(); }, 1000);
+    }
+    function reset() { stop(); remaining = DEFAULT; toggle.textContent = 'Démarrer'; render(); }
+    toggle.addEventListener('click', function () { running ? stop() : start(); });
+    root.querySelector('.mn-minus').addEventListener('click', function () { remaining = Math.max(0, remaining - 60); render(); if (remaining === 0) stop(); });
+    root.querySelector('.mn-plus').addEventListener('click', function () { remaining += 60; render(); });
+    root.querySelector('.mn-reset').addEventListener('click', reset);
+    render();
+    (function watch() {
+      if (!window.Reveal || !Reveal.on) { setTimeout(watch, 300); return; }
+      var auto = host.getAttribute('data-auto') === 'oui';
+      function here() { return section && section.classList.contains('present'); }
+      Reveal.on('slidechanged', function () { if (!here()) reset(); else if (auto) { reset(); start(); } });
+      if (auto) {
+        if (Reveal.isReady && Reveal.isReady()) { if (here()) start(); }
+        else Reveal.on('ready', function () { if (here()) start(); });
+      }
+    })();
+  }
+  function all() { Array.prototype.forEach.call(document.querySelectorAll('.minuteur'), init); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', all); else all();
+  setTimeout(all, 500);
+})();
+</script>
+</div>
 </section>
-<section id="ex-ef-1" class="slide level2 smaller">
-<h2>EF.1 · L’élimination d’un médicament</h2>
+<section id="q-ef-1-a" class="slide level2 smaller">
+<h2>EF.1 (a) · Modélisation</h2>
 <div class="ctx">
 <p>Juste après une injection, la concentration d’un médicament dans le sang vaut <span class="math inline">80</span> mg/L. Elle est ensuite divisée par <span class="math inline">2</span> toutes les <span class="math inline">4</span> heures (valeurs choisies). On note <span class="math inline">C(t)</span> la concentration, en mg/L, <span class="math inline">t</span> heures après l’injection. On donne <span class="math inline">\ln(2) \approx 0{,}69</span>.</p>
 </div>
@@ -1633,6 +2096,22 @@ Une situation à modéliser
 <p><span class="lt">D</span> <span class="math inline">C(t) = 80 \cdot 2^{-t/4}</span></p>
 </div>
 </div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">D</span> <span class="math inline">C(t) = 80 \cdot 2^{-t/4}</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p>La concentration est divisée par <span class="math inline">2</span> toutes les <span class="math inline">4</span> heures : après <span class="math inline">t</span> heures, elle a été divisée <span class="math inline">\dfrac{t}{4}</span> fois par <span class="math inline">2</span>. Contrôle : <span class="math inline">C(4) = 40</span>.</p>
+</div>
+</div>
+</section>
+<section id="q-ef-1-b" class="slide level2 smaller">
+<h2>EF.1 (b) · Calcul d’une valeur</h2>
+<div class="ctx">
+<p>Juste après une injection, la concentration d’un médicament dans le sang vaut <span class="math inline">80</span> mg/L. Elle est ensuite divisée par <span class="math inline">2</span> toutes les <span class="math inline">4</span> heures (valeurs choisies). On note <span class="math inline">C(t)</span> la concentration, en mg/L, <span class="math inline">t</span> heures après l’injection. On donne <span class="math inline">\ln(2) \approx 0{,}69</span>.</p>
+</div>
 <div class="qq">
 <p><strong>(b)</strong> Que vaut <span class="math inline">C(12)</span> ?</p>
 <div class="ch">
@@ -1641,6 +2120,22 @@ Une situation à modéliser
 <p><span class="lt">C</span> <span class="math inline">\dfrac{80}{3}</span> mg/L</p>
 <p><span class="lt">D</span> <span class="math inline">-40</span> mg/L</p>
 </div>
+</div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">A</span> <span class="math inline">10</span> mg/L</p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p><span class="math inline">12</span> heures font <span class="math inline">3</span> demi-vies : <span class="math inline">C(12) = 80 \cdot 2^{-3} = 10</span>.</p>
+</div>
+</div>
+</section>
+<section id="q-ef-1-c" class="slide level2 smaller">
+<h2>EF.1 (c) · Taux de variation moyen</h2>
+<div class="ctx">
+<p>Juste après une injection, la concentration d’un médicament dans le sang vaut <span class="math inline">80</span> mg/L. Elle est ensuite divisée par <span class="math inline">2</span> toutes les <span class="math inline">4</span> heures (valeurs choisies). On note <span class="math inline">C(t)</span> la concentration, en mg/L, <span class="math inline">t</span> heures après l’injection. On donne <span class="math inline">\ln(2) \approx 0{,}69</span>.</p>
 </div>
 <div class="qq">
 <p><strong>(c)</strong> Que vaut <span class="math inline">T_{[0,4]}(C)</span> ?</p>
@@ -1651,6 +2146,22 @@ Une situation à modéliser
 <p><span class="lt">D</span> <span class="math inline">10</span> mg/L par heure</p>
 </div>
 </div>
+<div class="fragment">
+<div class="rq">
+<p><strong>Bonne réponse :</strong> <span class="lt">C</span> <span class="math inline">-10</span> mg/L par heure</p>
+</div>
+</div>
+<div class="fragment">
+<div class="dq">
+<p><span class="math inline">T_{[0,4]}(C) = \dfrac{C(4) - C(0)}{4 - 0} = \dfrac{40 - 80}{4} = -10</span>.</p>
+</div>
+</div>
+</section>
+<section id="q-ef-1-d" class="slide level2 smaller">
+<h2>EF.1 (d) · Taux instantané</h2>
+<div class="ctx">
+<p>Juste après une injection, la concentration d’un médicament dans le sang vaut <span class="math inline">80</span> mg/L. Elle est ensuite divisée par <span class="math inline">2</span> toutes les <span class="math inline">4</span> heures (valeurs choisies). On note <span class="math inline">C(t)</span> la concentration, en mg/L, <span class="math inline">t</span> heures après l’injection. On donne <span class="math inline">\ln(2) \approx 0{,}69</span>.</p>
+</div>
 <div class="qq">
 <p><strong>(d)</strong> Que vaut <span class="math inline">C&#39;(4)</span> ?</p>
 <div class="ch">
@@ -1660,39 +2171,15 @@ Une situation à modéliser
 <p><span class="lt">D</span> Environ <span class="math inline">6{,}9</span> mg/L par heure</p>
 </div>
 </div>
-</section>
-<section id="serie-finale-corr" class="slide level2 center">
-<h2>Série finale · correction</h2>
-<p>Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.</p>
-</section>
-<section id="ex-ef-1-rep" class="slide level2 smaller">
-<h2>EF.1 · réponses</h2>
+<div class="fragment">
 <div class="rq">
-<p><strong>(a)</strong> <span class="lt">D</span> <span class="math inline">C(t) = 80 \cdot 2^{-t/4}</span></p>
+<p><strong>Bonne réponse :</strong> <span class="lt">A</span> Environ <span class="math inline">-6{,}9</span> mg/L par heure</p>
 </div>
-<div class="rq">
-<p><strong>(b)</strong> <span class="lt">A</span> <span class="math inline">10</span> mg/L</p>
 </div>
-<div class="rq">
-<p><strong>(c)</strong> <span class="lt">C</span> <span class="math inline">-10</span> mg/L par heure</p>
-</div>
-<div class="rq">
-<p><strong>(d)</strong> <span class="lt">A</span> Environ <span class="math inline">-6{,}9</span> mg/L par heure</p>
-</div>
-</section>
-<section id="ex-ef-1-det" class="slide level2 smaller">
-<h2>EF.1 · détail</h2>
+<div class="fragment">
 <div class="dq">
-<p><strong>(a)</strong> La concentration est divisée par <span class="math inline">2</span> toutes les <span class="math inline">4</span> heures : après <span class="math inline">t</span> heures, elle a été divisée <span class="math inline">\dfrac{t}{4}</span> fois par <span class="math inline">2</span>. Contrôle : <span class="math inline">C(4) = 40</span>.</p>
+<p><span class="math inline">C(t) = 80\,e^{-\frac{\ln(2)}{4}t}</span>, donc <span class="math inline">C&#39;(t) = -\dfrac{\ln(2)}{4} \cdot C(t)</span>. Avec <span class="math inline">C(4) = 40</span> : <span class="math inline">C&#39;(4) = -\dfrac{0{,}69}{4} \cdot 40 = -6{,}9</span>.</p>
 </div>
-<div class="dq">
-<p><strong>(b)</strong> <span class="math inline">12</span> heures font <span class="math inline">3</span> demi-vies : <span class="math inline">C(12) = 80 \cdot 2^{-3} = 10</span>.</p>
-</div>
-<div class="dq">
-<p><strong>(c)</strong> <span class="math inline">T_{[0,4]}(C) = \dfrac{C(4) - C(0)}{4 - 0} = \dfrac{40 - 80}{4} = -10</span>.</p>
-</div>
-<div class="dq">
-<p><strong>(d)</strong> <span class="math inline">C(t) = 80\,e^{-\frac{\ln(2)}{4}t}</span>, donc <span class="math inline">C&#39;(t) = -\dfrac{\ln(2)}{4} \cdot C(t)</span>. Avec <span class="math inline">C(4) = 40</span> : <span class="math inline">C&#39;(4) = -\dfrac{0{,}69}{4} \cdot 40 = -6{,}9</span>.</p>
 </div>
 </section></section>
 <section>
