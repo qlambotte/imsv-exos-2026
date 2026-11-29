@@ -12,7 +12,7 @@ Un événement Wooclap, 24 questions **QCM à réponse unique**, réparties en c
 
 Ne pas éditer ces trois fichiers à la main : corriger ici, puis relancer le script.
 
-**Format.** `# Série k — Thème (séance N)` ; `## Ek.n — Titre de l'exercice`, suivi éventuellement du contexte commun (lignes `> `) ; `### (x) — Titre court (Sx · Oy)`, suivi de la question (lignes `> `) et des quatre choix (`- (X)` pour la bonne réponse, `- ( )` sinon). Chaque choix est suivi d'une sous-puce : pour la bonne réponse, le détail de la résolution (montré sur les slides et sur le site) ; pour les autres, l'origine de l'erreur (sur le site seulement, après la séance).
+**Format.** `# Série k — Thème (séance N)`, suivi de `Durée : X min` (temps de travail de la série, réglé sur le minuteur des slides) ; `## Ek.n — Titre de l'exercice`, suivi éventuellement du contexte commun (lignes `> `) ; `### (x) — Titre court (Sx · Oy)`, suivi de la question (lignes `> `) et des quatre choix (`- (X)` pour la bonne réponse, `- ( )` sinon). Chaque choix est suivi d'une sous-puce : pour la bonne réponse, le détail de la résolution (montré sur les slides et sur le site) ; pour les autres, l'origine de l'erreur (sur le site seulement, après la séance).
 
 Les **séries B1 à B4** (séances 1 à 4) n'existent que sur le site, sur une page à part (« Récap S1–S4 »), publiée en fin de séance : le script ne les met ni dans l'import Wooclap ni dans les slides, qui se contentent de les annoncer à la fin. La version précédente en huit manches est gardée dans `archive-manches-s5-s8.md`.
 
@@ -21,6 +21,8 @@ Aucune question ne comporte de figure.
 ---
 
 # Série 1 — Fonctions et représentations (séance 5)
+
+Durée : 9 min
 
 ## E1.1 — Domaine et signe
 
@@ -128,6 +130,8 @@ Aucune question ne comporte de figure.
 ---
 
 # Série 2 — Modèles polynomiaux, exponentiels, logarithmiques et périodiques (séance 6)
+
+Durée : 9.5 min
 
 ## E2.1 — Une culture de bactéries
 
@@ -246,6 +250,8 @@ Aucune question ne comporte de figure.
 ---
 
 # Série 3 — Variations, limites et dérivées (séance 7)
+
+Durée : 9.5 min
 
 ## E3.1 — Une population qui croît
 
@@ -367,6 +373,8 @@ Aucune question ne comporte de figure.
 
 # Série 4 — Calcul différentiel (séance 8)
 
+Durée : 8 min
+
 ## E4.1 — Dériver selon la structure
 
 ### (a) — Règle de Leibniz (S8 · O2)
@@ -484,6 +492,8 @@ Aucune question ne comporte de figure.
 ---
 
 # Série finale — Une situation à modéliser
+
+Durée : 8 min
 
 ## EF.1 — L'élimination d'un médicament
 

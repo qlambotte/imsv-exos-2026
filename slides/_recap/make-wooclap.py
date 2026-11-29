@@ -3,8 +3,8 @@
 
   - wooclap-recap-import.xlsx            : import Wooclap complet (questions de la séance) ;
   - wooclap-recap-serie-<k>.xlsx         : un import par série (un événement par série, mode autonome) ;
-  - _corrections.qmd                     : slides incluses dans 01-recap.qmd ; par série : tous les énoncés
-                                           (pendant le travail), puis, par exercice, bonnes réponses et détail ;
+  - _corrections.qmd                     : slides incluses dans 01-recap.qmd ; par série : titre et minuteur,
+                                           puis une slide par question (énoncé, pause, bonne réponse, pause, détail) ;
   - seances/(_)recap/_series.qmd         : page « Récap S5–S8 » : chaque série dans sa version de la séance,
                                            puis les questions [site] dans « Pour aller plus loin » ;
   - seances/(_)recap/_series-s1-s4.qmd   : page « Récap S1–S4 » (séries B1 à B4, site seulement).
@@ -51,9 +51,11 @@ def parse(path):
         he = re.match(r"^## (E\S+) — (.+?)( \[site\])?\s*$", line)
         hq = re.match(r"^### \((\w)\) — (.+) \((.+)\)( \[site\])?\s*$", line)
         if hs:
-            s = {"num": hs.group(1), "titre": hs.group(2).strip(), "exos": []}
+            s = {"num": hs.group(1), "titre": hs.group(2).strip(), "exos": [], "duree": None}
             series.append(s)
             e = q = None
+        elif s is not None and e is None and re.match(r"^Durée : [\d.,]+ min\s*$", line):
+            s["duree"] = line.split(":")[1].split("min")[0].strip().replace(",", ".")
         elif he and s is not None:
             e = {"id": he.group(1), "titre": he.group(2).strip(), "contexte": [], "questions": [],
                  "site": bool(he.group(3))}
@@ -150,6 +152,8 @@ def write_xlsx(series):
 
 
 def write_deck(series):
+    """Par série : une slide de titre avec le minuteur (durée de travail), puis une slide par question :
+    contexte, question et choix ; pause ; bonne réponse ; pause ; détail."""
     out = [GEN]
     for s in series:
         if bonus(s):
@@ -157,31 +161,28 @@ def write_deck(series):
         sel = seance(s)
         sid = "serie-" + s["num"].lower()
         nq = sum(len(qs) for _, qs in sel)
+        if not s["duree"]:
+            sys.exit(f"Série {s['num']} : il manque la ligne « Durée : X min ».")
+        d = s["duree"]
+        dtxt = d.replace(".5", " min 30") if ".5" in d else f"{d} min"
         out.append(f"# Série {s['num']} {{#{sid} .divider background-color=\"#14304a\"}}\n\n")
         out.append(f"<p class=\"serie-theme\">{s['titre']}</p>\n\n")
-        out.append(f"<p class=\"serie-consigne\">{len(sel)} exercice{'s' if len(sel) > 1 else ''} · {nq} questions · "
-                   "travaille sur papier et réponds sur Wooclap à ton rythme</p>\n\n")
-        # 1. tous les énoncés de la série (projetés pendant le travail)
+        out.append(f"<p class=\"serie-consigne\">{nq} questions · {dtxt} · sur papier, réponses sur Wooclap "
+                   "au fur et à mesure</p>\n\n")
+        out.append(f"::: {{.minuteur data-minutes=\"{d}\"}}\n{{{{< include ../seance01/_minuteur.md >}}}}\n:::\n\n")
         for e, qs in sel:
-            base = "ex-" + e["id"].lower().replace(".", "-")
-            out.append(f"## {e['id']} · {e['titre']} {{#{base} .smaller}}\n\n")
-            if e["contexte"]:
-                out.append(f"::: {{.ctx}}\n{e['contexte']}\n:::\n\n")
             for q in qs:
+                qid = f"q-{e['id'].lower().replace('.', '-')}-{q['ls']}"
+                out.append(f"## {e['id']} ({q['ls']}) · {q['titre']} {{#{qid} .smaller}}\n\n")
+                if e["contexte"]:
+                    out.append(f"::: {{.ctx}}\n{e['contexte']}\n:::\n\n")
                 out.append(f"::: {{.qq}}\n**({q['ls']})** {q['enonce']}\n\n")
                 out.append("::: {.ch}\n" + "".join(f"[{LETTRES[i]}]{{.lt}} {c[1]}\n\n" for i, c in enumerate(q["ordre"]))
                            + ":::\n:::\n\n")
-        # 2. correction, exercice par exercice : bonnes réponses, puis détail
-        out.append(f"## Série {s['num']} · correction {{#{sid}-corr .center}}\n\n"
-                   "Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.\n\n")
-        for e, qs in seance(s):
-            base = "ex-" + e["id"].lower().replace(".", "-")
-            out.append(f"## {e['id']} · réponses {{#{base}-rep .smaller}}\n\n")
-            for q in qs:
-                out.append(f"::: {{.rq}}\n**({q['ls']})** [{LETTRES[q['correct'] - 1]}]{{.lt}} {q['bon'][1]}\n:::\n\n")
-            out.append(f"## {e['id']} · détail {{#{base}-det .smaller}}\n\n")
-            for q in qs:
-                out.append(f"::: {{.dq}}\n**({q['ls']})** {q['bon'][2]}\n:::\n\n")
+                out.append(". . .\n\n")
+                out.append(f"::: {{.rq}}\n**Bonne réponse :** [{LETTRES[q['correct'] - 1]}]{{.lt}} {q['bon'][1]}\n:::\n\n")
+                out.append(". . .\n\n")
+                out.append(f"::: {{.dq}}\n{q['bon'][2]}\n:::\n\n")
     open(DECK, "w", encoding="utf-8").write("".join(out))
 
 

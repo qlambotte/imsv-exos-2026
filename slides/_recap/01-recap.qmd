@@ -25,7 +25,7 @@ format:
     include-after-body: ../seance01/annotate.html
 ---
 
-<!-- Les slides des séries (énoncé, bonnes réponses, détail de chaque exercice) viennent de _corrections.qmd,
+<!-- Les slides des séries (titre et minuteur, puis par question : énoncé, pause, bonne réponse, pause, détail) viennent de _corrections.qmd,
      GÉNÉRÉ par make-wooclap.py depuis wooclap-recap.md (source unique, avec l'import Wooclap et la page du site).
      L'analyse des mauvaises réponses n'est pas dans les slides : elle est publiée sur le site après la séance.
      DÉROULÉ (100 min utiles = 2 h - pause 10 min - marge 10 min). Un événement Wooclap par série
@@ -51,37 +51,29 @@ format:
      (elle est sur le site). -->
 
 
-## Déroulé {#start .smaller}
+## Aujourd'hui {#start}
 
 <style>
-.serie-theme{font-size:1.2em;font-weight:600;margin-top:1em}
+.serie-theme{font-size:1.2em;font-weight:600;margin-top:.6em}
 .serie-consigne{font-size:.75em;opacity:.85}
-.reveal table.deroule{font-size:.62em}
 .ctx{font-size:.85em;background:#f2f7ff;border-left:4px solid #1f5fbf;padding:.3em .7em;margin-bottom:.5em}
-.qq{font-size:.78em;margin:.35em 0}
+.qq{font-size:.82em;margin:.35em 0}
 .qq p{margin:.15em 0}
-.ch{display:grid;grid-template-columns:1fr 1fr;column-gap:1.4em;row-gap:.1em;font-size:.92em;margin-left:1.4em}
+.ch{display:grid;grid-template-columns:1fr 1fr;column-gap:1.4em;row-gap:.1em;font-size:.95em;margin-left:1.4em}
 .ch p{margin:0}
 .lt{display:inline-block;min-width:1.5em;font-weight:700;color:#1f5fbf}
-.rq{font-size:.9em;margin:.5em 0}
-.dq{font-size:.78em;margin:.5em 0;line-height:1.45}
+.rq{font-size:.85em;margin:.6em 0 .3em;padding:.25em .7em;background:#eef7f0;border-left:4px solid #2e7d46}
+.dq{font-size:.75em;margin:.3em 0;line-height:1.45}
 </style>
 
-Aujourd'hui, on reprend l'analyse, des séances 5 à 8, en **séries d'exercices** : une série par séance, puis une série finale sur une situation à modéliser. Pour chaque série :
+Quatre séries sur les séances 5 à 8, puis une série finale.
 
-1. tu résous les exercices **sur papier**, seul·e, sans calculatrice, et tu réponds sur **Wooclap** au fur et à mesure, à ton rythme ;
-2. on corrige ensemble : les résultats, la bonne réponse, puis le détail.
-
-<table class="deroule"><thead><tr><th>Série</th><th>Thème</th></tr></thead><tbody>
-<tr><td><a href="#/serie-1">1</a></td><td>Fonctions et représentations (séance 5)</td></tr>
-<tr><td><a href="#/serie-2">2</a></td><td>Modèles polynomiaux, exponentiels, logarithmiques et périodiques (séance 6)</td></tr>
-<tr><td><a href="#/serie-3">3</a></td><td>Variations, limites et dérivées (séance 7)</td></tr>
-<tr><td><a href="#/serie-4">4</a></td><td>Calcul différentiel (séance 8)</td></tr>
-<tr><td><a href="#/serie-finale">Finale</a></td><td>Une situation à modéliser</td></tr>
-</tbody></table>
+- Tu travailles **sur papier**, sans calculatrice.
+- Tu réponds sur **Wooclap** au fur et à mesure.
+- On corrige ensemble.
 
 <!-- >>> À COMPLÉTER : code de l'événement Wooclap <<< -->
-**Wooclap :** code à venir · Note sur ta feuille chaque erreur et sa séance : c'est ta liste de travail.
+**Wooclap :** code à venir
 
 {{< include _corrections.qmd >}}
 

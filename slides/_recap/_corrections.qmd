@@ -4,9 +4,13 @@
 
 <p class="serie-theme">Fonctions et représentations (séance 5)</p>
 
-<p class="serie-consigne">2 exercices · 5 questions · travaille sur papier et réponds sur Wooclap à ton rythme</p>
+<p class="serie-consigne">5 questions · 9 min · sur papier, réponses sur Wooclap au fur et à mesure</p>
 
-## E1.1 · Domaine et signe {#ex-e1-1 .smaller}
+::: {.minuteur data-minutes="9"}
+{{< include ../seance01/_minuteur.md >}}
+:::
+
+## E1.1 (a) · Domaine {#q-e1-1-a .smaller}
 
 ::: {.ctx}
 Soit $f(x) = \dfrac{\sqrt{x - 2}}{x - 5}$.
@@ -27,6 +31,24 @@ Soit $f(x) = \dfrac{\sqrt{x - 2}}{x - 5}$.
 :::
 :::
 
+. . .
+
+::: {.rq}
+**Bonne réponse :** [A]{.lt} $[2,\,+\infty[ \setminus \{5\}$
+:::
+
+. . .
+
+::: {.dq}
+La racine impose $x - 2 \geq 0$, c'est-à-dire $x \geq 2$. Le dénominateur impose $x - 5 \neq 0$, c'est-à-dire $x \neq 5$.
+:::
+
+## E1.1 (b) · Étude de signe {#q-e1-1-b .smaller}
+
+::: {.ctx}
+Soit $f(x) = \dfrac{\sqrt{x - 2}}{x - 5}$.
+:::
+
 ::: {.qq}
 **(b)** Sur quel ensemble $f$ est-elle strictement positive ?
 
@@ -42,7 +64,19 @@ Soit $f(x) = \dfrac{\sqrt{x - 2}}{x - 5}$.
 :::
 :::
 
-## E1.2 · Composer et inverser {#ex-e1-2 .smaller}
+. . .
+
+::: {.rq}
+**Bonne réponse :** [B]{.lt} $]5,\,+\infty[$
+:::
+
+. . .
+
+::: {.dq}
+Sur le domaine, le numérateur $\sqrt{x - 2}$ est positif, et nul seulement en $2$. Le signe de $f$ est donc celui du dénominateur $x - 5$, strictement positif pour $x > 5$.
+:::
+
+## E1.2 (a) · Composée {#q-e1-2-a .smaller}
 
 ::: {.ctx}
 Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
@@ -63,6 +97,24 @@ Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
 :::
 :::
 
+. . .
+
+::: {.rq}
+**Bonne réponse :** [C]{.lt} $(2x - 6)^{2}$
+:::
+
+. . .
+
+::: {.dq}
+$(g \circ f)(x) = g\big(f(x)\big)$ : on applique d'abord $f$, puis on élève le résultat au carré.
+:::
+
+## E1.2 (b) · Équation avec une composée {#q-e1-2-b .smaller}
+
+::: {.ctx}
+Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
+:::
+
 ::: {.qq}
 **(b)** Quelles sont les solutions de $(g \circ f)(x) = 4$ ?
 
@@ -76,6 +128,24 @@ Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
 [D]{.lt} $2$ et $4$
 
 :::
+:::
+
+. . .
+
+::: {.rq}
+**Bonne réponse :** [D]{.lt} $2$ et $4$
+:::
+
+. . .
+
+::: {.dq}
+$(2x - 6)^{2} = 4$ équivaut à $2x - 6 = 2$ ou $2x - 6 = -2$, donc à $x = 4$ ou $x = 2$.
+:::
+
+## E1.2 (c) · Réciproque {#q-e1-2-c .smaller}
+
+::: {.ctx}
+Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
 :::
 
 ::: {.qq}
@@ -93,65 +163,29 @@ Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
 :::
 :::
 
-## Série 1 · correction {#serie-1-corr .center}
-
-Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.
-
-## E1.1 · réponses {#ex-e1-1-rep .smaller}
+. . .
 
 ::: {.rq}
-**(a)** [A]{.lt} $[2,\,+\infty[ \setminus \{5\}$
+**Bonne réponse :** [A]{.lt} $f^{-1}(x) = \dfrac{x + 6}{2}$
 :::
 
-::: {.rq}
-**(b)** [B]{.lt} $]5,\,+\infty[$
-:::
-
-## E1.1 · détail {#ex-e1-1-det .smaller}
+. . .
 
 ::: {.dq}
-**(a)** La racine impose $x - 2 \geq 0$, c'est-à-dire $x \geq 2$. Le dénominateur impose $x - 5 \neq 0$, c'est-à-dire $x \neq 5$.
-:::
-
-::: {.dq}
-**(b)** Sur le domaine, le numérateur $\sqrt{x - 2}$ est positif, et nul seulement en $2$. Le signe de $f$ est donc celui du dénominateur $x - 5$, strictement positif pour $x > 5$.
-:::
-
-## E1.2 · réponses {#ex-e1-2-rep .smaller}
-
-::: {.rq}
-**(a)** [C]{.lt} $(2x - 6)^{2}$
-:::
-
-::: {.rq}
-**(b)** [D]{.lt} $2$ et $4$
-:::
-
-::: {.rq}
-**(c)** [A]{.lt} $f^{-1}(x) = \dfrac{x + 6}{2}$
-:::
-
-## E1.2 · détail {#ex-e1-2-det .smaller}
-
-::: {.dq}
-**(a)** $(g \circ f)(x) = g\big(f(x)\big)$ : on applique d'abord $f$, puis on élève le résultat au carré.
-:::
-
-::: {.dq}
-**(b)** $(2x - 6)^{2} = 4$ équivaut à $2x - 6 = 2$ ou $2x - 6 = -2$, donc à $x = 4$ ou $x = 2$.
-:::
-
-::: {.dq}
-**(c)** De $y = 2x - 6$, on tire $x = \dfrac{y + 6}{2}$, puis on renomme la variable. Contrôle : $f^{-1}\big(f(1)\big) = f^{-1}(-4) = 1$.
+De $y = 2x - 6$, on tire $x = \dfrac{y + 6}{2}$, puis on renomme la variable. Contrôle : $f^{-1}\big(f(1)\big) = f^{-1}(-4) = 1$.
 :::
 
 # Série 2 {#serie-2 .divider background-color="#14304a"}
 
 <p class="serie-theme">Modèles polynomiaux, exponentiels, logarithmiques et périodiques (séance 6)</p>
 
-<p class="serie-consigne">2 exercices · 5 questions · travaille sur papier et réponds sur Wooclap à ton rythme</p>
+<p class="serie-consigne">5 questions · 9 min 30 · sur papier, réponses sur Wooclap au fur et à mesure</p>
 
-## E2.1 · Une culture de bactéries {#ex-e2-1 .smaller}
+::: {.minuteur data-minutes="9.5"}
+{{< include ../seance01/_minuteur.md >}}
+:::
+
+## E2.1 (a) · Modélisation {#q-e2-1-a .smaller}
 
 ::: {.ctx}
 Une culture compte $500$ bactéries au départ, et son effectif double toutes les $3$ heures. On note $N(t)$ l'effectif après $t$ heures.
@@ -172,6 +206,24 @@ Une culture compte $500$ bactéries au départ, et son effectif double toutes le
 :::
 :::
 
+. . .
+
+::: {.rq}
+**Bonne réponse :** [D]{.lt} $N(t) = 500 \cdot 2^{t/3}$
+:::
+
+. . .
+
+::: {.dq}
+Après $t$ heures, l'effectif a doublé $\dfrac{t}{3}$ fois. Contrôle : $N(3) = 1000$ et $N(6) = 2000$.
+:::
+
+## E2.1 (b) · Calcul d'effectif {#q-e2-1-b .smaller}
+
+::: {.ctx}
+Une culture compte $500$ bactéries au départ, et son effectif double toutes les $3$ heures. On note $N(t)$ l'effectif après $t$ heures.
+:::
+
 ::: {.qq}
 **(b)** Combien de bactéries compte-t-on après $12$ heures ?
 
@@ -185,6 +237,24 @@ Une culture compte $500$ bactéries au départ, et son effectif double toutes le
 [D]{.lt} $6000$
 
 :::
+:::
+
+. . .
+
+::: {.rq}
+**Bonne réponse :** [A]{.lt} $8000$
+:::
+
+. . .
+
+::: {.dq}
+$12$ heures font $4$ doublements : $N(12) = 500 \cdot 2^{4} = 8000$.
+:::
+
+## E2.1 (c) · Résoudre une équation exponentielle {#q-e2-1-c .smaller}
+
+::: {.ctx}
+Une culture compte $500$ bactéries au départ, et son effectif double toutes les $3$ heures. On note $N(t)$ l'effectif après $t$ heures.
 :::
 
 ::: {.qq}
@@ -202,7 +272,19 @@ Une culture compte $500$ bactéries au départ, et son effectif double toutes le
 :::
 :::
 
-## E2.2 · Température corporelle au cours d'une journée {#ex-e2-2 .smaller}
+. . .
+
+::: {.rq}
+**Bonne réponse :** [B]{.lt} $21$
+:::
+
+. . .
+
+::: {.dq}
+$500 \cdot 2^{t/3} = 64\,000$ donne $2^{t/3} = 128 = 2^{7}$, donc $\dfrac{t}{3} = 7$.
+:::
+
+## E2.2 (a) · Paramètres {#q-e2-2-a .smaller}
 
 ::: {.ctx}
 Sur une journée, la température corporelle d'une personne oscille entre $36{,}5$ °C, atteinte à $4$ h, et $37{,}5$ °C, atteinte à $16$ h (valeurs choisies). On la modélise par $T(t) = M + A\cos\left(\dfrac{2\pi}{P}(t - h)\right)$, où $t$ est l'heure de la journée et $P$ la période.
@@ -223,6 +305,24 @@ Sur une journée, la température corporelle d'une personne oscille entre $36{,}
 :::
 :::
 
+. . .
+
+::: {.rq}
+**Bonne réponse :** [C]{.lt} $M = 37$ et $A = 0{,}5$
+:::
+
+. . .
+
+::: {.dq}
+$M$ est la valeur moyenne $\dfrac{36{,}5 + 37{,}5}{2} = 37$, et $A$ est l'écart entre le maximum et la valeur moyenne : $37{,}5 - 37 = 0{,}5$.
+:::
+
+## E2.2 (b) · Modélisation {#q-e2-2-b .smaller}
+
+::: {.ctx}
+Sur une journée, la température corporelle d'une personne oscille entre $36{,}5$ °C, atteinte à $4$ h, et $37{,}5$ °C, atteinte à $16$ h (valeurs choisies). On la modélise par $T(t) = M + A\cos\left(\dfrac{2\pi}{P}(t - h)\right)$, où $t$ est l'heure de la journée et $P$ la période.
+:::
+
 ::: {.qq}
 **(b)** Quel modèle convient ?
 
@@ -238,65 +338,29 @@ Sur une journée, la température corporelle d'une personne oscille entre $36{,}
 :::
 :::
 
-## Série 2 · correction {#serie-2-corr .center}
-
-Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.
-
-## E2.1 · réponses {#ex-e2-1-rep .smaller}
+. . .
 
 ::: {.rq}
-**(a)** [D]{.lt} $N(t) = 500 \cdot 2^{t/3}$
+**Bonne réponse :** [D]{.lt} $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t - 16)\right)$
 :::
 
-::: {.rq}
-**(b)** [A]{.lt} $8000$
-:::
-
-::: {.rq}
-**(c)** [B]{.lt} $21$
-:::
-
-## E2.1 · détail {#ex-e2-1-det .smaller}
+. . .
 
 ::: {.dq}
-**(a)** Après $t$ heures, l'effectif a doublé $\dfrac{t}{3}$ fois. Contrôle : $N(3) = 1000$ et $N(6) = 2000$.
-:::
-
-::: {.dq}
-**(b)** $12$ heures font $4$ doublements : $N(12) = 500 \cdot 2^{4} = 8000$.
-:::
-
-::: {.dq}
-**(c)** $500 \cdot 2^{t/3} = 64\,000$ donne $2^{t/3} = 128 = 2^{7}$, donc $\dfrac{t}{3} = 7$.
-:::
-
-## E2.2 · réponses {#ex-e2-2-rep .smaller}
-
-::: {.rq}
-**(a)** [C]{.lt} $M = 37$ et $A = 0{,}5$
-:::
-
-::: {.rq}
-**(b)** [D]{.lt} $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t - 16)\right)$
-:::
-
-## E2.2 · détail {#ex-e2-2-det .smaller}
-
-::: {.dq}
-**(a)** $M$ est la valeur moyenne $\dfrac{36{,}5 + 37{,}5}{2} = 37$, et $A$ est l'écart entre le maximum et la valeur moyenne : $37{,}5 - 37 = 0{,}5$.
-:::
-
-::: {.dq}
-**(b)** La période vaut $24$ h, donc $\dfrac{2\pi}{P} = \dfrac{\pi}{12}$. Le cosinus vaut $1$ quand $t - 16 = 0$ : le maximum est atteint à $16$ h.
+La période vaut $24$ h, donc $\dfrac{2\pi}{P} = \dfrac{\pi}{12}$. Le cosinus vaut $1$ quand $t - 16 = 0$ : le maximum est atteint à $16$ h.
 :::
 
 # Série 3 {#serie-3 .divider background-color="#14304a"}
 
 <p class="serie-theme">Variations, limites et dérivées (séance 7)</p>
 
-<p class="serie-consigne">2 exercices · 5 questions · travaille sur papier et réponds sur Wooclap à ton rythme</p>
+<p class="serie-consigne">5 questions · 9 min 30 · sur papier, réponses sur Wooclap au fur et à mesure</p>
 
-## E3.1 · Une population qui croît {#ex-e3-1 .smaller}
+::: {.minuteur data-minutes="9.5"}
+{{< include ../seance01/_minuteur.md >}}
+:::
+
+## E3.1 (a) · Taux de variation moyen {#q-e3-1-a .smaller}
 
 ::: {.ctx}
 Une population, en milliers d'individus, est modélisée par $N(t) = 2t^{2} + 10$, où $t$ est le temps en années.
@@ -317,6 +381,24 @@ Une population, en milliers d'individus, est modélisée par $N(t) = 2t^{2} + 10
 :::
 :::
 
+. . .
+
+::: {.rq}
+**Bonne réponse :** [D]{.lt} $8$ milliers d'individus par an
+:::
+
+. . .
+
+::: {.dq}
+$T_{[1,3]}(N) = \dfrac{N(3) - N(1)}{3 - 1} = \dfrac{28 - 12}{2} = 8$.
+:::
+
+## E3.1 (b) · Dérivée par le quotient différentiel {#q-e3-1-b .smaller}
+
+::: {.ctx}
+Une population, en milliers d'individus, est modélisée par $N(t) = 2t^{2} + 10$, où $t$ est le temps en années.
+:::
+
 ::: {.qq}
 **(b)** Que vaut $N'(1)$ ?
 
@@ -330,6 +412,24 @@ Une population, en milliers d'individus, est modélisée par $N(t) = 2t^{2} + 10
 [D]{.lt} $8$ milliers d'individus par an
 
 :::
+:::
+
+. . .
+
+::: {.rq}
+**Bonne réponse :** [A]{.lt} $4$ milliers d'individus par an
+:::
+
+. . .
+
+::: {.dq}
+$\dfrac{N(1 + h) - N(1)}{h} = \dfrac{2(1 + h)^{2} - 2}{h} = \dfrac{4h + 2h^{2}}{h} = 4 + 2h$, qui tend vers $4$ quand $h$ tend vers $0$.
+:::
+
+## E3.1 (c) · Tangente {#q-e3-1-c .smaller}
+
+::: {.ctx}
+Une population, en milliers d'individus, est modélisée par $N(t) = 2t^{2} + 10$, où $t$ est le temps en années.
 :::
 
 ::: {.qq}
@@ -347,7 +447,19 @@ Une population, en milliers d'individus, est modélisée par $N(t) = 2t^{2} + 10
 :::
 :::
 
-## E3.2 · Limites et asymptotes {#ex-e3-2 .smaller}
+. . .
+
+::: {.rq}
+**Bonne réponse :** [B]{.lt} $y = 4t + 8$
+:::
+
+. . .
+
+::: {.dq}
+La tangente passe par $(1, 12)$ avec la pente $N'(1) = 4$ : $y = 12 + 4(t - 1) = 4t + 8$.
+:::
+
+## E3.2 (a) · Limite à l'infini {#q-e3-2-a .smaller}
 
 ::: {.ctx}
 Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
@@ -368,6 +480,24 @@ Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
 :::
 :::
 
+. . .
+
+::: {.rq}
+**Bonne réponse :** [D]{.lt} $2$
+:::
+
+. . .
+
+::: {.dq}
+On met $x$ en évidence : $f(x) = \dfrac{2 + \frac{1}{x}}{1 - \frac{3}{x}}$, qui tend vers $\dfrac{2}{1}$.
+:::
+
+## E3.2 (b) · Asymptotes {#q-e3-2-b .smaller}
+
+::: {.ctx}
+Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
+:::
+
 ::: {.qq}
 **(b)** Quelles sont les asymptotes au graphe de $f$ ?
 
@@ -383,65 +513,29 @@ Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
 :::
 :::
 
-## Série 3 · correction {#serie-3-corr .center}
-
-Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.
-
-## E3.1 · réponses {#ex-e3-1-rep .smaller}
+. . .
 
 ::: {.rq}
-**(a)** [D]{.lt} $8$ milliers d'individus par an
+**Bonne réponse :** [A]{.lt} Les droites d'équations $x = 3$ et $y = 2$
 :::
 
-::: {.rq}
-**(b)** [A]{.lt} $4$ milliers d'individus par an
-:::
-
-::: {.rq}
-**(c)** [B]{.lt} $y = 4t + 8$
-:::
-
-## E3.1 · détail {#ex-e3-1-det .smaller}
+. . .
 
 ::: {.dq}
-**(a)** $T_{[1,3]}(N) = \dfrac{N(3) - N(1)}{3 - 1} = \dfrac{28 - 12}{2} = 8$.
-:::
-
-::: {.dq}
-**(b)** $\dfrac{N(1 + h) - N(1)}{h} = \dfrac{2(1 + h)^{2} - 2}{h} = \dfrac{4h + 2h^{2}}{h} = 4 + 2h$, qui tend vers $4$ quand $h$ tend vers $0$.
-:::
-
-::: {.dq}
-**(c)** La tangente passe par $(1, 12)$ avec la pente $N'(1) = 4$ : $y = 12 + 4(t - 1) = 4t + 8$.
-:::
-
-## E3.2 · réponses {#ex-e3-2-rep .smaller}
-
-::: {.rq}
-**(a)** [D]{.lt} $2$
-:::
-
-::: {.rq}
-**(b)** [A]{.lt} Les droites d'équations $x = 3$ et $y = 2$
-:::
-
-## E3.2 · détail {#ex-e3-2-det .smaller}
-
-::: {.dq}
-**(a)** On met $x$ en évidence : $f(x) = \dfrac{2 + \frac{1}{x}}{1 - \frac{3}{x}}$, qui tend vers $\dfrac{2}{1}$.
-:::
-
-::: {.dq}
-**(b)** La limite infinie en $3$ donne l'asymptote verticale $x = 3$, et la limite $2$ en $+\infty$ donne l'asymptote horizontale $y = 2$.
+La limite infinie en $3$ donne l'asymptote verticale $x = 3$, et la limite $2$ en $+\infty$ donne l'asymptote horizontale $y = 2$.
 :::
 
 # Série 4 {#serie-4 .divider background-color="#14304a"}
 
 <p class="serie-theme">Calcul différentiel (séance 8)</p>
 
-<p class="serie-consigne">2 exercices · 5 questions · travaille sur papier et réponds sur Wooclap à ton rythme</p>
+<p class="serie-consigne">5 questions · 8 min · sur papier, réponses sur Wooclap au fur et à mesure</p>
 
-## E4.1 · Dériver selon la structure {#ex-e4-1 .smaller}
+::: {.minuteur data-minutes="8"}
+{{< include ../seance01/_minuteur.md >}}
+:::
+
+## E4.1 (a) · Règle de Leibniz {#q-e4-1-a .smaller}
 
 ::: {.qq}
 **(a)** Soit $f(x) = x^{2}\,e^{x - 1}$. Que vaut $f'(1)$ ?
@@ -458,6 +552,20 @@ Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.
 :::
 :::
 
+. . .
+
+::: {.rq}
+**Bonne réponse :** [D]{.lt} $3$
+:::
+
+. . .
+
+::: {.dq}
+$f'(x) = 2x\,e^{x - 1} + x^{2}\,e^{x - 1}$, et $e^{1 - 1} = 1$ : $f'(1) = 2 + 1 = 3$.
+:::
+
+## E4.1 (b) · Règle du quotient {#q-e4-1-b .smaller}
+
 ::: {.qq}
 **(b)** Que vaut la dérivée de $f(x) = \dfrac{x}{x^{2} + 1}$ ?
 
@@ -472,6 +580,20 @@ Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.
 
 :::
 :::
+
+. . .
+
+::: {.rq}
+**Bonne réponse :** [A]{.lt} $\dfrac{1 - x^{2}}{(x^{2} + 1)^{2}}$
+:::
+
+. . .
+
+::: {.dq}
+$f'(x) = \dfrac{1 \cdot (x^{2} + 1) - x \cdot 2x}{(x^{2} + 1)^{2}} = \dfrac{1 - x^{2}}{(x^{2} + 1)^{2}}$.
+:::
+
+## E4.1 (c) · Chain rule {#q-e4-1-c .smaller}
 
 ::: {.qq}
 **(c)** Que vaut la dérivée de $f(x) = \cos(x^{2})$ ?
@@ -488,7 +610,19 @@ Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.
 :::
 :::
 
-## E4.3 · Une cellule qui grossit {#ex-e4-3 .smaller}
+. . .
+
+::: {.rq}
+**Bonne réponse :** [B]{.lt} $-2x\sin(x^{2})$
+:::
+
+. . .
+
+::: {.dq}
+La fonction intérieure est $x^{2}$, de dérivée $2x$. La dérivée de $\cos$ est $-\sin$ : $f'(x) = -\sin(x^{2}) \cdot 2x$.
+:::
+
+## E4.3 (a) · Taux composé {#q-e4-3-a .smaller}
 
 ::: {.ctx}
 Le rayon $r$ d'une cellule sphérique augmente de $0{,}1$ µm par minute. Son volume vaut $V = \dfrac{4}{3}\pi r^{3}$.
@@ -509,6 +643,24 @@ Le rayon $r$ d'une cellule sphérique augmente de $0{,}1$ µm par minute. Son vo
 :::
 :::
 
+. . .
+
+::: {.rq}
+**Bonne réponse :** [B]{.lt} $4\pi r^{2} \cdot r'(t)$
+:::
+
+. . .
+
+::: {.dq}
+$V$ dépend de $t$ à travers $r$ : par la chain rule, $V'(t) = \dfrac{4}{3}\pi \cdot 3r^{2} \cdot r'(t)$.
+:::
+
+## E4.3 (b) · Valeur du taux {#q-e4-3-b .smaller}
+
+::: {.ctx}
+Le rayon $r$ d'une cellule sphérique augmente de $0{,}1$ µm par minute. Son volume vaut $V = \dfrac{4}{3}\pi r^{3}$.
+:::
+
 ::: {.qq}
 **(b)** À quelle vitesse le volume augmente-t-il quand $r = 5$ µm ?
 
@@ -524,65 +676,29 @@ Le rayon $r$ d'une cellule sphérique augmente de $0{,}1$ µm par minute. Son vo
 :::
 :::
 
-## Série 4 · correction {#serie-4-corr .center}
-
-Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.
-
-## E4.1 · réponses {#ex-e4-1-rep .smaller}
+. . .
 
 ::: {.rq}
-**(a)** [D]{.lt} $3$
+**Bonne réponse :** [C]{.lt} $10\pi$ µm³/min
 :::
 
-::: {.rq}
-**(b)** [A]{.lt} $\dfrac{1 - x^{2}}{(x^{2} + 1)^{2}}$
-:::
-
-::: {.rq}
-**(c)** [B]{.lt} $-2x\sin(x^{2})$
-:::
-
-## E4.1 · détail {#ex-e4-1-det .smaller}
+. . .
 
 ::: {.dq}
-**(a)** $f'(x) = 2x\,e^{x - 1} + x^{2}\,e^{x - 1}$, et $e^{1 - 1} = 1$ : $f'(1) = 2 + 1 = 3$.
-:::
-
-::: {.dq}
-**(b)** $f'(x) = \dfrac{1 \cdot (x^{2} + 1) - x \cdot 2x}{(x^{2} + 1)^{2}} = \dfrac{1 - x^{2}}{(x^{2} + 1)^{2}}$.
-:::
-
-::: {.dq}
-**(c)** La fonction intérieure est $x^{2}$, de dérivée $2x$. La dérivée de $\cos$ est $-\sin$ : $f'(x) = -\sin(x^{2}) \cdot 2x$.
-:::
-
-## E4.3 · réponses {#ex-e4-3-rep .smaller}
-
-::: {.rq}
-**(a)** [B]{.lt} $4\pi r^{2} \cdot r'(t)$
-:::
-
-::: {.rq}
-**(b)** [C]{.lt} $10\pi$ µm³/min
-:::
-
-## E4.3 · détail {#ex-e4-3-det .smaller}
-
-::: {.dq}
-**(a)** $V$ dépend de $t$ à travers $r$ : par la chain rule, $V'(t) = \dfrac{4}{3}\pi \cdot 3r^{2} \cdot r'(t)$.
-:::
-
-::: {.dq}
-**(b)** $V'(t) = 4\pi \cdot 5^{2} \cdot 0{,}1 = 10\pi$ µm³/min.
+$V'(t) = 4\pi \cdot 5^{2} \cdot 0{,}1 = 10\pi$ µm³/min.
 :::
 
 # Série finale {#serie-finale .divider background-color="#14304a"}
 
 <p class="serie-theme">Une situation à modéliser</p>
 
-<p class="serie-consigne">1 exercice · 4 questions · travaille sur papier et réponds sur Wooclap à ton rythme</p>
+<p class="serie-consigne">4 questions · 8 min · sur papier, réponses sur Wooclap au fur et à mesure</p>
 
-## EF.1 · L'élimination d'un médicament {#ex-ef-1 .smaller}
+::: {.minuteur data-minutes="8"}
+{{< include ../seance01/_minuteur.md >}}
+:::
+
+## EF.1 (a) · Modélisation {#q-ef-1-a .smaller}
 
 ::: {.ctx}
 Juste après une injection, la concentration d'un médicament dans le sang vaut $80$ mg/L. Elle est ensuite divisée par $2$ toutes les $4$ heures (valeurs choisies). On note $C(t)$ la concentration, en mg/L, $t$ heures après l'injection. On donne $\ln(2) \approx 0{,}69$.
@@ -603,6 +719,24 @@ Juste après une injection, la concentration d'un médicament dans le sang vaut 
 :::
 :::
 
+. . .
+
+::: {.rq}
+**Bonne réponse :** [D]{.lt} $C(t) = 80 \cdot 2^{-t/4}$
+:::
+
+. . .
+
+::: {.dq}
+La concentration est divisée par $2$ toutes les $4$ heures : après $t$ heures, elle a été divisée $\dfrac{t}{4}$ fois par $2$. Contrôle : $C(4) = 40$.
+:::
+
+## EF.1 (b) · Calcul d'une valeur {#q-ef-1-b .smaller}
+
+::: {.ctx}
+Juste après une injection, la concentration d'un médicament dans le sang vaut $80$ mg/L. Elle est ensuite divisée par $2$ toutes les $4$ heures (valeurs choisies). On note $C(t)$ la concentration, en mg/L, $t$ heures après l'injection. On donne $\ln(2) \approx 0{,}69$.
+:::
+
 ::: {.qq}
 **(b)** Que vaut $C(12)$ ?
 
@@ -616,6 +750,24 @@ Juste après une injection, la concentration d'un médicament dans le sang vaut 
 [D]{.lt} $-40$ mg/L
 
 :::
+:::
+
+. . .
+
+::: {.rq}
+**Bonne réponse :** [A]{.lt} $10$ mg/L
+:::
+
+. . .
+
+::: {.dq}
+$12$ heures font $3$ demi-vies : $C(12) = 80 \cdot 2^{-3} = 10$.
+:::
+
+## EF.1 (c) · Taux de variation moyen {#q-ef-1-c .smaller}
+
+::: {.ctx}
+Juste après une injection, la concentration d'un médicament dans le sang vaut $80$ mg/L. Elle est ensuite divisée par $2$ toutes les $4$ heures (valeurs choisies). On note $C(t)$ la concentration, en mg/L, $t$ heures après l'injection. On donne $\ln(2) \approx 0{,}69$.
 :::
 
 ::: {.qq}
@@ -633,6 +785,24 @@ Juste après une injection, la concentration d'un médicament dans le sang vaut 
 :::
 :::
 
+. . .
+
+::: {.rq}
+**Bonne réponse :** [C]{.lt} $-10$ mg/L par heure
+:::
+
+. . .
+
+::: {.dq}
+$T_{[0,4]}(C) = \dfrac{C(4) - C(0)}{4 - 0} = \dfrac{40 - 80}{4} = -10$.
+:::
+
+## EF.1 (d) · Taux instantané {#q-ef-1-d .smaller}
+
+::: {.ctx}
+Juste après une injection, la concentration d'un médicament dans le sang vaut $80$ mg/L. Elle est ensuite divisée par $2$ toutes les $4$ heures (valeurs choisies). On note $C(t)$ la concentration, en mg/L, $t$ heures après l'injection. On donne $\ln(2) \approx 0{,}69$.
+:::
+
 ::: {.qq}
 **(d)** Que vaut $C'(4)$ ?
 
@@ -648,43 +818,15 @@ Juste après une injection, la concentration d'un médicament dans le sang vaut 
 :::
 :::
 
-## Série finale · correction {#serie-finale-corr .center}
-
-Résultats Wooclap, puis, pour chaque question, la bonne réponse et le détail.
-
-## EF.1 · réponses {#ex-ef-1-rep .smaller}
+. . .
 
 ::: {.rq}
-**(a)** [D]{.lt} $C(t) = 80 \cdot 2^{-t/4}$
+**Bonne réponse :** [A]{.lt} Environ $-6{,}9$ mg/L par heure
 :::
 
-::: {.rq}
-**(b)** [A]{.lt} $10$ mg/L
-:::
-
-::: {.rq}
-**(c)** [C]{.lt} $-10$ mg/L par heure
-:::
-
-::: {.rq}
-**(d)** [A]{.lt} Environ $-6{,}9$ mg/L par heure
-:::
-
-## EF.1 · détail {#ex-ef-1-det .smaller}
+. . .
 
 ::: {.dq}
-**(a)** La concentration est divisée par $2$ toutes les $4$ heures : après $t$ heures, elle a été divisée $\dfrac{t}{4}$ fois par $2$. Contrôle : $C(4) = 40$.
-:::
-
-::: {.dq}
-**(b)** $12$ heures font $3$ demi-vies : $C(12) = 80 \cdot 2^{-3} = 10$.
-:::
-
-::: {.dq}
-**(c)** $T_{[0,4]}(C) = \dfrac{C(4) - C(0)}{4 - 0} = \dfrac{40 - 80}{4} = -10$.
-:::
-
-::: {.dq}
-**(d)** $C(t) = 80\,e^{-\frac{\ln(2)}{4}t}$, donc $C'(t) = -\dfrac{\ln(2)}{4} \cdot C(t)$. Avec $C(4) = 40$ : $C'(4) = -\dfrac{0{,}69}{4} \cdot 40 = -6{,}9$.
+$C(t) = 80\,e^{-\frac{\ln(2)}{4}t}$, donc $C'(t) = -\dfrac{\ln(2)}{4} \cdot C(t)$. Avec $C(4) = 40$ : $C'(4) = -\dfrac{0{,}69}{4} \cdot 40 = -6{,}9$.
 :::
 
