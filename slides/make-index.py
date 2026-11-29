@@ -70,8 +70,7 @@ PROGRAMME = {
     7: ("Variation, limite et dérivée", 2026, 11),
     8: ("Calcul différentiel", 2026, 11),
     9: ("Exploiter la dérivée : variations, optimisation et approximation", 2026, 12),   # reportée (cours IMSV-9 annulé)
-    10: ("Intégrale : mesurer une accumulation", 2026, 12),
-    11: ("Calcul intégral et applications", 2026, 12),
+    10: ("Intégrale et calcul intégral", 2026, 12),   # une seule séance d'exercices pour les cours IMSV-10 et IMSV-11
 }
 
 
