@@ -6,14 +6,14 @@
   - _corrections.qmd                     : slides incluses dans 01-recap.qmd ; par série : titre et minuteur,
                                            puis une slide par question (énoncé, pause, bonne réponse, pause, détail) ;
   - seances/(_)recap/_series.qmd         : page « Récap S5–S8 » : chaque série dans sa version de la séance,
-                                           puis les questions [site] dans « Pour aller plus loin » ;
+                                           puis, en fin de page, les questions [site] (« Exercices supplémentaires ») ;
   - seances/(_)recap/_series-s1-s4.qmd   : page « Récap S1–S4 » (séries B1 à B4, site seulement).
   Sur le site (QCM à cocher, js/qcm.js), l'analyse des réponses n'apparaît que si corrige-exos: true.
 
 Source : « # Série k — … » (B1…B4 : séances 1 à 4, site seulement), « ## Ek.n — Titre » (+ contexte en
 lignes « > »), « ### (x) — Titre (Sx · Oy) » (+ question en lignes « > », 4 choix « - (X) » / « - ( ) »,
 chacun suivi d'une sous-puce d'explication). « [site] » en fin de titre d'exercice ou de question :
-absent de la séance (Wooclap, slides), présent sur le site dans « Pour aller plus loin ».
+absent de la séance (Wooclap, slides), présent sur le site dans « Exercices supplémentaires ».
 
 À lancer dans ce dossier :  python3 make-wooclap.py
 Ne pas éditer les fichiers générés : corriger le .md, puis relancer.
@@ -36,9 +36,10 @@ SITE = os.path.join(_SEANCES, _DOSSIER, "_series.qmd")
 SITE_S14 = os.path.join(_SEANCES, _DOSSIER, "_series-s1-s4.qmd")
 
 LETTRES = "ABCD"
+PAUSE_APRES = "3"      # slides : la pause (_pause.qmd : annonce du sondage, puis minuteur) suit cette série
 GEN = "<!-- FICHIER GÉNÉRÉ par slides/recap/make-wooclap.py depuis wooclap-recap.md : ne pas éditer. -->\n\n"
 JS = """```{=html}
-<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+<div class="qcm-actions"><button type="button" class="qcm-valider">{valider}</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
 ```
 
 """
@@ -173,7 +174,7 @@ def write_deck(series):
         for e, qs in sel:
             for q in qs:
                 qid = f"q-{e['id'].lower().replace('.', '-')}-{q['ls']}"
-                out.append(f"## {e['id']} ({q['ls']}) · {q['titre']} {{#{qid} .smaller}}\n\n")
+                out.append(f"## {e['id']} ({q['ls']}) {{#{qid} .smaller}}\n\n")
                 if e["contexte"]:
                     out.append(f"::: {{.ctx}}\n{e['contexte']}\n:::\n\n")
                 out.append(f"::: {{.qq}}\n**({q['ls']})** {q['enonce']}\n\n")
@@ -183,16 +184,19 @@ def write_deck(series):
                 out.append(f"::: {{.rq}}\n**Bonne réponse :** [{LETTRES[q['correct'] - 1]}]{{.lt}} {q['bon'][1]}\n:::\n\n")
                 out.append(". . .\n\n")
                 out.append(f"::: {{.dq}}\n{q['bon'][2]}\n:::\n\n")
+        if s["num"] == PAUSE_APRES:
+            out.append("{{< include _pause.qmd >}}\n\n")
     open(DECK, "w", encoding="utf-8").write("".join(out))
 
 
-def bloc_site(sel, niv):
+def bloc_site(sel, niv, valider="Valider la série"):
     """Un bloc QCM (une validation) : un encadré « Exercice » par exercice."""
     out = ["::: {.qcm}\n\n"]
     for e, qs in sel:
         objs = sorted({q["obj"].split(" · ")[0] for q in qs})
         out.append(f"::: {{.callout-caution .exo title=\"Exercice|Entraînement|{niv}|{' · '.join(objs)}\"}}\n")
-        out.append(f"**{e['titre']}.** " + (e["contexte"] or "") + "\n\n")
+        if e["contexte"]:
+            out.append(e["contexte"] + "\n\n")
         for q in qs:
             out.append(f"::: {{.qcm-q data-correct=\"{q['correct']}\"}}\n**({q['ls']})** {q['enonce']}\n\n")
             out.append("::: {.qcm-choix}\n" + "".join(f"- {c[1]}\n" for c in q["ordre"]) + ":::\n\n")
@@ -203,12 +207,12 @@ def bloc_site(sel, niv):
                 out.append(f"- {txt.rstrip('.')} — {tag} {why}\n")
             out.append(":::\n:::\n:::\n\n")
         out.append(":::\n\n")
-    out.append(JS + ":::\n\n")
+    out.append(JS.replace("{valider}", valider) + ":::\n\n")
     return "".join(out)
 
 
 def write_site(series):
-    out, out14 = [GEN], [GEN]
+    out, out14, supp = [GEN], [GEN], []
     for s in series:
         if bonus(s):
             out14.append(f"## {s['titre'][0].upper() + s['titre'][1:]}\n\n")
@@ -217,10 +221,10 @@ def write_site(series):
         niv = 2 if s["num"] == "finale" else 1
         out.append(f"## Série {s['num']} — {s['titre']}\n\n")
         out.append(bloc_site(seance(s), niv))
-        plus = selection(s, lambda q: q["site"])
-        if plus:
-            out.append("### Pour aller plus loin\n\n")
-            out.append(bloc_site(plus, niv))
+        for e, qs in selection(s, lambda q: q["site"]):   # questions [site] : regroupées en fin de page
+            supp.append(bloc_site([(e, qs)], niv, "Valider l'exercice"))
+    if supp:
+        out.append("## Exercices supplémentaires\n\n" + "".join(supp))
     os.makedirs(os.path.dirname(SITE), exist_ok=True)
     open(SITE, "w", encoding="utf-8").write("".join(out))
     open(SITE_S14, "w", encoding="utf-8").write("".join(out14))

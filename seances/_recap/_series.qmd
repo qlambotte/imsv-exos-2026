@@ -5,7 +5,7 @@
 ::: {.qcm}
 
 ::: {.callout-caution .exo title="Exercice|Entraînement|1|S5"}
-**Domaine et signe.** Soit $f(x) = \dfrac{\sqrt{x - 2}}{x - 5}$.
+Soit $f(x) = \dfrac{\sqrt{x - 2}}{x - 5}$.
 
 ::: {.qcm-q data-correct="1"}
 **(a)** Quel est le domaine de $f$ ?
@@ -50,7 +50,7 @@
 :::
 
 ::: {.callout-caution .exo title="Exercice|Entraînement|1|S5"}
-**Composer et inverser.** Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
+Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
 
 ::: {.qcm-q data-correct="3"}
 **(a)** Que vaut $(g \circ f)(x)$ ?
@@ -120,67 +120,12 @@
 
 :::
 
-### Pour aller plus loin
-
-::: {.qcm}
-
-::: {.callout-caution .exo title="Exercice|Entraînement|1|S5"}
-**Image et injectivité.** Soit $f(x) = x^{2} - 2x + 3$, définie sur $\mathbb{R}$.
-
-::: {.qcm-q data-correct="2"}
-**(a)** Quelle est l'image de $f$ ?
-
-::: {.qcm-choix}
-- $\mathbb{R}$
-- $[2,\,+\infty[$
-- $[3,\,+\infty[$
-- $]2,\,+\infty[$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $\mathbb{R}$ — **Faux.** $(x - 1)^{2} + 2 \geq 2$ : $f$ ne prend aucune valeur inférieure à $2$.
-- $[2,\,+\infty[$ — **Bonne réponse.** $f(x) = (x - 1)^{2} + 2$. Un carré est positif, donc $f(x) \geq 2$, et la valeur $2$ est atteinte en $x = 1$.
-- $[3,\,+\infty[$ — **Faux.** $3$ est $f(0)$, mais $f(1) = 2$ est plus petit.
-- $]2,\,+\infty[$ — **Faux.** La valeur $2$ est atteinte en $x = 1$.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="3"}
-**(b)** Sur lequel de ces ensembles $f$ est-elle injective ?
-
-::: {.qcm-choix}
-- $\mathbb{R}$
-- $[0,\,+\infty[$
-- $[1,\,+\infty[$
-- $[-1,\,3]$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $\mathbb{R}$ — **Faux.** $f(0) = f(2) = 3$ : deux réels différents ont la même image.
-- $[0,\,+\infty[$ — **Faux.** $0$ et $2$ appartiennent à cet ensemble, et $f(0) = f(2)$.
-- $[1,\,+\infty[$ — **Bonne réponse.** Sur $[1,\,+\infty[$, $f(x) = (x - 1)^{2} + 2$ est strictement croissante : deux réels différents ont des images différentes.
-- $[-1,\,3]$ — **Faux.** $f(-1) = f(3) = 6$.
-:::
-:::
-:::
-
-:::
-
-```{=html}
-<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
-```
-
-:::
-
 ## Série 2 — Modèles polynomiaux, exponentiels, logarithmiques et périodiques (séance 6)
 
 ::: {.qcm}
 
 ::: {.callout-caution .exo title="Exercice|Entraînement|1|S6"}
-**Une culture de bactéries.** Une culture compte $500$ bactéries au départ, et son effectif double toutes les $3$ heures. On note $N(t)$ l'effectif après $t$ heures.
+Une culture compte $500$ bactéries au départ, et son effectif double toutes les $3$ heures. On note $N(t)$ l'effectif après $t$ heures.
 
 ::: {.qcm-q data-correct="4"}
 **(a)** Quel modèle décrit $N(t)$ ?
@@ -245,7 +190,7 @@
 :::
 
 ::: {.callout-caution .exo title="Exercice|Entraînement|1|S6"}
-**Température corporelle au cours d'une journée.** Sur une journée, la température corporelle d'une personne oscille entre $36{,}5$ °C, atteinte à $4$ h, et $37{,}5$ °C, atteinte à $16$ h (valeurs choisies). On la modélise par $T(t) = M + A\cos\left(\dfrac{2\pi}{P}(t - h)\right)$, où $t$ est l'heure de la journée et $P$ la période.
+Sur une journée, la température corporelle d'une personne oscille entre $36{,}5$ °C, atteinte à $4$ h, et $37{,}5$ °C, atteinte à $16$ h (valeurs choisies). On la modélise par $f(t) = M + A\cos\left(\dfrac{2\pi}{T}(t - h)\right)$, où $t$ est l'heure de la journée.
 
 ::: {.qcm-q data-correct="3"}
 **(a)** Que valent $M$ et $A$ ?
@@ -268,101 +213,21 @@
 :::
 
 ::: {.qcm-q data-correct="4"}
-**(b)** Quel modèle convient ?
+**(b)** Que valent $T$ et $h$ ?
 
 ::: {.qcm-choix}
-- $T(t) = 37 + 0{,}5\cos\big(24(t - 16)\big)$
-- $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t - 4)\right)$
-- $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t + 16)\right)$
-- $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t - 16)\right)$
+- $T = 24$ et $h = 4$
+- $T = 12$ et $h = 16$
+- $T = \dfrac{\pi}{12}$ et $h = 16$
+- $T = 24$ et $h = 16$
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
-- $T(t) = 37 + 0{,}5\cos\big(24(t - 16)\big)$ — **Faux.** On a mis la période à la place de $\dfrac{2\pi}{P}$.
-- $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t - 4)\right)$ — **Faux.** Avec ce décalage, le maximum serait atteint à $4$ h. Or, à $4$ h, la température est minimale.
-- $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t + 16)\right)$ — **Faux.** Erreur de signe sur le décalage : le maximum doit être atteint en $t = 16$.
-- $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t - 16)\right)$ — **Bonne réponse.** La période vaut $24$ h, donc $\dfrac{2\pi}{P} = \dfrac{\pi}{12}$. Le cosinus vaut $1$ quand $t - 16 = 0$ : le maximum est atteint à $16$ h.
-:::
-:::
-:::
-
-:::
-
-```{=html}
-<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
-```
-
-:::
-
-### Pour aller plus loin
-
-::: {.qcm}
-
-::: {.callout-caution .exo title="Exercice|Entraînement|1|S6"}
-**Température corporelle au cours d'une journée.** Sur une journée, la température corporelle d'une personne oscille entre $36{,}5$ °C, atteinte à $4$ h, et $37{,}5$ °C, atteinte à $16$ h (valeurs choisies). On la modélise par $T(t) = M + A\cos\left(\dfrac{2\pi}{P}(t - h)\right)$, où $t$ est l'heure de la journée et $P$ la période.
-
-::: {.qcm-q data-correct="1"}
-**(a)** Que prévoit ce modèle à $10$ h ?
-
-::: {.qcm-choix}
-- $37$ °C
-- $37{,}5$ °C
-- $36{,}5$ °C
-- $37{,}25$ °C
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $37$ °C — **Bonne réponse.** $T(10) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12} \cdot (-6)\right) = 37 + 0{,}5\cos\left(-\dfrac{\pi}{2}\right) = 37$.
-- $37{,}5$ °C — **Faux.** $\cos\left(-\dfrac{\pi}{2}\right) = 0$, pas $1$.
-- $36{,}5$ °C — **Faux.** $\cos\left(-\dfrac{\pi}{2}\right) = 0$, pas $-1$.
-- $37{,}25$ °C — **Faux.** On a pris $\cos\left(-\dfrac{\pi}{2}\right) = \dfrac{1}{2}$ : c'est $\cos\left(\dfrac{\pi}{3}\right)$ qui vaut $\dfrac{1}{2}$.
-:::
-:::
-:::
-
-:::
-
-::: {.callout-caution .exo title="Exercice|Entraînement|1|S6"}
-**Exponentielles et logarithmes.** 
-
-::: {.qcm-q data-correct="2"}
-**(a)** Que vaut $\log_{2}(32) - \log_{10}(0{,}01)$ ?
-
-::: {.qcm-choix}
-- $3$
-- $7$
-- $16$
-- $5$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $3$ — **Faux.** Erreur de signe : $\log_{10}(0{,}01) = -2$, pas $2$.
-- $7$ — **Bonne réponse.** $\log_{2}(32) = 5$ car $2^{5} = 32$, et $\log_{10}(0{,}01) = -2$ car $10^{-2} = 0{,}01$. Donc $5 - (-2) = 7$.
-- $16$ — **Faux.** On a divisé $32$ par $2$ : $\log_{2}(32)$ est l'exposant $x$ tel que $2^{x} = 32$.
-- $5$ — **Faux.** On a oublié le second terme.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="3"}
-**(b)** Quelle est la solution de $e^{2x} = 5$ ?
-
-::: {.qcm-choix}
-- $x = \ln\left(\dfrac{5}{2}\right)$
-- $x = \ln(5) - 2$
-- $x = \dfrac{\ln(5)}{2}$
-- $x = 2\ln(5)$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $x = \ln\left(\dfrac{5}{2}\right)$ — **Faux.** On a divisé $5$ par $2$ avant d'appliquer $\ln$. Le $2$ est dans l'exposant, pas en facteur de l'exponentielle.
-- $x = \ln(5) - 2$ — **Faux.** On a soustrait $2$ au lieu de diviser par $2$.
-- $x = \dfrac{\ln(5)}{2}$ — **Bonne réponse.** On applique $\ln$ aux deux membres : $2x = \ln(5)$.
-- $x = 2\ln(5)$ — **Faux.** On a multiplié par $2$ au lieu de diviser.
+- $T = 24$ et $h = 4$ — **Faux.** En $t = h$, le cosinus vaut $1$ : $f$ est maximale. Or, à $4$ h, la température est minimale.
+- $T = 12$ et $h = 16$ — **Faux.** $12$ h est l'écart entre le minimum et le maximum, soit une demi-période.
+- $T = \dfrac{\pi}{12}$ et $h = 16$ — **Faux.** $\dfrac{\pi}{12}$ est le coefficient $\dfrac{2\pi}{T}$, pas la période.
+- $T = 24$ et $h = 16$ — **Bonne réponse.** Le phénomène se répète chaque jour : $T = 24$ h. Le cosinus vaut $1$ quand $t - h = 0$, c'est-à-dire au maximum, atteint à $16$ h : $h = 16$.
 :::
 :::
 :::
@@ -380,7 +245,7 @@
 ::: {.qcm}
 
 ::: {.callout-caution .exo title="Exercice|Entraînement|1|S7"}
-**Une population qui croît.** Une population, en milliers d'individus, est modélisée par $N(t) = 2t^{2} + 10$, où $t$ est le temps en années.
+Une population, en milliers d'individus, est modélisée par $N(t) = 2t^{2} + 10$, où $t$ est le temps en années.
 
 ::: {.qcm-q data-correct="4"}
 **(a)** Que vaut $T_{[1,3]}(N)$ ?
@@ -445,7 +310,7 @@
 :::
 
 ::: {.callout-caution .exo title="Exercice|Entraînement|1|S7"}
-**Limites et asymptotes.** Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
+Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
 
 ::: {.qcm-q data-correct="4"}
 **(a)** Que vaut $\lim\limits_{x \to +\infty} f(x)$ ?
@@ -495,93 +360,11 @@
 
 :::
 
-### Pour aller plus loin
-
-::: {.qcm}
-
-::: {.callout-caution .exo title="Exercice|Entraînement|1|S7"}
-**Limites et asymptotes.** Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
-
-::: {.qcm-q data-correct="3"}
-**(a)** Que vaut $\lim\limits_{x \to 3^+} f(x)$ ?
-
-::: {.qcm-choix}
-- $-\infty$
-- $7$
-- $+\infty$
-- $2$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $-\infty$ — **Faux.** C'est la limite à gauche : pour $x < 3$, le dénominateur est négatif.
-- $7$ — **Faux.** $7$ est la limite du numérateur seul.
-- $+\infty$ — **Bonne réponse.** Quand $x$ tend vers $3$ par la droite, le numérateur tend vers $7$, et le dénominateur tend vers $0$ en restant strictement positif.
-- $2$ — **Faux.** C'est la limite en $+\infty$.
-:::
-:::
-:::
-
-:::
-
-::: {.callout-caution .exo title="Exercice|Entraînement|1|S7"}
-**Vitesse et accélération.** La position d'un objet est $s(t) = 3t^{2} + 2t$, en mètres, où $t$ est le temps en secondes.
-
-::: {.qcm-q data-correct="2"}
-**(a)** Que vaut la vitesse $s'(1)$ ?
-
-::: {.qcm-choix}
-- $5$ m
-- $8$ m/s
-- $6$ m/s
-- $5$ m/s
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $5$ m — **Faux.** C'est la position $s(1)$, en mètres, pas la vitesse.
-- $8$ m/s — **Bonne réponse.** $s'(t) = 6t + 2$, donc $s'(1) = 8$.
-- $6$ m/s — **Faux.** On a oublié la contribution du terme $2t$, dont la dérivée vaut $2$.
-- $5$ m/s — **Faux.** C'est le taux moyen $T_{[0,1]}(s)$, pas la vitesse en $1$.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="3"}
-**(b)** Que vaut l'accélération $s''(t)$ ?
-
-::: {.qcm-choix}
-- $6t + 2$ m/s
-- $3$ m/s²
-- $6$ m/s²
-- $0$ m/s²
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $6t + 2$ m/s — **Faux.** C'est la vitesse $s'(t)$ : il faut dériver une seconde fois.
-- $3$ m/s² — **Faux.** On a oublié de multiplier par l'exposant $2$.
-- $6$ m/s² — **Bonne réponse.** $s'(t) = 6t + 2$ est la vitesse, et sa dérivée $s''(t) = 6$ est l'accélération, constante.
-- $0$ m/s² — **Faux.** On a dérivé trois fois.
-:::
-:::
-:::
-
-:::
-
-```{=html}
-<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
-```
-
-:::
-
 ## Série 4 — Calcul différentiel (séance 8)
 
 ::: {.qcm}
 
 ::: {.callout-caution .exo title="Exercice|Entraînement|1|S8"}
-**Dériver selon la structure.** 
-
 ::: {.qcm-q data-correct="4"}
 **(a)** Soit $f(x) = x^{2}\,e^{x - 1}$. Que vaut $f'(1)$ ?
 
@@ -645,7 +428,7 @@
 :::
 
 ::: {.callout-caution .exo title="Exercice|Entraînement|1|S8"}
-**Une cellule qui grossit.** Le rayon $r$ d'une cellule sphérique augmente de $0{,}1$ µm par minute. Son volume vaut $V = \dfrac{4}{3}\pi r^{3}$.
+Le rayon $r$ d'une cellule sphérique augmente de $0{,}1$ µm par minute. Son volume vaut $V = \dfrac{4}{3}\pi r^{3}$.
 
 ::: {.qcm-q data-correct="2"}
 **(a)** Quelle expression donne la vitesse d'augmentation du volume, $V'(t)$ ?
@@ -695,87 +478,12 @@
 
 :::
 
-### Pour aller plus loin
-
-::: {.qcm}
-
-::: {.callout-caution .exo title="Exercice|Entraînement|1|S8"}
-**Une racine composée.** Soit $f(x) = \sqrt{x^{2} + 9}$.
-
-::: {.qcm-q data-correct="3"}
-**(a)** Que vaut $f'(x)$ ?
-
-::: {.qcm-choix}
-- $\dfrac{1}{2\sqrt{x^{2} + 9}}$
-- $\dfrac{2x}{\sqrt{x^{2} + 9}}$
-- $\dfrac{x}{\sqrt{x^{2} + 9}}$
-- $\sqrt{2x}$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $\dfrac{1}{2\sqrt{x^{2} + 9}}$ — **Faux.** Il manque la dérivée de la fonction intérieure.
-- $\dfrac{2x}{\sqrt{x^{2} + 9}}$ — **Faux.** On a oublié le facteur $\dfrac{1}{2}$ de la dérivée de la racine.
-- $\dfrac{x}{\sqrt{x^{2} + 9}}$ — **Bonne réponse.** La fonction intérieure $x^{2} + 9$ a pour dérivée $2x$, et $\left(\sqrt{y}\right)' = \dfrac{1}{2\sqrt{y}}$ : $f'(x) = \dfrac{2x}{2\sqrt{x^{2} + 9}}$.
-- $\sqrt{2x}$ — **Faux.** On a dérivé sous la racine sans appliquer la chain rule.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="4"}
-**(b)** Que vaut $f'(4)$ ?
-
-::: {.qcm-choix}
-- $\dfrac{1}{10}$
-- $\dfrac{8}{5}$
-- $5$
-- $\dfrac{4}{5}$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $\dfrac{1}{10}$ — **Faux.** On a utilisé une dérivée sans la fonction intérieure : $\dfrac{1}{2\sqrt{25}}$.
-- $\dfrac{8}{5}$ — **Faux.** On a oublié le facteur $\dfrac{1}{2}$ de la dérivée de la racine.
-- $5$ — **Faux.** C'est $f(4)$, pas $f'(4)$.
-- $\dfrac{4}{5}$ — **Bonne réponse.** $f'(4) = \dfrac{4}{\sqrt{16 + 9}} = \dfrac{4}{5}$.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="1"}
-**(c)** Quel est le domaine de $f'$ ?
-
-::: {.qcm-choix}
-- $\mathbb{R}$
-- $\mathbb{R}^{+}_0$
-- $\mathbb{R} \setminus \{-3,\,3\}$
-- $\mathbb{R}^{+}$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $\mathbb{R}$ — **Bonne réponse.** $x^{2} + 9 \geq 9 > 0$ pour tout réel $x$ : la racine est définie et le dénominateur de $f'(x)$ ne s'annule jamais.
-- $\mathbb{R}^{+}_0$ — **Faux.** C'est le domaine de la dérivée de $\sqrt{x}$. Ici, la racine porte sur $x^{2} + 9$, qui est toujours strictement positif.
-- $\mathbb{R} \setminus \{-3,\,3\}$ — **Faux.** $x^{2} + 9$ ne s'annule pas : $x^{2} = -9$ n'a pas de solution réelle.
-- $\mathbb{R}^{+}$ — **Faux.** Les réels négatifs conviennent aussi : $(-x)^{2} = x^{2}$.
-:::
-:::
-:::
-
-:::
-
-```{=html}
-<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
-```
-
-:::
-
 ## Série finale — Une situation à modéliser
 
 ::: {.qcm}
 
 ::: {.callout-caution .exo title="Exercice|Entraînement|2|S6 · S7 · S8"}
-**L'élimination d'un médicament.** Juste après une injection, la concentration d'un médicament dans le sang vaut $80$ mg/L. Elle est ensuite divisée par $2$ toutes les $4$ heures (valeurs choisies). On note $C(t)$ la concentration, en mg/L, $t$ heures après l'injection. On donne $\ln(2) \approx 0{,}69$.
+Juste après une injection, la concentration d'un médicament dans le sang vaut $80$ mg/L. Elle est ensuite divisée par $2$ toutes les $4$ heures (valeurs choisies). On note $C(t)$ la concentration, en mg/L, $t$ heures après l'injection. On donne $\ln(2) \approx 0{,}69$.
 
 ::: {.qcm-q data-correct="4"}
 **(a)** Quel modèle décrit $C(t)$ ?
@@ -865,12 +573,308 @@
 
 :::
 
-### Pour aller plus loin
+## Exercices supplémentaires
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S5"}
+Soit $f(x) = x^{2} - 2x + 3$, définie sur $\mathbb{R}$.
+
+::: {.qcm-q data-correct="2"}
+**(a)** Quelle est l'image de $f$ ?
+
+::: {.qcm-choix}
+- $\mathbb{R}$
+- $[2,\,+\infty[$
+- $[3,\,+\infty[$
+- $]2,\,+\infty[$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\mathbb{R}$ — **Faux.** $(x - 1)^{2} + 2 \geq 2$ : $f$ ne prend aucune valeur inférieure à $2$.
+- $[2,\,+\infty[$ — **Bonne réponse.** $f(x) = (x - 1)^{2} + 2$. Un carré est positif, donc $f(x) \geq 2$, et la valeur $2$ est atteinte en $x = 1$.
+- $[3,\,+\infty[$ — **Faux.** $3$ est $f(0)$, mais $f(1) = 2$ est plus petit.
+- $]2,\,+\infty[$ — **Faux.** La valeur $2$ est atteinte en $x = 1$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(b)** Sur lequel de ces ensembles $f$ est-elle injective ?
+
+::: {.qcm-choix}
+- $\mathbb{R}$
+- $[0,\,+\infty[$
+- $[1,\,+\infty[$
+- $[-1,\,3]$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\mathbb{R}$ — **Faux.** $f(0) = f(2) = 3$ : deux réels différents ont la même image.
+- $[0,\,+\infty[$ — **Faux.** $0$ et $2$ appartiennent à cet ensemble, et $f(0) = f(2)$.
+- $[1,\,+\infty[$ — **Bonne réponse.** Sur $[1,\,+\infty[$, $f(x) = (x - 1)^{2} + 2$ est strictement croissante : deux réels différents ont des images différentes.
+- $[-1,\,3]$ — **Faux.** $f(-1) = f(3) = 6$.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider l'exercice</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S6"}
+Sur une journée, la température corporelle d'une personne oscille entre $36{,}5$ °C, atteinte à $4$ h, et $37{,}5$ °C, atteinte à $16$ h (valeurs choisies). On la modélise par $f(t) = M + A\cos\left(\dfrac{2\pi}{T}(t - h)\right)$, où $t$ est l'heure de la journée.
+
+::: {.qcm-q data-correct="1"}
+**(a)** Avec $M = 37$, $A = 0{,}5$, $T = 24$ et $h = 16$, que prévoit le modèle à $10$ h ?
+
+::: {.qcm-choix}
+- $37$ °C
+- $37{,}5$ °C
+- $36{,}5$ °C
+- $37{,}25$ °C
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $37$ °C — **Bonne réponse.** $f(10) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12} \cdot (-6)\right) = 37 + 0{,}5\cos\left(-\dfrac{\pi}{2}\right) = 37$.
+- $37{,}5$ °C — **Faux.** $\cos\left(-\dfrac{\pi}{2}\right) = 0$, pas $1$.
+- $36{,}5$ °C — **Faux.** $\cos\left(-\dfrac{\pi}{2}\right) = 0$, pas $-1$.
+- $37{,}25$ °C — **Faux.** On a pris $\cos\left(-\dfrac{\pi}{2}\right) = \dfrac{1}{2}$ : c'est $\cos\left(\dfrac{\pi}{3}\right)$ qui vaut $\dfrac{1}{2}$.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider l'exercice</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S6"}
+::: {.qcm-q data-correct="2"}
+**(a)** Que vaut $\log_{2}(32) - \log_{10}(0{,}01)$ ?
+
+::: {.qcm-choix}
+- $3$
+- $7$
+- $16$
+- $5$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $3$ — **Faux.** Erreur de signe : $\log_{10}(0{,}01) = -2$, pas $2$.
+- $7$ — **Bonne réponse.** $\log_{2}(32) = 5$ car $2^{5} = 32$, et $\log_{10}(0{,}01) = -2$ car $10^{-2} = 0{,}01$. Donc $5 - (-2) = 7$.
+- $16$ — **Faux.** On a divisé $32$ par $2$ : $\log_{2}(32)$ est l'exposant $x$ tel que $2^{x} = 32$.
+- $5$ — **Faux.** On a oublié le second terme.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(b)** Quelle est la solution de $e^{2x} = 5$ ?
+
+::: {.qcm-choix}
+- $x = \ln\left(\dfrac{5}{2}\right)$
+- $x = \ln(5) - 2$
+- $x = \dfrac{\ln(5)}{2}$
+- $x = 2\ln(5)$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $x = \ln\left(\dfrac{5}{2}\right)$ — **Faux.** On a divisé $5$ par $2$ avant d'appliquer $\ln$. Le $2$ est dans l'exposant, pas en facteur de l'exponentielle.
+- $x = \ln(5) - 2$ — **Faux.** On a soustrait $2$ au lieu de diviser par $2$.
+- $x = \dfrac{\ln(5)}{2}$ — **Bonne réponse.** On applique $\ln$ aux deux membres : $2x = \ln(5)$.
+- $x = 2\ln(5)$ — **Faux.** On a multiplié par $2$ au lieu de diviser.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider l'exercice</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S7"}
+Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
+
+::: {.qcm-q data-correct="3"}
+**(a)** Que vaut $\lim\limits_{x \to 3^+} f(x)$ ?
+
+::: {.qcm-choix}
+- $-\infty$
+- $7$
+- $+\infty$
+- $2$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $-\infty$ — **Faux.** C'est la limite à gauche : pour $x < 3$, le dénominateur est négatif.
+- $7$ — **Faux.** $7$ est la limite du numérateur seul.
+- $+\infty$ — **Bonne réponse.** Quand $x$ tend vers $3$ par la droite, le numérateur tend vers $7$, et le dénominateur tend vers $0$ en restant strictement positif.
+- $2$ — **Faux.** C'est la limite en $+\infty$.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider l'exercice</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S7"}
+La position d'un objet est $s(t) = 3t^{2} + 2t$, en mètres, où $t$ est le temps en secondes.
+
+::: {.qcm-q data-correct="2"}
+**(a)** Que vaut la vitesse $s'(1)$ ?
+
+::: {.qcm-choix}
+- $5$ m
+- $8$ m/s
+- $6$ m/s
+- $5$ m/s
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $5$ m — **Faux.** C'est la position $s(1)$, en mètres, pas la vitesse.
+- $8$ m/s — **Bonne réponse.** $s'(t) = 6t + 2$, donc $s'(1) = 8$.
+- $6$ m/s — **Faux.** On a oublié la contribution du terme $2t$, dont la dérivée vaut $2$.
+- $5$ m/s — **Faux.** C'est le taux moyen $T_{[0,1]}(s)$, pas la vitesse en $1$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(b)** Que vaut l'accélération $s''(t)$ ?
+
+::: {.qcm-choix}
+- $6t + 2$ m/s
+- $3$ m/s²
+- $6$ m/s²
+- $0$ m/s²
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $6t + 2$ m/s — **Faux.** C'est la vitesse $s'(t)$ : il faut dériver une seconde fois.
+- $3$ m/s² — **Faux.** On a oublié de multiplier par l'exposant $2$.
+- $6$ m/s² — **Bonne réponse.** $s'(t) = 6t + 2$ est la vitesse, et sa dérivée $s''(t) = 6$ est l'accélération, constante.
+- $0$ m/s² — **Faux.** On a dérivé trois fois.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider l'exercice</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S8"}
+Soit $f(x) = \sqrt{x^{2} + 9}$.
+
+::: {.qcm-q data-correct="3"}
+**(a)** Que vaut $f'(x)$ ?
+
+::: {.qcm-choix}
+- $\dfrac{1}{2\sqrt{x^{2} + 9}}$
+- $\dfrac{2x}{\sqrt{x^{2} + 9}}$
+- $\dfrac{x}{\sqrt{x^{2} + 9}}$
+- $\sqrt{2x}$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\dfrac{1}{2\sqrt{x^{2} + 9}}$ — **Faux.** Il manque la dérivée de la fonction intérieure.
+- $\dfrac{2x}{\sqrt{x^{2} + 9}}$ — **Faux.** On a oublié le facteur $\dfrac{1}{2}$ de la dérivée de la racine.
+- $\dfrac{x}{\sqrt{x^{2} + 9}}$ — **Bonne réponse.** La fonction intérieure $x^{2} + 9$ a pour dérivée $2x$, et $\left(\sqrt{y}\right)' = \dfrac{1}{2\sqrt{y}}$ : $f'(x) = \dfrac{2x}{2\sqrt{x^{2} + 9}}$.
+- $\sqrt{2x}$ — **Faux.** On a dérivé sous la racine sans appliquer la chain rule.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(b)** Que vaut $f'(4)$ ?
+
+::: {.qcm-choix}
+- $\dfrac{1}{10}$
+- $\dfrac{8}{5}$
+- $5$
+- $\dfrac{4}{5}$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\dfrac{1}{10}$ — **Faux.** On a utilisé une dérivée sans la fonction intérieure : $\dfrac{1}{2\sqrt{25}}$.
+- $\dfrac{8}{5}$ — **Faux.** On a oublié le facteur $\dfrac{1}{2}$ de la dérivée de la racine.
+- $5$ — **Faux.** C'est $f(4)$, pas $f'(4)$.
+- $\dfrac{4}{5}$ — **Bonne réponse.** $f'(4) = \dfrac{4}{\sqrt{16 + 9}} = \dfrac{4}{5}$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(c)** Quel est le domaine de $f'$ ?
+
+::: {.qcm-choix}
+- $\mathbb{R}$
+- $\mathbb{R}^{+}_0$
+- $\mathbb{R} \setminus \{-3,\,3\}$
+- $\mathbb{R}^{+}$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\mathbb{R}$ — **Bonne réponse.** $x^{2} + 9 \geq 9 > 0$ pour tout réel $x$ : la racine est définie et le dénominateur de $f'(x)$ ne s'annule jamais.
+- $\mathbb{R}^{+}_0$ — **Faux.** C'est le domaine de la dérivée de $\sqrt{x}$. Ici, la racine porte sur $x^{2} + 9$, qui est toujours strictement positif.
+- $\mathbb{R} \setminus \{-3,\,3\}$ — **Faux.** $x^{2} + 9$ ne s'annule pas : $x^{2} = -9$ n'a pas de solution réelle.
+- $\mathbb{R}^{+}$ — **Faux.** Les réels négatifs conviennent aussi : $(-x)^{2} = x^{2}$.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider l'exercice</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
 
 ::: {.qcm}
 
 ::: {.callout-caution .exo title="Exercice|Entraînement|2|S5 · S7"}
-**L'élimination d'un médicament.** Juste après une injection, la concentration d'un médicament dans le sang vaut $80$ mg/L. Elle est ensuite divisée par $2$ toutes les $4$ heures (valeurs choisies). On note $C(t)$ la concentration, en mg/L, $t$ heures après l'injection. On donne $\ln(2) \approx 0{,}69$.
+Juste après une injection, la concentration d'un médicament dans le sang vaut $80$ mg/L. Elle est ensuite divisée par $2$ toutes les $4$ heures (valeurs choisies). On note $C(t)$ la concentration, en mg/L, $t$ heures après l'injection. On donne $\ln(2) \approx 0{,}69$.
 
 ::: {.qcm-q data-correct="2"}
 **(a)** À partir de quand la concentration est-elle inférieure à $5$ mg/L ?
@@ -915,7 +919,7 @@
 :::
 
 ```{=html}
-<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider l'exercice</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
 ```
 
 :::

@@ -10,7 +10,7 @@
 {{< include ../seance01/_minuteur.md >}}
 :::
 
-## E1.1 (a) · Domaine {#q-e1-1-a .smaller}
+## E1.1 (a) {#q-e1-1-a .smaller}
 
 ::: {.ctx}
 Soit $f(x) = \dfrac{\sqrt{x - 2}}{x - 5}$.
@@ -43,7 +43,7 @@ Soit $f(x) = \dfrac{\sqrt{x - 2}}{x - 5}$.
 La racine impose $x - 2 \geq 0$, c'est-à-dire $x \geq 2$. Le dénominateur impose $x - 5 \neq 0$, c'est-à-dire $x \neq 5$.
 :::
 
-## E1.1 (b) · Étude de signe {#q-e1-1-b .smaller}
+## E1.1 (b) {#q-e1-1-b .smaller}
 
 ::: {.ctx}
 Soit $f(x) = \dfrac{\sqrt{x - 2}}{x - 5}$.
@@ -76,7 +76,7 @@ Soit $f(x) = \dfrac{\sqrt{x - 2}}{x - 5}$.
 Sur le domaine, le numérateur $\sqrt{x - 2}$ est positif, et nul seulement en $2$. Le signe de $f$ est donc celui du dénominateur $x - 5$, strictement positif pour $x > 5$.
 :::
 
-## E1.2 (a) · Composée {#q-e1-2-a .smaller}
+## E1.2 (a) {#q-e1-2-a .smaller}
 
 ::: {.ctx}
 Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
@@ -109,7 +109,7 @@ Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
 $(g \circ f)(x) = g\big(f(x)\big)$ : on applique d'abord $f$, puis on élève le résultat au carré.
 :::
 
-## E1.2 (b) · Équation avec une composée {#q-e1-2-b .smaller}
+## E1.2 (b) {#q-e1-2-b .smaller}
 
 ::: {.ctx}
 Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
@@ -142,7 +142,7 @@ Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
 $(2x - 6)^{2} = 4$ équivaut à $2x - 6 = 2$ ou $2x - 6 = -2$, donc à $x = 4$ ou $x = 2$.
 :::
 
-## E1.2 (c) · Réciproque {#q-e1-2-c .smaller}
+## E1.2 (c) {#q-e1-2-c .smaller}
 
 ::: {.ctx}
 Soit $f(x) = 2x - 6$ et $g(x) = x^{2}$, définies sur $\mathbb{R}$.
@@ -185,7 +185,7 @@ De $y = 2x - 6$, on tire $x = \dfrac{y + 6}{2}$, puis on renomme la variable. Co
 {{< include ../seance01/_minuteur.md >}}
 :::
 
-## E2.1 (a) · Modélisation {#q-e2-1-a .smaller}
+## E2.1 (a) {#q-e2-1-a .smaller}
 
 ::: {.ctx}
 Une culture compte $500$ bactéries au départ, et son effectif double toutes les $3$ heures. On note $N(t)$ l'effectif après $t$ heures.
@@ -218,7 +218,7 @@ Une culture compte $500$ bactéries au départ, et son effectif double toutes le
 Après $t$ heures, l'effectif a doublé $\dfrac{t}{3}$ fois. Contrôle : $N(3) = 1000$ et $N(6) = 2000$.
 :::
 
-## E2.1 (b) · Calcul d'effectif {#q-e2-1-b .smaller}
+## E2.1 (b) {#q-e2-1-b .smaller}
 
 ::: {.ctx}
 Une culture compte $500$ bactéries au départ, et son effectif double toutes les $3$ heures. On note $N(t)$ l'effectif après $t$ heures.
@@ -251,7 +251,7 @@ Une culture compte $500$ bactéries au départ, et son effectif double toutes le
 $12$ heures font $4$ doublements : $N(12) = 500 \cdot 2^{4} = 8000$.
 :::
 
-## E2.1 (c) · Résoudre une équation exponentielle {#q-e2-1-c .smaller}
+## E2.1 (c) {#q-e2-1-c .smaller}
 
 ::: {.ctx}
 Une culture compte $500$ bactéries au départ, et son effectif double toutes les $3$ heures. On note $N(t)$ l'effectif après $t$ heures.
@@ -284,10 +284,10 @@ Une culture compte $500$ bactéries au départ, et son effectif double toutes le
 $500 \cdot 2^{t/3} = 64\,000$ donne $2^{t/3} = 128 = 2^{7}$, donc $\dfrac{t}{3} = 7$.
 :::
 
-## E2.2 (a) · Paramètres {#q-e2-2-a .smaller}
+## E2.2 (a) {#q-e2-2-a .smaller}
 
 ::: {.ctx}
-Sur une journée, la température corporelle d'une personne oscille entre $36{,}5$ °C, atteinte à $4$ h, et $37{,}5$ °C, atteinte à $16$ h (valeurs choisies). On la modélise par $T(t) = M + A\cos\left(\dfrac{2\pi}{P}(t - h)\right)$, où $t$ est l'heure de la journée et $P$ la période.
+Sur une journée, la température corporelle d'une personne oscille entre $36{,}5$ °C, atteinte à $4$ h, et $37{,}5$ °C, atteinte à $16$ h (valeurs choisies). On la modélise par $f(t) = M + A\cos\left(\dfrac{2\pi}{T}(t - h)\right)$, où $t$ est l'heure de la journée.
 :::
 
 ::: {.qq}
@@ -317,23 +317,23 @@ Sur une journée, la température corporelle d'une personne oscille entre $36{,}
 $M$ est la valeur moyenne $\dfrac{36{,}5 + 37{,}5}{2} = 37$, et $A$ est l'écart entre le maximum et la valeur moyenne : $37{,}5 - 37 = 0{,}5$.
 :::
 
-## E2.2 (b) · Modélisation {#q-e2-2-b .smaller}
+## E2.2 (b) {#q-e2-2-b .smaller}
 
 ::: {.ctx}
-Sur une journée, la température corporelle d'une personne oscille entre $36{,}5$ °C, atteinte à $4$ h, et $37{,}5$ °C, atteinte à $16$ h (valeurs choisies). On la modélise par $T(t) = M + A\cos\left(\dfrac{2\pi}{P}(t - h)\right)$, où $t$ est l'heure de la journée et $P$ la période.
+Sur une journée, la température corporelle d'une personne oscille entre $36{,}5$ °C, atteinte à $4$ h, et $37{,}5$ °C, atteinte à $16$ h (valeurs choisies). On la modélise par $f(t) = M + A\cos\left(\dfrac{2\pi}{T}(t - h)\right)$, où $t$ est l'heure de la journée.
 :::
 
 ::: {.qq}
-**(b)** Quel modèle convient ?
+**(b)** Que valent $T$ et $h$ ?
 
 ::: {.ch}
-[A]{.lt} $T(t) = 37 + 0{,}5\cos\big(24(t - 16)\big)$
+[A]{.lt} $T = 24$ et $h = 4$
 
-[B]{.lt} $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t - 4)\right)$
+[B]{.lt} $T = 12$ et $h = 16$
 
-[C]{.lt} $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t + 16)\right)$
+[C]{.lt} $T = \dfrac{\pi}{12}$ et $h = 16$
 
-[D]{.lt} $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t - 16)\right)$
+[D]{.lt} $T = 24$ et $h = 16$
 
 :::
 :::
@@ -341,13 +341,13 @@ Sur une journée, la température corporelle d'une personne oscille entre $36{,}
 . . .
 
 ::: {.rq}
-**Bonne réponse :** [D]{.lt} $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t - 16)\right)$
+**Bonne réponse :** [D]{.lt} $T = 24$ et $h = 16$
 :::
 
 . . .
 
 ::: {.dq}
-La période vaut $24$ h, donc $\dfrac{2\pi}{P} = \dfrac{\pi}{12}$. Le cosinus vaut $1$ quand $t - 16 = 0$ : le maximum est atteint à $16$ h.
+Le phénomène se répète chaque jour : $T = 24$ h. Le cosinus vaut $1$ quand $t - h = 0$, c'est-à-dire au maximum, atteint à $16$ h : $h = 16$.
 :::
 
 # Série 3 {#serie-3 .divider background-color="#14304a"}
@@ -360,7 +360,7 @@ La période vaut $24$ h, donc $\dfrac{2\pi}{P} = \dfrac{\pi}{12}$. Le cosinus va
 {{< include ../seance01/_minuteur.md >}}
 :::
 
-## E3.1 (a) · Taux de variation moyen {#q-e3-1-a .smaller}
+## E3.1 (a) {#q-e3-1-a .smaller}
 
 ::: {.ctx}
 Une population, en milliers d'individus, est modélisée par $N(t) = 2t^{2} + 10$, où $t$ est le temps en années.
@@ -393,7 +393,7 @@ Une population, en milliers d'individus, est modélisée par $N(t) = 2t^{2} + 10
 $T_{[1,3]}(N) = \dfrac{N(3) - N(1)}{3 - 1} = \dfrac{28 - 12}{2} = 8$.
 :::
 
-## E3.1 (b) · Dérivée par le quotient différentiel {#q-e3-1-b .smaller}
+## E3.1 (b) {#q-e3-1-b .smaller}
 
 ::: {.ctx}
 Une population, en milliers d'individus, est modélisée par $N(t) = 2t^{2} + 10$, où $t$ est le temps en années.
@@ -426,7 +426,7 @@ Une population, en milliers d'individus, est modélisée par $N(t) = 2t^{2} + 10
 $\dfrac{N(1 + h) - N(1)}{h} = \dfrac{2(1 + h)^{2} - 2}{h} = \dfrac{4h + 2h^{2}}{h} = 4 + 2h$, qui tend vers $4$ quand $h$ tend vers $0$.
 :::
 
-## E3.1 (c) · Tangente {#q-e3-1-c .smaller}
+## E3.1 (c) {#q-e3-1-c .smaller}
 
 ::: {.ctx}
 Une population, en milliers d'individus, est modélisée par $N(t) = 2t^{2} + 10$, où $t$ est le temps en années.
@@ -459,7 +459,7 @@ Une population, en milliers d'individus, est modélisée par $N(t) = 2t^{2} + 10
 La tangente passe par $(1, 12)$ avec la pente $N'(1) = 4$ : $y = 12 + 4(t - 1) = 4t + 8$.
 :::
 
-## E3.2 (a) · Limite à l'infini {#q-e3-2-a .smaller}
+## E3.2 (a) {#q-e3-2-a .smaller}
 
 ::: {.ctx}
 Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
@@ -492,7 +492,7 @@ Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
 On met $x$ en évidence : $f(x) = \dfrac{2 + \frac{1}{x}}{1 - \frac{3}{x}}$, qui tend vers $\dfrac{2}{1}$.
 :::
 
-## E3.2 (b) · Asymptotes {#q-e3-2-b .smaller}
+## E3.2 (b) {#q-e3-2-b .smaller}
 
 ::: {.ctx}
 Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
@@ -525,6 +525,8 @@ Soit $f(x) = \dfrac{2x + 1}{x - 3}$, pour $x \neq 3$.
 La limite infinie en $3$ donne l'asymptote verticale $x = 3$, et la limite $2$ en $+\infty$ donne l'asymptote horizontale $y = 2$.
 :::
 
+{{< include _pause.qmd >}}
+
 # Série 4 {#serie-4 .divider background-color="#14304a"}
 
 <p class="serie-theme">Calcul différentiel (séance 8)</p>
@@ -535,7 +537,7 @@ La limite infinie en $3$ donne l'asymptote verticale $x = 3$, et la limite $2$ e
 {{< include ../seance01/_minuteur.md >}}
 :::
 
-## E4.1 (a) · Règle de Leibniz {#q-e4-1-a .smaller}
+## E4.1 (a) {#q-e4-1-a .smaller}
 
 ::: {.qq}
 **(a)** Soit $f(x) = x^{2}\,e^{x - 1}$. Que vaut $f'(1)$ ?
@@ -564,7 +566,7 @@ La limite infinie en $3$ donne l'asymptote verticale $x = 3$, et la limite $2$ e
 $f'(x) = 2x\,e^{x - 1} + x^{2}\,e^{x - 1}$, et $e^{1 - 1} = 1$ : $f'(1) = 2 + 1 = 3$.
 :::
 
-## E4.1 (b) · Règle du quotient {#q-e4-1-b .smaller}
+## E4.1 (b) {#q-e4-1-b .smaller}
 
 ::: {.qq}
 **(b)** Que vaut la dérivée de $f(x) = \dfrac{x}{x^{2} + 1}$ ?
@@ -593,7 +595,7 @@ $f'(x) = 2x\,e^{x - 1} + x^{2}\,e^{x - 1}$, et $e^{1 - 1} = 1$ : $f'(1) = 2 + 1 
 $f'(x) = \dfrac{1 \cdot (x^{2} + 1) - x \cdot 2x}{(x^{2} + 1)^{2}} = \dfrac{1 - x^{2}}{(x^{2} + 1)^{2}}$.
 :::
 
-## E4.1 (c) · Chain rule {#q-e4-1-c .smaller}
+## E4.1 (c) {#q-e4-1-c .smaller}
 
 ::: {.qq}
 **(c)** Que vaut la dérivée de $f(x) = \cos(x^{2})$ ?
@@ -622,7 +624,7 @@ $f'(x) = \dfrac{1 \cdot (x^{2} + 1) - x \cdot 2x}{(x^{2} + 1)^{2}} = \dfrac{1 - 
 La fonction intérieure est $x^{2}$, de dérivée $2x$. La dérivée de $\cos$ est $-\sin$ : $f'(x) = -\sin(x^{2}) \cdot 2x$.
 :::
 
-## E4.3 (a) · Taux composé {#q-e4-3-a .smaller}
+## E4.3 (a) {#q-e4-3-a .smaller}
 
 ::: {.ctx}
 Le rayon $r$ d'une cellule sphérique augmente de $0{,}1$ µm par minute. Son volume vaut $V = \dfrac{4}{3}\pi r^{3}$.
@@ -655,7 +657,7 @@ Le rayon $r$ d'une cellule sphérique augmente de $0{,}1$ µm par minute. Son vo
 $V$ dépend de $t$ à travers $r$ : par la chain rule, $V'(t) = \dfrac{4}{3}\pi \cdot 3r^{2} \cdot r'(t)$.
 :::
 
-## E4.3 (b) · Valeur du taux {#q-e4-3-b .smaller}
+## E4.3 (b) {#q-e4-3-b .smaller}
 
 ::: {.ctx}
 Le rayon $r$ d'une cellule sphérique augmente de $0{,}1$ µm par minute. Son volume vaut $V = \dfrac{4}{3}\pi r^{3}$.
@@ -698,7 +700,7 @@ $V'(t) = 4\pi \cdot 5^{2} \cdot 0{,}1 = 10\pi$ µm³/min.
 {{< include ../seance01/_minuteur.md >}}
 :::
 
-## EF.1 (a) · Modélisation {#q-ef-1-a .smaller}
+## EF.1 (a) {#q-ef-1-a .smaller}
 
 ::: {.ctx}
 Juste après une injection, la concentration d'un médicament dans le sang vaut $80$ mg/L. Elle est ensuite divisée par $2$ toutes les $4$ heures (valeurs choisies). On note $C(t)$ la concentration, en mg/L, $t$ heures après l'injection. On donne $\ln(2) \approx 0{,}69$.
@@ -731,7 +733,7 @@ Juste après une injection, la concentration d'un médicament dans le sang vaut 
 La concentration est divisée par $2$ toutes les $4$ heures : après $t$ heures, elle a été divisée $\dfrac{t}{4}$ fois par $2$. Contrôle : $C(4) = 40$.
 :::
 
-## EF.1 (b) · Calcul d'une valeur {#q-ef-1-b .smaller}
+## EF.1 (b) {#q-ef-1-b .smaller}
 
 ::: {.ctx}
 Juste après une injection, la concentration d'un médicament dans le sang vaut $80$ mg/L. Elle est ensuite divisée par $2$ toutes les $4$ heures (valeurs choisies). On note $C(t)$ la concentration, en mg/L, $t$ heures après l'injection. On donne $\ln(2) \approx 0{,}69$.
@@ -764,7 +766,7 @@ Juste après une injection, la concentration d'un médicament dans le sang vaut 
 $12$ heures font $3$ demi-vies : $C(12) = 80 \cdot 2^{-3} = 10$.
 :::
 
-## EF.1 (c) · Taux de variation moyen {#q-ef-1-c .smaller}
+## EF.1 (c) {#q-ef-1-c .smaller}
 
 ::: {.ctx}
 Juste après une injection, la concentration d'un médicament dans le sang vaut $80$ mg/L. Elle est ensuite divisée par $2$ toutes les $4$ heures (valeurs choisies). On note $C(t)$ la concentration, en mg/L, $t$ heures après l'injection. On donne $\ln(2) \approx 0{,}69$.
@@ -797,7 +799,7 @@ Juste après une injection, la concentration d'un médicament dans le sang vaut 
 $T_{[0,4]}(C) = \dfrac{C(4) - C(0)}{4 - 0} = \dfrac{40 - 80}{4} = -10$.
 :::
 
-## EF.1 (d) · Taux instantané {#q-ef-1-d .smaller}
+## EF.1 (d) {#q-ef-1-d .smaller}
 
 ::: {.ctx}
 Juste après une injection, la concentration d'un médicament dans le sang vaut $80$ mg/L. Elle est ensuite divisée par $2$ toutes les $4$ heures (valeurs choisies). On note $C(t)$ la concentration, en mg/L, $t$ heures après l'injection. On donne $\ln(2) \approx 0{,}69$.

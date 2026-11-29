@@ -61,7 +61,7 @@
       var vides = qs.filter(function (q) { return !q.querySelector(".qcm-choix li.sel"); });
       if (vides.length) {
         vides.forEach(function (q) { q.classList.add("qcm-vide"); });
-        score.textContent = "Réponds à toutes les questions de la série avant de valider.";
+        score.textContent = "Réponds à toutes les questions avant de valider.";
         return;
       }
       var bons = 0;

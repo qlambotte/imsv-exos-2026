@@ -2,7 +2,7 @@
 
 Un événement Wooclap, 24 questions **QCM à réponse unique**, réparties en cinq séries : une série par séance (de la séance 5 à la séance 8), de deux exercices en contexte et cinq questions, puis une série finale de quatre questions sur une seule situation. Budget : 100 minutes utiles (2 h moins la pause et une marge), soit environ 3 min 30 par question (travail sur papier, vote, correction de la bonne réponse et du détail).
 
-**Séance ou site.** Un exercice ou une question marqué `[site]` (en fin de titre) n'est que sur le site : le script le retire de l'import Wooclap et des slides, et renumérote les questions restantes (a), (b)… Sur le site, chaque série reprend la version de la séance, puis les questions `[site]` dans une section « Pour aller plus loin ». Les distracteurs correspondent aux erreurs classiques. Tout se fait sans calculatrice.
+**Séance ou site.** Un exercice ou une question marqué `[site]` (en fin de titre) n'est que sur le site : le script le retire de l'import Wooclap et des slides, et renumérote les questions restantes (a), (b)… Sur le site, chaque série reprend la version de la séance, puis, en fin de page, les questions `[site]` dans la section « Exercices supplémentaires ». Les distracteurs correspondent aux erreurs classiques. Tout se fait sans calculatrice.
 
 **Source unique.** Ce fichier alimente, via `python3 make-wooclap.py` (à lancer dans ce dossier) :
 
@@ -178,7 +178,7 @@ Durée : 9.5 min
 
 ## E2.2 — Température corporelle au cours d'une journée
 
-> Sur une journée, la température corporelle d'une personne oscille entre $36{,}5$ °C, atteinte à $4$ h, et $37{,}5$ °C, atteinte à $16$ h (valeurs choisies). On la modélise par $T(t) = M + A\cos\left(\dfrac{2\pi}{P}(t - h)\right)$, où $t$ est l'heure de la journée et $P$ la période.
+> Sur une journée, la température corporelle d'une personne oscille entre $36{,}5$ °C, atteinte à $4$ h, et $37{,}5$ °C, atteinte à $16$ h (valeurs choisies). On la modélise par $f(t) = M + A\cos\left(\dfrac{2\pi}{T}(t - h)\right)$, où $t$ est l'heure de la journée.
 
 ### (a) — Paramètres (S6 · O2)
 
@@ -193,25 +193,25 @@ Durée : 9.5 min
 - ( ) $M = 37{,}5$ et $A = 0{,}5$
   - $M$ n'est pas le maximum, mais la valeur moyenne.
 
-### (b) — Modélisation (S6 · O7)
+### (b) — Période et décalage (S6 · O7)
 
-> Quel modèle convient ?
+> Que valent $T$ et $h$ ?
 
-- (X) $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t - 16)\right)$
-  - La période vaut $24$ h, donc $\dfrac{2\pi}{P} = \dfrac{\pi}{12}$. Le cosinus vaut $1$ quand $t - 16 = 0$ : le maximum est atteint à $16$ h.
-- ( ) $T(t) = 37 + 0{,}5\cos\big(24(t - 16)\big)$
-  - On a mis la période à la place de $\dfrac{2\pi}{P}$.
-- ( ) $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t - 4)\right)$
-  - Avec ce décalage, le maximum serait atteint à $4$ h. Or, à $4$ h, la température est minimale.
-- ( ) $T(t) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12}(t + 16)\right)$
-  - Erreur de signe sur le décalage : le maximum doit être atteint en $t = 16$.
+- (X) $T = 24$ et $h = 16$
+  - Le phénomène se répète chaque jour : $T = 24$ h. Le cosinus vaut $1$ quand $t - h = 0$, c'est-à-dire au maximum, atteint à $16$ h : $h = 16$.
+- ( ) $T = 24$ et $h = 4$
+  - En $t = h$, le cosinus vaut $1$ : $f$ est maximale. Or, à $4$ h, la température est minimale.
+- ( ) $T = 12$ et $h = 16$
+  - $12$ h est l'écart entre le minimum et le maximum, soit une demi-période.
+- ( ) $T = \dfrac{\pi}{12}$ et $h = 16$
+  - $\dfrac{\pi}{12}$ est le coefficient $\dfrac{2\pi}{T}$, pas la période.
 
 ### (c) — Valeur du modèle (S6 · O7) [site]
 
-> Que prévoit ce modèle à $10$ h ?
+> Avec $M = 37$, $A = 0{,}5$, $T = 24$ et $h = 16$, que prévoit le modèle à $10$ h ?
 
 - (X) $37$ °C
-  - $T(10) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12} \cdot (-6)\right) = 37 + 0{,}5\cos\left(-\dfrac{\pi}{2}\right) = 37$.
+  - $f(10) = 37 + 0{,}5\cos\left(\dfrac{\pi}{12} \cdot (-6)\right) = 37 + 0{,}5\cos\left(-\dfrac{\pi}{2}\right) = 37$.
 - ( ) $37{,}5$ °C
   - $\cos\left(-\dfrac{\pi}{2}\right) = 0$, pas $1$.
 - ( ) $36{,}5$ °C

@@ -1,0 +1,69 @@
+<!-- PAUSE de la séance récapitulative, insérée après la série 3 par make-wooclap.py (PAUSE_APRES).
+     Slide « Annonce » reprise telle quelle de slides/seance08/calcul-differentiel.qmd (sondage de recherche
+     sur le choix d'orientation, ouvert jusqu'au 30/11/26), images lues dans ../seance08/img/. -->
+
+## Annonce {.annonce background-color="#ffffff"}
+
+::: {.ann-wrap}
+
+::: {.ann-haut}
+![](../seance08/img/annonce-umons.png){.ann-logo}
+
+![](../seance08/img/annonce-photo.jpg){.ann-photo}
+:::
+
+::: {.ann-corps}
+::: {.ann-texte}
+**Participation à une recherche :**
+
+**Choix d'orientation et motivation à s'engager dans des études scientifiques**
+
+Quand ? Jusqu'au 30/11/26
+
+Durée ? Environ 15 minutes
+
+Où ? QR code ou lien :
+
+[forms.cloud.microsoft/e/MDU6pXraXu](https://forms.cloud.microsoft/e/MDU6pXraXu?origin=lprLink){.ann-lien}
+
+::: {.minuteur data-minutes="10"}
+{{< include ../seance01/_minuteur.md >}}
+:::
+:::
+
+![](../seance08/img/annonce-qr.png){.ann-qr}
+:::
+
+![](../seance08/img/annonce-fmpb.jpg){.ann-fmpb}
+
+:::
+
+::: notes
+Annonce avant de commencer : questionnaire de recherche de la faculté (orientation et motivation), environ 15 minutes, ouvert jusqu'au 30/11/26. Laisser le QR code affiché et lancer le minuteur de 10 minutes pour que les étudiants répondent. Slide reprise de Questionnaire_orientation_et_motivation-FMBP-novembre2026.pptx.
+:::
+
+```{=html}
+<style>
+.reveal .annonce h2 { display: none; }
+.reveal .annonce .ann-wrap { position: relative; height: 740px; }
+.reveal .annonce .ann-haut { display: flex; align-items: center; gap: 40px; height: 230px; }
+.reveal .annonce .ann-logo { height: 105px; margin: 0; }
+.reveal .annonce .ann-photo { height: 230px; margin: 0; flex: 1; object-fit: cover; }
+.reveal .annonce .ann-corps { display: flex; align-items: center; gap: 40px; margin-top: 30px; }
+.reveal .annonce .ann-texte { flex: 1; font-size: .85em; line-height: 1.35; }
+.reveal .annonce .ann-texte p { margin: .35em 0; }
+.reveal .annonce .ann-texte p:nth-child(-n+2) { color: #c8102e; font-size: 1.15em; }
+.reveal .annonce .ann-qr { height: 380px; margin: 0; }
+.reveal .annonce .ann-lien { font-size: .8em; }
+.reveal .annonce .ann-fmpb { position: absolute; right: 0; bottom: 0; height: 80px; margin: 0; }
+.reveal .annonce .ann-texte .et-timer { margin-top: .5em; font-size: .85em; }
+.reveal .annonce .ann-qr { height: 340px; }
+</style>
+```
+
+# Pause — 10 minutes {.divider background-color="#14304a"}
+
+::: {.minuteur data-minutes="10" data-auto="oui"}
+{{< include ../seance01/_minuteur.md >}}
+:::
+
