@@ -10,7 +10,7 @@
   - seances/(_)recap/_series-s1-s4.qmd   : page « Récap S1–S4 » (séries B1 à B4, site seulement).
   Sur le site (QCM à cocher, js/qcm.js), l'analyse des réponses n'apparaît que si corrige-exos: true.
 
-Source : « # Série k — … » (B1…B4 : séances 1 à 4, site seulement), « ## Ek.n — Titre » (+ contexte en
+Source : « # Série k — … » (B1…B4 et BF : séances 1 à 4, site seulement), « ## Ek.n — Titre » (+ contexte en
 lignes « > »), « ### (x) — Titre (Sx · Oy) » (+ question en lignes « > », 4 choix « - (X) » / « - ( ) »,
 chacun suivi d'une sous-puce d'explication). « [site] » en fin de titre d'exercice ou de question :
 absent de la séance (Wooclap, slides), présent sur le site dans « Exercices supplémentaires ».
@@ -216,7 +216,7 @@ def write_site(series):
     for s in series:
         if bonus(s):
             out14.append(f"## {s['titre'][0].upper() + s['titre'][1:]}\n\n")
-            out14.append(bloc_site(selection(s, lambda q: True), 1))
+            out14.append(bloc_site(selection(s, lambda q: True), 2 if s["num"] == "BF" else 1))
             continue
         niv = 2 if s["num"] == "finale" else 1
         out.append(f"## Série {s['num']} — {s['titre']}\n\n")

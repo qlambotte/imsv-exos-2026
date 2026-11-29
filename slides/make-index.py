@@ -22,8 +22,8 @@ Séances à venir — le tableau PROGRAMME ci-dessous liste les séances pas enc
 en ligne ; elles apparaissent en grisé, sans lien, jusqu'à ce que leur deck
 slides/seanceNN/ existe (le deck a alors priorité).
 
-Séance récapitulative — dossier recap/ (non numéroté) : une carte en tête de
-l'onglet « Séances », qui pointe vers son deck.
+Séance récapitulative — dossier recap/ (non numéroté) : une ligne de l'onglet
+« Séances », rangée par le mois de son `date:` (en fin de mois), pastille « R ».
 
 Remédiations — dossiers remed_*/. Par deck :
   - le thème vient de `subtitle:` ("Thème : Les vecteurs", sans « (séance N) »
@@ -69,7 +69,7 @@ SANS_DATE = "Date à préciser"
 PROGRAMME = {
     7: ("Variation, limite et dérivée", 2026, 11),
     8: ("Calcul différentiel", 2026, 11),
-    9: ("Exploiter la dérivée : variations, optimisation et approximation", 2026, 11),
+    9: ("Exploiter la dérivée : variations, optimisation et approximation", 2026, 12),   # reportée (cours IMSV-9 annulé)
     10: ("Intégrale : mesurer une accumulation", 2026, 12),
     11: ("Calcul intégral et applications", 2026, 12),
 }
@@ -129,11 +129,17 @@ def find_seances():
     return found
 
 
+RECAP_NUM = 99   # rang de tri de la séance récapitulative (après les séances numérotées du mois)
+
+
 def find_recap():
-    """Deck de la séance récapitulative (dossier recap/, non numéroté), ou None."""
+    """Ligne de la séance récapitulative (dossier recap/, non numéroté), ou None."""
     d = os.path.join(ROOT, "recap")
     for qmd in decks(d):
-        return href(d, qmd)
+        fm = frontmatter(qmd)
+        return {"num": RECAP_NUM, "recap": True, "label": "Séance récapitulative",
+                "date": parse_date(fm.get("date")), "symbole": None,
+                "href": href(d, qmd), "remeds": []}
     return None
 
 
@@ -170,10 +176,14 @@ def esc(s):
 
 
 def couleur(num):
+    if num == RECAP_NUM:
+        return "#5a6b7b"
     return COULEURS[(num - 1) % len(COULEURS)]
 
 
 def pastille(s):
+    if s.get("recap"):
+        return f'<span class="p" style="--c:{couleur(s["num"])}"><span class="n">R</span></span>'
     sy = f'<span class="sy">{s["symbole"]}</span>' if s["symbole"] else ""
     return f'<span class="p" style="--c:{couleur(s["num"])}">{sy}<span class="n">S{s["num"]}</span></span>'
 
@@ -263,6 +273,7 @@ def completer(seances):
 
 def render(seances, remeds):
     nb_en_ligne = len(seances)
+    recap = find_recap()
     seances = completer(seances)
     par_num = {s["num"]: s for s in seances}
     accueil, autres = None, []
@@ -282,14 +293,9 @@ def render(seances, remeds):
               file=sys.stderr)
 
     # Onglet Séances
-    gauche, droite = deux_colonnes(groupes(seances))
+    gauche, droite = deux_colonnes(groupes(seances + ([recap] if recap else [])))
     p_seances = f'<div class="cols">{colonne(gauche)}{colonne(droite)}</div>'
-    recap = find_recap()
-    if recap:                      # séance récapitulative : carte en tête de l'onglet Séances
-        p_seances = (f'<a class="accueil" href="{esc(recap)}">'
-                     f'<span class="i">↻</span><span><b>Séance récapitulative</b>'
-                     f'<span> · séries d\'entraînement sur l\'analyse (séances 5 à 8)</span></span>'
-                     f'<span class="go2">▶ Slides</span></a>') + p_seances
+
 
     # Onglet Remédiations : rangées par mois de la séance reprise
     gs = [(lab, [(r, s) for s in ss for r in s["remeds"]]) for lab, ss in groupes(seances)]

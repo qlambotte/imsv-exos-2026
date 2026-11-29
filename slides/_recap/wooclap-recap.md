@@ -14,7 +14,7 @@ Ne pas éditer ces trois fichiers à la main : corriger ici, puis relancer le sc
 
 **Format.** `# Série k — Thème (séance N)`, suivi de `Durée : X min` (temps de travail de la série, réglé sur le minuteur des slides) ; `## Ek.n — Titre de l'exercice`, suivi éventuellement du contexte commun (lignes `> `) ; `### (x) — Titre court (Sx · Oy)`, suivi de la question (lignes `> `) et des quatre choix (`- (X)` pour la bonne réponse, `- ( )` sinon). Chaque choix est suivi d'une sous-puce : pour la bonne réponse, le détail de la résolution (montré sur les slides et sur le site) ; pour les autres, l'origine de l'erreur (sur le site seulement, après la séance).
 
-Les **séries B1 à B4** (séances 1 à 4) n'existent que sur le site, sur une page à part (« Récap S1–S4 »), publiée en fin de séance : le script ne les met ni dans l'import Wooclap ni dans les slides, qui se contentent de les annoncer à la fin. La version précédente en huit manches est gardée dans `archive-manches-s5-s8.md`.
+Les **séries B1 à B4 et BF** (séances 1 à 4) n'existent que sur le site, sur une page à part (« Récap S1–S4 »), publiée en fin de séance : le script ne les met ni dans l'import Wooclap ni dans les slides, qui se contentent de les annoncer à la fin. La version précédente en huit manches est gardée dans `archive-manches-s5-s8.md`.
 
 Aucune question ne comporte de figure.
 
@@ -581,7 +581,50 @@ Durée : 8 min
 
 # Série B1 — Langage et raisonnement (séance 1)
 
-## EB.1 — Langage et raisonnement
+## EB1.1 — Une culture de bactéries
+
+> On note $B$ l'ensemble des bactéries d'une culture et, pour $x \in B$, $\alpha(x)$ la proposition « $x$ est résistante à l'antibiotique ».
+
+### (a) — Traduction (S1 · O1)
+
+> Quelle écriture traduit « toutes les bactéries de la culture sont résistantes » ?
+
+- (X) $\forall\, x \in B,\ \alpha(x)$
+  - « Toutes » se traduit par $\forall$, et la propriété $\alpha$ porte sur chaque bactérie $x$ de $B$.
+- ( ) $\exists\, x \in B,\ \alpha(x)$
+  - Cette écriture traduit « au moins une bactérie est résistante ».
+- ( ) $\forall\, x \in B,\ \lnot\alpha(x)$
+  - Cette écriture traduit « aucune bactérie n'est résistante ».
+- ( ) $\exists\, x \in B,\ \lnot\alpha(x)$
+  - Cette écriture traduit « au moins une bactérie n'est pas résistante ».
+
+### (b) — Négation (S1 · O2)
+
+> Quelle est la négation de $\forall\, x \in B,\ \alpha(x)$ ?
+
+- (X) $\exists\, x \in B,\ \lnot\alpha(x)$
+  - La négation échange $\forall$ et $\exists$, et nie la propriété : il suffit d'une bactérie non résistante pour que « toutes sont résistantes » soit faux.
+- ( ) $\forall\, x \in B,\ \lnot\alpha(x)$
+  - Cette proposition dit qu'aucune bactérie n'est résistante : elle est bien plus forte que la négation.
+- ( ) $\exists\, x \in B,\ \alpha(x)$
+  - Le quantificateur a changé, mais la propriété n'a pas été niée.
+- ( ) $\lnot\big(\exists\, x \in B,\ \alpha(x)\big)$
+  - Cette proposition dit, elle aussi, qu'aucune bactérie n'est résistante.
+
+### (c) — Réfuter (S1 · O3)
+
+> Pour réfuter « toutes les bactéries de la culture sont résistantes », que suffit-il de faire ?
+
+- (X) Trouver une bactérie de la culture qui n'est pas résistante.
+  - Un seul contre-exemple suffit à réfuter une affirmation « pour tout ».
+- ( ) Montrer qu'aucune bactérie de la culture n'est résistante.
+  - C'est beaucoup plus que nécessaire : une seule bactérie non résistante suffit.
+- ( ) Trouver une bactérie de la culture qui est résistante.
+  - C'est un exemple : il ne contredit pas l'affirmation.
+- ( ) Tester les bactéries une à une, jusqu'à la dernière.
+  - C'est inutile : dès qu'on trouve une bactérie non résistante, l'affirmation est réfutée.
+
+## EB1.2 — Négations et ensembles
 
 ### (a) — Négation d'un énoncé quantifié (S1 · O1)
 
@@ -609,7 +652,35 @@ Durée : 8 min
 - ( ) $\alpha \land \beta$
   - Le connecteur a changé, mais les propositions n'ont pas été niées.
 
-### (c) — Exemple ou preuve (S1 · O3)
+### (c) — Différence d'ensembles (S1 · O2)
+
+> Soit $A = \{1, 2, 3, 4, 6, 12\}$ l'ensemble des diviseurs de $12$ et $D = \{1, 2, 4, 8\}$ celui des diviseurs de $8$. Quel est l'ensemble $A \setminus D$ ?
+
+- (X) $\{3, 6, 12\}$
+  - On garde les éléments de $A$ qui n'appartiennent pas à $D$.
+- ( ) $\{8\}$
+  - C'est $D \setminus A$ : l'ordre est inversé.
+- ( ) $\{1, 2, 4\}$
+  - Ce sont les éléments communs à $A$ et à $D$, ceux qu'on retire justement.
+- ( ) $\{3, 6, 8, 12\}$
+  - $8$ n'est pas un élément de $A$ : il ne peut pas appartenir à $A \setminus D$.
+
+### (d) — Inclusion (S1 · O2)
+
+> Avec $A = \{1, 2, 3, 4, 6, 12\}$ et $D = \{1, 2, 4, 8\}$, quelle affirmation est correcte ?
+
+- (X) $D \subseteq A$ est faux : $8$ appartient à $D$, mais pas à $A$.
+  - Pour que $D \subseteq A$, il faut que chaque élément de $D$ appartienne à $A$. Le contre-exemple $8$ suffit à le réfuter.
+- ( ) $D \subseteq A$ est vrai : $1$, $2$ et $4$ appartiennent à $A$.
+  - Il faut que tous les éléments de $D$ appartiennent à $A$, y compris $8$.
+- ( ) $A \subseteq D$ est vrai.
+  - $3$ appartient à $A$, mais pas à $D$.
+- ( ) $D \subseteq A$ est faux, car $A$ a plus d'éléments que $D$.
+  - Le nombre d'éléments ne décide pas d'une inclusion : seule compte l'appartenance de chaque élément.
+
+## EB1.3 — Démontrer ou réfuter
+
+### (a) — Exemple ou preuve (S1 · O3)
 
 > Pour l'affirmation « pour tout naturel $n$, $n^{2} + n$ est pair », on vérifie qu'elle est vraie pour $n = 1$, $n = 2$ et $n = 3$. Qu'a-t-on fait ?
 
@@ -622,7 +693,7 @@ Durée : 8 min
 - ( ) On n'a rien appris sur l'affirmation.
   - Les exemples ne prouvent rien, mais ils rendent l'affirmation plausible et peuvent suggérer une preuve.
 
-### (d) — Trouver un contre-exemple (S1 · O2)
+### (b) — Trouver un contre-exemple (S1 · O2)
 
 > L'affirmation $\forall\, x \in \mathbb{R},\ x^{2} > x$ est fausse. Quelle valeur de $x$ est un contre-exemple ?
 
@@ -635,11 +706,24 @@ Durée : 8 min
 - ( ) $x = -1$
   - $(-1)^{2} = 1 > -1$ : l'affirmation est vraie pour cette valeur.
 
+### (c) — Démontrer une existence (S1 · O3)
+
+> Pour démontrer $\exists\, x \in \mathbb{R},\ x^{2} = 2x$, que suffit-il de faire ?
+
+- (X) Donner une valeur qui convient, par exemple $x = 2$.
+  - Pour une affirmation « il existe », un seul exemple vérifié suffit : $2^{2} = 4 = 2 \cdot 2$.
+- ( ) Vérifier l'égalité pour tous les réels.
+  - Ce serait nécessaire pour « pour tout », et c'est d'ailleurs faux : $1^{2} \neq 2 \cdot 1$.
+- ( ) Trouver un contre-exemple.
+  - Un contre-exemple sert à réfuter une affirmation « pour tout » ; ici, on veut démontrer une existence.
+- ( ) Rien : l'égalité n'est pas vraie pour tous les réels, donc l'affirmation est fausse.
+  - « Il existe » demande seulement que l'égalité soit vraie pour au moins un réel.
+
 ---
 
 # Série B2 — Calcul fiable et trigonométrie (séance 2)
 
-## EB.2 — Calcul fiable et trigonométrie
+## EB2.1 — Calculer sans calculatrice
 
 ### (a) — Puissances (S2 · O1)
 
@@ -654,7 +738,20 @@ Durée : 8 min
 - ( ) $16$
   - Le signe de $-5$ s'est perdu : $2^{3 + 5 - 4} = 2^{4}$.
 
-### (b) — Pourcentage (S2 · O2)
+### (b) — Fractions (S2 · O1)
+
+> Que vaut $\left(\dfrac{2}{3} - \dfrac{1}{4}\right) \div \dfrac{5}{6}$ ?
+
+- (X) $\dfrac{1}{2}$
+  - $\dfrac{2}{3} - \dfrac{1}{4} = \dfrac{8}{12} - \dfrac{3}{12} = \dfrac{5}{12}$. Diviser par $\dfrac{5}{6}$, c'est multiplier par $\dfrac{6}{5}$ : $\dfrac{5}{12} \cdot \dfrac{6}{5} = \dfrac{1}{2}$.
+- ( ) $\dfrac{25}{72}$
+  - On a multiplié par $\dfrac{5}{6}$ au lieu de diviser.
+- ( ) $\dfrac{1}{10}$
+  - On a soustrait les numérateurs sans réduire au même dénominateur : $\dfrac{2}{3} - \dfrac{1}{4}$ vaut $\dfrac{5}{12}$, pas $\dfrac{1}{12}$.
+- ( ) $2$
+  - Le quotient est inversé : on a calculé $\dfrac{5}{6} \div \dfrac{5}{12}$.
+
+### (c) — Pourcentage (S2 · O2)
 
 > Que vaut $0{,}4\,\%$ de $250$ ?
 
@@ -667,7 +764,52 @@ Durée : 8 min
 - ( ) $0{,}1$
   - C'est $0{,}04\,\%$ de $250$ : un facteur $10$ de moins.
 
-### (c) — Ordre de grandeur (S2 · O3)
+## EB2.2 — Une solution saline
+
+> Une solution saline à $0{,}9\,\%$ contient $0{,}9$ g de sel pour $100$ g de solution.
+
+### (a) — Masse de sel (S2 · O2)
+
+> Quelle masse de sel contiennent $500$ g de cette solution ?
+
+- (X) $4{,}5$ g
+  - $0{,}9\,\%$ de $500$ g : $0{,}009 \cdot 500 = 4{,}5$ g.
+- ( ) $0{,}45$ g
+  - Il manque un facteur $10$ : $500$ g, c'est $5$ fois $100$ g, donc $5 \cdot 0{,}9 = 4{,}5$ g.
+- ( ) $45$ g
+  - Un facteur $10$ de trop : $45$ g, ce serait $9\,\%$ de $500$ g.
+- ( ) $450$ g
+  - On a oublié de diviser par $100$ : $0{,}9\,\% = 0{,}009$.
+
+### (b) — Dilution (S2 · O3)
+
+> On ajoute de l'eau à ces $500$ g de solution jusqu'à obtenir $1000$ g. Quelle est la nouvelle concentration ?
+
+- (X) $0{,}45\,\%$
+  - La masse de sel ne change pas : $4{,}5$ g pour $1000$ g de solution, soit $0{,}45\,\%$.
+- ( ) $0{,}9\,\%$
+  - L'eau ajoutée dilue la solution : la concentration diminue.
+- ( ) $1{,}8\,\%$
+  - On a multiplié par $2$ au lieu de diviser : la même masse de sel est répartie dans deux fois plus de solution.
+- ( ) $0{,}4\,\%$
+  - On a soustrait $0{,}5$ au lieu de diviser par $2$.
+
+### (c) — Fraction et pourcentage (S2 · O2)
+
+> Quelle fraction est égale à $0{,}45\,\%$ ?
+
+- (X) $\dfrac{9}{2000}$
+  - $0{,}45\,\% = \dfrac{0{,}45}{100} = \dfrac{45}{10\,000} = \dfrac{9}{2000}$.
+- ( ) $\dfrac{9}{20}$
+  - C'est $45\,\%$.
+- ( ) $\dfrac{9}{200}$
+  - C'est $4{,}5\,\%$.
+- ( ) $\dfrac{9}{20\,000}$
+  - C'est $0{,}045\,\%$.
+
+## EB2.3 — Ordres de grandeur et trigonométrie
+
+### (a) — Ordre de grandeur (S2 · O3)
 
 > Une cellule mesure environ $10$ µm de diamètre. Combien de cellules faut-il aligner pour couvrir $1$ cm ?
 
@@ -680,7 +822,7 @@ Durée : 8 min
 - ( ) $100\,000$
   - On a converti $1$ m $= 10^{6}$ µm au lieu de $1$ cm.
 
-### (d) — Cercle trigonométrique (S2 · O4)
+### (b) — Cercle trigonométrique (S2 · O4)
 
 > Que vaut $\cos\left(\dfrac{2\pi}{3}\right)$ ?
 
@@ -693,7 +835,7 @@ Durée : 8 min
 - ( ) $\dfrac{\sqrt{3}}{2}$
   - C'est $\sin\left(\dfrac{2\pi}{3}\right)$ : on a lu l'ordonnée au lieu de l'abscisse.
 
-### (e) — Valeurs remarquables (S2 · O4)
+### (c) — Valeurs remarquables (S2 · O4)
 
 > Que vaut $\sin\left(\dfrac{\pi}{6}\right) + \cos\left(\dfrac{\pi}{3}\right)$ ?
 
@@ -710,7 +852,91 @@ Durée : 8 min
 
 # Série B3 — Équations, proportions et géométrie analytique (séance 3)
 
-## EB.3 — Équations, proportions et géométrie analytique
+## EB3.1 — Préparer un mélange
+
+> Pour préparer $10$ mL d'une solution à $32\,\%$, on mélange $x$ mL d'une solution à $20\,\%$ et $y$ mL d'une solution à $50\,\%$.
+
+### (a) — Mise en équation (S3 · O1)
+
+> Quel système traduit la situation ?
+
+- (X) $\begin{cases} x + y = 10, \\ 0{,}2\,x + 0{,}5\,y = 3{,}2. \end{cases}$
+  - La première équation porte sur les volumes. La seconde porte sur le produit dissous : $20\,\%$ de $x$, plus $50\,\%$ de $y$, doivent donner $32\,\%$ de $10$ mL, soit $3{,}2$ mL.
+- ( ) $\begin{cases} x + y = 10, \\ 0{,}2\,x + 0{,}5\,y = 32. \end{cases}$
+  - Le second membre doit être $32\,\%$ de $10$ mL, soit $3{,}2$, et non $32$.
+- ( ) $\begin{cases} x + y = 32, \\ 0{,}2\,x + 0{,}5\,y = 10. \end{cases}$
+  - Les seconds membres sont échangés : le volume total vaut $10$ mL.
+- ( ) $\begin{cases} x + y = 10, \\ 20\,x + 50\,y = 32. \end{cases}$
+  - Il faut comparer des quantités de produit : $20\,x + 50\,y$ doit valoir $32 \cdot 10 = 320$, pas $32$.
+
+### (b) — Résolution (S3 · O2)
+
+> Quelle est la solution du système ?
+
+- (X) $x = 6$ et $y = 4$
+  - De $x = 10 - y$, on tire $0{,}2(10 - y) + 0{,}5\,y = 3{,}2$, soit $2 + 0{,}3\,y = 3{,}2$, donc $y = 4$ et $x = 6$.
+- ( ) $x = 4$ et $y = 6$
+  - Les valeurs sont échangées : $0{,}2 \cdot 4 + 0{,}5 \cdot 6 = 3{,}8 \neq 3{,}2$.
+- ( ) $x = 5$ et $y = 5$
+  - Un mélange moitié-moitié donne $35\,\%$, pas $32\,\%$ : $0{,}2 \cdot 5 + 0{,}5 \cdot 5 = 3{,}5$.
+- ( ) $x = 7$ et $y = 3$
+  - $0{,}2 \cdot 7 + 0{,}5 \cdot 3 = 2{,}9 \neq 3{,}2$.
+
+### (c) — Interpréter la solution (S3 · O3)
+
+> On veut maintenant $10$ mL d'une solution à $60\,\%$, avec les mêmes solutions de départ. Que donne le système ?
+
+- (X) Une solution avec $x < 0$ : ce mélange est impossible.
+  - Le système donne $y = \dfrac{40}{3}$ et $x = -\dfrac{10}{3}$. Un volume ne peut pas être négatif : en mélangeant des solutions à $20\,\%$ et à $50\,\%$, on ne dépasse jamais $50\,\%$.
+- ( ) $x = 0$ et $y = 10$
+  - Avec la seule solution à $50\,\%$, on obtient $50\,\%$, pas $60\,\%$.
+- ( ) Aucune solution : le système n'en a pas.
+  - Le système a une solution, $x = -\dfrac{10}{3}$ et $y = \dfrac{40}{3}$ ; c'est son sens dans le contexte qui pose problème.
+- ( ) $x = 2$ et $y = 8$
+  - $0{,}2 \cdot 2 + 0{,}5 \cdot 8 = 4{,}4$ : ce mélange est à $44\,\%$.
+
+## EB3.2 — Droites
+
+### (a) — Droite par deux points (S3 · O4)
+
+> Quelle est l'équation de la droite passant par $(1, 2)$ et $(3, 8)$ ?
+
+- (X) $y = 3x - 1$
+  - La pente vaut $\dfrac{8 - 2}{3 - 1} = 3$. La droite passe par $(1, 2)$, donc l'ordonnée à l'origine vaut $2 - 3 \cdot 1 = -1$.
+- ( ) $y = 3x + 2$
+  - On a pris l'ordonnée du premier point comme ordonnée à l'origine. Or $(1, 2)$ n'est pas sur l'axe vertical.
+- ( ) $y = \dfrac{1}{3}x + \dfrac{5}{3}$
+  - Le quotient est inversé : la pente est la variation de $y$ divisée par la variation de $x$.
+- ( ) $y = 6x - 4$
+  - On a oublié de diviser par la variation de $x$, qui vaut $2$.
+
+### (b) — Intersection de deux droites (S3 · O4)
+
+> En quel point les droites d'équations $y = 3x - 1$ et $y = -x + 7$ se coupent-elles ?
+
+- (X) $(2, 5)$
+  - $3x - 1 = -x + 7$ donne $4x = 8$, donc $x = 2$, puis $y = 3 \cdot 2 - 1 = 5$.
+- ( ) $(5, 2)$
+  - Les coordonnées sont échangées.
+- ( ) $(4, 11)$
+  - Erreur en regroupant les termes en $x$ : $3x - 1 = -x + 7$ donne $3x + x = 8$, pas $3x - x = 8$.
+- ( ) $(0, 7)$
+  - C'est le point d'intersection de la seconde droite avec l'axe des ordonnées.
+
+### (c) — Intersection avec l'axe des abscisses (S3 · O4)
+
+> En quel point la droite d'équation $y = 3x - 1$ coupe-t-elle l'axe des abscisses ?
+
+- (X) $\left(\dfrac{1}{3}, 0\right)$
+  - Sur l'axe des abscisses, $y = 0$ : $3x - 1 = 0$ donne $x = \dfrac{1}{3}$.
+- ( ) $(0, -1)$
+  - C'est l'intersection avec l'axe des ordonnées.
+- ( ) $\left(-\dfrac{1}{3}, 0\right)$
+  - Erreur de signe : $3x = 1$ donne $x = \dfrac{1}{3}$.
+- ( ) $(3, 0)$
+  - $3$ est la pente, pas l'abscisse du point.
+
+## EB3.3 — Équations et inéquations
 
 ### (a) — Équation du premier degré (S3 · O2)
 
@@ -738,20 +964,7 @@ Durée : 8 min
 - ( ) $x < -4$
   - On a ajouté $1$ au lieu de le soustraire : $-2x > 8$.
 
-### (c) — Droite par deux points (S3 · O4)
-
-> Quelle est l'équation de la droite passant par $(1, 2)$ et $(3, 8)$ ?
-
-- (X) $y = 3x - 1$
-  - La pente vaut $\dfrac{8 - 2}{3 - 1} = 3$. La droite passe par $(1, 2)$, donc l'ordonnée à l'origine vaut $2 - 3 \cdot 1 = -1$.
-- ( ) $y = 3x + 2$
-  - On a pris l'ordonnée du premier point comme ordonnée à l'origine. Or $(1, 2)$ n'est pas sur l'axe vertical.
-- ( ) $y = \dfrac{1}{3}x + \dfrac{5}{3}$
-  - Le quotient est inversé : la pente est la variation de $y$ divisée par la variation de $x$.
-- ( ) $y = 6x - 4$
-  - On a oublié de diviser par la variation de $x$, qui vaut $2$.
-
-### (d) — Second degré (S3 · O5)
+### (c) — Second degré (S3 · O5)
 
 > Quelles sont les solutions de $2x^{2} - 3x + 1 = 0$ ?
 
@@ -764,24 +977,24 @@ Durée : 8 min
 - ( ) Aucune solution réelle
   - $\Delta = 1 > 0$. On a sans doute calculé $-3^{2} = -9$ au lieu de $(-3)^{2} = 9$.
 
-### (e) — Système (S3 · O2)
+### (d) — Signe du discriminant (S3 · O5)
 
-> Quelle est la solution du système formé par $x + y = 7$ et $x - y = 1$ ?
+> Pour quelles valeurs de $k$ l'équation $x^{2} - 4x + k = 0$ a-t-elle deux solutions réelles distinctes ?
 
-- (X) $x = 4$ et $y = 3$
-  - En additionnant les équations, $2x = 8$. Puis $y = 7 - 4$.
-- ( ) $x = 3$ et $y = 4$
-  - Les valeurs sont échangées : $3 - 4 = -1$, pas $1$.
-- ( ) $x = 8$ et $y = -1$
-  - On s'est arrêté à $2x = 8$ sans diviser par $2$.
-- ( ) $x = 4$ et $y = -3$
-  - Erreur de signe sur $y$ : $4 + (-3) = 1$, pas $7$.
+- (X) $k < 4$
+  - Il faut $\Delta = 16 - 4k > 0$, c'est-à-dire $k < 4$.
+- ( ) $k > 4$
+  - Le sens de l'inégalité est inversé : $16 - 4k > 0$ donne $k < 4$.
+- ( ) $k = 4$
+  - Pour $k = 4$, $\Delta = 0$ : l'équation n'a qu'une solution.
+- ( ) $k < 16$
+  - On a oublié le facteur $4$ : $\Delta = (-4)^{2} - 4 \cdot 1 \cdot k = 16 - 4k$.
 
 ---
 
 # Série B4 — Vecteurs et systèmes de coordonnées (séance 4)
 
-## EB.4 — Vecteurs et systèmes de coordonnées
+## EB4.1 — Calculer avec des vecteurs
 
 ### (a) — Combinaison de vecteurs (S4 · O2)
 
@@ -822,7 +1035,65 @@ Durée : 8 min
 - ( ) $25$
   - On a oublié la racine carrée.
 
-### (d) — Produit vectoriel (S4 · O2)
+## EB4.2 — Le trajet d'une fourmi
+
+> Une fourmi part du point $O$, parcourt $3$ m vers l'est, puis $4$ m vers le nord. L'axe des abscisses est orienté vers l'est, l'axe des ordonnées vers le nord, et l'unité est le mètre.
+
+### (a) — Vecteur déplacement (S4 · O1)
+
+> Quelles sont les coordonnées du vecteur déplacement total de la fourmi ?
+
+- (X) $(3, 4)$
+  - Le déplacement total est la somme des deux déplacements : $(3, 0) + (0, 4) = (3, 4)$.
+- ( ) $(4, 3)$
+  - Les composantes sont échangées : l'est correspond aux abscisses.
+- ( ) $(7, 0)$
+  - On a additionné les longueurs, alors que les deux déplacements n'ont pas la même direction.
+- ( ) $(3, -4)$
+  - Le nord correspond aux ordonnées positives.
+
+### (b) — Distance (S4 · O3)
+
+> À quelle distance de $O$ la fourmi se trouve-t-elle ?
+
+- (X) $5$ m
+  - C'est la norme du déplacement total : $\sqrt{3^{2} + 4^{2}} = \sqrt{25} = 5$.
+- ( ) $7$ m
+  - C'est la longueur du trajet, pas la distance à $O$.
+- ( ) $25$ m
+  - On a oublié la racine carrée.
+- ( ) $1$ m
+  - On a soustrait les longueurs : la norme se calcule avec les carrés des composantes.
+
+### (c) — Vecteur opposé (S4 · O2)
+
+> Quel vecteur ramène la fourmi en $O$ en ligne droite ?
+
+- (X) $(-3, -4)$
+  - C'est l'opposé du déplacement total : $(3, 4) + (-3, -4) = (0, 0)$.
+- ( ) $(3, 4)$
+  - C'est le déplacement aller : il éloigne encore la fourmi de $O$.
+- ( ) $(-3, 4)$
+  - Seule la première composante a changé de signe.
+- ( ) $(4, 3)$
+  - Les composantes sont échangées, et le sens n'est pas inversé.
+
+## EB4.3 — Produits de vecteurs
+
+### (a) — Vecteurs orthogonaux (S4 · O2)
+
+> Pour quelle valeur de $k$ les vecteurs $(2, k)$ et $(3, -6)$ sont-ils orthogonaux ?
+
+- (X) $k = 1$
+  - Le produit scalaire doit être nul : $2 \cdot 3 + k \cdot (-6) = 6 - 6k = 0$.
+- ( ) $k = -4$
+  - C'est la valeur pour laquelle les vecteurs sont colinéaires, pas orthogonaux.
+- ( ) $k = -1$
+  - Erreur de signe : $k \cdot (-6) = -6k$.
+- ( ) $k = 0$
+  - $(2, 0) \cdot (3, -6) = 6 \neq 0$.
+
+### (b) — Produit vectoriel (S4 · O2)
 
 > Que vaut $(1, 0, 0) \times (0, 1, 0)$ ?
 
@@ -835,15 +1106,88 @@ Durée : 8 min
 - ( ) $(1, 1, 0)$
   - On a additionné les deux vecteurs.
 
-### (e) — Vecteurs orthogonaux (S4 · O2)
+### (c) — Travail d'une force (S4 · O2)
 
-> Pour quelle valeur de $k$ les vecteurs $(2, k)$ et $(3, -6)$ sont-ils orthogonaux ?
+> Une force $\vec F = (2, 1)$, en newtons, déplace un objet selon le vecteur $\vec d = (3, -2)$, en mètres. Le travail de la force vaut $W = \vec F \cdot \vec d$. Que vaut $W$ ?
 
-- (X) $k = 1$
-  - Le produit scalaire doit être nul : $2 \cdot 3 + k \cdot (-6) = 6 - 6k = 0$.
-- ( ) $k = -4$
-  - C'est la valeur pour laquelle les vecteurs sont colinéaires, pas orthogonaux.
-- ( ) $k = -1$
-  - Erreur de signe : $k \cdot (-6) = -6k$.
-- ( ) $k = 0$
-  - $(2, 0) \cdot (3, -6) = 6 \neq 0$.
+- (X) $4$ J
+  - $W = 2 \cdot 3 + 1 \cdot (-2) = 6 - 2 = 4$.
+- ( ) $8$ J
+  - Erreur de signe : $1 \cdot (-2) = -2$.
+- ( ) $(6, -2)$
+  - Le produit scalaire est un nombre, pas un vecteur : on additionne les produits des composantes.
+- ( ) $-7$ J
+  - On a multiplié les composantes en croix : $2 \cdot (-2) - 1 \cdot 3$.
+
+---
+
+# Série BF — Une situation à modéliser (séances 1 à 3)
+
+## EBF.1 — Deux plants qui grandissent
+
+> Deux plants poussent côte à côte. Le premier mesure $10$ cm et grandit de $2$ cm par semaine ; le second mesure $4$ cm et grandit de $3{,}5$ cm par semaine. On note $h_1(s)$ et $h_2(s)$ leurs hauteurs, en cm, après $s$ semaines.
+
+### (a) — Modélisation (S3 · O1)
+
+> Quelle expression donne $h_1(s)$ ?
+
+- (X) $h_1(s) = 10 + 2s$
+  - On part de $10$ cm et on ajoute $2$ cm par semaine.
+- ( ) $h_1(s) = 2 + 10s$
+  - La hauteur initiale et la croissance hebdomadaire sont échangées : $h_1(0)$ vaudrait $2$.
+- ( ) $h_1(s) = 12s$
+  - On a additionné la hauteur initiale et la croissance hebdomadaire : $h_1(0)$ vaudrait $0$.
+- ( ) $h_1(s) = 10 + s$
+  - Le plant grandit de $2$ cm par semaine, pas de $1$ cm.
+
+### (b) — Résoudre une équation (S3 · O2)
+
+> Après combien de semaines les deux plants ont-ils la même hauteur ?
+
+- (X) $4$
+  - $10 + 2s = 4 + 3{,}5\,s$ donne $6 = 1{,}5\,s$, donc $s = 4$.
+- ( ) $6$
+  - $6$ cm est l'écart initial : il faut le diviser par l'écart de croissance, $1{,}5$ cm par semaine.
+- ( ) $1{,}5$
+  - $1{,}5$ cm par semaine est l'écart de croissance, pas une durée.
+- ( ) $12$
+  - On a divisé $6$ par $0{,}5$ au lieu de $1{,}5$.
+
+### (c) — Interpréter la solution (S3 · O3)
+
+> Quelle hauteur les deux plants ont-ils alors ?
+
+- (X) $18$ cm
+  - $h_1(4) = 10 + 2 \cdot 4 = 18$, et $h_2(4) = 4 + 3{,}5 \cdot 4 = 18$ : le contrôle confirme la réponse.
+- ( ) $14$ cm
+  - On a ajouté $s$ au lieu de $2s$ : $10 + 4$.
+- ( ) $8$ cm
+  - C'est ce que le premier plant a gagné, pas sa hauteur.
+- ( ) $12$ cm
+  - On a mélangé les deux plants : $4 + 2 \cdot 4$.
+
+### (d) — Pourcentage (S2 · O2)
+
+> De combien de pourcents le premier plant a-t-il grandi pendant ces $4$ semaines ?
+
+- (X) $80\,\%$
+  - Il a gagné $8$ cm sur $10$ cm : $\dfrac{8}{10} = 80\,\%$.
+- ( ) $8\,\%$
+  - On a divisé par $100$ au lieu de diviser par la hauteur initiale.
+- ( ) $44\,\%$
+  - On a divisé par la hauteur finale, $18$ cm : un pourcentage d'augmentation se rapporte à la valeur initiale.
+- ( ) $180\,\%$
+  - C'est la hauteur finale exprimée en pourcentage de la hauteur initiale, pas l'augmentation.
+
+### (e) — Démontrer une affirmation (S1 · O2)
+
+> L'affirmation $\forall\, s \geq 4,\ h_2(s) \geq h_1(s)$ est-elle vraie ?
+
+- (X) Oui : $h_2(s) - h_1(s) = 1{,}5\,(s - 4) \geq 0$ pour tout $s \geq 4$.
+  - Le calcul littéral traite toutes les valeurs de $s$ à la fois : c'est une preuve.
+- ( ) Non : en $s = 0$, $h_2(0) < h_1(0)$.
+  - $s = 0$ n'est pas concerné : l'affirmation porte seulement sur $s \geq 4$.
+- ( ) Oui, car elle est vérifiée pour $s = 4$ et pour $s = 10$.
+  - Deux exemples ne démontrent pas une affirmation « pour tout ».
+- ( ) On ne peut pas le savoir sans tester toutes les valeurs de $s$.
+  - Un calcul littéral permet de conclure pour toutes les valeurs à la fois.

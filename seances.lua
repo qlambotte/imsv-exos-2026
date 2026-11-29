@@ -1,6 +1,7 @@
 -- seances.lua — remplit le tableau d'accueil (Div #seances) avec TOUTES les séances :
 --   en ligne (dossier seanceNN)  -> nom cliquable + « ✅ en ligne » (ou l'étiquette) ;
 --   en préparation (_seanceNN)   -> nom en texte simple (SANS lien) + « 🚧 En préparation — … ».
+--   séance récapitulative (seances/recap ou _recap, non numérotée) : dernière ligne, même logique.
 -- L'étiquette « en préparation » vient de _seances-statut.yml (num: étiquette).
 
 local function file_exists(p)
@@ -63,6 +64,12 @@ local function collect()
     end
   end
   table.sort(rows, function(a, b) return a.order < b.order end)
+  -- séance récapitulative (non numérotée) : dernière ligne, en ligne (seances/recap) ou en préparation (_recap)
+  local rc_on, rc_off = "seances/recap/index.qmd", "seances/_recap/index.qmd"
+  if file_exists(rc_on) or file_exists(rc_off) then
+    rows[#rows+1] = { nn = nil, order = "—", title = "Séance récapitulative",
+                      on = file_exists(rc_on), label = nil, href = "seances/recap/index.html" }
+  end
   return rows
 end
 
@@ -75,7 +82,7 @@ local function build_html(rows)
   for _, r in ipairs(rows) do
     local name, corr
     if r.on then
-      name = '<a href="seances/seance' .. r.nn .. '/index.html">' .. esc(r.title) .. '</a>'
+      name = '<a href="' .. (r.href or ('seances/seance' .. r.nn .. '/index.html')) .. '">' .. esc(r.title) .. '</a>'
       corr = r.label and ('<span class="stx">🔎 ' .. esc(r.label) .. '</span>') or '✅ en ligne'
     else
       name = '<span class="stx">' .. esc(r.title) .. '</span>'

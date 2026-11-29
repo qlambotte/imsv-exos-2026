@@ -5,82 +5,210 @@
 ::: {.qcm}
 
 ::: {.callout-caution .exo title="Exercice|Entraînement|1|S1"}
+On note $B$ l'ensemble des bactéries d'une culture et, pour $x \in B$, $\alpha(x)$ la proposition « $x$ est résistante à l'antibiotique ».
+
 ::: {.qcm-q data-correct="2"}
+**(a)** Quelle écriture traduit « toutes les bactéries de la culture sont résistantes » ?
+
+::: {.qcm-choix}
+- $\exists\, x \in B,\ \alpha(x)$
+- $\forall\, x \in B,\ \alpha(x)$
+- $\forall\, x \in B,\ \lnot\alpha(x)$
+- $\exists\, x \in B,\ \lnot\alpha(x)$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\exists\, x \in B,\ \alpha(x)$ — **Faux.** Cette écriture traduit « au moins une bactérie est résistante ».
+- $\forall\, x \in B,\ \alpha(x)$ — **Bonne réponse.** « Toutes » se traduit par $\forall$, et la propriété $\alpha$ porte sur chaque bactérie $x$ de $B$.
+- $\forall\, x \in B,\ \lnot\alpha(x)$ — **Faux.** Cette écriture traduit « aucune bactérie n'est résistante ».
+- $\exists\, x \in B,\ \lnot\alpha(x)$ — **Faux.** Cette écriture traduit « au moins une bactérie n'est pas résistante ».
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(b)** Quelle est la négation de $\forall\, x \in B,\ \alpha(x)$ ?
+
+::: {.qcm-choix}
+- $\forall\, x \in B,\ \lnot\alpha(x)$
+- $\exists\, x \in B,\ \alpha(x)$
+- $\exists\, x \in B,\ \lnot\alpha(x)$
+- $\lnot\big(\exists\, x \in B,\ \alpha(x)\big)$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\forall\, x \in B,\ \lnot\alpha(x)$ — **Faux.** Cette proposition dit qu'aucune bactérie n'est résistante : elle est bien plus forte que la négation.
+- $\exists\, x \in B,\ \alpha(x)$ — **Faux.** Le quantificateur a changé, mais la propriété n'a pas été niée.
+- $\exists\, x \in B,\ \lnot\alpha(x)$ — **Bonne réponse.** La négation échange $\forall$ et $\exists$, et nie la propriété : il suffit d'une bactérie non résistante pour que « toutes sont résistantes » soit faux.
+- $\lnot\big(\exists\, x \in B,\ \alpha(x)\big)$ — **Faux.** Cette proposition dit, elle aussi, qu'aucune bactérie n'est résistante.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(c)** Pour réfuter « toutes les bactéries de la culture sont résistantes », que suffit-il de faire ?
+
+::: {.qcm-choix}
+- Montrer qu'aucune bactérie de la culture n'est résistante.
+- Trouver une bactérie de la culture qui est résistante.
+- Tester les bactéries une à une, jusqu'à la dernière.
+- Trouver une bactérie de la culture qui n'est pas résistante.
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- Montrer qu'aucune bactérie de la culture n'est résistante — **Faux.** C'est beaucoup plus que nécessaire : une seule bactérie non résistante suffit.
+- Trouver une bactérie de la culture qui est résistante — **Faux.** C'est un exemple : il ne contredit pas l'affirmation.
+- Tester les bactéries une à une, jusqu'à la dernière — **Faux.** C'est inutile : dès qu'on trouve une bactérie non résistante, l'affirmation est réfutée.
+- Trouver une bactérie de la culture qui n'est pas résistante — **Bonne réponse.** Un seul contre-exemple suffit à réfuter une affirmation « pour tout ».
+:::
+:::
+:::
+
+:::
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S1"}
+::: {.qcm-q data-correct="1"}
 **(a)** Quelle est la négation de $\forall\, x \in \mathbb{R},\ x^{2} \geq 0$ ?
 
 ::: {.qcm-choix}
-- $\forall\, x \in \mathbb{R},\ x^{2} < 0$
 - $\exists\, x \in \mathbb{R},\ x^{2} < 0$
+- $\forall\, x \in \mathbb{R},\ x^{2} < 0$
 - $\exists\, x \in \mathbb{R},\ x^{2} \leq 0$
 - $\exists\, x \in \mathbb{R},\ x^{2} \geq 0$
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
-- $\forall\, x \in \mathbb{R},\ x^{2} < 0$ — **Faux.** Le quantificateur n'a pas changé. Pour contredire « pour tout », il suffit d'un seul $x$.
 - $\exists\, x \in \mathbb{R},\ x^{2} < 0$ — **Bonne réponse.** La négation échange $\forall$ et $\exists$, et nie la propriété : le contraire de $x^{2} \geq 0$ est $x^{2} < 0$.
+- $\forall\, x \in \mathbb{R},\ x^{2} < 0$ — **Faux.** Le quantificateur n'a pas changé. Pour contredire « pour tout », il suffit d'un seul $x$.
 - $\exists\, x \in \mathbb{R},\ x^{2} \leq 0$ — **Faux.** Le contraire de $\geq$ est $<$, pas $\leq$ : l'égalité $x^{2} = 0$ ne contredit pas $x^{2} \geq 0$.
 - $\exists\, x \in \mathbb{R},\ x^{2} \geq 0$ — **Faux.** Seul le quantificateur a changé. La propriété doit aussi être niée.
 :::
 :::
 :::
 
-::: {.qcm-q data-correct="3"}
+::: {.qcm-q data-correct="2"}
 **(b)** Quelle proposition est équivalente à $\lnot(\alpha \lor \beta)$ ?
 
 ::: {.qcm-choix}
 - $\lnot\alpha \lor \lnot\beta$
-- $\lnot\alpha \lor \beta$
 - $\lnot\alpha \land \lnot\beta$
+- $\lnot\alpha \lor \beta$
 - $\alpha \land \beta$
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
 - $\lnot\alpha \lor \lnot\beta$ — **Faux.** C'est la négation de $\alpha \land \beta$. Le connecteur doit changer.
-- $\lnot\alpha \lor \beta$ — **Faux.** Seule $\alpha$ a été niée, et le connecteur n'a pas changé.
 - $\lnot\alpha \land \lnot\beta$ — **Bonne réponse.** Nier « $\alpha$ ou $\beta$ », c'est dire qu'aucune des deux n'est vraie : le $\lor$ devient un $\land$ et chaque proposition est niée.
+- $\lnot\alpha \lor \beta$ — **Faux.** Seule $\alpha$ a été niée, et le connecteur n'a pas changé.
 - $\alpha \land \beta$ — **Faux.** Le connecteur a changé, mais les propositions n'ont pas été niées.
 :::
 :::
 :::
 
-::: {.qcm-q data-correct="4"}
-**(c)** Pour l'affirmation « pour tout naturel $n$, $n^{2} + n$ est pair », on vérifie qu'elle est vraie pour $n = 1$, $n = 2$ et $n = 3$. Qu'a-t-on fait ?
+::: {.qcm-q data-correct="3"}
+**(c)** Soit $A = \{1, 2, 3, 4, 6, 12\}$ l'ensemble des diviseurs de $12$ et $D = \{1, 2, 4, 8\}$ celui des diviseurs de $8$. Quel est l'ensemble $A \setminus D$ ?
 
 ::: {.qcm-choix}
-- On a démontré l'affirmation.
-- On a réfuté l'affirmation.
-- On n'a rien appris sur l'affirmation.
-- On a donné des exemples, pas une preuve.
+- $\{8\}$
+- $\{1, 2, 4\}$
+- $\{3, 6, 12\}$
+- $\{3, 6, 8, 12\}$
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
+- $\{8\}$ — **Faux.** C'est $D \setminus A$ : l'ordre est inversé.
+- $\{1, 2, 4\}$ — **Faux.** Ce sont les éléments communs à $A$ et à $D$, ceux qu'on retire justement.
+- $\{3, 6, 12\}$ — **Bonne réponse.** On garde les éléments de $A$ qui n'appartiennent pas à $D$.
+- $\{3, 6, 8, 12\}$ — **Faux.** $8$ n'est pas un élément de $A$ : il ne peut pas appartenir à $A \setminus D$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(d)** Avec $A = \{1, 2, 3, 4, 6, 12\}$ et $D = \{1, 2, 4, 8\}$, quelle affirmation est correcte ?
+
+::: {.qcm-choix}
+- $D \subseteq A$ est vrai : $1$, $2$ et $4$ appartiennent à $A$.
+- $A \subseteq D$ est vrai.
+- $D \subseteq A$ est faux, car $A$ a plus d'éléments que $D$.
+- $D \subseteq A$ est faux : $8$ appartient à $D$, mais pas à $A$.
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $D \subseteq A$ est vrai : $1$, $2$ et $4$ appartiennent à $A$ — **Faux.** Il faut que tous les éléments de $D$ appartiennent à $A$, y compris $8$.
+- $A \subseteq D$ est vrai — **Faux.** $3$ appartient à $A$, mais pas à $D$.
+- $D \subseteq A$ est faux, car $A$ a plus d'éléments que $D$ — **Faux.** Le nombre d'éléments ne décide pas d'une inclusion : seule compte l'appartenance de chaque élément.
+- $D \subseteq A$ est faux : $8$ appartient à $D$, mais pas à $A$ — **Bonne réponse.** Pour que $D \subseteq A$, il faut que chaque élément de $D$ appartienne à $A$. Le contre-exemple $8$ suffit à le réfuter.
+:::
+:::
+:::
+
+:::
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S1"}
+::: {.qcm-q data-correct="1"}
+**(a)** Pour l'affirmation « pour tout naturel $n$, $n^{2} + n$ est pair », on vérifie qu'elle est vraie pour $n = 1$, $n = 2$ et $n = 3$. Qu'a-t-on fait ?
+
+::: {.qcm-choix}
+- On a donné des exemples, pas une preuve.
+- On a démontré l'affirmation.
+- On a réfuté l'affirmation.
+- On n'a rien appris sur l'affirmation.
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- On a donné des exemples, pas une preuve — **Bonne réponse.** Trois cas vérifiés ne disent rien des autres naturels. Une preuve traite un $n$ quelconque, par exemple en écrivant $n^{2} + n = n(n + 1)$, produit de deux naturels consécutifs.
 - On a démontré l'affirmation — **Faux.** Une affirmation « pour tout » ne se démontre pas par des exemples, aussi nombreux soient-ils.
 - On a réfuté l'affirmation — **Faux.** Réfuter demande un contre-exemple : une valeur de $n$ pour laquelle $n^{2} + n$ est impair. On n'en a trouvé aucune.
 - On n'a rien appris sur l'affirmation — **Faux.** Les exemples ne prouvent rien, mais ils rendent l'affirmation plausible et peuvent suggérer une preuve.
-- On a donné des exemples, pas une preuve — **Bonne réponse.** Trois cas vérifiés ne disent rien des autres naturels. Une preuve traite un $n$ quelconque, par exemple en écrivant $n^{2} + n = n(n + 1)$, produit de deux naturels consécutifs.
 :::
 :::
 :::
 
-::: {.qcm-q data-correct="1"}
-**(d)** L'affirmation $\forall\, x \in \mathbb{R},\ x^{2} > x$ est fausse. Quelle valeur de $x$ est un contre-exemple ?
+::: {.qcm-q data-correct="2"}
+**(b)** L'affirmation $\forall\, x \in \mathbb{R},\ x^{2} > x$ est fausse. Quelle valeur de $x$ est un contre-exemple ?
 
 ::: {.qcm-choix}
-- $x = \dfrac{1}{2}$
 - $x = -\dfrac{1}{2}$
+- $x = \dfrac{1}{2}$
 - $x = 2$
 - $x = -1$
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
-- $x = \dfrac{1}{2}$ — **Bonne réponse.** $\left(\dfrac{1}{2}\right)^{2} = \dfrac{1}{4}$, qui n'est pas strictement supérieur à $\dfrac{1}{2}$.
 - $x = -\dfrac{1}{2}$ — **Faux.** $\left(-\dfrac{1}{2}\right)^{2} = \dfrac{1}{4} > -\dfrac{1}{2}$ : l'affirmation est vraie pour cette valeur.
+- $x = \dfrac{1}{2}$ — **Bonne réponse.** $\left(\dfrac{1}{2}\right)^{2} = \dfrac{1}{4}$, qui n'est pas strictement supérieur à $\dfrac{1}{2}$.
 - $x = 2$ — **Faux.** $2^{2} = 4 > 2$ : l'affirmation est vraie pour cette valeur.
 - $x = -1$ — **Faux.** $(-1)^{2} = 1 > -1$ : l'affirmation est vraie pour cette valeur.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(c)** Pour démontrer $\exists\, x \in \mathbb{R},\ x^{2} = 2x$, que suffit-il de faire ?
+
+::: {.qcm-choix}
+- Vérifier l'égalité pour tous les réels.
+- Trouver un contre-exemple.
+- Donner une valeur qui convient, par exemple $x = 2$.
+- Rien : l'égalité n'est pas vraie pour tous les réels, donc l'affirmation est fausse.
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- Vérifier l'égalité pour tous les réels — **Faux.** Ce serait nécessaire pour « pour tout », et c'est d'ailleurs faux : $1^{2} \neq 2 \cdot 1$.
+- Trouver un contre-exemple — **Faux.** Un contre-exemple sert à réfuter une affirmation « pour tout » ; ici, on veut démontrer une existence.
+- Donner une valeur qui convient, par exemple $x = 2$ — **Bonne réponse.** Pour une affirmation « il existe », un seul exemple vérifié suffit : $2^{2} = 4 = 2 \cdot 2$.
+- Rien : l'égalité n'est pas vraie pour tous les réels, donc l'affirmation est fausse — **Faux.** « Il existe » demande seulement que l'égalité soit vraie pour au moins un réel.
 :::
 :::
 :::
@@ -98,102 +226,190 @@
 ::: {.qcm}
 
 ::: {.callout-caution .exo title="Exercice|Entraînement|1|S2"}
-::: {.qcm-q data-correct="2"}
+::: {.qcm-q data-correct="4"}
 **(a)** Que vaut $\dfrac{2^{3} \cdot 2^{-5}}{2^{-4}}$ ?
 
 ::: {.qcm-choix}
 - $\dfrac{1}{64}$
-- $4$
 - $\dfrac{1}{4}$
 - $16$
+- $4$
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
 - $\dfrac{1}{64}$ — **Faux.** On a soustrait $4$ au lieu de $-4$ : $2^{3 - 5 - 4} = 2^{-6}$. Diviser par $2^{-4}$ revient à multiplier par $2^{4}$.
-- $4$ — **Bonne réponse.** $2^{3 + (-5) - (-4)} = 2^{2} = 4$.
 - $\dfrac{1}{4}$ — **Faux.** On a oublié le dénominateur : $2^{3 - 5} = 2^{-2}$.
 - $16$ — **Faux.** Le signe de $-5$ s'est perdu : $2^{3 + 5 - 4} = 2^{4}$.
+- $4$ — **Bonne réponse.** $2^{3 + (-5) - (-4)} = 2^{2} = 4$.
 :::
 :::
 :::
 
-::: {.qcm-q data-correct="3"}
-**(b)** Que vaut $0{,}4\,\%$ de $250$ ?
+::: {.qcm-q data-correct="1"}
+**(b)** Que vaut $\left(\dfrac{2}{3} - \dfrac{1}{4}\right) \div \dfrac{5}{6}$ ?
+
+::: {.qcm-choix}
+- $\dfrac{1}{2}$
+- $\dfrac{25}{72}$
+- $\dfrac{1}{10}$
+- $2$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\dfrac{1}{2}$ — **Bonne réponse.** $\dfrac{2}{3} - \dfrac{1}{4} = \dfrac{8}{12} - \dfrac{3}{12} = \dfrac{5}{12}$. Diviser par $\dfrac{5}{6}$, c'est multiplier par $\dfrac{6}{5}$ : $\dfrac{5}{12} \cdot \dfrac{6}{5} = \dfrac{1}{2}$.
+- $\dfrac{25}{72}$ — **Faux.** On a multiplié par $\dfrac{5}{6}$ au lieu de diviser.
+- $\dfrac{1}{10}$ — **Faux.** On a soustrait les numérateurs sans réduire au même dénominateur : $\dfrac{2}{3} - \dfrac{1}{4}$ vaut $\dfrac{5}{12}$, pas $\dfrac{1}{12}$.
+- $2$ — **Faux.** Le quotient est inversé : on a calculé $\dfrac{5}{6} \div \dfrac{5}{12}$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(c)** Que vaut $0{,}4\,\%$ de $250$ ?
 
 ::: {.qcm-choix}
 - $100$
-- $10$
 - $1$
+- $10$
 - $0{,}1$
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
 - $100$ — **Faux.** On a calculé $0{,}4 \cdot 250$, c'est-à-dire $40\,\%$ de $250$.
-- $10$ — **Faux.** C'est $4\,\%$ de $250$ : un facteur $10$ de trop.
 - $1$ — **Bonne réponse.** $0{,}4\,\% = \dfrac{0{,}4}{100} = 0{,}004$, et $0{,}004 \cdot 250 = 1$.
+- $10$ — **Faux.** C'est $4\,\%$ de $250$ : un facteur $10$ de trop.
 - $0{,}1$ — **Faux.** C'est $0{,}04\,\%$ de $250$ : un facteur $10$ de moins.
 :::
 :::
 :::
 
-::: {.qcm-q data-correct="4"}
-**(c)** Une cellule mesure environ $10$ µm de diamètre. Combien de cellules faut-il aligner pour couvrir $1$ cm ?
+:::
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S2"}
+Une solution saline à $0{,}9\,\%$ contient $0{,}9$ g de sel pour $100$ g de solution.
+
+::: {.qcm-q data-correct="3"}
+**(a)** Quelle masse de sel contiennent $500$ g de cette solution ?
 
 ::: {.qcm-choix}
-- $100$
-- $10\,000$
-- $100\,000$
-- $1000$
+- $0{,}45$ g
+- $45$ g
+- $4{,}5$ g
+- $450$ g
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
-- $100$ — **Faux.** On a pris $1$ cm $= 10^{3}$ µm. Or $1$ mm $= 1000$ µm, et $1$ cm $= 10$ mm.
-- $10\,000$ — **Faux.** C'est le nombre de micromètres dans $1$ cm : il faut encore diviser par le diamètre d'une cellule.
-- $100\,000$ — **Faux.** On a converti $1$ m $= 10^{6}$ µm au lieu de $1$ cm.
-- $1000$ — **Bonne réponse.** $1$ cm $= 10$ mm $= 10^{4}$ µm, et $\dfrac{10^{4}}{10} = 10^{3}$.
+- $0{,}45$ g — **Faux.** Il manque un facteur $10$ : $500$ g, c'est $5$ fois $100$ g, donc $5 \cdot 0{,}9 = 4{,}5$ g.
+- $45$ g — **Faux.** Un facteur $10$ de trop : $45$ g, ce serait $9\,\%$ de $500$ g.
+- $4{,}5$ g — **Bonne réponse.** $0{,}9\,\%$ de $500$ g : $0{,}009 \cdot 500 = 4{,}5$ g.
+- $450$ g — **Faux.** On a oublié de diviser par $100$ : $0{,}9\,\% = 0{,}009$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(b)** On ajoute de l'eau à ces $500$ g de solution jusqu'à obtenir $1000$ g. Quelle est la nouvelle concentration ?
+
+::: {.qcm-choix}
+- $0{,}9\,\%$
+- $1{,}8\,\%$
+- $0{,}4\,\%$
+- $0{,}45\,\%$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $0{,}9\,\%$ — **Faux.** L'eau ajoutée dilue la solution : la concentration diminue.
+- $1{,}8\,\%$ — **Faux.** On a multiplié par $2$ au lieu de diviser : la même masse de sel est répartie dans deux fois plus de solution.
+- $0{,}4\,\%$ — **Faux.** On a soustrait $0{,}5$ au lieu de diviser par $2$.
+- $0{,}45\,\%$ — **Bonne réponse.** La masse de sel ne change pas : $4{,}5$ g pour $1000$ g de solution, soit $0{,}45\,\%$.
 :::
 :::
 :::
 
 ::: {.qcm-q data-correct="1"}
-**(d)** Que vaut $\cos\left(\dfrac{2\pi}{3}\right)$ ?
+**(c)** Quelle fraction est égale à $0{,}45\,\%$ ?
 
 ::: {.qcm-choix}
-- $-\dfrac{1}{2}$
+- $\dfrac{9}{2000}$
+- $\dfrac{9}{20}$
+- $\dfrac{9}{200}$
+- $\dfrac{9}{20\,000}$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\dfrac{9}{2000}$ — **Bonne réponse.** $0{,}45\,\% = \dfrac{0{,}45}{100} = \dfrac{45}{10\,000} = \dfrac{9}{2000}$.
+- $\dfrac{9}{20}$ — **Faux.** C'est $45\,\%$.
+- $\dfrac{9}{200}$ — **Faux.** C'est $4{,}5\,\%$.
+- $\dfrac{9}{20\,000}$ — **Faux.** C'est $0{,}045\,\%$.
+:::
+:::
+:::
+
+:::
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S2"}
+::: {.qcm-q data-correct="2"}
+**(a)** Une cellule mesure environ $10$ µm de diamètre. Combien de cellules faut-il aligner pour couvrir $1$ cm ?
+
+::: {.qcm-choix}
+- $100$
+- $1000$
+- $10\,000$
+- $100\,000$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $100$ — **Faux.** On a pris $1$ cm $= 10^{3}$ µm. Or $1$ mm $= 1000$ µm, et $1$ cm $= 10$ mm.
+- $1000$ — **Bonne réponse.** $1$ cm $= 10$ mm $= 10^{4}$ µm, et $\dfrac{10^{4}}{10} = 10^{3}$.
+- $10\,000$ — **Faux.** C'est le nombre de micromètres dans $1$ cm : il faut encore diviser par le diamètre d'une cellule.
+- $100\,000$ — **Faux.** On a converti $1$ m $= 10^{6}$ µm au lieu de $1$ cm.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(b)** Que vaut $\cos\left(\dfrac{2\pi}{3}\right)$ ?
+
+::: {.qcm-choix}
 - $\dfrac{1}{2}$
 - $-\dfrac{\sqrt{3}}{2}$
+- $-\dfrac{1}{2}$
 - $\dfrac{\sqrt{3}}{2}$
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
-- $-\dfrac{1}{2}$ — **Bonne réponse.** $\dfrac{2\pi}{3}$ est dans le deuxième quadrant, où le cosinus est négatif. L'angle associé est $\dfrac{\pi}{3}$, de cosinus $\dfrac{1}{2}$.
 - $\dfrac{1}{2}$ — **Faux.** La valeur absolue est bonne, mais le cosinus est négatif dans le deuxième quadrant.
 - $-\dfrac{\sqrt{3}}{2}$ — **Faux.** C'est $\cos\left(\dfrac{5\pi}{6}\right)$ : on a confondu $\dfrac{\pi}{3}$ et $\dfrac{\pi}{6}$.
+- $-\dfrac{1}{2}$ — **Bonne réponse.** $\dfrac{2\pi}{3}$ est dans le deuxième quadrant, où le cosinus est négatif. L'angle associé est $\dfrac{\pi}{3}$, de cosinus $\dfrac{1}{2}$.
 - $\dfrac{\sqrt{3}}{2}$ — **Faux.** C'est $\sin\left(\dfrac{2\pi}{3}\right)$ : on a lu l'ordonnée au lieu de l'abscisse.
 :::
 :::
 :::
 
-::: {.qcm-q data-correct="2"}
-**(e)** Que vaut $\sin\left(\dfrac{\pi}{6}\right) + \cos\left(\dfrac{\pi}{3}\right)$ ?
+::: {.qcm-q data-correct="4"}
+**(c)** Que vaut $\sin\left(\dfrac{\pi}{6}\right) + \cos\left(\dfrac{\pi}{3}\right)$ ?
 
 ::: {.qcm-choix}
 - $\sqrt{3}$
-- $1$
 - $\dfrac{1 + \sqrt{3}}{2}$
 - $\dfrac{1}{2}$
+- $1$
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
 - $\sqrt{3}$ — **Faux.** On a pris $\dfrac{\sqrt{3}}{2}$ pour les deux valeurs : c'est $\cos\left(\dfrac{\pi}{6}\right)$ et $\sin\left(\dfrac{\pi}{3}\right)$.
-- $1$ — **Bonne réponse.** $\sin\left(\dfrac{\pi}{6}\right) = \dfrac{1}{2}$ et $\cos\left(\dfrac{\pi}{3}\right) = \dfrac{1}{2}$.
 - $\dfrac{1 + \sqrt{3}}{2}$ — **Faux.** Une des deux valeurs est fausse : relis-les sur le cercle trigonométrique.
 - $\dfrac{1}{2}$ — **Faux.** On n'a compté qu'un des deux termes.
+- $1$ — **Bonne réponse.** $\sin\left(\dfrac{\pi}{6}\right) = \dfrac{1}{2}$ et $\cos\left(\dfrac{\pi}{3}\right) = \dfrac{1}{2}$.
 :::
 :::
 :::
@@ -209,6 +425,134 @@
 ## Équations, proportions et géométrie analytique (séance 3)
 
 ::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S3"}
+Pour préparer $10$ mL d'une solution à $32\,\%$, on mélange $x$ mL d'une solution à $20\,\%$ et $y$ mL d'une solution à $50\,\%$.
+
+::: {.qcm-q data-correct="1"}
+**(a)** Quel système traduit la situation ?
+
+::: {.qcm-choix}
+- $\begin{cases} x + y = 10, \\ 0{,}2\,x + 0{,}5\,y = 3{,}2. \end{cases}$
+- $\begin{cases} x + y = 10, \\ 0{,}2\,x + 0{,}5\,y = 32. \end{cases}$
+- $\begin{cases} x + y = 32, \\ 0{,}2\,x + 0{,}5\,y = 10. \end{cases}$
+- $\begin{cases} x + y = 10, \\ 20\,x + 50\,y = 32. \end{cases}$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\begin{cases} x + y = 10, \\ 0{,}2\,x + 0{,}5\,y = 3{,}2. \end{cases}$ — **Bonne réponse.** La première équation porte sur les volumes. La seconde porte sur le produit dissous : $20\,\%$ de $x$, plus $50\,\%$ de $y$, doivent donner $32\,\%$ de $10$ mL, soit $3{,}2$ mL.
+- $\begin{cases} x + y = 10, \\ 0{,}2\,x + 0{,}5\,y = 32. \end{cases}$ — **Faux.** Le second membre doit être $32\,\%$ de $10$ mL, soit $3{,}2$, et non $32$.
+- $\begin{cases} x + y = 32, \\ 0{,}2\,x + 0{,}5\,y = 10. \end{cases}$ — **Faux.** Les seconds membres sont échangés : le volume total vaut $10$ mL.
+- $\begin{cases} x + y = 10, \\ 20\,x + 50\,y = 32. \end{cases}$ — **Faux.** Il faut comparer des quantités de produit : $20\,x + 50\,y$ doit valoir $32 \cdot 10 = 320$, pas $32$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(b)** Quelle est la solution du système ?
+
+::: {.qcm-choix}
+- $x = 4$ et $y = 6$
+- $x = 6$ et $y = 4$
+- $x = 5$ et $y = 5$
+- $x = 7$ et $y = 3$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $x = 4$ et $y = 6$ — **Faux.** Les valeurs sont échangées : $0{,}2 \cdot 4 + 0{,}5 \cdot 6 = 3{,}8 \neq 3{,}2$.
+- $x = 6$ et $y = 4$ — **Bonne réponse.** De $x = 10 - y$, on tire $0{,}2(10 - y) + 0{,}5\,y = 3{,}2$, soit $2 + 0{,}3\,y = 3{,}2$, donc $y = 4$ et $x = 6$.
+- $x = 5$ et $y = 5$ — **Faux.** Un mélange moitié-moitié donne $35\,\%$, pas $32\,\%$ : $0{,}2 \cdot 5 + 0{,}5 \cdot 5 = 3{,}5$.
+- $x = 7$ et $y = 3$ — **Faux.** $0{,}2 \cdot 7 + 0{,}5 \cdot 3 = 2{,}9 \neq 3{,}2$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(c)** On veut maintenant $10$ mL d'une solution à $60\,\%$, avec les mêmes solutions de départ. Que donne le système ?
+
+::: {.qcm-choix}
+- $x = 0$ et $y = 10$
+- Aucune solution : le système n'en a pas.
+- Une solution avec $x < 0$ : ce mélange est impossible.
+- $x = 2$ et $y = 8$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $x = 0$ et $y = 10$ — **Faux.** Avec la seule solution à $50\,\%$, on obtient $50\,\%$, pas $60\,\%$.
+- Aucune solution : le système n'en a pas — **Faux.** Le système a une solution, $x = -\dfrac{10}{3}$ et $y = \dfrac{40}{3}$ ; c'est son sens dans le contexte qui pose problème.
+- Une solution avec $x < 0$ : ce mélange est impossible — **Bonne réponse.** Le système donne $y = \dfrac{40}{3}$ et $x = -\dfrac{10}{3}$. Un volume ne peut pas être négatif : en mélangeant des solutions à $20\,\%$ et à $50\,\%$, on ne dépasse jamais $50\,\%$.
+- $x = 2$ et $y = 8$ — **Faux.** $0{,}2 \cdot 2 + 0{,}5 \cdot 8 = 4{,}4$ : ce mélange est à $44\,\%$.
+:::
+:::
+:::
+
+:::
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S3"}
+::: {.qcm-q data-correct="4"}
+**(a)** Quelle est l'équation de la droite passant par $(1, 2)$ et $(3, 8)$ ?
+
+::: {.qcm-choix}
+- $y = 3x + 2$
+- $y = \dfrac{1}{3}x + \dfrac{5}{3}$
+- $y = 6x - 4$
+- $y = 3x - 1$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $y = 3x + 2$ — **Faux.** On a pris l'ordonnée du premier point comme ordonnée à l'origine. Or $(1, 2)$ n'est pas sur l'axe vertical.
+- $y = \dfrac{1}{3}x + \dfrac{5}{3}$ — **Faux.** Le quotient est inversé : la pente est la variation de $y$ divisée par la variation de $x$.
+- $y = 6x - 4$ — **Faux.** On a oublié de diviser par la variation de $x$, qui vaut $2$.
+- $y = 3x - 1$ — **Bonne réponse.** La pente vaut $\dfrac{8 - 2}{3 - 1} = 3$. La droite passe par $(1, 2)$, donc l'ordonnée à l'origine vaut $2 - 3 \cdot 1 = -1$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(b)** En quel point les droites d'équations $y = 3x - 1$ et $y = -x + 7$ se coupent-elles ?
+
+::: {.qcm-choix}
+- $(2, 5)$
+- $(5, 2)$
+- $(4, 11)$
+- $(0, 7)$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $(2, 5)$ — **Bonne réponse.** $3x - 1 = -x + 7$ donne $4x = 8$, donc $x = 2$, puis $y = 3 \cdot 2 - 1 = 5$.
+- $(5, 2)$ — **Faux.** Les coordonnées sont échangées.
+- $(4, 11)$ — **Faux.** Erreur en regroupant les termes en $x$ : $3x - 1 = -x + 7$ donne $3x + x = 8$, pas $3x - x = 8$.
+- $(0, 7)$ — **Faux.** C'est le point d'intersection de la seconde droite avec l'axe des ordonnées.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(c)** En quel point la droite d'équation $y = 3x - 1$ coupe-t-elle l'axe des abscisses ?
+
+::: {.qcm-choix}
+- $(0, -1)$
+- $\left(\dfrac{1}{3}, 0\right)$
+- $\left(-\dfrac{1}{3}, 0\right)$
+- $(3, 0)$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $(0, -1)$ — **Faux.** C'est l'intersection avec l'axe des ordonnées.
+- $\left(\dfrac{1}{3}, 0\right)$ — **Bonne réponse.** Sur l'axe des abscisses, $y = 0$ : $3x - 1 = 0$ donne $x = \dfrac{1}{3}$.
+- $\left(-\dfrac{1}{3}, 0\right)$ — **Faux.** Erreur de signe : $3x = 1$ donne $x = \dfrac{1}{3}$.
+- $(3, 0)$ — **Faux.** $3$ est la pente, pas l'abscisse du point.
+:::
+:::
+:::
+
+:::
 
 ::: {.callout-caution .exo title="Exercice|Entraînement|1|S3"}
 ::: {.qcm-q data-correct="3"}
@@ -252,61 +596,41 @@
 :::
 
 ::: {.qcm-q data-correct="1"}
-**(c)** Quelle est l'équation de la droite passant par $(1, 2)$ et $(3, 8)$ ?
+**(c)** Quelles sont les solutions de $2x^{2} - 3x + 1 = 0$ ?
 
 ::: {.qcm-choix}
-- $y = 3x - 1$
-- $y = 3x + 2$
-- $y = \dfrac{1}{3}x + \dfrac{5}{3}$
-- $y = 6x - 4$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $y = 3x - 1$ — **Bonne réponse.** La pente vaut $\dfrac{8 - 2}{3 - 1} = 3$. La droite passe par $(1, 2)$, donc l'ordonnée à l'origine vaut $2 - 3 \cdot 1 = -1$.
-- $y = 3x + 2$ — **Faux.** On a pris l'ordonnée du premier point comme ordonnée à l'origine. Or $(1, 2)$ n'est pas sur l'axe vertical.
-- $y = \dfrac{1}{3}x + \dfrac{5}{3}$ — **Faux.** Le quotient est inversé : la pente est la variation de $y$ divisée par la variation de $x$.
-- $y = 6x - 4$ — **Faux.** On a oublié de diviser par la variation de $x$, qui vaut $2$.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="2"}
-**(d)** Quelles sont les solutions de $2x^{2} - 3x + 1 = 0$ ?
-
-::: {.qcm-choix}
-- $-\dfrac{1}{2}$ et $-1$
 - $\dfrac{1}{2}$ et $1$
+- $-\dfrac{1}{2}$ et $-1$
 - $1$ et $2$
 - Aucune solution réelle
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
-- $-\dfrac{1}{2}$ et $-1$ — **Faux.** Erreur sur le signe de $b$ : $b = -3$, donc $-b = 3$.
 - $\dfrac{1}{2}$ et $1$ — **Bonne réponse.** $\Delta = (-3)^{2} - 4 \cdot 2 \cdot 1 = 1$, donc $x = \dfrac{3 \pm 1}{4}$.
+- $-\dfrac{1}{2}$ et $-1$ — **Faux.** Erreur sur le signe de $b$ : $b = -3$, donc $-b = 3$.
 - $1$ et $2$ — **Faux.** On a divisé par $a$ au lieu de $2a$ : $\dfrac{3 \pm 1}{2}$.
 - Aucune solution réelle — **Faux.** $\Delta = 1 > 0$. On a sans doute calculé $-3^{2} = -9$ au lieu de $(-3)^{2} = 9$.
 :::
 :::
 :::
 
-::: {.qcm-q data-correct="3"}
-**(e)** Quelle est la solution du système formé par $x + y = 7$ et $x - y = 1$ ?
+::: {.qcm-q data-correct="2"}
+**(d)** Pour quelles valeurs de $k$ l'équation $x^{2} - 4x + k = 0$ a-t-elle deux solutions réelles distinctes ?
 
 ::: {.qcm-choix}
-- $x = 3$ et $y = 4$
-- $x = 8$ et $y = -1$
-- $x = 4$ et $y = 3$
-- $x = 4$ et $y = -3$
+- $k > 4$
+- $k < 4$
+- $k = 4$
+- $k < 16$
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
-- $x = 3$ et $y = 4$ — **Faux.** Les valeurs sont échangées : $3 - 4 = -1$, pas $1$.
-- $x = 8$ et $y = -1$ — **Faux.** On s'est arrêté à $2x = 8$ sans diviser par $2$.
-- $x = 4$ et $y = 3$ — **Bonne réponse.** En additionnant les équations, $2x = 8$. Puis $y = 7 - 4$.
-- $x = 4$ et $y = -3$ — **Faux.** Erreur de signe sur $y$ : $4 + (-3) = 1$, pas $7$.
+- $k > 4$ — **Faux.** Le sens de l'inégalité est inversé : $16 - 4k > 0$ donne $k < 4$.
+- $k < 4$ — **Bonne réponse.** Il faut $\Delta = 16 - 4k > 0$, c'est-à-dire $k < 4$.
+- $k = 4$ — **Faux.** Pour $k = 4$, $\Delta = 0$ : l'équation n'a qu'une solution.
+- $k < 16$ — **Faux.** On a oublié le facteur $4$ : $\Delta = (-4)^{2} - 4 \cdot 1 \cdot k = 16 - 4k$.
 :::
 :::
 :::
@@ -324,102 +648,305 @@
 ::: {.qcm}
 
 ::: {.callout-caution .exo title="Exercice|Entraînement|1|S4"}
-::: {.qcm-q data-correct="4"}
+::: {.qcm-q data-correct="3"}
 **(a)** Soit $\vec u = (2, -1)$ et $\vec v = (1, 3)$. Que vaut $2\vec u - \vec v$ ?
 
 ::: {.qcm-choix}
 - $(5, 1)$
 - $(3, -4)$
-- $(-3, 5)$
 - $(3, -5)$
+- $(-3, 5)$
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
 - $(5, 1)$ — **Faux.** On a additionné : $(4 + 1, -2 + 3)$.
 - $(3, -4)$ — **Faux.** Le facteur $2$ n'a été appliqué qu'à la première composante : $(4 - 1, -1 - 3)$.
-- $(-3, 5)$ — **Faux.** C'est $\vec v - 2\vec u$ : l'ordre de la soustraction est inversé.
 - $(3, -5)$ — **Bonne réponse.** $2\vec u = (4, -2)$, puis $(4 - 1, -2 - 3)$.
+- $(-3, 5)$ — **Faux.** C'est $\vec v - 2\vec u$ : l'ordre de la soustraction est inversé.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(b)** Soit $\vec u = (2, -1)$ et $\vec v = (1, 3)$. Que vaut $\vec u \cdot \vec v$ ?
+
+::: {.qcm-choix}
+- $(2, -3)$
+- $5$
+- $7$
+- $-1$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $(2, -3)$ — **Faux.** Le produit scalaire est un nombre, pas un vecteur : on additionne les produits des composantes.
+- $5$ — **Faux.** Erreur de signe : $(-1) \cdot 3 = -3$.
+- $7$ — **Faux.** On a multiplié les composantes en croix : $2 \cdot 3 - (-1) \cdot 1$.
+- $-1$ — **Bonne réponse.** $2 \cdot 1 + (-1) \cdot 3 = 2 - 3 = -1$.
 :::
 :::
 :::
 
 ::: {.qcm-q data-correct="1"}
-**(b)** Soit $\vec u = (2, -1)$ et $\vec v = (1, 3)$. Que vaut $\vec u \cdot \vec v$ ?
-
-::: {.qcm-choix}
-- $-1$
-- $(2, -3)$
-- $5$
-- $7$
-:::
-
-::: {.content-visible when-meta="corrige-exos"}
-::: {.qcm-expl}
-- $-1$ — **Bonne réponse.** $2 \cdot 1 + (-1) \cdot 3 = 2 - 3 = -1$.
-- $(2, -3)$ — **Faux.** Le produit scalaire est un nombre, pas un vecteur : on additionne les produits des composantes.
-- $5$ — **Faux.** Erreur de signe : $(-1) \cdot 3 = -3$.
-- $7$ — **Faux.** On a multiplié les composantes en croix : $2 \cdot 3 - (-1) \cdot 1$.
-:::
-:::
-:::
-
-::: {.qcm-q data-correct="2"}
 **(c)** Que vaut $\left\Vert \vec w \right\Vert$ pour $\vec w = (3, -4)$ ?
 
 ::: {.qcm-choix}
-- $7$
 - $5$
+- $7$
 - $-1$
 - $25$
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
-- $7$ — **Faux.** On a additionné les valeurs absolues des composantes.
 - $5$ — **Bonne réponse.** $\left\Vert \vec w \right\Vert = \sqrt{3^{2} + (-4)^{2}} = \sqrt{25}$.
+- $7$ — **Faux.** On a additionné les valeurs absolues des composantes.
 - $-1$ — **Faux.** On a additionné les composantes. Une norme n'est jamais négative.
 - $25$ — **Faux.** On a oublié la racine carrée.
 :::
 :::
 :::
 
+:::
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S4"}
+Une fourmi part du point $O$, parcourt $3$ m vers l'est, puis $4$ m vers le nord. L'axe des abscisses est orienté vers l'est, l'axe des ordonnées vers le nord, et l'unité est le mètre.
+
+::: {.qcm-q data-correct="2"}
+**(a)** Quelles sont les coordonnées du vecteur déplacement total de la fourmi ?
+
+::: {.qcm-choix}
+- $(4, 3)$
+- $(3, 4)$
+- $(7, 0)$
+- $(3, -4)$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $(4, 3)$ — **Faux.** Les composantes sont échangées : l'est correspond aux abscisses.
+- $(3, 4)$ — **Bonne réponse.** Le déplacement total est la somme des deux déplacements : $(3, 0) + (0, 4) = (3, 4)$.
+- $(7, 0)$ — **Faux.** On a additionné les longueurs, alors que les deux déplacements n'ont pas la même direction.
+- $(3, -4)$ — **Faux.** Le nord correspond aux ordonnées positives.
+:::
+:::
+:::
+
 ::: {.qcm-q data-correct="3"}
-**(d)** Que vaut $(1, 0, 0) \times (0, 1, 0)$ ?
+**(b)** À quelle distance de $O$ la fourmi se trouve-t-elle ?
+
+::: {.qcm-choix}
+- $7$ m
+- $25$ m
+- $5$ m
+- $1$ m
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $7$ m — **Faux.** C'est la longueur du trajet, pas la distance à $O$.
+- $25$ m — **Faux.** On a oublié la racine carrée.
+- $5$ m — **Bonne réponse.** C'est la norme du déplacement total : $\sqrt{3^{2} + 4^{2}} = \sqrt{25} = 5$.
+- $1$ m — **Faux.** On a soustrait les longueurs : la norme se calcule avec les carrés des composantes.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(c)** Quel vecteur ramène la fourmi en $O$ en ligne droite ?
+
+::: {.qcm-choix}
+- $(3, 4)$
+- $(-3, 4)$
+- $(4, 3)$
+- $(-3, -4)$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $(3, 4)$ — **Faux.** C'est le déplacement aller : il éloigne encore la fourmi de $O$.
+- $(-3, 4)$ — **Faux.** Seule la première composante a changé de signe.
+- $(4, 3)$ — **Faux.** Les composantes sont échangées, et le sens n'est pas inversé.
+- $(-3, -4)$ — **Bonne réponse.** C'est l'opposé du déplacement total : $(3, 4) + (-3, -4) = (0, 0)$.
+:::
+:::
+:::
+
+:::
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S4"}
+::: {.qcm-q data-correct="1"}
+**(a)** Pour quelle valeur de $k$ les vecteurs $(2, k)$ et $(3, -6)$ sont-ils orthogonaux ?
+
+::: {.qcm-choix}
+- $k = 1$
+- $k = -4$
+- $k = -1$
+- $k = 0$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $k = 1$ — **Bonne réponse.** Le produit scalaire doit être nul : $2 \cdot 3 + k \cdot (-6) = 6 - 6k = 0$.
+- $k = -4$ — **Faux.** C'est la valeur pour laquelle les vecteurs sont colinéaires, pas orthogonaux.
+- $k = -1$ — **Faux.** Erreur de signe : $k \cdot (-6) = -6k$.
+- $k = 0$ — **Faux.** $(2, 0) \cdot (3, -6) = 6 \neq 0$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(b)** Que vaut $(1, 0, 0) \times (0, 1, 0)$ ?
 
 ::: {.qcm-choix}
 - $0$
-- $(0, 0, -1)$
 - $(0, 0, 1)$
+- $(0, 0, -1)$
 - $(1, 1, 0)$
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
 - $0$ — **Faux.** C'est le produit scalaire de ces deux vecteurs. Le produit vectoriel est un vecteur.
-- $(0, 0, -1)$ — **Faux.** C'est $(0, 1, 0) \times (1, 0, 0)$ : échanger les facteurs change le sens du résultat.
 - $(0, 0, 1)$ — **Bonne réponse.** Les composantes valent $0 \cdot 0 - 0 \cdot 1 = 0$, $0 \cdot 0 - 1 \cdot 0 = 0$ et $1 \cdot 1 - 0 \cdot 0 = 1$. Le résultat est orthogonal aux deux vecteurs.
+- $(0, 0, -1)$ — **Faux.** C'est $(0, 1, 0) \times (1, 0, 0)$ : échanger les facteurs change le sens du résultat.
 - $(1, 1, 0)$ — **Faux.** On a additionné les deux vecteurs.
 :::
 :::
 :::
 
-::: {.qcm-q data-correct="4"}
-**(e)** Pour quelle valeur de $k$ les vecteurs $(2, k)$ et $(3, -6)$ sont-ils orthogonaux ?
+::: {.qcm-q data-correct="3"}
+**(c)** Une force $\vec F = (2, 1)$, en newtons, déplace un objet selon le vecteur $\vec d = (3, -2)$, en mètres. Le travail de la force vaut $W = \vec F \cdot \vec d$. Que vaut $W$ ?
 
 ::: {.qcm-choix}
-- $k = -4$
-- $k = -1$
-- $k = 0$
-- $k = 1$
+- $8$ J
+- $(6, -2)$
+- $4$ J
+- $-7$ J
 :::
 
 ::: {.content-visible when-meta="corrige-exos"}
 ::: {.qcm-expl}
-- $k = -4$ — **Faux.** C'est la valeur pour laquelle les vecteurs sont colinéaires, pas orthogonaux.
-- $k = -1$ — **Faux.** Erreur de signe : $k \cdot (-6) = -6k$.
-- $k = 0$ — **Faux.** $(2, 0) \cdot (3, -6) = 6 \neq 0$.
-- $k = 1$ — **Bonne réponse.** Le produit scalaire doit être nul : $2 \cdot 3 + k \cdot (-6) = 6 - 6k = 0$.
+- $8$ J — **Faux.** Erreur de signe : $1 \cdot (-2) = -2$.
+- $(6, -2)$ — **Faux.** Le produit scalaire est un nombre, pas un vecteur : on additionne les produits des composantes.
+- $4$ J — **Bonne réponse.** $W = 2 \cdot 3 + 1 \cdot (-2) = 6 - 2 = 4$.
+- $-7$ J — **Faux.** On a multiplié les composantes en croix : $2 \cdot (-2) - 1 \cdot 3$.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+
+## Une situation à modéliser (séances 1 à 3)
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|2|S1 · S2 · S3"}
+Deux plants poussent côte à côte. Le premier mesure $10$ cm et grandit de $2$ cm par semaine ; le second mesure $4$ cm et grandit de $3{,}5$ cm par semaine. On note $h_1(s)$ et $h_2(s)$ leurs hauteurs, en cm, après $s$ semaines.
+
+::: {.qcm-q data-correct="4"}
+**(a)** Quelle expression donne $h_1(s)$ ?
+
+::: {.qcm-choix}
+- $h_1(s) = 2 + 10s$
+- $h_1(s) = 12s$
+- $h_1(s) = 10 + s$
+- $h_1(s) = 10 + 2s$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $h_1(s) = 2 + 10s$ — **Faux.** La hauteur initiale et la croissance hebdomadaire sont échangées : $h_1(0)$ vaudrait $2$.
+- $h_1(s) = 12s$ — **Faux.** On a additionné la hauteur initiale et la croissance hebdomadaire : $h_1(0)$ vaudrait $0$.
+- $h_1(s) = 10 + s$ — **Faux.** Le plant grandit de $2$ cm par semaine, pas de $1$ cm.
+- $h_1(s) = 10 + 2s$ — **Bonne réponse.** On part de $10$ cm et on ajoute $2$ cm par semaine.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(b)** Après combien de semaines les deux plants ont-ils la même hauteur ?
+
+::: {.qcm-choix}
+- $4$
+- $6$
+- $1{,}5$
+- $12$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $4$ — **Bonne réponse.** $10 + 2s = 4 + 3{,}5\,s$ donne $6 = 1{,}5\,s$, donc $s = 4$.
+- $6$ — **Faux.** $6$ cm est l'écart initial : il faut le diviser par l'écart de croissance, $1{,}5$ cm par semaine.
+- $1{,}5$ — **Faux.** $1{,}5$ cm par semaine est l'écart de croissance, pas une durée.
+- $12$ — **Faux.** On a divisé $6$ par $0{,}5$ au lieu de $1{,}5$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(c)** Quelle hauteur les deux plants ont-ils alors ?
+
+::: {.qcm-choix}
+- $14$ cm
+- $18$ cm
+- $8$ cm
+- $12$ cm
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $14$ cm — **Faux.** On a ajouté $s$ au lieu de $2s$ : $10 + 4$.
+- $18$ cm — **Bonne réponse.** $h_1(4) = 10 + 2 \cdot 4 = 18$, et $h_2(4) = 4 + 3{,}5 \cdot 4 = 18$ : le contrôle confirme la réponse.
+- $8$ cm — **Faux.** C'est ce que le premier plant a gagné, pas sa hauteur.
+- $12$ cm — **Faux.** On a mélangé les deux plants : $4 + 2 \cdot 4$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(d)** De combien de pourcents le premier plant a-t-il grandi pendant ces $4$ semaines ?
+
+::: {.qcm-choix}
+- $8\,\%$
+- $44\,\%$
+- $80\,\%$
+- $180\,\%$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $8\,\%$ — **Faux.** On a divisé par $100$ au lieu de diviser par la hauteur initiale.
+- $44\,\%$ — **Faux.** On a divisé par la hauteur finale, $18$ cm : un pourcentage d'augmentation se rapporte à la valeur initiale.
+- $80\,\%$ — **Bonne réponse.** Il a gagné $8$ cm sur $10$ cm : $\dfrac{8}{10} = 80\,\%$.
+- $180\,\%$ — **Faux.** C'est la hauteur finale exprimée en pourcentage de la hauteur initiale, pas l'augmentation.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(e)** L'affirmation $\forall\, s \geq 4,\ h_2(s) \geq h_1(s)$ est-elle vraie ?
+
+::: {.qcm-choix}
+- Non : en $s = 0$, $h_2(0) < h_1(0)$.
+- Oui, car elle est vérifiée pour $s = 4$ et pour $s = 10$.
+- On ne peut pas le savoir sans tester toutes les valeurs de $s$.
+- Oui : $h_2(s) - h_1(s) = 1{,}5\,(s - 4) \geq 0$ pour tout $s \geq 4$.
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- Non : en $s = 0$, $h_2(0) < h_1(0)$ — **Faux.** $s = 0$ n'est pas concerné : l'affirmation porte seulement sur $s \geq 4$.
+- Oui, car elle est vérifiée pour $s = 4$ et pour $s = 10$ — **Faux.** Deux exemples ne démontrent pas une affirmation « pour tout ».
+- On ne peut pas le savoir sans tester toutes les valeurs de $s$ — **Faux.** Un calcul littéral permet de conclure pour toutes les valeurs à la fois.
+- Oui : $h_2(s) - h_1(s) = 1{,}5\,(s - 4) \geq 0$ pour tout $s \geq 4$ — **Bonne réponse.** Le calcul littéral traite toutes les valeurs de $s$ à la fois : c'est une preuve.
 :::
 :::
 :::
