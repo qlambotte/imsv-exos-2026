@@ -66,6 +66,8 @@ format:
 .lt{display:inline-block;min-width:1.5em;font-weight:700;color:#1f5fbf}
 .rq{font-size:.85em;margin:.6em 0 .3em;padding:.25em .7em;background:#eef7f0;border-left:4px solid #2e7d46}
 .dq{font-size:.75em;margin:.3em 0;line-height:1.45}
+.serie-outils{display:flex;gap:2em;align-items:center;justify-content:center;margin-top:.8em}
+.serie-outils .wooclap{margin:0}
 </style>
 
 Quatre séries sur les séances 5 à 8, puis une série finale.
@@ -74,8 +76,20 @@ Quatre séries sur les séances 5 à 8, puis une série finale.
 - Tu réponds sur **Wooclap** au fur et à mesure.
 - On corrige ensemble.
 
-<!-- >>> À COMPLÉTER : code de l'événement Wooclap <<< -->
-**Wooclap :** code à venir
+::::: wooclap
+:::: wc-body
+**Rejoins l'événement Wooclap**
+
+::: wc-lien
+Code : JKJODKE
+:::
+::::
+
+::: {.wc-qr}
+![](img/qr-recap.png)
+:::
+
+:::::
 
 {{< include _corrections.qmd >}}
 

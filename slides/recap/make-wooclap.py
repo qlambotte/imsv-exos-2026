@@ -35,6 +35,7 @@ _DOSSIER = "_recap" if os.path.isdir(os.path.join(_SEANCES, "_recap")) else "rec
 SITE = os.path.join(_SEANCES, _DOSSIER, "_series.qmd")
 SITE_S14 = os.path.join(_SEANCES, _DOSSIER, "_series-s1-s4.qmd")
 
+WOOCLAP = "JKJODKE"   # code de l'événement Wooclap (import : wooclap-recap-import.xlsx) ; QR : img/qr-recap.png
 LETTRES = "ABCD"
 PAUSE_APRES = "3"      # slides : la pause (_pause.qmd : annonce du sondage, puis minuteur) suit cette série
 GEN = "<!-- FICHIER GÉNÉRÉ par slides/recap/make-wooclap.py depuis wooclap-recap.md : ne pas éditer. -->\n\n"
@@ -152,6 +153,34 @@ def write_xlsx(series):
     wb_all.save(XLSX)
 
 
+def write_qr():
+    """QR code de l'événement Wooclap (même lien et mêmes couleurs que les autres decks)."""
+    import qrcode
+    os.makedirs(os.path.join(HERE, "img"), exist_ok=True)
+    qr = qrcode.QRCode(box_size=10, border=2, error_correction=qrcode.constants.ERROR_CORRECT_M)
+    qr.add_data(f"https://app.wooclap.com/{WOOCLAP}?from=instruction-slide")
+    qr.make(fit=True)
+    qr.make_image(fill_color="#14304a", back_color="white").save(os.path.join(HERE, "img", "qr-recap.png"))
+
+
+WOOCLAP_BLOC = f"""::::: wooclap
+:::: wc-body
+**Réponds sur Wooclap**
+
+::: wc-lien
+Code : {WOOCLAP}
+:::
+::::
+
+::: {{.wc-qr}}
+![](img/qr-recap.png)
+:::
+
+:::::
+
+"""
+
+
 def write_deck(series):
     """Par série : une slide de titre avec le minuteur (durée de travail), puis une slide par question :
     contexte, question et choix ; pause ; bonne réponse ; pause ; détail."""
@@ -170,7 +199,8 @@ def write_deck(series):
         out.append(f"<p class=\"serie-theme\">{s['titre']}</p>\n\n")
         out.append(f"<p class=\"serie-consigne\">{nq} questions · {dtxt} · sur papier, réponses sur Wooclap "
                    "au fur et à mesure</p>\n\n")
-        out.append(f"::: {{.minuteur data-minutes=\"{d}\"}}\n{{{{< include ../seance01/_minuteur.md >}}}}\n:::\n\n")
+        out.append(":::: {.serie-outils}\n\n" + WOOCLAP_BLOC)
+        out.append(f"::: {{.minuteur data-minutes=\"{d}\"}}\n{{{{< include ../seance01/_minuteur.md >}}}}\n:::\n\n::::\n\n")
         for e, qs in sel:
             for q in qs:
                 qid = f"q-{e['id'].lower().replace('.', '-')}-{q['ls']}"
@@ -233,6 +263,7 @@ def write_site(series):
 if __name__ == "__main__":
     series = parse(SRC)
     numeroter(series)
+    write_qr()
     write_xlsx(series)
     write_deck(series)
     write_site(series)

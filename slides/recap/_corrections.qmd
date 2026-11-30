@@ -6,9 +6,28 @@
 
 <p class="serie-consigne">5 questions · 9 min · sur papier, réponses sur Wooclap au fur et à mesure</p>
 
+:::: {.serie-outils}
+
+::::: wooclap
+:::: wc-body
+**Réponds sur Wooclap**
+
+::: wc-lien
+Code : JKJODKE
+:::
+::::
+
+::: {.wc-qr}
+![](img/qr-recap.png)
+:::
+
+:::::
+
 ::: {.minuteur data-minutes="9"}
 {{< include ../seance01/_minuteur.md >}}
 :::
+
+::::
 
 ## E1.1 (a) {#q-e1-1-a .smaller}
 
@@ -181,9 +200,28 @@ De $y = 2x - 6$, on tire $x = \dfrac{y + 6}{2}$, puis on renomme la variable. Co
 
 <p class="serie-consigne">5 questions · 9 min 30 · sur papier, réponses sur Wooclap au fur et à mesure</p>
 
+:::: {.serie-outils}
+
+::::: wooclap
+:::: wc-body
+**Réponds sur Wooclap**
+
+::: wc-lien
+Code : JKJODKE
+:::
+::::
+
+::: {.wc-qr}
+![](img/qr-recap.png)
+:::
+
+:::::
+
 ::: {.minuteur data-minutes="9.5"}
 {{< include ../seance01/_minuteur.md >}}
 :::
+
+::::
 
 ## E2.1 (a) {#q-e2-1-a .smaller}
 
@@ -356,9 +394,28 @@ Le phénomène se répète chaque jour : $T = 24$ h. Le cosinus vaut $1$ quand $
 
 <p class="serie-consigne">5 questions · 9 min 30 · sur papier, réponses sur Wooclap au fur et à mesure</p>
 
+:::: {.serie-outils}
+
+::::: wooclap
+:::: wc-body
+**Réponds sur Wooclap**
+
+::: wc-lien
+Code : JKJODKE
+:::
+::::
+
+::: {.wc-qr}
+![](img/qr-recap.png)
+:::
+
+:::::
+
 ::: {.minuteur data-minutes="9.5"}
 {{< include ../seance01/_minuteur.md >}}
 :::
+
+::::
 
 ## E3.1 (a) {#q-e3-1-a .smaller}
 
@@ -533,9 +590,28 @@ La limite infinie en $3$ donne l'asymptote verticale $x = 3$, et la limite $2$ e
 
 <p class="serie-consigne">5 questions · 8 min · sur papier, réponses sur Wooclap au fur et à mesure</p>
 
+:::: {.serie-outils}
+
+::::: wooclap
+:::: wc-body
+**Réponds sur Wooclap**
+
+::: wc-lien
+Code : JKJODKE
+:::
+::::
+
+::: {.wc-qr}
+![](img/qr-recap.png)
+:::
+
+:::::
+
 ::: {.minuteur data-minutes="8"}
 {{< include ../seance01/_minuteur.md >}}
 :::
+
+::::
 
 ## E4.1 (a) {#q-e4-1-a .smaller}
 
@@ -696,9 +772,28 @@ $V'(t) = 4\pi \cdot 5^{2} \cdot 0{,}1 = 10\pi$ µm³/min.
 
 <p class="serie-consigne">4 questions · 8 min · sur papier, réponses sur Wooclap au fur et à mesure</p>
 
+:::: {.serie-outils}
+
+::::: wooclap
+:::: wc-body
+**Réponds sur Wooclap**
+
+::: wc-lien
+Code : JKJODKE
+:::
+::::
+
+::: {.wc-qr}
+![](img/qr-recap.png)
+:::
+
+:::::
+
 ::: {.minuteur data-minutes="8"}
 {{< include ../seance01/_minuteur.md >}}
 :::
+
+::::
 
 ## EF.1 (a) {#q-ef-1-a .smaller}
 
