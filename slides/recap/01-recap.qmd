@@ -68,6 +68,7 @@ format:
 .dq{font-size:.75em;margin:.3em 0;line-height:1.45}
 .serie-outils{display:flex;gap:2em;align-items:center;justify-content:center;margin-top:.8em}
 .serie-outils .wooclap{margin:0}
+.reveal .serie-outils .wooclap,.reveal .serie-outils .wooclap strong,.reveal .serie-outils .wooclap p{color:#14304a}
 </style>
 
 Quatre séries sur les séances 5 à 8, puis une série finale.
