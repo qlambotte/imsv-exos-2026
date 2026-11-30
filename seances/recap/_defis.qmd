@@ -3,7 +3,7 @@
      un onglet « Indice » (une phrase complète), puis « Réponse ». Difficulté croissante : D.1 et D.3 accessibles,
      D.2, D.4 et D.5 corsés (méthode non indiquée, cas général). Faisable SANS calculatrice.
      Hors notions d'IMSV-9 (variations sur un intervalle, optimisation, approximation) : seulement taux, limite, tangente, dérivée.
-     >>> À VÉRIFIER : référence de la demi-vie de l'iode 131 (note de bas de page). <<< -->
+     Source de la demi-vie : fiche INRS ED 4300 (note de bas de page). -->
 
 ::: {.callout-note appearance="simple"}
 Ce parcours est **optionnel**. Il suit un seul modèle à travers les séances 5 à 8 : chaque défi reprend les outils d'une séance et les applique à la même situation. Les premiers défis sont accessibles, les derniers demandent un choix de méthode que l'énoncé n'indique pas. Chaque défi propose un seul indice et la réponse finale, sans solution rédigée : c'est à toi de construire le raisonnement et de contrôler ta réponse.
@@ -17,7 +17,7 @@ A(t) = 800 \cdot 2^{-t/8},
 $$
 où $t$ est le temps écoulé depuis l'administration, en jours.
 
-[^iode131]: Valeur arrondie : la demi-vie tabulée de l'iode 131 vaut $8{,}02$ jours (Laboratoire National Henri Becquerel, *Table de radionucléides*, fiche I-131). L'activité administrée est une valeur choisie.
+[^iode131]: INRS, fiche radioprotection « Iode 131 » (ED 4300) : période radioactive de $8{,}02$ jours, arrondie ici à $8$ jours. https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-4300.pdf (consulté le 30 novembre 2026). L'activité administrée est une valeur choisie.
 
 ::: {.callout-caution .exo title="Exercice|Défi|1|S5 · S6"}
 (a) Calcule $A(0)$, $A(8)$ et $A(24)$.

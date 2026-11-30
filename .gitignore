@@ -1,6 +1,8 @@
 # ---- Sortie de rendu Quarto ----
 # Publiée séparément (branche gh-pages via `quarto publish gh-pages`) : à ne pas versionner.
 /_book/
+# restes d'un ancien rendu à la racine (le livre est rendu dans _book/)
+/site_libs/
 /a_supprimer/
 
 # ---- Cache / temporaires Quarto ----

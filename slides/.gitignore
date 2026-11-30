@@ -1,6 +1,12 @@
 # Rendu Quarto régénéré à chaque déploiement (deploy.sh) — ne pas versionner.
 # (annotate.html est une SOURCE incluse via include-after-body, pas un rendu -> pas ignoré)
 seance01/langage-et-raisonnement.html
+remed_calcul/01-remediation.html
+remed_calcul/02-annexe.html
+recap/01-recap.html
+# rendus des fichiers Wooclap .md (sources de travail, pas des decks)
+**/wooclap-*.html
+**/wooclap-*_files/
 
 /.quarto/
 **/*.quarto_ipynb
