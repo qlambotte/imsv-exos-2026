@@ -76,7 +76,7 @@ book:
     - part: seances/recap/index.qmd
       chapters:
         - seances/recap/series.qmd
-        #OFFR14# - seances/recap/s1-s4.qmd
+        - seances/recap/s1-s4.qmd
         - seances/recap/defis.qmd
     - part: seances/methode.qmd
       chapters:
