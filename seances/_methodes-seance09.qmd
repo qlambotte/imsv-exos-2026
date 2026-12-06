@@ -30,7 +30,7 @@ Par la règle de Leibniz, $f'(x) = 2x \cdot e^{x} + x^{2} \cdot e^{x} = x(x + 2)
 :::
 
 ::: {.piege}
-Une erreur fréquente consiste à conclure à un extremum dès que $f'(a) = 0$ : il faut un changement de signe de $f'$, ce qui n'est pas le cas pour une racine double comme celle de $(x - 1)^{2}$. Une autre erreur consiste à écrire dans le tableau de variations les valeurs de $f'$ au lieu de celles de $f$.
+Une erreur fréquente consiste à conclure à un extremum dès que $f'(a) = 0$ : il faut un changement de signe de $f'$, ce qui n'est pas le cas pour $(x - 1)^{2}$, qui s'annule en $1$ sans changer de signe. Une autre erreur consiste à écrire dans le tableau de variations les valeurs de $f'$ au lieu de celles de $f$.
 :::
 
 :::
@@ -42,7 +42,7 @@ Dès qu'il faut trouver le maximum ou le minimum global d'une fonction dérivabl
 :::
 
 ::: {.etapes}
-1. **Candidats** : les points intérieurs où $f'(x) = 0$, les points intérieurs où $f'(x)$ n'existe pas, et les bornes de l'intervalle qui lui appartiennent.
+1. **Candidats** : relève les points intérieurs où $f'(x) = 0$, les points intérieurs où $f'(x)$ n'existe pas, et les bornes de l'intervalle qui lui appartiennent.
 2. **Intervalle fermé et borné** : si $f$ est continue sur $[a,\,b]$, elle y possède un maximum et un minimum ; compare les valeurs de $f$ en tous les candidats.
 3. **Intervalle ouvert ou non borné** : dresse le tableau de variations, et regarde de quelles valeurs $f$ s'approche près des bornes exclues ; un extremum global peut ne pas exister.
 4. **Conclure** : donne la position et la valeur de chaque extremum global, ou dis qu'il n'existe pas.
@@ -67,11 +67,11 @@ Dès qu'il faut décrire la courbure d'un graphe, trouver ses points d'inflexion
 :::
 
 ::: {.etapes}
-1. Calcule $f'$, puis $f'' = (f')'$, et factorise $f''$.
-2. Dresse le tableau de signes de $f''$.
-3. Là où $f'' \geq 0$, $f$ est convexe et ses pentes augmentent ; là où $f'' \leq 0$, $f$ est concave et ses pentes diminuent.
-4. Un point d'inflexion est un point où $f''$ **change de signe** ; donne ses deux coordonnées.
-5. Si besoin, classe un point critique $a$ par le test de la dérivée seconde : $f''(a) > 0$ donne un minimum local, $f''(a) < 0$ un maximum local, et $f''(a) = 0$ ne permet pas de conclure.
+1. **Dérivée seconde** : calcule $f'$, puis $f'' = (f')'$, et factorise $f''$.
+2. **Tableau de signes** : dresse le tableau de signes de $f''$.
+3. **Convexité** : là où $f'' \geq 0$, $f$ est convexe et ses pentes augmentent ; là où $f'' \leq 0$, $f$ est concave et ses pentes diminuent.
+4. **Inflexion** : un point d'inflexion est un point où $f''$ **change de signe** ; donne ses deux coordonnées.
+5. **Test de la dérivée seconde** : si besoin, classe un point critique $a$ par le test de la dérivée seconde : $f''(a) > 0$ donne un minimum local, $f''(a) < 0$ un maximum local, et $f''(a) = 0$ ne permet pas de conclure.
 :::
 
 ::: {.exemple}
@@ -96,8 +96,8 @@ Dès qu'un problème en contexte demande la meilleure valeur possible d'une gran
 1. **Variable et domaine** : choisis ce que l'on peut faire varier, avec son unité, et écris les valeurs admissibles.
 2. **Contraintes** : écris les relations à respecter, et utilise-les pour ne garder qu'une variable.
 3. **Objectif** : exprime la grandeur à optimiser comme une fonction de cette variable.
-4. **Candidats** : points critiques à l'intérieur du domaine et bornes pertinentes.
-5. **Justification** : tableau de variations ou comparaison des valeurs, pour montrer que l'extremum existe et qu'il est global.
+4. **Candidats** : cherche les points critiques à l'intérieur du domaine et les bornes pertinentes.
+5. **Justification** : montre, par un tableau de variations ou une comparaison des valeurs, que l'extremum existe et qu'il est global.
 6. **Interprétation et contrôle** : réponds à la question posée, avec les unités, et vérifie le domaine, les contraintes et la plausibilité.
 :::
 
@@ -120,11 +120,11 @@ Dès qu'il faut estimer à la main la valeur d'une fonction près d'un point où
 :::
 
 ::: {.etapes}
-1. **Point d'appui** : choisis $a$ proche de la valeur visée, où $f(a)$ et $f'(a)$ sont simples, et écris le pas $h$.
+1. **Point d'appui** : choisis $a$ proche de la valeur visée, où $f(a)$ et $f'(a)$ sont simples, et écris la valeur de $h$.
 2. **Approximation affine** : $f(a + h) \approx L_{f,a}(a + h) = f(a) + f'(a) \cdot h$. Pour plus de précision, ajoute le terme de courbure : $P_{f,a}(a + h) = L_{f,a}(a + h) + \dfrac{1}{2}f''(a) \cdot h^{2}$.
 3. **Sens de l'erreur** : si $f$ est convexe entre $a$ et $a + h$, l'approximation affine est trop petite ; si $f$ est concave, elle est trop grande.
 4. **Taille de l'erreur** : si $|f''(x)| \leq M$ entre $a$ et $a + h$, l'erreur de l'approximation affine est au plus $\dfrac{M}{2} \cdot h^{2}$.
-5. **Erreurs** : si la valeur de référence $v$ est connue, $E_{\text{abs}} = |v - v_{\text{app}}|$, dans l'unité de la grandeur, et $E_{\text{rel}} = \dfrac{E_{\text{abs}}}{|v|}$, sans unité.
+5. **Erreurs** : si la valeur de référence $v$ est connue, calcule $E_{\text{abs}} = |v - v_{\text{app}}|$, dans l'unité de la grandeur, et $E_{\text{rel}} = \dfrac{E_{\text{abs}}}{|v|}$, sans unité.
 :::
 
 ::: {.exemple}

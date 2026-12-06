@@ -20,7 +20,7 @@ En fin de séance, la confrontation puis la correction de l'exercice de transfer
 - **répondre** dans le contexte, avec les unités, et **contrôler** la plausibilité du résultat.
 
 Ces méthodes rejoignent ta **[boîte à outils](../methode.qmd)** : elles resserviront à chaque séance. Tu y
-trouveras aussi trois autres méthodes de la séance 9 : chercher les extrema avec la dérivée, étudier la convexité d'une fonction, et approcher une valeur en contrôlant l'erreur.
+trouveras aussi trois autres méthodes de la séance 9 : chercher les extrema avec la dérivée, étudier la convexité d'une fonction, et approcher une valeur et contrôler l'erreur.
 
 ## Auto-évaluation — coche ce que tu sais faire
 

@@ -57,10 +57,10 @@ dérivée troisième ; $6x^{2} - 6$ multiplie par l'exposant sans l'abaisser. Ce
 - (X) $y = 6x - 9$
 - ( ) $y = 6x$
 - ( ) $y = 6x + 9$
-- ( ) $y = 2x + 3$
+- ( ) $y = 9x - 21$
 
 **Justification :** $f(3) = 9$ et $f'(3) = 6$, donc $y = 9 + 6(x - 3) = 6x - 9$. Le choix $y = 6x$ oublie le point de contact ;
-$y = 6x + 9$ fait une erreur de signe en développant ; $y = 2x + 3$ utilise $f'(x) = 2x$ sans l'évaluer en $3$. Cette question
+$y = 6x + 9$ remplace $x - 3$ par $x$ ; $y = 9x - 21$ échange $f(3)$ et $f'(3)$. Cette question
 prépare l'approximation affine $L_{f,a}$ (S.6, S.7, R.8).
 
 ---

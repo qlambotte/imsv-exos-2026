@@ -265,7 +265,7 @@ $g'(x) = 4x(x - 1)(x + 1)$ s'annule en $-1$, $0$ et $1$ ; les points critiques i
 :::
 
 ::: {.details}
-La borne $1$ est exclue, mais la valeur $-1$ reste atteinte en $-1$. La borne $-2$ est exclue : sur $]-2,\,-1]$, $g$ est décroissante, et ses valeurs s'approchent de $8$ quand $x$ s'approche de $-2$, sans l'atteindre. Les autres valeurs de $g$ sur l'intervalle sont inférieures ou égales à $0$ : aucune abscisse ne donne la plus grande valeur.
+La borne $1$ est exclue, mais la valeur $-1$ reste atteinte en $-1$. La borne $-2$ est exclue : sur $]-2,\,-1]$, $g$ est décroissante, et ses valeurs restent inférieures à $8$ tout en s'en approchant quand $x$ s'approche de $-2$. Sur $[-1,\,1[$, les valeurs de $g$ sont inférieures ou égales à $0$. Pour toute valeur atteinte près de $-2$, une abscisse un peu plus à gauche donne une valeur plus grande : aucune abscisse ne donne la plus grande valeur.
 :::
 
 ## Piège
@@ -461,14 +461,14 @@ $P_{f,1}(1{,}1) = 0{,}1 - \dfrac{1}{2} \cdot 0{,}01 = 0{,}1 - 0{,}005 = 0{,}095$
 
 ## Piège
 
-Une erreur fréquente consiste à oublier le signe de $f''(1) = -1$, ce qui donne $P_{f,1}(1{,}1) = 0{,}105$, plus loin de la valeur exacte que l'approximation affine : le terme de courbure corrige dans le sens de la courbure.
+Une erreur fréquente consiste à oublier le signe de $f''(1) = -1$, ce qui donne $P_{f,1}(1{,}1) = 0{,}105$, plus loin de la valeur exacte que l'approximation affine : comme $f''(1) < 0$, le terme parabolique doit diminuer l'estimation affine.
 :::
 :::
 
 ::: {.callout-caution .exo title="Exercice|Renforcement|3|O7"}
 À l'exercice S.6, on a obtenu l'approximation $\sqrt{16{,}4} \approx 4{,}05$, à l'aide de l'approximation affine de $f(x) = \sqrt{x}$ au point d'appui $a = 16$, avec $h = 0{,}4$.
 
-(a) Calcule $f''(x)$, puis majore $|f''(x)|$ sur $[16\,;\,16{,}4]$ par un nombre $M$.
+(a) Calcule $f''(x)$, puis trouve un nombre $M$ tel que $|f''(x)| \leq M$ pour tout $x$ de $[16\,;\,16{,}4]$.
 (b) Déduis-en une borne sur l'erreur absolue de l'approximation $4{,}05$.
 (c) Utilise la concavité de $f$ pour donner un encadrement de $\sqrt{16{,}4}$. Contrôle le résultat en calculant $4{,}05^{2}$.
 :::
@@ -519,7 +519,7 @@ $\dfrac{M}{2} \cdot h^{2} = \dfrac{1}{512} \cdot 0{,}16 = \dfrac{0{,}16}{512} = 
 :::
 
 ::: {.details}
-$f$ est concave, donc $4{,}05$ est une surestimation : $\sqrt{16{,}4} \leq 4{,}05$. Avec (b), $\sqrt{16{,}4} \geq 4{,}05 - 0{,}0003125 = 4{,}0496875$. Contrôle : $4{,}05^{2} = 16{,}4025 > 16{,}4$, donc $4{,}05$ est bien un peu trop grand.
+$f$ est concave, donc $4{,}05$ est supérieur à la valeur exacte : $\sqrt{16{,}4} \leq 4{,}05$. Avec (b), $\sqrt{16{,}4} \geq 4{,}05 - 0{,}0003125 = 4{,}0496875$. Contrôle : $4{,}05^{2} = 16{,}4025 > 16{,}4$, donc $4{,}05$ est bien un peu trop grand.
 :::
 
 ## Piège

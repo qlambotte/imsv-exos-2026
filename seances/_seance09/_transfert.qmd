@@ -16,7 +16,7 @@ où $N$ est l'effectif de la population et $g(N)$ le nombre de poissons gagnés 
 (c) Quel est le plus grand nombre de poissons que l'on peut pêcher chaque année sans faire diminuer l'effectif ? Écris la réponse dans une phrase, avec son unité.
 (d) Contrôle ta réponse : que valent $g(0)$ et $g(1000)$, et qu'est-ce que ces valeurs signifient pour la population ?
 
-[^peche-t1]: Ce modèle de croissance logistique, utilisé pour fixer des quotas de pêche, remonte à M. B. Schaefer, « Some aspects of the dynamics of populations important to the management of the commercial marine fisheries », *Bulletin of the Inter-American Tropical Tuna Commission*, 1(2), 1954, p. 27–56. Le taux de croissance $0{,}5$ par an et la capacité de $1000$ poissons sont des valeurs choisies.
+[^peche-t1]: Ce modèle, qui applique la croissance logistique à la gestion des pêches, est dû à M. B. Schaefer, « Some aspects of the dynamics of populations important to the management of the commercial marine fisheries », *Bulletin of the Inter-American Tropical Tuna Commission*, 1(2), 1954. https://iattc.org/GetAttachment/62d510ee-13d0-40f2-847b-0fde415476b8/Vol-1-No-2-1954-SCHAEFER,-MILNER-B-_Some-aspects-of-the-dynamics-of-populations-important-to-the-management-of-the-commercial-marine-fisheries.pdf (consulté le 6 décembre 2026). Le taux de croissance $0{,}5$ par an et la capacité de $1000$ poissons sont des valeurs choisies.
 :::
 
 ::: {.callout-note appearance="simple"}
@@ -79,9 +79,9 @@ Une autre erreur consiste à oublier de justifier le caractère global du maximu
 ::: {.callout-caution .exo title="Exercice|Transfert|3|O4"}
 Comme à l'exercice S.7 de la séance 8, la concentration d'un médicament dans le sang après une injection intramusculaire est modélisée par $C(t) = 10\,t \cdot e^{-t/2}$, où $t \geq 0$ est le temps écoulé depuis l'injection, en heures, et $C(t)$ la concentration, en mg/L. On admet que $C'(t) = 5(2 - t) \cdot e^{-t/2}$, et on donne $e \approx 2{,}7$.
 
-(a) Dresse le tableau de variations de $C$ sur $[0,\,+\infty[$. À quel instant la concentration est-elle maximale, et quelle est cette concentration maximale ?
+(a) Dresse le tableau de variations de $C$ sur $[0,\,+\infty[$. À quel instant la concentration est-elle maximale ? Donne la valeur exacte de cette concentration maximale, puis une valeur approchée.
 (b) Calcule $C''(t)$, puis donne les intervalles sur lesquels $C$ est convexe et ceux sur lesquels elle est concave.
-(c) À quel instant la concentration diminue-t-elle le plus vite ? Justifie ta réponse, puis donne cette vitesse, avec son unité.
+(c) À quel instant la concentration diminue-t-elle le plus vite ? Justifie ta réponse, puis donne la valeur exacte de cette vitesse et une valeur approchée, avec son unité.
 :::
 
 ::: {.aides}
@@ -157,12 +157,12 @@ En (c), une autre erreur consiste à chercher où $C'(t) = 0$ : en $t = 2$, la c
 ::: {.callout-caution .exo title="Exercice|Transfert|3|O6"}
 Dans un vaisseau sanguin, le débit $Q$, c'est-à-dire le volume de sang qui traverse une section du vaisseau par seconde, est donné par la loi de Poiseuille :
 $$Q(r) = k \cdot r^{4},$$
-où $r$ est le rayon intérieur du vaisseau et $k > 0$ une constante qui dépend de la différence de pression, de la longueur du vaisseau et de la viscosité du sang.[^poiseuille-t3] Un dépôt de plaque réduit de $10\,\%$ le rayon d'une artère : le rayon passe de $r_0$ à $0{,}9\,r_0$, c'est-à-dire $h = -0{,}1\,r_0$.
+où $r$ est le rayon intérieur du vaisseau et $k > 0$ une constante qui dépend de la différence de pression, de la longueur du vaisseau et de la viscosité du sang.[^poiseuille-t3] Un dépôt de plaque réduit de $10\,\%$ le rayon d'une artère : le rayon passe de $r_0$ à $0{,}9\,r_0$.
 
 (a) À l'aide de l'approximation affine de $Q$ au point d'appui $r_0$, estime le quotient $\dfrac{Q(0{,}9\,r_0)}{Q(r_0)}$, puis la variation relative du débit, en pourcentage.
 (b) Même question avec l'approximation parabolique de $Q$ au point d'appui $r_0$.
 (c) Calcule la valeur exacte du quotient $\dfrac{Q(0{,}9\,r_0)}{Q(r_0)}$. Calcule l'erreur absolue de chacune des deux estimations de ce quotient, puis montre que l'erreur relative de l'approximation affine dépasse $8\,\%$, alors que celle de l'approximation parabolique est inférieure à $1\,\%$.
-(d) Explique, à l'aide de la courbure de $Q$, pourquoi l'approximation affine sous-estime le débit.
+(d) Explique, à l'aide de la courbure de $Q$, pourquoi l'approximation affine donne un débit inférieur au débit exact.
 
 [^poiseuille-t3]: J. L. M. Poiseuille, « Recherches expérimentales sur le mouvement des liquides dans les tubes de très-petits diamètres », *Comptes rendus hebdomadaires des séances de l'Académie des sciences*, 11, 1840, p. 961–967 et 1041–1048. La loi s'applique à un écoulement régulier dans un tube rigide : c'est une approximation pour une artère. La réduction de $10\,\%$ du rayon est une valeur choisie.
 :::
@@ -232,15 +232,15 @@ Le pas $h = -0{,}1\,r_0$ n'est pas très petit : la tangente seule ne suffit pas
 :::
 
 ::: {.details}
-L'approximation affine donne $0{,}6$, et la valeur exacte vaut $0{,}6561 > 0{,}6$ : c'est bien une sous-estimation. Elle surestime donc la baisse du débit, $40\,\%$ au lieu de $34{,}39\,\%$.
+L'approximation affine donne $0{,}6$, et la valeur exacte vaut $0{,}6561 > 0{,}6$ : l'approximation est bien inférieure à la valeur exacte. Elle exagère donc la baisse du débit, $40\,\%$ au lieu de $34{,}39\,\%$.
 :::
 
 ## Piège
 
 En (a), une erreur fréquente consiste à prendre $h = -0{,}1$ au lieu de $h = -0{,}1\,r_0$ : le rayon diminue de $10\,\%$ de sa valeur, pas de $0{,}1$ unité.
 
-En (b), une autre erreur consiste à oublier le facteur $\dfrac{1}{2}$ du terme parabolique, ce qui donne $0{,}72$.
+En (a), une autre erreur consiste à conclure qu'une baisse de $10\,\%$ du rayon fait baisser le débit de $10\,\%$ : avec la puissance $4$, la baisse est d'environ un tiers.
 
-En (c), une autre erreur consiste à conclure qu'une baisse de $10\,\%$ du rayon fait baisser le débit de $10\,\%$ : avec la puissance $4$, la baisse est d'environ un tiers.
+En (b), une autre erreur consiste à oublier le facteur $\dfrac{1}{2}$ du terme parabolique, ce qui donne $0{,}72$.
 :::
 :::

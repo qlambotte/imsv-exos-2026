@@ -31,7 +31,7 @@ $V'(x) = (12 - 2x)(12 - 6x)$ s'annule en $x = 2$ dans $]0,\,6[$, où $V'$ passe 
 :::
 
 ::: {.callout-caution .exo title="Exercice|Défi|3|O2"}
-Détermine les réels $a$ et $b$ tels que la fonction $f(x) = x^{3} + a\,x^{2} + b\,x$ admette un extremum local en $x = 1$ et un point d'inflexion d'abscisse $2$. Vérifie ensuite que $1$ est bien un extremum local, et donne sa nature.
+Détermine les réels $a$ et $b$ tels que la fonction $f(x) = x^{3} + a\,x^{2} + b\,x$ admette un extremum local en $x = 1$ et un point d'inflexion d'abscisse $2$. Vérifie ensuite que $f$ admet bien un extremum local en $1$, et donne sa nature.
 :::
 
 ::: {.aides}
@@ -43,7 +43,7 @@ Un extremum local en un point intérieur où $f$ est dérivable impose $f'(1) = 
 
 ## Réponse
 
-$f''(2) = 12 + 2a = 0$ donne $a = -6$, puis $f'(1) = 3 + 2a + b = 0$ donne $b = 9$ ; alors $f'(x) = 3(x - 1)(x - 3)$ passe du signe $+$ au signe $-$ en $1$, qui est donc un maximum local, et $f''(x) = 6x - 12$ change bien de signe en $2$.
+$f''(2) = 12 + 2a = 0$ donne $a = -6$, puis $f'(1) = 3 + 2a + b = 0$ donne $b = 9$ ; alors $f'(x) = 3(x - 1)(x - 3)$ passe du signe $+$ au signe $-$ en $1$ : $f$ admet donc un maximum local en $1$, et $f''(x) = 6x - 12$ change bien de signe en $2$.
 
 :::
 :::
