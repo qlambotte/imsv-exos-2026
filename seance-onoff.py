@@ -13,6 +13,11 @@ d'affichage dans le tableau d'accueil (« à relire », « en construction »…
 
 Le dossier des slides (slides/seanceNN <-> slides/_seanceNN) suit le même interrupteur :
 une séance hors ligne n'est ni dans le livre ni dans /slides (visible seulement dans /prof/slides).
+La remédiation de la séance (slides/remed_* dont le sous-titre contient « (séance N) ») le suit
+aussi (remed_X <-> _remed_X), ainsi que les lignes balisées de slides/remed_accueil/*.qmd :
+  « texte <!--si-NN--> »     visible seulement quand la séance NN est en ligne ;
+  « texte <!--sinon-NN--> »  visible seulement quand elle est hors ligne.
+Une ligne masquée est mise en commentaire : « <!--si-NN texte --> ».
 
 L'étiquette est stockée dans _seances-statut.yml. Une séance remise en ligne est prête : `on`
 efface donc son étiquette, sauf avec --garder-statut (utilisé par deploy.sh pour la vue prof,
@@ -91,10 +96,36 @@ paths = [f"seances/seance{nn}", f"seances/methodes/seance{nn}.qmd", f"seances/fe
          f"slides/seance{nn}"]   # le(s) deck(s) de la séance suivent le même interrupteur
 if RECAP:
     paths = ["seances/recap", "slides/recap"]
+if not RECAP:   # remédiation(s) de la séance : slides/remed_X <-> slides/_remed_X
+    import glob
+    for d in sorted(glob.glob("slides/remed_*") + glob.glob("slides/_remed_*")):
+        sub = ""
+        for q in glob.glob(os.path.join(d, "*.qmd")):
+            if not os.path.basename(q).startswith("_"):
+                m = re.search(r"^subtitle:\s*(.*)$", open(q, encoding="utf-8").read(), re.M)
+                sub += (m.group(1) if m else "") + " "
+        if re.search(rf"\(séance\s+{num}\)", sub):
+            paths.append("slides/" + os.path.basename(d).lstrip("_"))
 for p in paths:
     d, b = os.path.split(p); u = os.path.join(d, "_" + b)
     if action == "off" and os.path.exists(p): os.rename(p, u); print(f"hors ligne : {p} -> {u}")
     if action == "on"  and os.path.exists(u): os.rename(u, p); print(f"en ligne  : {u} -> {p}")
+
+def bascule(ligne, tag, visible):
+    """Ligne balisée de l'accueil des remédiations : visible « texte <!--tag--> », masquée « <!--tag texte --> »."""
+    vis = re.match(rf"^(.*?)\s*<!--{tag}-->\s*$", ligne)
+    cach = re.match(rf"^<!--{tag} (.*) -->\s*$", ligne)
+    if visible and cach: return f"{cach.group(1)} <!--{tag}-->"
+    if not visible and vis: return f"<!--{tag} {vis.group(1)} -->"
+    return ligne
+if not RECAP:
+    import glob
+    for q in glob.glob("slides/remed_accueil/*.qmd"):
+        txt = open(q, encoding="utf-8").read()
+        new = "\n".join(bascule(bascule(l, f"si-{nn}", action == "on"), f"sinon-{nn}", action == "off")
+                        for l in txt.split("\n"))
+        if new != txt:
+            open(q, "w", encoding="utf-8").write(new); print(f"{q} : lignes de la séance {nn} {'affichées' if action == 'on' else 'masquées'}")
 
 lines = open(YML, encoding="utf-8").read().splitlines()
 part_re = re.compile(rf"^(\s*)- part:\s*seances/{'recap' if RECAP else 'seance' + nn}/index\.qmd\s*$")

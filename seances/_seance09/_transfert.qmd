@@ -1,0 +1,246 @@
+<!-- TRANSFERT : appliquer les savoir-faire du socle à un contexte nouveau (sciences de la vie, sources en note). 35 minutes, puis 15 minutes de correction de T.1 et de méthode 2.
+     VERSION 1 (énoncés validés le 03/12/2026 ; indices et solutions rédigés).
+     Durées visées (sans calculatrice) : T.1 9 min (corrigé en commun) · T.2 10 min · T.3 11 min = 30 min.
+     T.1 = l'exercice corrigé ensemble juste après le transfert (méthode 2 « Résoudre un problème d'optimisation », sur le rendement durable) :
+     en tête, pour que tous l'atteignent ; indices et réponses finales (sans détails) ; les détails sont donnés lors de la correction.
+     T.2 reprend le modèle de concentration de S.7 (séance 8). T.3 : loi de Poiseuille.
+     Numéro AUTOMATIQUE. Faisable SANS calculatrice. Sources : notes de bas de page. Résultats vérifiés par script (hors dépôt). -->
+
+::: {.callout-caution .exo title="Exercice|Transfert|2|O5"}
+Dans un lac, une population de poissons croît en l'absence de pêche, mais le lac ne peut pas nourrir plus de $1000$ poissons. On modélise la vitesse de croissance de la population par
+$$g(N) = 0{,}5 \cdot N \cdot \left(1 - \frac{N}{1000}\right),$$
+où $N$ est l'effectif de la population et $g(N)$ le nombre de poissons gagnés par an.[^peche-t1] Si l'on pêche chaque année exactement $g(N)$ poissons, l'effectif reste constant : ce prélèvement est durable.
+
+(a) Quelles valeurs de $N$ ont un sens dans ce problème ?
+(b) Pour quel effectif $N$ la vitesse de croissance $g(N)$ est-elle maximale ? Justifie que c'est bien un maximum global sur le domaine de (a).
+(c) Quel est le plus grand nombre de poissons que l'on peut pêcher chaque année sans faire diminuer l'effectif ? Écris la réponse dans une phrase, avec son unité.
+(d) Contrôle ta réponse : que valent $g(0)$ et $g(1000)$, et qu'est-ce que ces valeurs signifient pour la population ?
+
+[^peche-t1]: Ce modèle de croissance logistique, utilisé pour fixer des quotas de pêche, remonte à M. B. Schaefer, « Some aspects of the dynamics of populations important to the management of the commercial marine fisheries », *Bulletin of the Inter-American Tropical Tuna Commission*, 1(2), 1954, p. 27–56. Le taux de croissance $0{,}5$ par an et la capacité de $1000$ poissons sont des valeurs choisies.
+:::
+
+::: {.callout-note appearance="simple"}
+L'exercice **T.1** est corrigé ensemble en séance, juste après le temps consacré au transfert. Cherche-le seul·e et repère l'endroit exact où tu bloques. Les coups de pouce ci-dessous donnent les indices et les réponses finales ; les détails seront donnés lors de la correction.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Optimiser : une démarche, pas seulement une équation* et *Retour à l'enclos : trouver et justifier le maximum*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Un effectif peut-il être négatif ? Peut-il dépasser ce que le lac peut nourrir ?
+(b) En quel effectif $g'(N)$ s'annule-t-elle, et quel est son signe de part et d'autre ?
+(c) Quelle grandeur représente $g(N)$, et quelle est sa valeur à l'effectif trouvé en (b) ?
+(d) Que se passe-t-il pour une population sans poissons, et pour une population qui remplit le lac ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Écris les deux contraintes sur $N$ sous la forme d'un intervalle.
+(b) Développe $g(N) = 0{,}5N - 0{,}0005N^{2}$, dérive, puis dresse le tableau de variations de $g$ sur le domaine de (a).
+(c) Calcule $g(500)$.
+(d) Remplace $N$ par $0$, puis par $1000$, dans $g(N)$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $N \in [0,\,1000]$.
+:::
+
+::: {.reponse}
+**Réponse (b).** $g'(N) = 0{,}5 - 0{,}001N$ s'annule en $N = 500$ ; $g'$ est positive sur $[0,\,500[$ et négative sur $]500,\,1000]$, donc $g$ atteint son maximum global sur $[0,\,1000]$ en $N = 500$.
+:::
+
+::: {.reponse}
+**Réponse (c).** $g(500) = 125$ : en maintenant la population à $500$ poissons, on peut pêcher au plus $125$ poissons par an sans faire diminuer l'effectif.
+:::
+
+::: {.reponse}
+**Réponse (d).** $g(0) = 0$ et $g(1000) = 0$ : une population sans poissons ne croît pas, et une population qui remplit le lac ne croît plus. La croissance maximale est donc bien atteinte entre les deux.
+:::
+
+## Piège
+
+En (b), une erreur fréquente consiste à répondre « $N = 1000$ », en confondant la plus grande **population** et la plus grande **vitesse de croissance** : quand le lac est plein, la population ne croît plus.
+
+En (c), une autre erreur consiste à donner l'effectif $500$ comme réponse : la question porte sur le nombre de poissons pêchés par an, c'est-à-dire sur la valeur $g(500)$, et non sur la position du maximum.
+
+Une autre erreur consiste à oublier de justifier le caractère global du maximum : il faut le tableau de variations, ou la comparaison avec les valeurs aux bornes.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Transfert|3|O4"}
+Comme à l'exercice S.7 de la séance 8, la concentration d'un médicament dans le sang après une injection intramusculaire est modélisée par $C(t) = 10\,t \cdot e^{-t/2}$, où $t \geq 0$ est le temps écoulé depuis l'injection, en heures, et $C(t)$ la concentration, en mg/L. On admet que $C'(t) = 5(2 - t) \cdot e^{-t/2}$, et on donne $e \approx 2{,}7$.
+
+(a) Dresse le tableau de variations de $C$ sur $[0,\,+\infty[$. À quel instant la concentration est-elle maximale, et quelle est cette concentration maximale ?
+(b) Calcule $C''(t)$, puis donne les intervalles sur lesquels $C$ est convexe et ceux sur lesquels elle est concave.
+(c) À quel instant la concentration diminue-t-elle le plus vite ? Justifie ta réponse, puis donne cette vitesse, avec son unité.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Du tableau de signes au tableau de variations*, *Dériver la pente : la dérivée seconde* et *Inflexion : un changement de courbure*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quel facteur de $C'(t)$ décide de son signe ?
+(b) Quelle est la nature algébrique de $C'(t)$, et quel facteur de $C''(t)$ décide de son signe ?
+(c) Quelle fonction faut-il rendre la plus négative possible quand la concentration diminue, et que dit le signe de $C''$ de ses variations ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Utilise $e^{-t/2} > 0$, puis calcule $C(2) = 20e^{-1}$.
+(b) Dérive $C'(t) = (10 - 5t) \cdot e^{-t/2}$ avec la règle de Leibniz, puis mets $e^{-t/2}$ en évidence.
+(c) Dresse le tableau de variations de $C'$ à partir du signe de $C''$, puis calcule $C'(4)$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $C$ est croissante sur $[0,\,2]$ et décroissante sur $[2,\,+\infty[$. La concentration est maximale $2$ heures après l'injection, et vaut alors $C(2) = \dfrac{20}{e} \approx 7{,}4$ mg/L.
+:::
+
+::: {.details}
+Comme $e^{-t/2} > 0$, le signe de $C'(t)$ est celui de $2 - t$.
+
+| $t$ | $0$ | | $2$ | | $+\infty$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| signe de $C'(t)$ | $+$ | $+$ | $0$ | $-$ | |
+| $C(t)$ | $0$ | $\nearrow$ | $\dfrac{20}{e}$ | $\searrow$ | |
+
+$C$ croît puis décroît : son maximum global sur $[0,\,+\infty[$ est atteint en $t = 2$, et vaut $C(2) = 20e^{-1} = \dfrac{20}{e} \approx \dfrac{20}{2{,}7} \approx 7{,}4$ mg/L.
+:::
+
+::: {.reponse}
+**Réponse (b).** $C''(t) = \dfrac{5}{2}(t - 4) \cdot e^{-t/2}$. $C$ est concave sur $[0,\,4]$ et convexe sur $[4,\,+\infty[$ ; le point d'abscisse $4$ est un point d'inflexion.
+:::
+
+::: {.details}
+On écrit $C'(t) = (10 - 5t) \cdot e^{-t/2}$, un produit. Par la règle de Leibniz,
+$$C''(t) = -5 \cdot e^{-t/2} + (10 - 5t) \cdot \left(-\frac{1}{2}\right)e^{-t/2} = \left(-5 - 5 + \frac{5}{2}t\right)e^{-t/2} = \frac{5}{2}(t - 4) \cdot e^{-t/2}.$$
+Le signe de $C''(t)$ est celui de $t - 4$ : négatif sur $[0,\,4[$, positif sur $]4,\,+\infty[$. $C''$ change de signe en $4$ : c'est un point d'inflexion.
+:::
+
+::: {.reponse}
+**Réponse (c).** La concentration diminue le plus vite $4$ heures après l'injection, à la vitesse de $|C'(4)| = \dfrac{10}{e^{2}} \approx 1{,}4$ mg/L par heure.
+:::
+
+::: {.details}
+La concentration diminue quand $C'(t) < 0$, c'est-à-dire pour $t > 2$ ; elle diminue le plus vite là où $C'(t)$ est la plus négative. Il faut donc chercher le minimum de $C'$.
+
+D'après (b), $C'' < 0$ sur $[0,\,4[$ et $C'' > 0$ sur $]4,\,+\infty[$ : la fonction $C'$ décroît sur $[0,\,4]$, puis croît sur $[4,\,+\infty[$. Elle atteint donc son minimum global en $t = 4$, où $C'(4) = 5 \cdot (-2) \cdot e^{-2} = -\dfrac{10}{e^{2}} \approx -\dfrac{10}{7{,}3} \approx -1{,}4$ mg/L par heure.
+
+Le point d'inflexion est l'instant où la baisse est la plus rapide : avant, la courbe de $C$ plonge de plus en plus ; après, elle s'aplatit.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à donner « $2$ » comme concentration maximale : $2$ est l'instant, en heures ; la concentration maximale est la valeur $C(2)$, en mg/L.
+
+En (c), une autre erreur consiste à chercher où $C'(t) = 0$ : en $t = 2$, la concentration cesse d'augmenter, mais elle ne diminue pas encore. Pour la vitesse de baisse la plus grande, on étudie les variations de $C'$, donc le signe de $C''$.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Transfert|3|O6"}
+Dans un vaisseau sanguin, le débit $Q$, c'est-à-dire le volume de sang qui traverse une section du vaisseau par seconde, est donné par la loi de Poiseuille :
+$$Q(r) = k \cdot r^{4},$$
+où $r$ est le rayon intérieur du vaisseau et $k > 0$ une constante qui dépend de la différence de pression, de la longueur du vaisseau et de la viscosité du sang.[^poiseuille-t3] Un dépôt de plaque réduit de $10\,\%$ le rayon d'une artère : le rayon passe de $r_0$ à $0{,}9\,r_0$, c'est-à-dire $h = -0{,}1\,r_0$.
+
+(a) À l'aide de l'approximation affine de $Q$ au point d'appui $r_0$, estime le quotient $\dfrac{Q(0{,}9\,r_0)}{Q(r_0)}$, puis la variation relative du débit, en pourcentage.
+(b) Même question avec l'approximation parabolique de $Q$ au point d'appui $r_0$.
+(c) Calcule la valeur exacte du quotient $\dfrac{Q(0{,}9\,r_0)}{Q(r_0)}$. Calcule l'erreur absolue de chacune des deux estimations de ce quotient, puis montre que l'erreur relative de l'approximation affine dépasse $8\,\%$, alors que celle de l'approximation parabolique est inférieure à $1\,\%$.
+(d) Explique, à l'aide de la courbure de $Q$, pourquoi l'approximation affine sous-estime le débit.
+
+[^poiseuille-t3]: J. L. M. Poiseuille, « Recherches expérimentales sur le mouvement des liquides dans les tubes de très-petits diamètres », *Comptes rendus hebdomadaires des séances de l'Académie des sciences*, 11, 1840, p. 961–967 et 1041–1048. La loi s'applique à un écoulement régulier dans un tube rigide : c'est une approximation pour une artère. La réduction de $10\,\%$ du rayon est une valeur choisie.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *La tangente comme approximation locale*, *Ajouter de l'information via la courbure* et *Mesurer l'erreur : absolue ou relative ?*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Que valent $Q(r_0)$ et $Q'(r_0)$, et par quoi faut-il diviser pour obtenir un quotient sans $k$ ni $r_0$ ?
+(b) Que vaut $Q''(r_0)$, et quel terme s'ajoute à l'approximation affine ?
+(c) Quelle est la valeur de référence, et par quelle quantité faut-il multiplier $8\,\%$ ou $1\,\%$ pour comparer avec l'erreur absolue ?
+(d) Quel est le signe de $Q''$, et que dit-il de la position du graphe de $Q$ par rapport à ses tangentes ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Écris $Q(r_0 + h) \approx k\,r_0^{4} + 4k\,r_0^{3} \cdot h$ avec $h = -0{,}1\,r_0$, puis divise par $k\,r_0^{4}$.
+(b) Ajoute $\dfrac{1}{2} \cdot 12k\,r_0^{2} \cdot h^{2}$, puis divise par $k\,r_0^{4}$.
+(c) Calcule $0{,}9^{2} = 0{,}81$, puis $0{,}81^{2}$. Compare ensuite $0{,}08 \cdot 0{,}6561$ et $0{,}01 \cdot 0{,}6561$ aux erreurs absolues.
+(d) Calcule $Q''(r) = 12k\,r^{2}$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $\dfrac{Q(0{,}9\,r_0)}{Q(r_0)} \approx 0{,}6$ : d'après l'approximation affine, le débit diminue d'environ $40\,\%$.
+:::
+
+::: {.details}
+$Q(r_0) = k\,r_0^{4}$ et $Q'(r) = 4k\,r^{3}$, donc $Q'(r_0) = 4k\,r_0^{3}$. Avec $h = -0{,}1\,r_0$,
+$$Q(0{,}9\,r_0) \approx k\,r_0^{4} + 4k\,r_0^{3} \cdot (-0{,}1\,r_0) = k\,r_0^{4} \cdot (1 - 0{,}4) = 0{,}6 \cdot k\,r_0^{4}.$$
+Le quotient vaut environ $0{,}6$ : le débit perd environ $40\,\%$. En divisant par $Q(r_0)$, les constantes $k$ et $r_0$ disparaissent : la réponse vaut pour toutes les artères.
+:::
+
+::: {.reponse}
+**Réponse (b).** $\dfrac{Q(0{,}9\,r_0)}{Q(r_0)} \approx 0{,}66$ : d'après l'approximation parabolique, le débit diminue d'environ $34\,\%$.
+:::
+
+::: {.details}
+$Q''(r) = 12k\,r^{2}$, donc $Q''(r_0) = 12k\,r_0^{2}$. Le terme parabolique vaut
+$$\frac{1}{2} \cdot 12k\,r_0^{2} \cdot (-0{,}1\,r_0)^{2} = 6k\,r_0^{2} \cdot 0{,}01\,r_0^{2} = 0{,}06 \cdot k\,r_0^{4}.$$
+Donc $Q(0{,}9\,r_0) \approx (1 - 0{,}4 + 0{,}06) \cdot k\,r_0^{4} = 0{,}66 \cdot k\,r_0^{4}$.
+:::
+
+::: {.reponse}
+**Réponse (c).** Le quotient exact vaut $0{,}9^{4} = 0{,}6561$, soit une baisse de $34{,}39\,\%$. L'approximation affine fait une erreur absolue de $0{,}0561$ et une erreur relative supérieure à $8\,\%$ ; l'approximation parabolique fait une erreur absolue de $0{,}0039$ et une erreur relative inférieure à $1\,\%$.
+:::
+
+::: {.details}
+$\dfrac{Q(0{,}9\,r_0)}{Q(r_0)} = \dfrac{k \cdot (0{,}9\,r_0)^{4}}{k\,r_0^{4}} = 0{,}9^{4} = 0{,}81^{2} = 0{,}6561$.
+
+1. Approximation affine : $E_{\text{abs}} = |0{,}6561 - 0{,}6| = 0{,}0561$. Comme $0{,}08 \cdot 0{,}6561 = 0{,}052488 < 0{,}0561$, on a $E_{\text{rel}} = \dfrac{0{,}0561}{0{,}6561} > 8\,\%$.
+2. Approximation parabolique : $E_{\text{abs}} = |0{,}6561 - 0{,}66| = 0{,}0039$. Comme $0{,}01 \cdot 0{,}6561 = 0{,}006561 > 0{,}0039$, on a $E_{\text{rel}} < 1\,\%$.
+
+Le pas $h = -0{,}1\,r_0$ n'est pas très petit : la tangente seule ne suffit pas, et le terme de courbure améliore nettement l'estimation.
+:::
+
+::: {.reponse}
+**Réponse (d).** $Q''(r) = 12k\,r^{2} > 0$ : $Q$ est convexe, son graphe est au-dessus de ses tangentes, donc l'approximation affine donne une valeur trop petite.
+:::
+
+::: {.details}
+L'approximation affine donne $0{,}6$, et la valeur exacte vaut $0{,}6561 > 0{,}6$ : c'est bien une sous-estimation. Elle surestime donc la baisse du débit, $40\,\%$ au lieu de $34{,}39\,\%$.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à prendre $h = -0{,}1$ au lieu de $h = -0{,}1\,r_0$ : le rayon diminue de $10\,\%$ de sa valeur, pas de $0{,}1$ unité.
+
+En (b), une autre erreur consiste à oublier le facteur $\dfrac{1}{2}$ du terme parabolique, ce qui donne $0{,}72$.
+
+En (c), une autre erreur consiste à conclure qu'une baisse de $10\,\%$ du rayon fait baisser le débit de $10\,\%$ : avec la puissance $4$, la baisse est d'environ un tiers.
+:::
+:::

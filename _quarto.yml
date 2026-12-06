@@ -73,6 +73,13 @@ book:
         - seances/seance08/supplementaires.qmd
         - seances/seance08/defis.qmd
         - seances/seance08/institution.qmd
+    #OFF09# - part: seances/seance09/index.qmd
+      #OFF09# chapters:
+        #OFF09# - seances/seance09/socle.qmd
+        #OFF09# - seances/seance09/transfert.qmd
+        #OFF09# - seances/seance09/supplementaires.qmd
+        #OFF09# - seances/seance09/defis.qmd
+        #OFF09# - seances/seance09/institution.qmd
     - part: seances/recap/index.qmd
       chapters:
         - seances/recap/series.qmd
@@ -88,6 +95,7 @@ book:
         - seances/methodes/seance06.qmd
         - seances/methodes/seance07.qmd
         - seances/methodes/seance08.qmd
+        #OFF09# - seances/methodes/seance09.qmd
   page-footer:
     left: "IMSV — Faculté des Sciences et Faculté de Médecine, Pharmacie et sciences Biomédicales, UMONS"
     center: "Énoncés et correctif des exercices"

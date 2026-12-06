@@ -1,0 +1,475 @@
+<!-- SOCLE = LE NOYAU, à faire par tous en séance : 30 minutes, puis 15 minutes de correction de S.2 et de méthode 1.
+     VERSION 2 (04/12/2026) : socle ramené à 30 minutes ; ancien S.3 (extrema globaux sur [−2, 4] et ]−2, 4[) passé en renforcement (R.10),
+     item f'(x) = 2(x − 4) retiré de S.1.
+     Durées visées (sans calculatrice) : S.1 3 min · S.2 6 min (corrigé en commun) · S.3 4 min · S.4 5 min · S.5 4 min · S.6 4 min · S.7 4 min = 30 min.
+     S.2 = l'exercice corrigé ensemble juste après le socle (méthode 1 « Étudier les variations d'une fonction ») :
+     indices et réponses finales (sans détails) ; les détails sont donnés lors de la correction.
+     Pour les autres : Indice 1 = théorie, Indice 2 = question, Indice 3 = étape, puis Solution (Réponse + Explication) et Piège.
+     Faisable SANS calculatrice. Numéro AUTOMATIQUE. Résultats vérifiés par script (hors dépôt). Figure : img/figs.py.
+     Notations du cours IMSV-9 : f', f'', Dom(f), points critiques, extremum local / global, convexe, concave, point d'inflexion,
+     L_{f,a}, P_{f,a}, E_abs, E_rel. Tableaux : flèches \nearrow et \searrow, comme dans les slides.
+     Objectifs : voir index.qmd (O1 à O7, AAV d'IMSV-9). -->
+
+::: {.callout-caution .exo title="Exercice|Socle|1|O1"}
+Pour chacune des fonctions suivantes, définies et dérivables sur $\mathbb{R}$, on donne la dérivée sous forme factorisée. Dresse le tableau de signes de $f'$, puis le tableau de variations de $f$, sans calculer les valeurs de $f$.
+
+(a) $f'(x) = -3(x + 1)(x - 2)$
+(b) $f'(x) = (x - 1)^{2}$
+(c) $f'(x) = e^{x} \cdot (1 - x)$
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Du signe des pentes aux variations*, *Construire un tableau de signes de la dérivée* et *Du tableau de signes au tableau de variations*.
+
+## Indice 2
+
+*Question à te poser.*
+
+Quelles sont les racines de chaque facteur, et quel est le signe de chaque facteur de part et d'autre de sa racine ? Y a-t-il un facteur qui ne change jamais de signe ?
+
+## Indice 3
+
+*Étape.*
+
+Place les racines de $f'$ sur une droite, puis écris une ligne de signes par facteur et déduis-en le signe du produit sur chaque intervalle. En (b), un carré est toujours positif ou nul ; en (c), $e^{x} > 0$ pour tout $x$.
+
+## Solution
+
+::: {.reponse}
+**Réponse.** (a) $f$ est décroissante sur $]-\infty,\,-1]$, croissante sur $[-1,\,2]$ et décroissante sur $[2,\,+\infty[$. (b) $f$ est croissante sur $\mathbb{R}$. (c) $f$ est croissante sur $]-\infty,\,1]$ et décroissante sur $[1,\,+\infty[$.
+:::
+
+::: {.details}
+On lit le signe de $f'$ facteur par facteur, puis on traduit chaque signe en un sens de variation.
+
+(a) Le facteur $-3$ est négatif, $x + 1$ change de signe en $-1$ et $x - 2$ en $2$. Le produit est négatif quand le nombre de facteurs négatifs est impair : pour $x < -1$, les trois facteurs sont négatifs ; sur $]-1,\,2[$, seuls $-3$ et $x - 2$ le sont ; pour $x > 2$, seul $-3$ l'est.
+
+| $x$ | $-\infty$ | | $-1$ | | $2$ | | $+\infty$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| signe de $f'(x)$ | | $-$ | $0$ | $+$ | $0$ | $-$ | |
+| $f(x)$ | | $\searrow$ | | $\nearrow$ | | $\searrow$ | |
+
+(b) $(x - 1)^{2} \geq 0$ pour tout $x$, et ne s'annule qu'en $1$ : $f'$ ne change pas de signe.
+
+| $x$ | $-\infty$ | | $1$ | | $+\infty$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| signe de $f'(x)$ | | $+$ | $0$ | $+$ | |
+| $f(x)$ | | $\nearrow$ | | $\nearrow$ | |
+
+(c) $e^{x} > 0$ pour tout $x$, donc le signe de $f'(x)$ est celui de $1 - x$ : positif pour $x < 1$, négatif pour $x > 1$.
+
+| $x$ | $-\infty$ | | $1$ | | $+\infty$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
+| $f(x)$ | | $\nearrow$ | | $\searrow$ | |
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à oublier le facteur $-3$ et à écrire les signes $+$, $-$, $+$ : un coefficient négatif devant le produit inverse tous les signes.
+
+En (b), une autre erreur consiste à conclure que $f$ change de sens en $1$, parce que $f'(1) = 0$ : la dérivée s'annule sans changer de signe, et la tangente horizontale ne cache aucun extremum.
+
+En (c), une autre erreur consiste à chercher une racine de $e^{x}$ : ce facteur est toujours strictement positif et n'influence pas le signe.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Socle|2|O1"}
+Soit la fonction $f(x) = 2x^{3} - 3x^{2} - 12x + 1$, de domaine $\mathrm{Dom}(f) = \mathbb{R}$.
+
+(a) Calcule $f'(x)$, et écris-la sous forme factorisée.
+(b) Dresse le tableau de signes de $f'$, puis le tableau de variations de $f$, avec les valeurs de $f$ aux points où $f'$ s'annule.
+(c) Donne les extrema locaux de $f$ : leur nature, leur position et leur valeur.
+(d) $f$ admet-elle un extremum global sur $\mathbb{R}$ ? Justifie.
+:::
+
+::: {.callout-note appearance="simple"}
+L'exercice **S.2** est corrigé ensemble en séance, juste après le temps consacré au socle. Cherche-le seul·e et repère l'endroit exact où tu bloques. Les coups de pouce ci-dessous donnent les indices et les réponses finales ; les détails seront donnés lors de la correction.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Construire un tableau de signes de la dérivée*, *Du tableau de signes au tableau de variations* et *Changer le domaine peut changer la réponse*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quel facteur commun peux-tu mettre en évidence dans $f'(x)$ ?
+(b) Quel est le signe de $f'$ entre ses racines et à l'extérieur ?
+(c) En quels points $f'$ change-t-elle de signe, et dans quel sens ?
+(d) Que deviennent les valeurs de $f$ quand $x$ devient très grand, ou très grand en valeur absolue avec $x$ négatif ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Dérive terme à terme, mets $6$ en évidence, puis factorise le trinôme qui reste.
+(b) Calcule $f(-1)$ et $f(2)$ pour compléter la ligne des variations.
+(c) Lis chaque extremum dans le tableau : position $x$, puis valeur $f(x)$.
+(d) Compare $f(-1)$ avec une valeur de $f$ en un point plus à droite, par exemple $f(4)$, et $f(2)$ avec une valeur plus à gauche, par exemple $f(-3)$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $f'(x) = 6x^{2} - 6x - 12 = 6(x + 1)(x - 2)$.
+:::
+
+::: {.reponse}
+**Réponse (b).**
+
+| $x$ | $-\infty$ | | $-1$ | | $2$ | | $+\infty$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| signe de $f'(x)$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| $f(x)$ | | $\nearrow$ | $8$ | $\searrow$ | $-19$ | $\nearrow$ | |
+:::
+
+::: {.reponse}
+**Réponse (c).** $f$ admet un maximum local de valeur $8$, atteint en $x = -1$, et un minimum local de valeur $-19$, atteint en $x = 2$.
+:::
+
+::: {.reponse}
+**Réponse (d).** Non. Par exemple, $f(4) = 33 > 8$ et $f(-3) = -44 < -19$ : aucun des deux extrema locaux n'est global, et $f$ prend des valeurs aussi grandes et aussi petites que l'on veut.
+:::
+
+## Piège
+
+En (b), une erreur fréquente consiste à écrire dans la ligne des variations les valeurs de $f'$, c'est-à-dire $0$, au lieu des valeurs de $f$ : on remplace $x$ par $-1$ et $2$ dans $f(x)$, pas dans $f'(x)$.
+
+En (c), une autre erreur consiste à confondre la position et la valeur : « le maximum vaut $-1$ » est faux, le maximum local vaut $8$ et il est atteint en $-1$.
+
+En (d), une autre erreur consiste à croire qu'un maximum local est forcément le plus grand de toutes les valeurs : il ne l'est qu'au voisinage du point.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Socle|2|O2"}
+Écris si chaque affirmation est vraie ou fausse. Justifie une affirmation fausse par un contre-exemple, et une affirmation vraie par un résultat du cours. Dans chaque cas, $f$ est deux fois dérivable sur $\mathbb{R}$.
+
+(a) Si $f'(a) = 0$, alors $f$ admet un extremum local en $a$.
+(b) Si la restriction de $f$ à $[0,\,5]$ atteint son maximum en $5$, alors $f'(5) = 0$.
+(c) Si $f''(a) = 0$, alors le graphe de $f$ a un point d'inflexion en $a$.
+(d) Si $f'(a) = 0$ et $f''(a) < 0$, alors $f$ admet un maximum local en $a$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Interpréter une dérivée nulle*, *Extrema : où faut-il regarder ?*, *Inflexion : un changement de courbure* et *Extrema : test de la dérivée seconde*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Une tangente horizontale suffit-elle pour que $f$ change de sens ?
+(b) Le résultat « extremum local, donc $f'(a) = 0$ » s'applique-t-il en un point qui est une borne de l'intervalle ?
+(c) Que faut-il vérifier, en plus de $f''(a) = 0$, pour conclure à un point d'inflexion ?
+(d) Quel résultat du cours relie le signe de $f''(a)$ à la nature d'un point où $f'(a) = 0$ ?
+
+## Indice 3
+
+*Étape.*
+
+Teste les affirmations sur des fonctions simples : $x^{3}$ et $x^{4}$ en $a = 0$, et $x$ sur $[0,\,5]$.
+
+## Solution
+
+::: {.reponse}
+**Réponse.** (a) Faux ; (b) faux ; (c) faux ; (d) vrai.
+:::
+
+::: {.details}
+(a) Faux. Pour $f(x) = x^{3}$, on a $f'(0) = 0$, mais $f'(x) = 3x^{2} > 0$ de part et d'autre de $0$ : $f$ est croissante sur $\mathbb{R}$ et n'a pas d'extremum en $0$.
+
+(b) Faux. Pour $f(x) = x$, la restriction à $[0,\,5]$ atteint son maximum en $5$, mais $f'(5) = 1$. Le résultat « extremum local, donc $f'(a) = 0$ » demande que $a$ soit à l'intérieur du domaine, ce qui n'est pas le cas d'une borne.
+
+(c) Faux. Pour $f(x) = x^{4}$, on a $f''(x) = 12x^{2}$, donc $f''(0) = 0$, mais $f''$ est positive de part et d'autre de $0$ : $f$ est convexe sur $\mathbb{R}$ et ne change pas de courbure en $0$.
+
+(d) Vrai. C'est le test de la dérivée seconde : si $f'(a) = 0$ et $f''(a) < 0$ en un point intérieur, la pente passe de positive à négative en $a$, et $f$ y atteint un maximum local.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à lire les résultats du cours dans les deux sens : « extremum local en un point intérieur, donc $f'(a) = 0$ » est vrai, mais « $f'(a) = 0$, donc extremum » est faux. De même, un point d'inflexion demande un changement de signe de $f''$, pas seulement $f''(a) = 0$.
+
+En (b), une autre erreur consiste à oublier la condition « $a$ à l'intérieur du domaine » : aux bornes d'un intervalle, un extremum peut avoir une tangente oblique.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Socle|2|O4"}
+Soit la fonction $f(x) = x^{4} - 6x^{2}$, de domaine $\mathbb{R}$.
+
+(a) Calcule $f''(x)$, puis dresse son tableau de signes. Donne les intervalles sur lesquels $f$ est convexe, ceux sur lesquels elle est concave, et les coordonnées des points d'inflexion de son graphe.
+(b) Détermine les points critiques de $f$, puis utilise le test de la dérivée seconde pour donner la nature de chacun.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Convexité et concavité*, *Inflexion : un changement de courbure* et *Extrema : test de la dérivée seconde*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) En quelles valeurs $f''$ s'annule-t-elle, et change-t-elle de signe en ces valeurs ?
+(b) En quelles valeurs $f'$ s'annule-t-elle, et quel est le signe de $f''$ en chacune d'elles ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Écris $f'(x) = 4x^{3} - 12x$ et $f''(x) = 12x^{2} - 12 = 12(x - 1)(x + 1)$, puis calcule $f(-1)$ et $f(1)$.
+(b) Factorise $f'(x) = 4x(x^{2} - 3)$, puis calcule $f''(0)$ et $f''(\sqrt{3})$, en utilisant $(\sqrt{3})^{2} = 3$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $f''(x) = 12(x - 1)(x + 1)$. $f$ est convexe sur $]-\infty,\,-1]$ et sur $[1,\,+\infty[$, concave sur $[-1,\,1]$. Les points d'inflexion sont $(-1,\,-5)$ et $(1,\,-5)$.
+:::
+
+::: {.details}
+1. $f'(x) = 4x^{3} - 12x$ et $f''(x) = 12x^{2} - 12 = 12(x - 1)(x + 1)$.
+2. Tableau de signes de $f''$ :
+
+| $x$ | $-\infty$ | | $-1$ | | $1$ | | $+\infty$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| signe de $f''(x)$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| courbure de $f$ | | convexe | | concave | | convexe | |
+
+3. $f''$ change de signe en $-1$ et en $1$ : ce sont les abscisses des points d'inflexion. On calcule $f(-1) = 1 - 6 = -5$ et $f(1) = -5$.
+:::
+
+::: {.reponse}
+**Réponse (b).** Les points critiques sont $-\sqrt{3}$, $0$ et $\sqrt{3}$. $f$ admet un maximum local de valeur $0$ en $x = 0$, et un minimum local de valeur $-9$ en $x = -\sqrt{3}$ et en $x = \sqrt{3}$.
+:::
+
+::: {.details}
+1. $f'(x) = 4x(x^{2} - 3) = 0$ pour $x = 0$, $x = -\sqrt{3}$ ou $x = \sqrt{3}$.
+2. $f''(0) = -12 < 0$ : maximum local en $0$, de valeur $f(0) = 0$.
+3. $f''(\pm\sqrt{3}) = 12 \cdot 3 - 12 = 24 > 0$ : minimum local en $-\sqrt{3}$ et en $\sqrt{3}$, de valeur $f(\pm\sqrt{3}) = 9 - 18 = -9$.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à chercher les points d'inflexion là où $f'$ s'annule : c'est le changement de signe de $f''$ qui donne un changement de courbure.
+
+En (b), une autre erreur consiste à donner les valeurs de $f''$ comme valeurs des extrema : $f''(\sqrt{3}) = 24$ donne la nature du point, la valeur du minimum est $f(\sqrt{3}) = -9$.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Socle|2|O4"}
+Le graphique représente la **dérivée** $f'$ d'une fonction $f$ dérivable sur $]-3,\,5[$, et non la fonction $f$ elle-même.
+
+![](img/s-derivee.svg){fig-alt="Graphe de f' sur l'intervalle de −3 à 5 : une parabole tournée vers le bas, de sommet (1 ; 2), qui coupe l'axe horizontal en x = −1 et en x = 3. Elle est négative à gauche de −1, positive entre −1 et 3, et négative à droite de 3." width="10cm" fig-align="center"}
+
+(a) Donne les intervalles sur lesquels $f$ est croissante, et ceux sur lesquels elle est décroissante.
+(b) Donne la position et la nature des extrema locaux de $f$.
+(c) Donne les intervalles sur lesquels $f$ est convexe, ceux sur lesquels elle est concave, et l'abscisse du point d'inflexion.
+(d) Peut-on comparer $f(-1)$ et $f(3)$ ? Peut-on dire si $f(1)$ est positif ?
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Du signe des pentes aux variations*, *Dériver la pente : la dérivée seconde* et *Convexité et concavité*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Sur quels intervalles la courbe de $f'$ est-elle au-dessus de l'axe horizontal, et sur lesquels est-elle en dessous ?
+(b) En quels points $f'$ change-t-elle de signe, et dans quel sens ?
+(c) Sur quels intervalles $f'$ est-elle croissante, et sur lesquels est-elle décroissante ?
+(d) Le graphique de $f'$ donne-t-il des valeurs de $f$, ou seulement ses pentes ?
+
+## Indice 3
+
+*Étape.*
+
+(a) et (b) Lis les zéros de $f'$, puis le signe de $f'$ sur chaque intervalle, et traduis-le en un sens de variation pour $f$.
+(c) Le signe de $f''$ est le signe des pentes de la courbe de $f'$ : repère le sommet de cette courbe.
+(d) Utilise le sens de variation de $f$ sur $[-1,\,3]$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $f$ est décroissante sur $]-3,\,-1]$, croissante sur $[-1,\,3]$ et décroissante sur $[3,\,5[$.
+:::
+
+::: {.details}
+$f'$ est négative sur $]-3,\,-1[$, positive sur $]-1,\,3[$ et négative sur $]3,\,5[$ ; elle s'annule en $-1$ et en $3$.
+:::
+
+::: {.reponse}
+**Réponse (b).** $f$ admet un minimum local en $x = -1$ et un maximum local en $x = 3$.
+:::
+
+::: {.details}
+En $-1$, $f'$ passe du signe $-$ au signe $+$ : $f$ décroît puis croît, c'est un minimum local. En $3$, $f'$ passe du signe $+$ au signe $-$ : c'est un maximum local. Le graphique ne donne pas les valeurs de ces extrema.
+:::
+
+::: {.reponse}
+**Réponse (c).** $f$ est convexe sur $]-3,\,1]$ et concave sur $[1,\,5[$. Le point d'inflexion a pour abscisse $1$.
+:::
+
+::: {.details}
+$f''$ est la dérivée de $f'$ : son signe est celui des pentes de la courbe de $f'$. La courbe de $f'$ monte jusqu'à son sommet en $x = 1$, puis descend : $f'' \geq 0$ sur $]-3,\,1]$ et $f'' \leq 0$ sur $[1,\,5[$. En $1$, $f''$ change de signe : c'est un point d'inflexion de $f$. C'est aussi là que $f$ croît le plus vite, avec une pente $f'(1) = 2$.
+:::
+
+::: {.reponse}
+**Réponse (d).** Oui, $f(-1) < f(3)$. En revanche, on ne peut pas savoir si $f(1)$ est positif.
+:::
+
+::: {.details}
+$f$ est croissante sur $[-1,\,3]$, donc $f(-1) < f(3)$. Le graphique de $f'$ ne donne que les pentes de $f$ : deux fonctions $f$ et $f + c$, où $c$ est une constante, ont la même dérivée, mais leurs valeurs en $1$ diffèrent de $c$.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à lire le graphique comme celui de $f$ : par exemple, à dire que $f$ a un maximum en $1$, parce que la courbe a son sommet en $1$. Le sommet de $f'$ est l'endroit où la pente de $f$ est la plus grande, pas un extremum de $f$.
+
+En (c), une autre erreur consiste à lire la convexité sur le signe de $f'$ : la courbure dépend du sens de variation de $f'$, pas de son signe.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Socle|2|O6"}
+À l'aide d'une approximation affine bien choisie, estime chacun des nombres suivants. Précise, pour chacun, la fonction $f$, le point d'appui $a$ et le pas $h$ que tu utilises. Dis ensuite si ton estimation est supérieure ou inférieure à la valeur exacte, en justifiant par la courbure de $f$.
+
+(a) $\sqrt{16{,}4}$
+(b) $e^{0{,}1}$
+(c) $(1{,}01)^{10}$
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *La tangente comme approximation locale*, *Exemple : estimer une racine carrée* et *Convexité et concavité*.
+
+## Indice 2
+
+*Question à te poser.*
+
+Pour chaque nombre, de quelle fonction s'agit-il, et en quel point proche connais-tu exactement la valeur de cette fonction et de sa dérivée ? Le graphe de cette fonction est-il au-dessus ou en dessous de ses tangentes ?
+
+## Indice 3
+
+*Étape.*
+
+Écris $f(a + h) \approx f(a) + f'(a) \cdot h$ avec : (a) $f(x) = \sqrt{x}$, $a = 16$, $h = 0{,}4$ ; (b) $f(x) = e^{x}$, $a = 0$, $h = 0{,}1$ ; (c) $f(x) = x^{10}$, $a = 1$, $h = 0{,}01$. Calcule ensuite le signe de $f''$ près de $a$.
+
+## Solution
+
+::: {.reponse}
+**Réponse.** (a) $\sqrt{16{,}4} \approx 4{,}05$, surestimation. (b) $e^{0{,}1} \approx 1{,}1$, sous-estimation. (c) $(1{,}01)^{10} \approx 1{,}1$, sous-estimation.
+:::
+
+::: {.details}
+On applique $f(a + h) \approx f(a) + f'(a) \cdot h$, puis on compare le graphe de $f$ à sa tangente : il est au-dessus si $f$ est convexe, en dessous si elle est concave.
+
+(a) $f(x) = \sqrt{x}$, $f'(x) = \dfrac{1}{2\sqrt{x}}$, $a = 16$, $h = 0{,}4$ : $f(16) = 4$ et $f'(16) = \dfrac{1}{8}$, donc $\sqrt{16{,}4} \approx 4 + \dfrac{0{,}4}{8} = 4{,}05$. Comme $f''(x) = -\dfrac{1}{4\sqrt{x^{3}}} < 0$, $f$ est concave : son graphe est sous sa tangente, et $4{,}05$ est une surestimation.
+
+(b) $f(x) = e^{x}$, $a = 0$, $h = 0{,}1$ : $f(0) = 1$ et $f'(0) = 1$, donc $e^{0{,}1} \approx 1 + 0{,}1 = 1{,}1$. Comme $f''(x) = e^{x} > 0$, $f$ est convexe : son graphe est au-dessus de sa tangente, et $1{,}1$ est une sous-estimation.
+
+(c) $f(x) = x^{10}$, $a = 1$, $h = 0{,}01$ : $f(1) = 1$ et $f'(1) = 10$, donc $(1{,}01)^{10} \approx 1 + 10 \cdot 0{,}01 = 1{,}1$. Comme $f''(x) = 90x^{8} > 0$ près de $1$, $f$ est convexe, et $1{,}1$ est une sous-estimation.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à choisir un point d'appui où l'on ne connaît pas la valeur exacte, par exemple $a = 16{,}4$ : le point d'appui doit être proche **et** simple.
+
+Une autre erreur consiste à oublier de multiplier par $h$, et à écrire $\sqrt{16{,}4} \approx 4 + \dfrac{1}{8}$.
+
+Pour le sens de l'erreur, une autre erreur consiste à le lire sur le signe de $f'$ : c'est la courbure, donc le signe de $f''$, qui dit si le graphe est au-dessus ou en dessous de la tangente.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Socle|2|O7"}
+Soit la fonction $f(x) = x^{3}$. On estime $2{,}1^{3}$ par l'approximation affine de $f$ au point d'appui $a = 2$, avec le pas $h = 0{,}1$.
+
+(a) Calcule $L_{f,2}(2{,}1)$, puis la valeur exacte de $2{,}1^{3}$.
+(b) Calcule l'erreur absolue $E_{\text{abs}}$ de cette approximation, puis montre que l'erreur relative $E_{\text{rel}}$ est inférieure à $1\,\%$.
+(c) Sur $[2\,;\,2{,}1]$, majore $|f''(x)|$ par un nombre $M$, puis calcule la borne $\dfrac{M}{2} \cdot h^{2}$. Vérifie qu'elle majore bien $E_{\text{abs}}$.
+(d) Sans utiliser la valeur exacte, explique pourquoi $L_{f,2}(2{,}1)$ est inférieur à $2{,}1^{3}$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *La tangente comme approximation locale*, *Mesurer l'erreur : absolue ou relative ?* et *Autre usage de Taylor : borner l'erreur d'approximation*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Que valent $f(2)$ et $f'(2)$ ?
+(b) Quelle quantité faut-il comparer à $E_{\text{abs}}$ pour savoir si $E_{\text{rel}} < 1\,\%$ ?
+(c) En quel point de $[2\,;\,2{,}1]$ la quantité $|f''(x)|$ est-elle la plus grande ?
+(d) Quel est le signe de $f''$ sur $[2\,;\,2{,}1]$, et que dit-il de la position du graphe par rapport à sa tangente ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Calcule $L_{f,2}(2{,}1) = f(2) + f'(2) \cdot 0{,}1$, puis $2{,}1^{2} = 4{,}41$ et $4{,}41 \cdot 2{,}1$.
+(b) Calcule $1\,\%$ de la valeur exacte, c'est-à-dire $0{,}01 \cdot 9{,}261$, et compare-le à $E_{\text{abs}}$.
+(c) $f''(x) = 6x$ est croissante sur $[2\,;\,2{,}1]$ : prends $M = f''(2{,}1)$.
+(d) Utilise le lien entre convexité et position du graphe par rapport à ses tangentes.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $L_{f,2}(2{,}1) = 9{,}2$ et $2{,}1^{3} = 9{,}261$.
+:::
+
+::: {.details}
+$f(2) = 8$ et $f'(x) = 3x^{2}$, donc $f'(2) = 12$. Ainsi, $L_{f,2}(2{,}1) = 8 + 12 \cdot 0{,}1 = 9{,}2$. Par ailleurs, $2{,}1^{3} = 4{,}41 \cdot 2{,}1 = 9{,}261$.
+:::
+
+::: {.reponse}
+**Réponse (b).** $E_{\text{abs}} = 0{,}061$ et $E_{\text{rel}} < 1\,\%$.
+:::
+
+::: {.details}
+$E_{\text{abs}} = |9{,}261 - 9{,}2| = 0{,}061$. Pour l'erreur relative, $E_{\text{rel}} = \dfrac{0{,}061}{9{,}261}$, et $E_{\text{rel}} < 0{,}01$ revient à $0{,}061 < 0{,}01 \cdot 9{,}261 = 0{,}09261$, ce qui est vrai. L'erreur absolue a la même unité que la grandeur ; l'erreur relative est sans unité.
+:::
+
+::: {.reponse}
+**Réponse (c).** $M = 12{,}6$ et $\dfrac{M}{2} \cdot h^{2} = 0{,}063$, qui majore bien $E_{\text{abs}} = 0{,}061$.
+:::
+
+::: {.details}
+$f''(x) = 6x$ est positive et croissante sur $[2\,;\,2{,}1]$, donc $|f''(x)| \leq 6 \cdot 2{,}1 = 12{,}6 = M$. La borne vaut $\dfrac{12{,}6}{2} \cdot 0{,}1^{2} = 6{,}3 \cdot 0{,}01 = 0{,}063$, et $0{,}061 \leq 0{,}063$.
+:::
+
+::: {.reponse}
+**Réponse (d).** $f$ est convexe sur $[2\,;\,2{,}1]$ : son graphe est au-dessus de sa tangente, donc $L_{f,2}(2{,}1) \leq 2{,}1^{3}$.
+:::
+
+::: {.details}
+$f''(x) = 6x > 0$ sur $[2\,;\,2{,}1]$, donc $f$ y est convexe. Avec (c), on obtient l'encadrement $9{,}2 \leq 2{,}1^{3} \leq 9{,}2 + 0{,}063 = 9{,}263$, sans connaître la valeur exacte : la convexité donne le sens de l'erreur, la borne en donne la taille.
+:::
+
+## Piège
+
+En (b), une erreur fréquente consiste à diviser par l'approximation $9{,}2$ au lieu de la valeur de référence $9{,}261$ : l'erreur relative se calcule par rapport à la valeur de référence.
+
+En (c), une autre erreur consiste à prendre $M = f''(2) = 12$ : la borne doit majorer $|f''|$ sur **tout** l'intervalle, donc on prend sa plus grande valeur, en $2{,}1$.
+:::
+:::

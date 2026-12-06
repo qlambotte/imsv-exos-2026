@@ -1,0 +1,20 @@
+---
+title: "Séance 9 — Exploiter la dérivée : variations, optimisation et approximation"
+description: "Exploiter la dérivée : variations, optimisation et approximation"
+order: 9
+nom: "[Exploiter la dérivée : variations, optimisation et approximation](methodes/seance09.html)"
+correction: "✅ en ligne"
+filters:
+  - ../../methode.lua
+---
+
+::: {.content-visible when-format="html"}
+::: {.dl}
+<details class="dl-menu">
+<summary>Télécharger (PDF)</summary>
+<a href="../../pdf/feuille-seance09.pdf" download>Feuille à compléter — séance 9 (PDF)</a>
+</details>
+:::
+:::
+
+{{< include _corrige-seance09.qmd >}}

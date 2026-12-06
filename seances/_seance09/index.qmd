@@ -1,0 +1,51 @@
+---
+title: "Séance 9 — Exploiter la dérivée : variations, optimisation et approximation"
+subtitle: "IMSV · Introduction Mathématique aux Sciences de la Vie"
+description: "Exploiter la dérivée : variations, optimisation et approximation"
+order: 9
+nom: "[Exploiter la dérivée : variations, optimisation et approximation](seances/seance09/index.html)"
+correction: "✅ en ligne"
+---
+
+{{< include _meta.qmd >}}
+
+{{< include _download.qmd >}}
+
+<!-- OBJECTIFS : AAV repris textuellement de la diapo « Synthèse : AAVs » d'IMSV-9 (version du 02/12/2026). -->
+
+## Objectifs de la séance
+
+Ces objectifs sont repris du cours théorique (IMSV-9, ses AAVs). **Chaque exercice indique
+l'objectif qu'il travaille** — la pastille **O1** à **O7** dans son en-tête.
+
+Je dois pouvoir :
+
+- **O1** — étudier qualitativement une fonction à l'aide des dérivées, construire un tableau de signes de $f'$ et un tableau de variations de $f$ ;
+- **O2** — identifier et distinguer points critiques et extrema, identifier les candidats pertinents sur un domaine donné ;
+- **O3** — distinguer extrema locaux et globaux, position et valeur, et justifier une conclusion ;
+- **O4** — interpréter le signe de $f''$, reconnaître convexité et concavité, vérifier un changement de courbure ;
+- **O5** — modéliser et résoudre un problème d'optimisation simple, avec domaine, contraintes et unités ;
+- **O6** — construire une approximation locale affine ou parabolique ;
+- **O7** — calculer et interpréter une erreur absolue ou relative, contrôler l'erreur liée à une approximation linéaire.
+
+Une grille d'**auto-évaluation** sur ces objectifs t'attend à la page
+[Institutionnalisation](institution.qmd).
+
+## Où trouver de l'aide
+
+Sous chaque énoncé, le menu **Coups de pouce** contient les trois indices, la solution et les pièges. Les fiches de méthode sont dans ta **[boîte à outils](../methode.qmd)**. En séance, appelle un·e assistant·e si tu es encore bloqué·e après l'indice 3.
+
+## Le parcours de la séance
+
+1. **[Socle](socle.qmd)** — les exercices routiniers, en séance (environ 30 minutes).
+2. **[Transfert](transfert.qmd)** — des problèmes en contexte nouveau, en séance (environ 35 minutes).
+3. **[Exercices supplémentaires](supplementaires.qmd)** — des variations pour consolider, à la maison.
+4. **[Institutionnalisation](institution.qmd)** — la méthode qu'on dégage ensemble, et l'auto-évaluation.
+
+Une page de **[défis](defis.qmd)** est aussi proposée. Ils sont **optionnels** : si tu maîtrises déjà le socle, tu peux
+les faire en séance ; sinon, tu peux les ignorer sans rien manquer de la séance.
+
+## Les slides du cours
+
+Les slides de théorie associée sont sur
+**[Moodle](https://moodle.umons.ac.be/course/view.php?id=2657)** (chapitre IMSV-9).

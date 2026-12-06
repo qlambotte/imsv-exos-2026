@@ -1,0 +1,40 @@
+---
+title: "Institutionnalisation — méthode & auto-évaluation"
+subtitle: "Séance 9 · ce qu'on retient"
+---
+
+## Les méthodes qu'on dégage ensemble
+
+À la fin du socle, la confrontation puis la correction de l'exercice S.2 dégagent la méthode pour **étudier les variations d'une fonction** :
+
+- **déterminer** le domaine, puis **calculer** $f'$ et la **factoriser** ;
+- **chercher** les racines de $f'$ et les valeurs exclues, puis **dresser** le tableau de signes de $f'$ ;
+- **traduire** chaque signe en un sens de variation, et **compléter** le tableau avec les valeurs de $f$ ;
+- **lire** les extrema locaux là où $f'$ change de signe, en donnant leur position et leur valeur.
+
+En fin de séance, la confrontation puis la correction de l'exercice de transfert T.1 dégagent la méthode pour **résoudre un problème d'optimisation** :
+
+- **choisir** la variable et son domaine, puis **écrire** les contraintes ;
+- **exprimer** la quantité à optimiser comme une fonction d'une seule variable ;
+- **chercher** les candidats, points critiques et bornes, puis **justifier** le caractère global de l'extremum ;
+- **répondre** dans le contexte, avec les unités, et **contrôler** la plausibilité du résultat.
+
+Ces méthodes rejoignent ta **[boîte à outils](../methode.qmd)** : elles resserviront à chaque séance. Tu y
+trouveras aussi trois autres méthodes de la séance 9 : chercher les extrema avec la dérivée, étudier la convexité d'une fonction, et approcher une valeur en contrôlant l'erreur.
+
+## Auto-évaluation — coche ce que tu sais faire
+
+Sois honnête : c'est pour *toi*, pas pour une note. Les cases suivent les **objectifs** de la séance.
+
+- [ ] **O1** — étudier qualitativement une fonction à l'aide des dérivées, construire un tableau de signes de $f'$ et un tableau de variations de $f$ ;
+- [ ] **O2** — identifier et distinguer points critiques et extrema, identifier les candidats pertinents sur un domaine donné ;
+- [ ] **O3** — distinguer extrema locaux et globaux, position et valeur, et justifier une conclusion ;
+- [ ] **O4** — interpréter le signe de $f''$, reconnaître convexité et concavité, vérifier un changement de courbure ;
+- [ ] **O5** — modéliser et résoudre un problème d'optimisation simple, avec domaine, contraintes et unités ;
+- [ ] **O6** — construire une approximation locale affine ou parabolique ;
+- [ ] **O7** — calculer et interpréter une erreur absolue ou relative, contrôler l'erreur liée à une approximation linéaire.
+
+::: {.callout-important appearance="simple"}
+Tu coches **moins de la moitié** des cases ? Ce n'est pas un échec — c'est le signal d'aller à la
+**remédiation** (une séance chaque semaine pour reprendre les bases).
+:::

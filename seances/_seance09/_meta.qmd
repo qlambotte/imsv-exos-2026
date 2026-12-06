@@ -1,0 +1,5 @@
+::: {.seance-meta}
+**Thème.** Tableau de signes de la dérivée et tableau de variations, points critiques, extrema locaux et globaux sur un domaine, dérivée seconde, convexité, concavité et points d'inflexion, test de la dérivée seconde, problèmes d'optimisation, approximations affine et parabolique, erreur absolue, erreur relative et borne sur l'erreur de linéarisation.
+
+**Théorie associée :** IMSV-9, *« Exploiter la dérivée : variations, optimisation et approximation »*.
+:::

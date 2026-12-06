@@ -1,0 +1,140 @@
+<!-- Cartes de méthode — SÉANCE 9 (Exploiter la dérivée : variations, optimisation et approximation).
+     Fragment sans en-tête : inclus par la page methodes/seance09.qmd (site, correctif)
+     et par build-boite.sh pour le PDF « méthodes » (une méthode par page).
+     Mise en forme par le filtre methode.lua. Calc-free, notation du cours IMSV-9.
+     Les titres et objectifs (titre="…", obj="…") alimentent AUSSI la feuille à compléter
+     (feuille-auto.py) : ne les écris qu'ici. Pas de figure : build-boite.sh ne copie que ce fragment.
+     Les exemples sont différents des exercices de la séance et des slides IMSV-9. Résultats vérifiés par script (hors dépôt).
+     Méthodes corrigées en séance : « Étudier les variations d'une fonction » (S.2)
+     et « Résoudre un problème d'optimisation » (T.1).
+     La carte « Chercher les extrema avec la dérivée » prolonge « Déterminer les extrema d'une fonction sur un intervalle » (séance 5). -->
+
+::: {.methode obj="O1" titre="Étudier les variations d'une fonction"}
+
+::: {.quand}
+Dès qu'il faut savoir où une fonction croît et où elle décroît, ou trouver ses extrema locaux, à partir de son expression.
+:::
+
+::: {.etapes}
+1. **Domaine** : détermine $\mathrm{Dom}(f)$ et note les valeurs exclues.
+2. **Dériver et factoriser** : calcule $f'(x)$, puis écris-la comme un produit ou un quotient de facteurs simples.
+3. **Tableau de signes** : place les racines de $f'$ et les valeurs exclues, puis étudie le signe de chaque facteur sur chaque intervalle, comme dans la méthode « Étudier le signe d'une fonction » de la séance 5.
+4. **Tableau de variations** : là où $f' > 0$, $f$ est croissante ($\nearrow$) ; là où $f' < 0$, elle est décroissante ($\searrow$). Complète avec les valeurs de $f$ aux racines de $f'$.
+5. **Extrema locaux** : là où $f'$ passe de $+$ à $-$, $f$ a un maximum local ; de $-$ à $+$, un minimum local. Donne la position $x$ et la valeur $f(x)$.
+:::
+
+::: {.exemple}
+On étudie $f(x) = x^{2} \cdot e^{x}$, de domaine $\mathbb{R}$.
+
+Par la règle de Leibniz, $f'(x) = 2x \cdot e^{x} + x^{2} \cdot e^{x} = x(x + 2) \cdot e^{x}$. Comme $e^{x} > 0$, le signe de $f'$ est celui de $x(x + 2)$ : positif sur $]-\infty,\,-2[$, négatif sur $]-2,\,0[$, positif sur $]0,\,+\infty[$. Donc $f$ est croissante sur $]-\infty,\,-2]$, décroissante sur $[-2,\,0]$ et croissante sur $[0,\,+\infty[$. Elle admet un maximum local de valeur $f(-2) = \dfrac{4}{e^{2}}$ en $-2$, et un minimum local de valeur $f(0) = 0$ en $0$.
+:::
+
+::: {.piege}
+Une erreur fréquente consiste à conclure à un extremum dès que $f'(a) = 0$ : il faut un changement de signe de $f'$, ce qui n'est pas le cas pour une racine double comme celle de $(x - 1)^{2}$. Une autre erreur consiste à écrire dans le tableau de variations les valeurs de $f'$ au lieu de celles de $f$.
+:::
+
+:::
+
+::: {.methode obj="O2 · O3" titre="Chercher les extrema avec la dérivée"}
+
+::: {.quand}
+Dès qu'il faut trouver le maximum ou le minimum global d'une fonction dérivable sur un intervalle. Cette méthode complète « Déterminer les extrema d'une fonction sur un intervalle » de la séance 5, qui traite les bornes exclues.
+:::
+
+::: {.etapes}
+1. **Candidats** : les points intérieurs où $f'(x) = 0$, les points intérieurs où $f'(x)$ n'existe pas, et les bornes de l'intervalle qui lui appartiennent.
+2. **Intervalle fermé et borné** : si $f$ est continue sur $[a,\,b]$, elle y possède un maximum et un minimum ; compare les valeurs de $f$ en tous les candidats.
+3. **Intervalle ouvert ou non borné** : dresse le tableau de variations, et regarde de quelles valeurs $f$ s'approche près des bornes exclues ; un extremum global peut ne pas exister.
+4. **Conclure** : donne la position et la valeur de chaque extremum global, ou dis qu'il n'existe pas.
+:::
+
+::: {.exemple}
+On cherche les extrema globaux de $g(x) = x^{3} - 12x$ sur $[-3,\,5]$, puis sur $]-3,\,5[$.
+
+$g'(x) = 3(x - 2)(x + 2)$ s'annule en $-2$ et en $2$. On compare $g(-3) = 9$, $g(-2) = 16$, $g(2) = -16$ et $g(5) = 65$ : sur $[-3,\,5]$, le maximum global vaut $65$, atteint à la borne $5$, et le minimum global vaut $-16$, atteint en $2$. Sur $]-3,\,5[$, le minimum reste $-16$ en $2$, mais $g$ s'approche de $65$ près de $5$ sans l'atteindre : il n'y a pas de maximum global.
+:::
+
+::: {.piege}
+Une erreur fréquente consiste à ne regarder que les points où $f'$ s'annule : un extremum global peut être atteint à une borne, avec une tangente oblique, ou en un point où $f'$ n'existe pas. Une autre erreur consiste à confondre local et global, ou position et valeur.
+:::
+
+:::
+
+::: {.methode obj="O4" titre="Étudier la convexité d'une fonction"}
+
+::: {.quand}
+Dès qu'il faut décrire la courbure d'un graphe, trouver ses points d'inflexion, ou savoir comment évoluent les pentes.
+:::
+
+::: {.etapes}
+1. Calcule $f'$, puis $f'' = (f')'$, et factorise $f''$.
+2. Dresse le tableau de signes de $f''$.
+3. Là où $f'' \geq 0$, $f$ est convexe et ses pentes augmentent ; là où $f'' \leq 0$, $f$ est concave et ses pentes diminuent.
+4. Un point d'inflexion est un point où $f''$ **change de signe** ; donne ses deux coordonnées.
+5. Si besoin, classe un point critique $a$ par le test de la dérivée seconde : $f''(a) > 0$ donne un minimum local, $f''(a) < 0$ un maximum local, et $f''(a) = 0$ ne permet pas de conclure.
+:::
+
+::: {.exemple}
+On étudie $f(x) = x \cdot e^{x}$, de domaine $\mathbb{R}$.
+
+$f'(x) = (1 + x) \cdot e^{x}$ et $f''(x) = (2 + x) \cdot e^{x}$. Le signe de $f''$ est celui de $x + 2$ : $f$ est concave sur $]-\infty,\,-2]$ et convexe sur $[-2,\,+\infty[$, avec un point d'inflexion en $\left(-2,\,-\dfrac{2}{e^{2}}\right)$. Le seul point critique est $-1$, et $f''(-1) = e^{-1} > 0$ : $f$ admet un minimum local de valeur $-\dfrac{1}{e}$ en $-1$.
+:::
+
+::: {.piege}
+Une erreur fréquente consiste à conclure à un point d'inflexion dès que $f''(a) = 0$ : pour $x^{4}$, $f''(0) = 0$, mais $f''$ ne change pas de signe. Une autre erreur consiste à confondre convexe et croissante : la convexité parle de l'évolution des pentes, pas de leur signe.
+:::
+
+:::
+
+::: {.methode obj="O5" titre="Résoudre un problème d'optimisation"}
+
+::: {.quand}
+Dès qu'un problème en contexte demande la meilleure valeur possible d'une grandeur : la plus grande aire, le plus petit coût, la plus grande croissance.
+:::
+
+::: {.etapes}
+1. **Variable et domaine** : choisis ce que l'on peut faire varier, avec son unité, et écris les valeurs admissibles.
+2. **Contraintes** : écris les relations à respecter, et utilise-les pour ne garder qu'une variable.
+3. **Objectif** : exprime la grandeur à optimiser comme une fonction de cette variable.
+4. **Candidats** : points critiques à l'intérieur du domaine et bornes pertinentes.
+5. **Justification** : tableau de variations ou comparaison des valeurs, pour montrer que l'extremum existe et qu'il est global.
+6. **Interprétation et contrôle** : réponds à la question posée, avec les unités, et vérifie le domaine, les contraintes et la plausibilité.
+:::
+
+::: {.exemple}
+On dispose de $60$ m de clôture pour fermer un enclos rectangulaire le long d'un mur, qui forme le quatrième côté.
+
+Si $x$ est la longueur, en m, des deux côtés perpendiculaires au mur, le côté parallèle au mur mesure $60 - 2x$, avec $x \in\, ]0,\,30[$. L'aire vaut $A(x) = x(60 - 2x)$, en m², et $A'(x) = 60 - 4x$ s'annule en $x = 15$, positive avant et négative après : le maximum est global. L'enclos le plus grand mesure $15$ m sur $30$ m, pour une aire de $450$ m² ; contrôle : $15 + 30 + 15 = 60$ m.
+:::
+
+::: {.piege}
+Une erreur fréquente consiste à oublier le domaine imposé par le contexte, ou à garder deux variables dans la fonction objectif. Une autre erreur consiste à répondre par la position seule, « $x = 15$ », sans la valeur optimale, sans les unités et sans phrase.
+:::
+
+:::
+
+::: {.methode obj="O6 · O7" titre="Approcher une valeur et contrôler l'erreur"}
+
+::: {.quand}
+Dès qu'il faut estimer à la main la valeur d'une fonction près d'un point où elle est simple, ou l'effet d'une petite variation.
+:::
+
+::: {.etapes}
+1. **Point d'appui** : choisis $a$ proche de la valeur visée, où $f(a)$ et $f'(a)$ sont simples, et écris le pas $h$.
+2. **Approximation affine** : $f(a + h) \approx L_{f,a}(a + h) = f(a) + f'(a) \cdot h$. Pour plus de précision, ajoute le terme de courbure : $P_{f,a}(a + h) = L_{f,a}(a + h) + \dfrac{1}{2}f''(a) \cdot h^{2}$.
+3. **Sens de l'erreur** : si $f$ est convexe entre $a$ et $a + h$, l'approximation affine est trop petite ; si $f$ est concave, elle est trop grande.
+4. **Taille de l'erreur** : si $|f''(x)| \leq M$ entre $a$ et $a + h$, l'erreur de l'approximation affine est au plus $\dfrac{M}{2} \cdot h^{2}$.
+5. **Erreurs** : si la valeur de référence $v$ est connue, $E_{\text{abs}} = |v - v_{\text{app}}|$, dans l'unité de la grandeur, et $E_{\text{rel}} = \dfrac{E_{\text{abs}}}{|v|}$, sans unité.
+:::
+
+::: {.exemple}
+On estime $\dfrac{1}{2{,}02}$ avec $f(x) = \dfrac{1}{x}$, $a = 2$ et $h = 0{,}02$.
+
+$f(2) = \dfrac{1}{2}$ et $f'(x) = -\dfrac{1}{x^{2}}$, donc $f'(2) = -\dfrac{1}{4}$ et $\dfrac{1}{2{,}02} \approx 0{,}5 - \dfrac{0{,}02}{4} = 0{,}495$. Comme $f''(x) = \dfrac{2}{x^{3}} > 0$, $f$ est convexe : $0{,}495$ est trop petit. Sur $[2\,;\,2{,}02]$, $|f''(x)| \leq \dfrac{2}{8} = \dfrac{1}{4}$, donc l'erreur est au plus $\dfrac{1}{8} \cdot 0{,}02^{2} = 0{,}00005$. La valeur exacte vaut $\dfrac{50}{101}$ : $E_{\text{abs}} = \dfrac{1}{20200} \approx 0{,}0000495$ et $E_{\text{rel}} = 0{,}01\,\%$.
+:::
+
+::: {.piege}
+Une erreur fréquente consiste à prendre un point d'appui trop éloigné, ou à oublier de multiplier $f'(a)$ par $h$. Une autre erreur consiste à calculer l'erreur relative en divisant par l'approximation au lieu de la valeur de référence, ou à prendre pour $M$ la valeur de $|f''|$ en un seul point au lieu de sa plus grande valeur sur l'intervalle.
+:::
+
+:::

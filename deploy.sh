@@ -153,7 +153,7 @@ fi
 #
 # Deux vues, comme pour le livre :
 #   /slides        = decks des séances EN LIGNE (slides/seanceNN) + remédiations + séance récapitulative
-#   /prof/slides   = TOUS les decks, y compris ceux hors ligne (slides/_seanceNN, activés
+#   /prof/slides   = TOUS les decks, y compris ceux hors ligne (slides/_seanceNN et leur remédiation _remed_*, activés
 #                    dans le worktree de rendu uniquement ; ton arbre n'est pas touché)
 #
 # Chaque deck slides/seanceNN/<nom>.qmd, slides/remed_*/<nom>.qmd ou slides/recap/<nom>.qmd (hors fragments _*.qmd) est découvert et
@@ -170,7 +170,8 @@ build_slides(){   # $1 = student|prof ; $2 = dossier de destination
   if [ "$mode" = prof ]; then
     for d in "$wt"/slides/_seance[0-9][0-9]; do
       [ -d "$d" ] || continue
-      mv "$d" "$wt/slides/${d##*/_}"      # _seanceNN -> seanceNN (worktree seulement)
+      # _seanceNN -> seanceNN, avec sa remédiation et ses lignes de l'accueil des remédiations (worktree seulement)
+      ( cd "$wt" && python3 seance-onoff.py "$(basename "$d" | sed 's/^_seance0*//')" on --garder-statut >/dev/null )
     done
     [ -d "$wt/slides/_recap" ] && mv "$wt/slides/_recap" "$wt/slides/recap"   # séance récapitulative hors ligne
   fi

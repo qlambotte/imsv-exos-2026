@@ -22,6 +22,7 @@ ARCHITECTURE (pour ne pas la redécouvrir).
   (`python3 incremental.py deps` les liste ; `IMSV_NOTRACE=1` désactive le traçage). Le site HTML n'est
   pas tracé : son empreinte couvre tout le dépôt sauf les exclusions de `book_ignore()`.
 - Séance récapitulative (non numérotée) : `seances/recap/` et `slides/recap/`, seule exception au « tout générique » (nom écrit en dur dans `incremental.py`, `slides/make-index.py`, `seances.lua`, `deploy.sh`). Source unique : `slides/recap/wooclap-recap.md` → `python3 make-wooclap.py` (Wooclap, slides, pages du site). Interrupteurs : `python3 seance-onoff.py recap on|off` et `recap-s1-s4 on|off` (page Récap S1–S4).
+- Interrupteur d'une séance : `python3 seance-onoff.py N on|off` bascule aussi sa remédiation (`slides/remed_*` dont le sous-titre contient « (séance N) » ↔ `_remed_*`) et les lignes balisées `<!--si-NN-->` / `<!--sinon-NN-->` de `slides/remed_accueil/`. Hors ligne = visible seulement dans la vue prof.
 - « Boîte à outils » : une page d'accueil qui liste les séances (tableau dynamique) ; chaque séance
   a sa page de méthodes. Feuilles à compléter par séance + une feuille vierge.
 - La taxonomie des exercices (socle / transfert / renforcement) est INTERNE : elle n'apparaît pas

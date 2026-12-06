@@ -1,0 +1,591 @@
+<!-- RENFORCEMENT : variations du socle (même compétence, entraînement en plus).
+     VERSION 1 (énoncés validés le 03/12/2026 ; indices et solutions rédigés).
+     Faisable SANS calculatrice ; valeurs différentes du socle.
+     Numéro AUTOMATIQUE (catégorie Renforcement -> R.1, R.2…). Mêmes aides que le socle : Indice 1 (théorie), Indice 2 (question),
+     Indice 3 (étape), chacun avec une ligne par sous-question, puis Solution (Réponse + détails) et Piège.
+     R.9 prolonge S.6 (a). R.10 était au socle (S.3) : retiré le 04/12/2026 pour ramener le socle à 30 minutes ; il reprend la fonction de S.2. Résultats vérifiés par script (hors dépôt). -->
+
+::: {.callout-note appearance="simple"}
+Ces exercices restent **dans les objectifs** de la séance : à faire une fois le socle et le transfert
+bouclés, à la maison : ils ne sont pas prévus pendant la séance.
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|1|O1"}
+Soit la fonction $f(x) = x^{3} - 6x^{2} + 9x$, de domaine $\mathbb{R}$. Calcule $f'(x)$ sous forme factorisée, dresse le tableau de signes de $f'$ et le tableau de variations de $f$, puis donne les extrema locaux de $f$, avec leur position et leur valeur.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Construire un tableau de signes de la dérivée* et *Du tableau de signes au tableau de variations*.
+
+## Indice 2
+
+*Question à te poser.*
+
+Quel facteur commun peux-tu mettre en évidence dans $f'(x)$, et quelles sont les racines du trinôme qui reste ?
+
+## Indice 3
+
+*Étape.*
+
+Écris $f'(x) = 3x^{2} - 12x + 9 = 3(x^{2} - 4x + 3)$, factorise le trinôme, puis calcule $f$ aux racines de $f'$.
+
+## Solution
+
+::: {.reponse}
+**Réponse.** $f'(x) = 3(x - 1)(x - 3)$. $f$ admet un maximum local de valeur $4$ en $x = 1$, et un minimum local de valeur $0$ en $x = 3$.
+:::
+
+::: {.details}
+$x^{2} - 4x + 3 = (x - 1)(x - 3)$. Le produit est positif à l'extérieur des racines et négatif entre elles.
+
+| $x$ | $-\infty$ | | $1$ | | $3$ | | $+\infty$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| signe de $f'(x)$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| $f(x)$ | | $\nearrow$ | $4$ | $\searrow$ | $0$ | $\nearrow$ | |
+
+On calcule $f(1) = 1 - 6 + 9 = 4$ et $f(3) = 27 - 54 + 27 = 0$. En $1$, $f'$ passe de $+$ à $-$ : maximum local ; en $3$, de $-$ à $+$ : minimum local.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à donner les racines de $f'$ comme valeurs des extrema : le maximum local ne vaut pas $1$, il vaut $f(1) = 4$ et il est atteint en $1$.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O1"}
+Soit la fonction $f(x) = x \cdot e^{-x}$, de domaine $\mathbb{R}$.
+
+(a) Calcule $f'(x)$, puis dresse le tableau de variations de $f$.
+(b) $f$ admet-elle un maximum global sur $\mathbb{R}$ ? un minimum global ? Justifie.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Du tableau de signes au tableau de variations* et *Changer le domaine peut changer la réponse*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quel facteur de $f'(x)$ décide de son signe ?
+(b) Que deviennent les valeurs de $f(x)$ quand $x$ est négatif et grand en valeur absolue ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Applique la règle de Leibniz, mets $e^{-x}$ en évidence, puis calcule $f(1)$.
+(b) Calcule $f(-1)$, puis $f(-2)$, et regarde le sens de variation de $f$ sur $]-\infty,\,1]$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $f'(x) = (1 - x) \cdot e^{-x}$ ; $f$ est croissante sur $]-\infty,\,1]$ et décroissante sur $[1,\,+\infty[$.
+:::
+
+::: {.details}
+Par la règle de Leibniz, $f'(x) = 1 \cdot e^{-x} + x \cdot (-e^{-x}) = (1 - x) \cdot e^{-x}$. Comme $e^{-x} > 0$, le signe de $f'(x)$ est celui de $1 - x$.
+
+| $x$ | $-\infty$ | | $1$ | | $+\infty$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
+| $f(x)$ | | $\nearrow$ | $\dfrac{1}{e}$ | $\searrow$ | |
+:::
+
+::: {.reponse}
+**Réponse (b).** $f$ admet un maximum global de valeur $\dfrac{1}{e}$, atteint en $x = 1$, mais pas de minimum global.
+:::
+
+::: {.details}
+$f$ croît jusqu'en $1$ puis décroît : aucune valeur ne dépasse $f(1) = \dfrac{1}{e}$, c'est un maximum global. En revanche, $f(-1) = -e$, $f(-2) = -2e^{2}$… : quand $x$ est négatif et grand en valeur absolue, $f(x)$ prend des valeurs aussi petites que l'on veut, donc il n'y a pas de minimum global.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à oublier le second terme de la règle de Leibniz, ce qui donne $f'(x) = e^{-x}$, toujours positive. Un contrôle par des valeurs simples montre que c'est faux : $f(1) = \dfrac{1}{e} \approx 0{,}37$ et $f(2) = \dfrac{2}{e^{2}} \approx 0{,}27$, donc $f$ n'est pas croissante sur $\mathbb{R}$.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O1"}
+Soit la fonction $f(x) = x + \dfrac{4}{x}$, de domaine $\mathbb{R}_0$.
+
+(a) Montre que $f'(x) = \dfrac{(x - 2)(x + 2)}{x^{2}}$, puis dresse le tableau de signes de $f'$ et le tableau de variations de $f$, en indiquant la valeur exclue.
+(b) Donne les extrema locaux de $f$. Comment un maximum local peut-il être plus petit qu'un minimum local ?
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Construire un tableau de signes de la dérivée*, *Du tableau de signes au tableau de variations* et *Rappel de la Séance 5 : extrema locaux et globaux*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelles valeurs découpent le domaine en intervalles où le signe de $f'$ est constant ? Quel est le signe du dénominateur $x^{2}$ ?
+(b) Un extremum local compare-t-il $f(a)$ à toutes les valeurs de $f$, ou seulement aux valeurs proches de $a$ ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Écris $f'(x) = 1 - \dfrac{4}{x^{2}}$ sur un dénominateur commun, place $-2$, $0$ et $2$ sur la droite, et indique $\nexists$ en $0$.
+(b) Calcule $f(-2)$ et $f(2)$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).**
+
+| $x$ | $-\infty$ | | $-2$ | | $0$ | | $2$ | | $+\infty$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| signe de $f'(x)$ | | $+$ | $0$ | $-$ | $\nexists$ | $-$ | $0$ | $+$ | |
+| $f(x)$ | | $\nearrow$ | $-4$ | $\searrow$ | $\nexists$ | $\searrow$ | $4$ | $\nearrow$ | |
+:::
+
+::: {.details}
+$f(x) = x + 4x^{-1}$, donc $f'(x) = 1 - \dfrac{4}{x^{2}} = \dfrac{x^{2} - 4}{x^{2}} = \dfrac{(x - 2)(x + 2)}{x^{2}}$. Le dénominateur est strictement positif sur $\mathbb{R}_0$ : le signe de $f'$ est celui de $(x - 2)(x + 2)$, positif à l'extérieur de $[-2,\,2]$ et négatif à l'intérieur, sauf en $0$, où $f'$ n'est pas définie.
+:::
+
+::: {.reponse}
+**Réponse (b).** $f$ admet un maximum local de valeur $-4$ en $x = -2$, et un minimum local de valeur $4$ en $x = 2$.
+:::
+
+::: {.details}
+$f(-2) = -2 - 2 = -4$ et $f(2) = 2 + 2 = 4$. Le maximum local en $-2$ ne compare $f(-2)$ qu'aux valeurs de $f$ proches de $-2$, toutes négatives. Le minimum local en $2$ ne compare $f(2)$ qu'aux valeurs proches de $2$, toutes positives. Les deux morceaux du graphe, de part et d'autre de $0$, ne se rencontrent pas : rien n'oblige le maximum local du morceau de gauche à dépasser le minimum local du morceau de droite.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à oublier la valeur exclue $0$ dans le tableau, et à écrire que $f$ est décroissante sur $[-2,\,2]$ : $f$ est décroissante sur $[-2,\,0[$ et sur $]0,\,2]$, mais pas sur leur réunion, puisque $f(-1) = -5 < f(1) = 5$.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O2"}
+Soit la fonction $f(x) = |x - 1|$, restreinte à l'intervalle $[-1,\,4]$.
+
+(a) Écris $f(x)$ sans valeur absolue sur $[-1,\,1]$ et sur $[1,\,4]$, puis calcule $f'(x)$ là où elle existe. En quel point $f$ n'est-elle pas dérivable ?
+(b) Donne la liste des candidats pour les extrema globaux de $f$ sur $[-1,\,4]$, puis détermine le maximum et le minimum globaux, avec leur position et leur valeur.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Extrema : où faut-il regarder ?* et *Changer le domaine peut changer la réponse*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quel est le signe de $x - 1$ à gauche et à droite de $1$ ? Les pentes à gauche et à droite de $1$ sont-elles égales ?
+(b) Quels sont les trois types de candidats pour un extremum sur un intervalle fermé et borné ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Pour $x \leq 1$, $|x - 1| = 1 - x$ ; pour $x \geq 1$, $|x - 1| = x - 1$.
+(b) Calcule $f(-1)$, $f(1)$ et $f(4)$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $f(x) = 1 - x$ sur $[-1,\,1]$ et $f(x) = x - 1$ sur $[1,\,4]$. $f'(x) = -1$ pour $x < 1$ et $f'(x) = 1$ pour $x > 1$ ; $f$ n'est pas dérivable en $1$.
+:::
+
+::: {.details}
+En $1$, la pente vaut $-1$ à gauche et $1$ à droite : le graphe forme un angle, et il n'y a pas de tangente. Le point $1$ est intérieur à $[-1,\,4]$ et $f'(1)$ n'existe pas : c'est un point critique.
+:::
+
+::: {.reponse}
+**Réponse (b).** Les candidats sont le point critique $1$ et les bornes $-1$ et $4$. Le maximum global vaut $3$, atteint en $x = 4$, et le minimum global vaut $0$, atteint en $x = 1$.
+:::
+
+::: {.details}
+$f'$ ne s'annule nulle part. Les candidats sont donc le point où $f'$ n'existe pas et les deux bornes : $f(-1) = 2$, $f(1) = 0$ et $f(4) = 3$. La plus grande valeur est $3$, la plus petite est $0$.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à ne chercher que les points où $f'(x) = 0$, et à conclure que $f$ n'a pas d'extremum : les points où la dérivée n'existe pas et les bornes sont aussi des candidats.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O3"}
+Soit la fonction $g(x) = x^{4} - 2x^{2}$.
+
+(a) Détermine le maximum et le minimum globaux de $g$ sur $[-2,\,1]$, avec leur position et leur valeur.
+(b) Même question sur $]-2,\,1[$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Extrema : où faut-il regarder ?* et *Changer le domaine peut changer la réponse*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quels points critiques sont à l'intérieur de $[-2,\,1]$, et quelles sont les bornes ?
+(b) Quels candidats de (a) restent dans $]-2,\,1[$ ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Factorise $g'(x) = 4x^{3} - 4x = 4x(x - 1)(x + 1)$, puis calcule $g(-2)$, $g(-1)$, $g(0)$ et $g(1)$.
+(b) Retire les valeurs des bornes exclues, puis regarde de quelles valeurs $g$ s'approche près de $-2$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** Sur $[-2,\,1]$, le maximum global vaut $8$, atteint en $x = -2$, et le minimum global vaut $-1$, atteint en $x = -1$ et en $x = 1$.
+:::
+
+::: {.details}
+$g'(x) = 4x(x - 1)(x + 1)$ s'annule en $-1$, $0$ et $1$ ; les points critiques intérieurs sont $-1$ et $0$, et $1$ est une borne. On compare : $g(-2) = 16 - 8 = 8$, $g(-1) = 1 - 2 = -1$, $g(0) = 0$ et $g(1) = -1$. Un minimum peut être atteint en plusieurs points : sa valeur est unique, ses positions ne le sont pas forcément.
+:::
+
+::: {.reponse}
+**Réponse (b).** Sur $]-2,\,1[$, le minimum global vaut $-1$, atteint seulement en $x = -1$, et $g$ n'a pas de maximum global.
+:::
+
+::: {.details}
+La borne $1$ est exclue, mais la valeur $-1$ reste atteinte en $-1$. La borne $-2$ est exclue : sur $]-2,\,-1]$, $g$ est décroissante, et ses valeurs s'approchent de $8$ quand $x$ s'approche de $-2$, sans l'atteindre. Les autres valeurs de $g$ sur l'intervalle sont inférieures ou égales à $0$ : aucune abscisse ne donne la plus grande valeur.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à donner le maximum local $0$, atteint en $0$, comme maximum global : la borne $-2$ donne une valeur plus grande.
+
+En (b), une autre erreur consiste à croire que le minimum disparaît avec la borne $1$ : il est encore atteint en $-1$.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O4"}
+Soit la fonction $f(x) = \ln\left(1 + x^{2}\right)$, de domaine $\mathbb{R}$.
+
+(a) Calcule $f'(x)$, puis montre que $f''(x) = \dfrac{2(1 - x^{2})}{(1 + x^{2})^{2}}$.
+(b) Donne les intervalles sur lesquels $f$ est convexe, ceux sur lesquels elle est concave, et les coordonnées des points d'inflexion de son graphe.
+(c) Montre, à l'aide du test de la dérivée seconde, que $f$ admet un minimum local en $0$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Convexité et concavité*, *Inflexion : un changement de courbure* et *Extrema : test de la dérivée seconde*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelle est la nature algébrique de $f(x)$, puis celle de $f'(x)$ ?
+(b) Quel facteur de $f''(x)$ décide de son signe ?
+(c) Que valent $f'(0)$ et $f''(0)$ ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Par la chain rule, $f'(x) = \dfrac{2x}{1 + x^{2}}$ ; dérive ensuite ce quotient avec la règle du quotient.
+(b) Le dénominateur $(1 + x^{2})^{2}$ est strictement positif : étudie le signe de $1 - x^{2} = (1 - x)(1 + x)$, puis calcule $f(\pm 1)$.
+(c) Remplace $x$ par $0$ dans $f'(x)$ et dans $f''(x)$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $f'(x) = \dfrac{2x}{1 + x^{2}}$ et $f''(x) = \dfrac{2(1 - x^{2})}{(1 + x^{2})^{2}}$.
+:::
+
+::: {.details}
+$f'(x) = \dfrac{1}{1 + x^{2}} \cdot 2x$ par la chain rule. Par la règle du quotient,
+$$f''(x) = \frac{2 \cdot (1 + x^{2}) - 2x \cdot 2x}{(1 + x^{2})^{2}} = \frac{2 - 2x^{2}}{(1 + x^{2})^{2}} = \frac{2(1 - x^{2})}{(1 + x^{2})^{2}}.$$
+:::
+
+::: {.reponse}
+**Réponse (b).** $f$ est concave sur $]-\infty,\,-1]$ et sur $[1,\,+\infty[$, convexe sur $[-1,\,1]$. Les points d'inflexion sont $(-1,\,\ln(2))$ et $(1,\,\ln(2))$.
+:::
+
+::: {.details}
+Le signe de $f''(x)$ est celui de $1 - x^{2}$ : positif sur $]-1,\,1[$, négatif à l'extérieur de $[-1,\,1]$. $f''$ change de signe en $-1$ et en $1$, et $f(\pm 1) = \ln(1 + 1) = \ln(2)$.
+:::
+
+::: {.reponse}
+**Réponse (c).** $f'(0) = 0$ et $f''(0) = 2 > 0$ : $f$ admet un minimum local en $0$, de valeur $f(0) = 0$.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à oublier la dérivée de la fonction intérieure, et à écrire $f'(x) = \dfrac{1}{1 + x^{2}}$.
+
+En (b), une autre erreur consiste à confondre convexité et croissance : $f$ est croissante sur $[0,\,+\infty[$, mais elle n'y est convexe que sur $[0,\,1]$.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O5"}
+Un jardin rectangulaire doit avoir une aire de $36$ m². On cherche ses dimensions pour que son périmètre, donc la longueur de clôture nécessaire, soit le plus petit possible.
+
+(a) On note $x$ la longueur d'un côté, en m. Exprime l'autre côté, puis le périmètre $P(x)$, en fonction de $x$. Quel est le domaine de $P$ ?
+(b) Détermine la valeur de $x$ qui rend le périmètre minimal, et justifie que c'est un minimum global.
+(c) Donne les dimensions du jardin et la longueur de clôture, avec leurs unités.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Optimiser : une démarche, pas seulement une équation* et *Retour à l'enclos : traduire le problème en une fonction*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelle relation lie les deux côtés d'un rectangle d'aire $36$ m² ? Quelles valeurs de $x$ ont un sens ?
+(b) Quel est le signe de $P'(x)$ de part et d'autre du point critique ?
+(c) Que vaut l'autre côté pour la valeur de $x$ trouvée ?
+
+## Indice 3
+
+*Étape.*
+
+(a) L'autre côté vaut $\dfrac{36}{x}$, donc $P(x) = 2x + \dfrac{72}{x}$.
+(b) Écris $P'(x) = 2 - \dfrac{72}{x^{2}} = \dfrac{2(x^{2} - 36)}{x^{2}}$, puis dresse le tableau de variations de $P$.
+(c) Calcule $\dfrac{36}{6}$ et $P(6)$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** L'autre côté vaut $\dfrac{36}{x}$ m, et $P(x) = 2x + \dfrac{72}{x}$, en m, avec $\mathrm{Dom}(P) = ]0,\,+\infty[$.
+:::
+
+::: {.reponse}
+**Réponse (b).** $x = 6$.
+:::
+
+::: {.details}
+$P'(x) = \dfrac{2(x - 6)(x + 6)}{x^{2}}$. Sur $]0,\,+\infty[$, $x + 6 > 0$ et $x^{2} > 0$ : le signe de $P'(x)$ est celui de $x - 6$.
+
+| $x$ | $0$ | | $6$ | | $+\infty$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| signe de $P'(x)$ | $\nexists$ | $-$ | $0$ | $+$ | |
+| $P(x)$ | $\nexists$ | $\searrow$ | $24$ | $\nearrow$ | |
+
+$P$ décroît puis croît sur tout son domaine : son minimum global est atteint en $x = 6$.
+:::
+
+::: {.reponse}
+**Réponse (c).** Parmi les jardins rectangulaires de $36$ m², c'est le carré de $6$ m de côté qui demande le moins de clôture : $24$ m.
+:::
+
+::: {.details}
+Contrôle : l'aire vaut $6 \cdot 6 = 36$ m² et le périmètre $4 \cdot 6 = 24$ m. Un rectangle très allongé, par exemple de $1$ m sur $36$ m, demande $74$ m de clôture : le résultat est plausible.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à garder deux variables dans $P$ : il faut d'abord utiliser la contrainte d'aire pour exprimer un côté en fonction de l'autre.
+
+Une autre erreur consiste à oublier la valeur $-6$ dans la factorisation et à la donner comme solution : elle n'appartient pas au domaine, car une longueur est positive.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O6"}
+Soit la fonction $f(x) = \ln(x)$, au point d'appui $a = 1$.
+
+(a) Écris l'approximation affine $L_{f,1}(x)$ et l'approximation parabolique $P_{f,1}(x)$.
+(b) Estime $\ln(1{,}1)$ avec chacune des deux approximations. On donne $\ln(1{,}1) \approx 0{,}0953$ : laquelle est la plus proche ?
+(c) Sans utiliser la valeur donnée en (b), explique pourquoi $L_{f,1}(1{,}1)$ est supérieur à $\ln(1{,}1)$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *La tangente comme approximation locale*, *Ajouter de l'information via la courbure* et *Convexité et concavité*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Que valent $f(1)$, $f'(1)$ et $f''(1)$ ?
+(b) Quel pas $h$ faut-il prendre pour atteindre $1{,}1$ depuis $1$ ?
+(c) Quel est le signe de $f''$ sur $]0,\,+\infty[$ ?
+
+## Indice 3
+
+*Étape.*
+
+(a) $f'(x) = \dfrac{1}{x}$ et $f''(x) = -\dfrac{1}{x^{2}}$ : remplace $x$ par $1$, puis écris $f(1) + f'(1)(x - 1) + \dfrac{1}{2}f''(1)(x - 1)^{2}$.
+(b) Remplace $x$ par $1{,}1$, avec $h = 0{,}1$ et $h^{2} = 0{,}01$.
+(c) Utilise la position du graphe d'une fonction concave par rapport à ses tangentes.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $L_{f,1}(x) = x - 1$ et $P_{f,1}(x) = (x - 1) - \dfrac{1}{2}(x - 1)^{2}$.
+:::
+
+::: {.details}
+$f(1) = 0$, $f'(1) = 1$ et $f''(1) = -1$, donc $L_{f,1}(x) = 0 + 1 \cdot (x - 1)$ et $P_{f,1}(x) = (x - 1) + \dfrac{1}{2} \cdot (-1) \cdot (x - 1)^{2}$.
+:::
+
+::: {.reponse}
+**Réponse (b).** $L_{f,1}(1{,}1) = 0{,}1$ et $P_{f,1}(1{,}1) = 0{,}095$ ; l'approximation parabolique est la plus proche de $0{,}0953$.
+:::
+
+::: {.details}
+$P_{f,1}(1{,}1) = 0{,}1 - \dfrac{1}{2} \cdot 0{,}01 = 0{,}1 - 0{,}005 = 0{,}095$. Les erreurs absolues valent environ $0{,}0047$ pour l'approximation affine et $0{,}0003$ pour l'approximation parabolique.
+:::
+
+::: {.reponse}
+**Réponse (c).** $f''(x) = -\dfrac{1}{x^{2}} < 0$ : $\ln$ est concave, son graphe est sous ses tangentes, donc $\ln(1{,}1) < L_{f,1}(1{,}1) = 0{,}1$.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à oublier le signe de $f''(1) = -1$, ce qui donne $P_{f,1}(1{,}1) = 0{,}105$, plus loin de la valeur exacte que l'approximation affine : le terme de courbure corrige dans le sens de la courbure.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|3|O7"}
+À l'exercice S.6, on a obtenu l'approximation $\sqrt{16{,}4} \approx 4{,}05$, à l'aide de l'approximation affine de $f(x) = \sqrt{x}$ au point d'appui $a = 16$, avec $h = 0{,}4$.
+
+(a) Calcule $f''(x)$, puis majore $|f''(x)|$ sur $[16\,;\,16{,}4]$ par un nombre $M$.
+(b) Déduis-en une borne sur l'erreur absolue de l'approximation $4{,}05$.
+(c) Utilise la concavité de $f$ pour donner un encadrement de $\sqrt{16{,}4}$. Contrôle le résultat en calculant $4{,}05^{2}$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Autre usage de Taylor : borner l'erreur d'approximation* et *Retour à la dose : borner l'erreur*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) La quantité $|f''(x)|$ augmente-t-elle ou diminue-t-elle quand $x$ augmente ? En quel point de l'intervalle est-elle la plus grande ?
+(b) Quelle formule relie $M$, $h$ et l'erreur de linéarisation ?
+(c) De quel côté de la valeur exacte se trouve l'approximation d'une fonction concave par sa tangente ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Écris $f''(x) = -\dfrac{1}{4} \cdot x^{-3/2}$, puis calcule $|f''(16)|$, en utilisant $16^{3/2} = 64$.
+(b) Calcule $\dfrac{M}{2} \cdot 0{,}4^{2}$.
+(c) Retire la borne de (b) à $4{,}05$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $f''(x) = -\dfrac{1}{4\sqrt{x^{3}}}$ et $M = \dfrac{1}{256}$.
+:::
+
+::: {.details}
+$f'(x) = \dfrac{1}{2}x^{-1/2}$ et $f''(x) = -\dfrac{1}{4}x^{-3/2}$. La quantité $|f''(x)| = \dfrac{1}{4\sqrt{x^{3}}}$ diminue quand $x$ augmente : elle est la plus grande en $16$, où elle vaut $\dfrac{1}{4 \cdot 64} = \dfrac{1}{256}$.
+:::
+
+::: {.reponse}
+**Réponse (b).** $E_{\text{abs}} \leq \dfrac{1}{3200} = 0{,}0003125$.
+:::
+
+::: {.details}
+$\dfrac{M}{2} \cdot h^{2} = \dfrac{1}{512} \cdot 0{,}16 = \dfrac{0{,}16}{512} = \dfrac{1}{3200} = 0{,}0003125$.
+:::
+
+::: {.reponse}
+**Réponse (c).** $4{,}0496875 \leq \sqrt{16{,}4} \leq 4{,}05$.
+:::
+
+::: {.details}
+$f$ est concave, donc $4{,}05$ est une surestimation : $\sqrt{16{,}4} \leq 4{,}05$. Avec (b), $\sqrt{16{,}4} \geq 4{,}05 - 0{,}0003125 = 4{,}0496875$. Contrôle : $4{,}05^{2} = 16{,}4025 > 16{,}4$, donc $4{,}05$ est bien un peu trop grand.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à prendre $M = |f''(16{,}4)|$ : la borne doit valoir pour tout l'intervalle, donc on prend la plus grande valeur de $|f''|$, ici en $16$.
+
+En (c), une autre erreur consiste à ajouter la borne au lieu de la retirer : la concavité indique que la valeur exacte est **sous** l'approximation.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O3"}
+On reprend la fonction $f(x) = 2x^{3} - 3x^{2} - 12x + 1$ de l'exercice S.2, dont la dérivée vaut $f'(x) = 6(x + 1)(x - 2)$.
+
+(a) Détermine le maximum global et le minimum global de $f$ sur l'intervalle $[-2,\,4]$, en donnant leur position et leur valeur.
+(b) Même question sur l'intervalle $]-2,\,4[$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Extrema : où faut-il regarder ?* et *Changer le domaine peut changer la réponse*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quels sont les candidats sur un intervalle fermé et borné ?
+(b) Les bornes appartiennent-elles encore à l'intervalle ? De quelles valeurs $f$ s'approche-t-elle près de ces bornes ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Calcule $f$ aux points critiques $-1$ et $2$, puis aux bornes $-2$ et $4$, et compare les quatre valeurs.
+(b) Reprends les valeurs de (a), en retirant celles des bornes exclues, et regarde le tableau de variations près de $x = 4$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** Sur $[-2,\,4]$, le maximum global vaut $33$, atteint en $x = 4$, et le minimum global vaut $-19$, atteint en $x = 2$.
+:::
+
+::: {.details}
+$f$ est continue sur l'intervalle fermé et borné $[-2,\,4]$ : elle y possède un maximum et un minimum, que l'on trouve en comparant les valeurs aux points critiques et aux bornes.
+
+1. Points critiques intérieurs : $f'(x) = 0$ pour $x = -1$ et $x = 2$, tous deux dans $]-2,\,4[$. On a $f(-1) = 8$ et $f(2) = -19$.
+2. Bornes : $f(-2) = -16 - 12 + 24 + 1 = -3$ et $f(4) = 128 - 48 - 48 + 1 = 33$.
+3. La plus grande des quatre valeurs est $33$, la plus petite est $-19$.
+
+Le maximum local atteint en $-1$ n'est pas le maximum global : sur $[-2,\,4]$, $f$ remonte jusqu'à $33$ en $x = 4$, où la tangente n'est pas horizontale.
+:::
+
+::: {.reponse}
+**Réponse (b).** Sur $]-2,\,4[$, le minimum global vaut toujours $-19$, atteint en $x = 2$, mais $f$ n'a pas de maximum global.
+:::
+
+::: {.details}
+Les bornes $-2$ et $4$ sont exclues. La valeur $-19$, atteinte en $2$, reste la plus petite valeur. En revanche, $f$ est croissante sur $[2,\,4[$ et ses valeurs s'approchent de $33$ quand $x$ s'approche de $4$, sans l'atteindre. Pour toute valeur atteinte $f(x)$, avec $x$ proche de $4$, une valeur un peu plus à droite est plus grande : aucune abscisse ne donne la plus grande valeur. Comme $f(-1) = 8 < 33$, le point $-1$ ne convient pas non plus.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à ne regarder que les points où $f'$ s'annule et à répondre « maximum $8$ en $-1$ » : sur un intervalle fermé, les bornes sont aussi des candidats.
+
+En (b), une autre erreur consiste à donner $33$ comme maximum : cette valeur serait atteinte en $4$, qui n'appartient pas à l'intervalle.
+:::
+:::
