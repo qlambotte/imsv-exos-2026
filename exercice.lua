@@ -161,19 +161,26 @@ function Pandoc(doc)
   if quarto.doc.is_format("typst") then
     table.insert(doc.blocks, 1, pandoc.RawBlock("typst", "#let fa-fire = () => none"))
     -- Encadrés (exercices) : le gabarit Quarto fixe breakable:false, et un exercice plus haut qu'une page
-    -- débordait en bas de page. Même dessin que le gabarit ; l'encadré ne se coupe QUE s'il dépasse 24 cm.
+    -- débordait en bas de page. Même dessin et même structure que le gabarit (block [titre, corps], que la
+    -- règle « show figure » de Quarto démonte pour les encadrés référencés) ; le titre reste collé au corps,
+    -- et le corps ne se coupe QUE s'il dépasse 22 cm.
     table.insert(doc.blocks, 1, pandoc.RawBlock("typst", [[
 #let callout(body: [], title: "Callout", background_color: rgb("#dddddd"), icon: none, icon_color: black, body_background_color: white) = {
-  let boite(brk) = block(breakable: brk, fill: background_color, stroke: (paint: icon_color, thickness: 0.5pt, cap: "round"), width: 100%, radius: 2pt,
-    block(inset: 1pt, width: 100%, below: 0pt, breakable: false,
+  block(
+    breakable: true,
+    fill: background_color,
+    stroke: (paint: icon_color, thickness: 0.5pt, cap: "round"),
+    width: 100%,
+    radius: 2pt,
+    block(inset: 1pt, width: 100%, below: 0pt, sticky: true,
       block(fill: background_color, width: 100%, inset: 8pt)[#if icon != none [#text(icon_color, weight: 900)[#icon] ]#title]) +
     if (body != []) {
-      block(inset: 1pt, width: 100%, breakable: brk, block(fill: body_background_color, width: 100%, inset: 8pt, breakable: brk, body))
+      layout(size => {
+        let corps(brk) = block(inset: 1pt, width: 100%, breakable: brk,
+          block(fill: body_background_color, width: 100%, inset: 8pt, breakable: brk, body))
+        corps(measure(block(width: size.width, corps(false))).height > 22cm)
+      })
     })
-  layout(size => {
-    let h = measure(block(width: size.width, boite(false))).height
-    boite(h > 24cm)
-  })
 }]]))
     table.insert(doc.blocks, 1, pandoc.RawBlock("typst",
       '#let aidebox(label, col, body) = block(width:100%, above:7pt, below:0pt, breakable:true, ' ..
