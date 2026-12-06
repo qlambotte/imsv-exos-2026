@@ -145,6 +145,18 @@ function Div(el)
   return el
 end
 
+-- Tableaux de signes et de variations : un tableau dont la première case d'en-tête est « $x$ »
+-- reçoit la classe « tv » sur le SITE (compact, centré, quadrillé : voir theme.scss). Rien à écrire dans les sources.
+function Table(el)
+  if not quarto.doc.is_format("html") then return nil end
+  local head = el.head and el.head.rows and el.head.rows[1]
+  local c = head and head.cells and head.cells[1]
+  if c and pandoc.utils.stringify(c.contents) == "x" then
+    el.classes:insert("tv")
+    return el
+  end
+end
+
 function Pandoc(doc)
   if quarto.doc.is_format("typst") then
     table.insert(doc.blocks, 1, pandoc.RawBlock("typst", "#let fa-fire = () => none"))

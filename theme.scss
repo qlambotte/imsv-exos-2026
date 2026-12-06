@@ -203,6 +203,11 @@ table { font-variant-numeric: tabular-nums; }
 .table { color: var(--text); --bs-table-color: var(--text); --bs-table-bg: transparent; }
 .table > :not(caption) > * > * { padding: 0.32rem 0.55rem; }
 thead th { background: var(--thead-bg); }
+// Tableaux de signes et de variations (classe .tv posée par exercice.lua) : compacts, centrés, quadrillés.
+table.tv { width: auto; margin: .7rem auto; border-collapse: collapse; }
+table.tv > :not(caption) > * > * { border: 1px solid var(--card-brd); padding: .3rem .85rem; text-align: center !important; vertical-align: middle; white-space: nowrap; }
+table.tv > thead > tr > th { background: var(--thead-bg); }
+table.tv > * > tr > :first-child { text-align: left !important; font-weight: 600; color: var(--h); background: var(--thead-bg); }
 
 // --- Cartouche de séance ---
 .seance-meta {

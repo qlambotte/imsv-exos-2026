@@ -3,7 +3,7 @@
 
     python3 figs.py      # écrit les SVG à côté du script, et copie ceux des slides dans slides/seance09/img
 
-Socle : s-derivee (S.6, graphe de f'). Pas de gris (photocopie) : noir et bleu.
+Socle : s-derivee (S.5, graphe de f') ; s4-derivees et s4-derivees-secondes (S.4, graphes à associer à des tableaux). Pas de gris (photocopie) : noir et bleu.
 """
 import os
 import shutil
@@ -72,5 +72,30 @@ axes(ax, (-3.2, 5.4), (-6.4, 3.2), range(-3, 6), range(-6, 4), ylabel="$y$")
 ax.text(4.1, -3.4, "$f'$", fontsize=16, color=BLUE)
 fig.tight_layout()
 save(fig, "s-derivee.svg", slides=True)
+
+# --- S.4 : graphes de dérivées et de dérivées secondes, à associer à des tableaux ----------------
+def trio(nom, panneaux):
+    fig, axs = plt.subplots(1, 3, figsize=(11, 3.6))
+    for ax, (lab, g, xl, yl) in zip(axs, panneaux):
+        xs = np.linspace(xl[0], xl[1], 400)
+        ax.plot(xs, g(xs), color=BLUE, lw=LW)
+        axes(ax, (xl[0] - 0.2, xl[1] + 0.3), yl, range(int(np.ceil(xl[0])), int(np.floor(xl[1])) + 1),
+             range(int(np.ceil(yl[0])), int(np.floor(yl[1])) + 1))
+        ax.set_title(lab, fontsize=16, color=BLUE)
+    fig.tight_layout()
+    save(fig, nom)
+
+# (a) f'(x) = (x - 1)(x + 2)/2, g'(x) = (4 - x²)/2, h'(x) = 2(x - 1)/(x² + 1)
+trio("s4-derivees.svg", [
+    ("$f'$", lambda x: (x - 1) * (x + 2) / 2, (-3.5, 2.5), (-2, 3.6)),
+    ("$g'$", lambda x: (4 - x ** 2) / 2, (-3.5, 3.5), (-4.4, 2.6)),
+    ("$h'$", lambda x: 2 * (x - 1) / (x ** 2 + 1), (-3.5, 4), (-3, 1.6)),
+])
+# (b) p''(x) = x - 2, q''(x) = x² - 1, r''(x) = -(x² + 1)/2
+trio("s4-derivees-secondes.svg", [
+    ("$p''$", lambda x: x - 2, (-1, 5), (-3.4, 3.4)),
+    ("$q''$", lambda x: x ** 2 - 1, (-2.5, 2.5), (-1.6, 5.6)),
+    ("$r''$", lambda x: -(x ** 2 + 1) / 2, (-2.5, 2.5), (-4, 1.2)),
+])
 
 print("figures écrites dans", OUT)
