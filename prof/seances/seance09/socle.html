@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-73b0ff3878a4e6fc3716dc69a6aaefa3.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-ab9500b3187b176806e51e3d42d861b0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-f64960bc964f4c3b24b12d551ce8394b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -570,9 +570,9 @@ Télécharger (PDF · hors-ligne)
      VERSION 2 (04/12/2026) : socle ramené à 30 minutes ; ancien S.3 (extrema globaux sur [−2, 4] et ]−2, 4[) passé en renforcement (R.10),
      item f'(x) = 2(x − 4) retiré de S.1.
      VERSION 3 (06/12/2026) : S.2 sans factorisation imposée (signe du second degré), extrema globaux par les limites, dérivée seconde en (e) ;
-     ancien S.4 (convexité de x⁴ − 6x²) passé en renforcement (R.12), remplacé par un exercice d'association (tableaux, intrus) ;
-     S.6 (c) passé en renforcement (R.11).
-     Durées visées (sans calculatrice) : S.1 3 min · S.2 7 min (corrigé en commun) · S.3 4 min · S.4 4 min · S.5 4 min · S.6 3 min · S.7 4 min = 29 min.
+     ancien S.4 (convexité de x⁴ − 6x²) passé en renforcement (R.12), remplacé par un exercice d'association (graphes de f' et de f'', tableaux de variations et de courbure, intrus ; figures img/figs.py) ;
+     S.6 (c) passé en renforcement (R.11) ; S.5 limité à la convexité et à la comparaison de valeurs (anciens c et d).
+     Durées visées (sans calculatrice) : S.1 3 min · S.2 7 min (corrigé en commun) · S.3 4 min · S.4 4 min · S.5 3 min · S.6 3 min · S.7 4 min = 29 min.
      S.2 = l'exercice corrigé ensemble juste après le socle (méthode 1 « Étudier les variations d'une fonction ») :
      indices et réponses finales (sans détails) ; les détails sont donnés lors de la correction.
      Pour les autres : Indice 1 = théorie, Indice 2 = question, Indice 3 = étape, puis Solution (Réponse + Explication) et Piège.
@@ -622,7 +622,7 @@ Télécharger (PDF · hors-ligne)
 <ol type="a">
 <li>Le facteur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> est négatif, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x + 1</annotation></semantics></math> change de signe en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x - 2</annotation></semantics></math> en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>. Le produit est négatif quand le nombre de facteurs négatifs est impair : pour <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>&lt;</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">x &lt; -1</annotation></semantics></math>, les trois facteurs sont négatifs ; sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mn>1</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>2</mn><mo stretchy="false" form="prefix">[</mo></mrow><annotation encoding="application/x-tex">]-1,\,2[</annotation></semantics></math>, seuls <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x - 2</annotation></semantics></math> le sont ; pour <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x &gt; 2</annotation></semantics></math>, seul <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> l’est.</li>
 </ol>
-<table class="caption-top table">
+<table class="tv caption-top table">
 <thead>
 <tr class="header">
 <th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
@@ -661,7 +661,7 @@ Télécharger (PDF · hors-ligne)
 <ol start="2" type="a">
 <li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x - 1)^{2} \geq 0</annotation></semantics></math> pour tout <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, et ne s’annule qu’en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> : <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> ne change pas de signe.</li>
 </ol>
-<table class="caption-top table">
+<table class="tv caption-top table">
 <thead>
 <tr class="header">
 <th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
@@ -694,7 +694,7 @@ Télécharger (PDF · hors-ligne)
 <ol start="3" type="a">
 <li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mi>x</mi></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">e^{x} &gt; 0</annotation></semantics></math> pour tout <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, donc le signe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>f</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f'(x)</annotation></semantics></math> est celui de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">1 - x</annotation></semantics></math> : positif pour <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x &lt; 1</annotation></semantics></math>, négatif pour <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x &gt; 1</annotation></semantics></math>.</li>
 </ol>
-<table class="caption-top table">
+<table class="tv caption-top table">
 <thead>
 <tr class="header">
 <th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
@@ -797,7 +797,7 @@ Télécharger (PDF · hors-ligne)
 </div>
 <div class="reponse">
 <p><strong>Réponse (b).</strong></p>
-<table class="caption-top table">
+<table class="tv caption-top table">
 <thead>
 <tr class="header">
 <th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
@@ -923,10 +923,12 @@ Télécharger (PDF · hors-ligne)
 </div>
 <div class="callout-body-container callout-body">
 <ol type="a">
-<li>On donne les dérivées de trois fonctions <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math> et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> définies sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="double-struck">ℝ</mi><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math> : <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>f</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>g</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>h</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">f'(x) = (x - 1)(x + 2), \qquad g'(x) = 4 - x^{2}, \qquad h'(x) = \frac{x - 1}{x^{2} + 1}.</annotation></semantics></math> Associe chaque dérivée à son tableau. Un des quatre tableaux est un intrus : il ne correspond à aucune des trois dérivées.</li>
+<li>Les graphiques ci-dessous représentent les <strong>dérivées</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>g</mi><mo>′</mo></msup><annotation encoding="application/x-tex">g'</annotation></semantics></math> et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>h</mi><mo>′</mo></msup><annotation encoding="application/x-tex">h'</annotation></semantics></math> de trois fonctions <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math> et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> définies sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="double-struck">ℝ</mi><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math>, et non les fonctions elles-mêmes.</li>
 </ol>
+<p><img src="img/s4-derivees.svg" class="fig img-fluid" alt="Trois graphiques. Graphe de f' : une parabole tournée vers le haut qui coupe l'axe horizontal en −2 et en 1. Graphe de g' : une parabole tournée vers le bas, de sommet (0 ; 2), qui coupe l'axe horizontal en −2 et en 2. Graphe de h' : une courbe négative avant 1, qui coupe l'axe horizontal en 1 et reste positive après."></p>
+<p>Associe chaque dérivée au tableau de variations de sa fonction. Un des quatre tableaux est un intrus : il ne correspond à aucune des trois fonctions.</p>
 <p><strong>Tableau A</strong></p>
-<table class="caption-top table">
+<table class="tv caption-top table">
 <thead>
 <tr class="header">
 <th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
@@ -939,14 +941,6 @@ Télécharger (PDF · hors-ligne)
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;">signe de la dérivée</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="even">
 <td style="text-align: center;">variations</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>↘</mo><annotation encoding="application/x-tex">\searrow</annotation></semantics></math></td>
@@ -957,7 +951,7 @@ Télécharger (PDF · hors-ligne)
 </tbody>
 </table>
 <p><strong>Tableau B</strong></p>
-<table class="caption-top table">
+<table class="tv caption-top table">
 <thead>
 <tr class="header">
 <th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
@@ -972,16 +966,6 @@ Télécharger (PDF · hors-ligne)
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;">signe de la dérivée</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="even">
 <td style="text-align: center;">variations</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>↘</mo><annotation encoding="application/x-tex">\searrow</annotation></semantics></math></td>
@@ -994,7 +978,7 @@ Télécharger (PDF · hors-ligne)
 </tbody>
 </table>
 <p><strong>Tableau C</strong></p>
-<table class="caption-top table">
+<table class="tv caption-top table">
 <thead>
 <tr class="header">
 <th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
@@ -1009,16 +993,6 @@ Télécharger (PDF · hors-ligne)
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;">signe de la dérivée</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="even">
 <td style="text-align: center;">variations</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>↗</mo><annotation encoding="application/x-tex">\nearrow</annotation></semantics></math></td>
@@ -1031,7 +1005,7 @@ Télécharger (PDF · hors-ligne)
 </tbody>
 </table>
 <p><strong>Tableau D</strong></p>
-<table class="caption-top table">
+<table class="tv caption-top table">
 <thead>
 <tr class="header">
 <th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
@@ -1046,16 +1020,6 @@ Télécharger (PDF · hors-ligne)
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;">signe de la dérivée</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="even">
 <td style="text-align: center;">variations</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>↘</mo><annotation encoding="application/x-tex">\searrow</annotation></semantics></math></td>
@@ -1068,10 +1032,12 @@ Télécharger (PDF · hors-ligne)
 </tbody>
 </table>
 <ol start="2" type="a">
-<li>On donne les dérivées secondes de trois fonctions <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> définies sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="double-struck">ℝ</mi><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math> : <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>p</mi><mo>″</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>12</mn><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>q</mi><mo>″</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>r</mi><mo>″</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">p''(x) = 6x - 12, \qquad q''(x) = 12x^{2} - 12, \qquad r''(x) = -(x^{2} + 1).</annotation></semantics></math> Associe chaque dérivée seconde à son tableau. Ici aussi, un des quatre tableaux est un intrus.</li>
+<li>Les graphiques ci-dessous représentent les <strong>dérivées secondes</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>″</mo></msup><annotation encoding="application/x-tex">p''</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>q</mi><mo>″</mo></msup><annotation encoding="application/x-tex">q''</annotation></semantics></math> et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>r</mi><mo>″</mo></msup><annotation encoding="application/x-tex">r''</annotation></semantics></math> de trois fonctions <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> définies sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="double-struck">ℝ</mi><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math>.</li>
 </ol>
+<p><img src="img/s4-derivees-secondes.svg" class="fig img-fluid" alt="Trois graphiques. Graphe de p'' : une droite croissante qui coupe l'axe horizontal en 2. Graphe de q'' : une parabole tournée vers le haut qui coupe l'axe horizontal en −1 et en 1. Graphe de r'' : une parabole tournée vers le bas, entièrement sous l'axe horizontal."></p>
+<p>Associe chaque dérivée seconde au tableau qui décrit la courbure de sa fonction. Ici aussi, un des quatre tableaux est un intrus.</p>
 <p><strong>Tableau E</strong></p>
-<table class="caption-top table">
+<table class="tv caption-top table">
 <thead>
 <tr class="header">
 <th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
@@ -1086,16 +1052,6 @@ Télécharger (PDF · hors-ligne)
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;">signe de la dérivée seconde</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="even">
 <td style="text-align: center;">courbure</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;">convexe</td>
@@ -1108,7 +1064,7 @@ Télécharger (PDF · hors-ligne)
 </tbody>
 </table>
 <p><strong>Tableau F</strong></p>
-<table class="caption-top table">
+<table class="tv caption-top table">
 <thead>
 <tr class="header">
 <th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
@@ -1121,14 +1077,6 @@ Télécharger (PDF · hors-ligne)
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;">signe de la dérivée seconde</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="even">
 <td style="text-align: center;">courbure</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;">convexe</td>
@@ -1139,7 +1087,7 @@ Télécharger (PDF · hors-ligne)
 </tbody>
 </table>
 <p><strong>Tableau G</strong></p>
-<table class="caption-top table">
+<table class="tv caption-top table">
 <thead>
 <tr class="header">
 <th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
@@ -1150,12 +1098,6 @@ Télécharger (PDF · hors-ligne)
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;">signe de la dérivée seconde</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="even">
 <td style="text-align: center;">courbure</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;">concave</td>
@@ -1164,7 +1106,7 @@ Télécharger (PDF · hors-ligne)
 </tbody>
 </table>
 <p><strong>Tableau H</strong></p>
-<table class="caption-top table">
+<table class="tv caption-top table">
 <thead>
 <tr class="header">
 <th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
@@ -1177,14 +1119,6 @@ Télécharger (PDF · hors-ligne)
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;">signe de la dérivée seconde</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
-<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="even">
 <td style="text-align: center;">courbure</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;">concave</td>
@@ -1201,20 +1135,20 @@ Télécharger (PDF · hors-ligne)
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-4-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-1" role="tab" aria-controls="tabset-4-1" aria-selected="true" href="">Indice 1</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-2" role="tab" aria-controls="tabset-4-2" aria-selected="false" href="">Indice 2</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-3" role="tab" aria-controls="tabset-4-3" aria-selected="false" href="">Indice 3</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-4" role="tab" aria-controls="tabset-4-4" aria-selected="false" href="">Solution</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-5" role="tab" aria-controls="tabset-4-5" aria-selected="false" href="">Piège</a></li></ul>
 <div class="tab-content">
 <div id="tabset-4-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-4-1-tab">
-<p>Retourne à la théorie du cours : <em>Construire un tableau de signes de la dérivée</em>, <em>Convexité et concavité</em> et <em>Inflexion : un changement de courbure</em>.</p>
+<p>Retourne à la théorie du cours : <em>Du signe des pentes aux variations</em>, <em>Du tableau de signes au tableau de variations</em>, <em>Convexité et concavité</em> et <em>Inflexion : un changement de courbure</em>.</p>
 </div>
 <div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
 <p><em>Question à te poser.</em></p>
 <ol type="a">
-<li>Où chaque dérivée s’annule-t-elle, et quel est son signe entre ses racines et à l’extérieur ?</li>
-<li>Où chaque dérivée seconde s’annule-t-elle, et change-t-elle de signe en ces points ?</li>
+<li>Sur chaque graphique, en quels points la courbe coupe-t-elle l’axe horizontal, et de quel côté de l’axe se trouve-t-elle entre ces points ?</li>
+<li>En quels points chaque courbe rencontre-t-elle l’axe horizontal, et change-t-elle de côté en ces points ?</li>
 </ol>
 </div>
 <div id="tabset-4-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-3-tab">
 <p><em>Étape.</em></p>
 <ol type="a">
-<li>Commence par les racines : elles éliminent déjà des tableaux. Quand deux tableaux ont les mêmes racines, calcule le signe de la dérivée en une valeur simple, par exemple <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x = 0</annotation></semantics></math>.</li>
-<li>Même démarche avec les dérivées secondes.</li>
+<li>Pour chaque graphique, écris le signe de la dérivée sur chaque intervalle : au-dessus de l’axe, elle est positive ; en dessous, elle est négative. Traduis ensuite ces signes en variations, puis compare avec les tableaux.</li>
+<li>Même démarche avec les dérivées secondes : un signe positif donne une fonction convexe, un signe négatif une fonction concave.</li>
 </ol>
 </div>
 <div id="tabset-4-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-4-tab">
@@ -1222,23 +1156,23 @@ Télécharger (PDF · hors-ligne)
 <p><strong>Réponse (a).</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> correspond au tableau C, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>g</mi><mo>′</mo></msup><annotation encoding="application/x-tex">g'</annotation></semantics></math> au tableau D et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>h</mi><mo>′</mo></msup><annotation encoding="application/x-tex">h'</annotation></semantics></math> au tableau A. Le tableau B est l’intrus.</p>
 </div>
 <details class="imsv-details"><summary>Je veux plus de détails</summary><div class="imsv-expl">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>f</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f'(x) = (x - 1)(x + 2)</annotation></semantics></math> est une expression du second degré de racines <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>, convexe : elle est positive à l’extérieur des racines et négative entre elles, comme dans le tableau C. Le tableau B a les mêmes racines, mais les signes inverses : c’est le tableau de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">-(x - 1)(x + 2)</annotation></semantics></math>.</p>
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>g</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>−</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>+</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">g'(x) = 4 - x^{2} = (2 - x)(2 + x)</annotation></semantics></math> est une expression du second degré de racines <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>, concave : elle est négative à l’extérieur des racines et positive entre elles, comme dans le tableau D.</p>
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^{2} + 1 &gt; 0</annotation></semantics></math> pour tout <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> : le signe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">h'(x)</annotation></semantics></math> est celui de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x - 1</annotation></semantics></math>, négatif avant <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> et positif après, comme dans le tableau A.</p>
+<p>La courbe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> coupe l’axe en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> et en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> ; elle est au-dessus de l’axe à l’extérieur de ces points et en dessous entre eux. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> est donc croissante, décroissante, puis croissante, comme dans le tableau C. Le tableau B a les mêmes abscisses, mais les variations inverses.</p>
+<p>La courbe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>g</mi><mo>′</mo></msup><annotation encoding="application/x-tex">g'</annotation></semantics></math> coupe l’axe en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> et en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> ; elle est en dessous de l’axe à l’extérieur de ces points et au-dessus entre eux. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math> est donc décroissante, croissante, puis décroissante, comme dans le tableau D.</p>
+<p>La courbe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>h</mi><mo>′</mo></msup><annotation encoding="application/x-tex">h'</annotation></semantics></math> est en dessous de l’axe avant <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> et au-dessus après : <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> est décroissante puis croissante, comme dans le tableau A.</p>
 </div></details>
 <div class="reponse">
 <p><strong>Réponse (b).</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>″</mo></msup><annotation encoding="application/x-tex">p''</annotation></semantics></math> correspond au tableau H, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>q</mi><mo>″</mo></msup><annotation encoding="application/x-tex">q''</annotation></semantics></math> au tableau E et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>r</mi><mo>″</mo></msup><annotation encoding="application/x-tex">r''</annotation></semantics></math> au tableau G. Le tableau F est l’intrus.</p>
 </div>
 <details class="imsv-details"><summary>Je veux plus de détails</summary><div class="imsv-expl">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>p</mi><mo>″</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>12</mn><mo>=</mo><mn>6</mn><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p''(x) = 6x - 12 = 6(x - 2)</annotation></semantics></math> est négative avant <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> et positive après : <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> est concave puis convexe, comme dans le tableau H, et son graphe a un point d’inflexion d’abscisse <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>.</p>
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>q</mi><mo>″</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>12</mn><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">q''(x) = 12(x - 1)(x + 1)</annotation></semantics></math> est une expression du second degré convexe, de racines <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> : elle est positive à l’extérieur des racines et négative entre elles, comme dans le tableau E.</p>
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>r</mi><mo>″</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">r''(x) = -(x^{2} + 1) &lt; 0</annotation></semantics></math> pour tout <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> : <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> est concave sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="double-struck">ℝ</mi><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math>, comme dans le tableau G, et son graphe n’a pas de point d’inflexion.</p>
-<p>Dans le tableau F, la dérivée seconde s’annule en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> sans changer de signe, comme <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(x - 2)^{2}</annotation></semantics></math> : aucune des trois dérivées secondes ne se comporte ainsi.</p>
+<p>La droite de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>″</mo></msup><annotation encoding="application/x-tex">p''</annotation></semantics></math> est en dessous de l’axe avant <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> et au-dessus après : <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> est concave puis convexe, comme dans le tableau H, et son graphe a un point d’inflexion d’abscisse <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>.</p>
+<p>La courbe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>q</mi><mo>″</mo></msup><annotation encoding="application/x-tex">q''</annotation></semantics></math> est au-dessus de l’axe à l’extérieur de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> et de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>, et en dessous entre ces points : <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> est convexe, concave, puis convexe, comme dans le tableau E.</p>
+<p>La courbe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>r</mi><mo>″</mo></msup><annotation encoding="application/x-tex">r''</annotation></semantics></math> est entièrement sous l’axe : <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> est concave sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="double-struck">ℝ</mi><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math>, comme dans le tableau G, et son graphe n’a pas de point d’inflexion.</p>
+<p>Dans le tableau F, la fonction est convexe de part et d’autre de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> : sa dérivée seconde toucherait l’axe en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> sans le traverser. Aucune des trois courbes ne se comporte ainsi.</p>
 </div></details>
 </div>
 <div id="tabset-4-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-5-tab">
-<p>En (a), une erreur fréquente consiste à associer <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> au tableau B, qui a les mêmes racines que le tableau C : les racines ne suffisent pas, il faut aussi le signe entre elles.</p>
-<p>En (b), une autre erreur consiste à associer <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>″</mo></msup><annotation encoding="application/x-tex">p''</annotation></semantics></math> au tableau F, parce que <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>″</mo></msup><annotation encoding="application/x-tex">p''</annotation></semantics></math> s’annule aussi en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> : <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>″</mo></msup><annotation encoding="application/x-tex">p''</annotation></semantics></math> change de signe en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>, alors que la dérivée seconde du tableau F reste positive.</p>
+<p>En (a), une erreur fréquente consiste à lire les variations de la courbe de la dérivée au lieu de son signe : la courbe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>g</mi><mo>′</mo></msup><annotation encoding="application/x-tex">g'</annotation></semantics></math> monte puis descend, mais <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math> décroît, croît, puis décroît, car c’est le signe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>g</mi><mo>′</mo></msup><annotation encoding="application/x-tex">g'</annotation></semantics></math> qui donne les variations de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>.</p>
+<p>En (b), une autre erreur consiste à associer <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>″</mo></msup><annotation encoding="application/x-tex">p''</annotation></semantics></math> au tableau F, parce que les deux font intervenir l’abscisse <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> : la droite de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>″</mo></msup><annotation encoding="application/x-tex">p''</annotation></semantics></math> traverse l’axe en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>, donc <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>″</mo></msup><annotation encoding="application/x-tex">p''</annotation></semantics></math> change de signe et la courbure change.</p>
 </div>
 </div>
 </div>
@@ -1260,8 +1194,6 @@ Télécharger (PDF · hors-ligne)
 </figure>
 </div>
 <ol type="a">
-<li>Donne les intervalles sur lesquels <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> est croissante, et ceux sur lesquels elle est décroissante.</li>
-<li>Donne la position et la nature des extrema locaux de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>.</li>
 <li>Donne les intervalles sur lesquels <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> est convexe, ceux sur lesquels elle est concave, et l’abscisse du point d’inflexion.</li>
 <li>Peut-on comparer <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f(-1)</annotation></semantics></math> et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f(3)</annotation></semantics></math> ? Peut-on dire si <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f(1)</annotation></semantics></math> est positif ?</li>
 </ol>
@@ -1277,8 +1209,6 @@ Télécharger (PDF · hors-ligne)
 <div id="tabset-5-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-2-tab">
 <p><em>Question à te poser.</em></p>
 <ol type="a">
-<li>Sur quels intervalles la courbe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> est-elle au-dessus de l’axe horizontal, et sur lesquels est-elle en dessous ?</li>
-<li>En quels points <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> change-t-elle de signe, et dans quel sens ?</li>
 <li>Sur quels intervalles <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> est-elle croissante, et sur lesquels est-elle décroissante ?</li>
 <li>Le graphique de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> donne-t-il des valeurs de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>, ou seulement ses pentes ?</li>
 </ol>
@@ -1286,40 +1216,27 @@ Télécharger (PDF · hors-ligne)
 <div id="tabset-5-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-3-tab">
 <p><em>Étape.</em></p>
 <ol type="a">
-<li>et (b) Lis les zéros de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math>, puis le signe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> sur chaque intervalle, et traduis-le en un sens de variation pour <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>.</li>
 <li>Le signe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>″</mo></msup><annotation encoding="application/x-tex">f''</annotation></semantics></math> est le signe des pentes de la courbe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> : repère le sommet de cette courbe.</li>
-<li>Utilise le sens de variation de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mi>−</mi><mn>1</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[-1,\,3]</annotation></semantics></math>.</li>
+<li>Lis le signe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mn>1</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>3</mn><mo stretchy="false" form="prefix">[</mo></mrow><annotation encoding="application/x-tex">]-1,\,3[</annotation></semantics></math>, et déduis-en le sens de variation de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mi>−</mi><mn>1</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[-1,\,3]</annotation></semantics></math>.</li>
 </ol>
 </div>
 <div id="tabset-5-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-4-tab">
 <div class="reponse">
-<p><strong>Réponse (a).</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> est décroissante sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mn>3</mn><mo>,</mo><mspace width="0.167em"></mspace><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">]-3,\,-1]</annotation></semantics></math>, croissante sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mi>−</mi><mn>1</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[-1,\,3]</annotation></semantics></math> et décroissante sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>3</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>5</mn><mo stretchy="false" form="prefix">[</mo></mrow><annotation encoding="application/x-tex">[3,\,5[</annotation></semantics></math>.</p>
-</div>
-<details class="imsv-details"><summary>Je veux plus de détails</summary><div class="imsv-expl">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> est négative sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mn>3</mn><mo>,</mo><mspace width="0.167em"></mspace><mo>−</mo><mn>1</mn><mo stretchy="false" form="prefix">[</mo></mrow><annotation encoding="application/x-tex">]-3,\,-1[</annotation></semantics></math>, positive sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mn>1</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>3</mn><mo stretchy="false" form="prefix">[</mo></mrow><annotation encoding="application/x-tex">]-1,\,3[</annotation></semantics></math> et négative sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">]</mo><mn>3</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>5</mn><mo stretchy="false" form="prefix">[</mo></mrow><annotation encoding="application/x-tex">]3,\,5[</annotation></semantics></math> ; elle s’annule en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> et en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>.</p>
-</div></details>
-<div class="reponse">
-<p><strong>Réponse (b).</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> admet un minimum local en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">x = -1</annotation></semantics></math> et un maximum local en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x = 3</annotation></semantics></math>.</p>
-</div>
-<details class="imsv-details"><summary>Je veux plus de détails</summary><div class="imsv-expl">
-<p>En <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> passe du signe <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math> au signe <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math> : <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> décroît puis croît, c’est un minimum local. En <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> passe du signe <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math> au signe <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math> : c’est un maximum local. Le graphique ne donne pas les valeurs de ces extrema.</p>
-</div></details>
-<div class="reponse">
-<p><strong>Réponse (c).</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> est convexe sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mn>3</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>1</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">]-3,\,1]</annotation></semantics></math> et concave sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>1</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>5</mn><mo stretchy="false" form="prefix">[</mo></mrow><annotation encoding="application/x-tex">[1,\,5[</annotation></semantics></math>. Le point d’inflexion a pour abscisse <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>.</p>
+<p><strong>Réponse (a).</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> est convexe sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mn>3</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>1</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">]-3,\,1]</annotation></semantics></math> et concave sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>1</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>5</mn><mo stretchy="false" form="prefix">[</mo></mrow><annotation encoding="application/x-tex">[1,\,5[</annotation></semantics></math>. Le point d’inflexion a pour abscisse <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>.</p>
 </div>
 <details class="imsv-details"><summary>Je veux plus de détails</summary><div class="imsv-expl">
 <p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>″</mo></msup><annotation encoding="application/x-tex">f''</annotation></semantics></math> est la dérivée de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> : son signe est celui des pentes de la courbe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math>. La courbe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> monte jusqu’à son sommet en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x = 1</annotation></semantics></math>, puis descend : <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>f</mi><mo>″</mo></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f'' \geq 0</annotation></semantics></math> sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mn>3</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>1</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">]-3,\,1]</annotation></semantics></math> et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>f</mi><mo>″</mo></msup><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f'' \leq 0</annotation></semantics></math> sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>1</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>5</mn><mo stretchy="false" form="prefix">[</mo></mrow><annotation encoding="application/x-tex">[1,\,5[</annotation></semantics></math>. En <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>″</mo></msup><annotation encoding="application/x-tex">f''</annotation></semantics></math> change de signe : c’est un point d’inflexion de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>. C’est aussi là que <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> croît le plus vite, avec une pente <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>f</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">f'(1) = 2</annotation></semantics></math>.</p>
 </div></details>
 <div class="reponse">
-<p><strong>Réponse (d).</strong> Oui, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>&lt;</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f(-1) &lt; f(3)</annotation></semantics></math>. En revanche, on ne peut pas savoir si <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f(1)</annotation></semantics></math> est positif.</p>
+<p><strong>Réponse (b).</strong> Oui, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>&lt;</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f(-1) &lt; f(3)</annotation></semantics></math>. En revanche, on ne peut pas savoir si <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f(1)</annotation></semantics></math> est positif.</p>
 </div>
 <details class="imsv-details"><summary>Je veux plus de détails</summary><div class="imsv-expl">
-<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> est croissante sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mi>−</mi><mn>1</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[-1,\,3]</annotation></semantics></math>, donc <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>&lt;</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f(-1) &lt; f(3)</annotation></semantics></math>. Le graphique de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> ne donne que les pentes de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> : deux fonctions <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">f + c</annotation></semantics></math>, où <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> est une constante, ont la même dérivée, mais leurs valeurs en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> diffèrent de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.</p>
+<p>La courbe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> est au-dessus de l’axe sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mn>1</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>3</mn><mo stretchy="false" form="prefix">[</mo></mrow><annotation encoding="application/x-tex">]-1,\,3[</annotation></semantics></math> : <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> est croissante sur <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mi>−</mi><mn>1</mn><mo>,</mo><mspace width="0.167em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[-1,\,3]</annotation></semantics></math>, donc <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>&lt;</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f(-1) &lt; f(3)</annotation></semantics></math>. Le graphique de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> ne donne que les pentes de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> : deux fonctions <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> et <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">f + c</annotation></semantics></math>, où <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> est une constante, ont la même dérivée, mais leurs valeurs en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> diffèrent de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.</p>
 </div></details>
 </div>
 <div id="tabset-5-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-5-tab">
 <p>Une erreur fréquente consiste à lire le graphique comme celui de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> : par exemple, à dire que <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> a un maximum en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>, parce que la courbe a son sommet en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>. Le sommet de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> est l’endroit où la pente de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> est la plus grande, pas un extremum de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>.</p>
-<p>En (c), une autre erreur consiste à lire la convexité sur le signe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> : la courbure dépend du sens de variation de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math>, pas de son signe.</p>
+<p>En (a), une autre erreur consiste à lire la convexité sur le signe de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math> : la courbure dépend du sens de variation de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>f</mi><mo>′</mo></msup><annotation encoding="application/x-tex">f'</annotation></semantics></math>, pas de son signe.</p>
 </div>
 </div>
 </div>
