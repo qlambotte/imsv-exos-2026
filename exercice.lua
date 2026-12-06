@@ -160,6 +160,21 @@ end
 function Pandoc(doc)
   if quarto.doc.is_format("typst") then
     table.insert(doc.blocks, 1, pandoc.RawBlock("typst", "#let fa-fire = () => none"))
+    -- Encadrés (exercices) : le gabarit Quarto fixe breakable:false, et un exercice plus haut qu'une page
+    -- débordait en bas de page. Même dessin que le gabarit ; l'encadré ne se coupe QUE s'il dépasse 24 cm.
+    table.insert(doc.blocks, 1, pandoc.RawBlock("typst", [[
+#let callout(body: [], title: "Callout", background_color: rgb("#dddddd"), icon: none, icon_color: black, body_background_color: white) = {
+  let boite(brk) = block(breakable: brk, fill: background_color, stroke: (paint: icon_color, thickness: 0.5pt, cap: "round"), width: 100%, radius: 2pt,
+    block(inset: 1pt, width: 100%, below: 0pt, breakable: false,
+      block(fill: background_color, width: 100%, inset: 8pt)[#if icon != none [#text(icon_color, weight: 900)[#icon] ]#title]) +
+    if (body != []) {
+      block(inset: 1pt, width: 100%, breakable: brk, block(fill: body_background_color, width: 100%, inset: 8pt, breakable: brk, body))
+    })
+  layout(size => {
+    let h = measure(block(width: size.width, boite(false))).height
+    boite(h > 24cm)
+  })
+}]]))
     table.insert(doc.blocks, 1, pandoc.RawBlock("typst",
       '#let aidebox(label, col, body) = block(width:100%, above:7pt, below:0pt, breakable:true, ' ..
       'stroke: 0.6pt + col, radius: 3pt, inset: (x:9pt, y:7pt), fill: white)[' ..

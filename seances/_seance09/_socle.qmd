@@ -219,7 +219,7 @@ En (b), une autre erreur consiste à oublier la condition « $a$ à l'intérieur
 ::: {.callout-caution .exo title="Exercice|Socle|2|O1 · O4"}
 (a) Les graphiques ci-dessous représentent les **dérivées** $f'$, $g'$ et $h'$ de trois fonctions $f$, $g$ et $h$ définies sur $\mathbb{R}$, et non les fonctions elles-mêmes.
 
-![](img/s4-derivees.svg){.fig fig-alt="Trois graphiques. Graphe de f' : une parabole tournée vers le haut qui coupe l'axe horizontal en −2 et en 1. Graphe de g' : une parabole tournée vers le bas, de sommet (0 ; 2), qui coupe l'axe horizontal en −2 et en 2. Graphe de h' : une courbe négative avant 1, qui coupe l'axe horizontal en 1 et reste positive après."}
+![](img/s4-derivees.svg){.fig width="15cm" fig-align="center" fig-alt="Trois graphiques. Graphe de f' : une parabole tournée vers le haut qui coupe l'axe horizontal en −2 et en 1. Graphe de g' : une parabole tournée vers le bas, de sommet (0 ; 2), qui coupe l'axe horizontal en −2 et en 2. Graphe de h' : une courbe négative avant 1, qui coupe l'axe horizontal en 1 et reste positive après."}
 
 Associe chaque dérivée au tableau de variations de sa fonction. Un des quatre tableaux est un intrus : il ne correspond à aucune des trois fonctions.
 
@@ -249,7 +249,7 @@ Associe chaque dérivée au tableau de variations de sa fonction. Un des quatre 
 
 (b) Les graphiques ci-dessous représentent les **dérivées secondes** $p''$, $q''$ et $r''$ de trois fonctions $p$, $q$ et $r$ définies sur $\mathbb{R}$.
 
-![](img/s4-derivees-secondes.svg){.fig fig-alt="Trois graphiques. Graphe de p'' : une droite croissante qui coupe l'axe horizontal en 2. Graphe de q'' : une parabole tournée vers le haut qui coupe l'axe horizontal en −1 et en 1. Graphe de r'' : une parabole tournée vers le bas, entièrement sous l'axe horizontal."}
+![](img/s4-derivees-secondes.svg){.fig width="15cm" fig-align="center" fig-alt="Trois graphiques. Graphe de p'' : une droite croissante qui coupe l'axe horizontal en 2. Graphe de q'' : une parabole tournée vers le haut qui coupe l'axe horizontal en −1 et en 1. Graphe de r'' : une parabole tournée vers le bas, entièrement sous l'axe horizontal."}
 
 Associe chaque dérivée seconde au tableau qui décrit la courbure de sa fonction. Ici aussi, un des quatre tableaux est un intrus.
 
