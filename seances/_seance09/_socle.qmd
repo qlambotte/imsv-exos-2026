@@ -146,7 +146,7 @@ Retourne à la théorie du cours : *Construire un tableau de signes de la dériv
 :::
 
 ::: {.reponse}
-**Réponse (e).** $f''(x) = 12x - 6$. $f$ est concave sur $\left]-\infty,\,\dfrac{1}{2}\right]$ et convexe sur $\left[\dfrac{1}{2},\,+\infty\right[$. Le point d'inflexion est $\left(\dfrac{1}{2},\,-\dfrac{11}{2}\right)$.
+**Réponse (e).** $f''(x) = 12x - 6$. $f$ est concave sur $]-\infty,\,\tfrac{1}{2}]$ et convexe sur $[\tfrac{1}{2},\,+\infty[$. Le point d'inflexion est $\left(\dfrac{1}{2},\,-\dfrac{11}{2}\right)$.
 :::
 
 ## Piège

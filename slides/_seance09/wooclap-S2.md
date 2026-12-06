@@ -72,8 +72,8 @@ extremum local et extremum global.
 > Sur quel intervalle la fonction $f$ est-elle convexe ?
 
 **Choix :**
-- (X) $\left[\dfrac{1}{2},\,+\infty\right[$
-- ( ) $\left]-\infty,\,\dfrac{1}{2}\right]$
+- (X) $[\tfrac{1}{2},\,+\infty[$
+- ( ) $]-\infty,\,\tfrac{1}{2}]$
 - ( ) $[2,\,+\infty[$
 - ( ) $[-1,\,2]$
 
