@@ -105,8 +105,8 @@ Code : OBMKFUU
 :::
 :::
 
-<!--si-09 Un seul code, **huit thèmes** : -->
-Un seul code, **sept thèmes** : <!--sinon-09-->
+Un seul code, **huit thèmes** : <!--si-09-->
+<!--sinon-09 Un seul code, **sept thèmes** : -->
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -119,7 +119,7 @@ Un seul code, **sept thèmes** : <!--sinon-09-->
 - **La trigonométrie**
 - **Les dérivées**
 - **Le calcul différentiel**
-<!--si-09 - **Exploiter la dérivée** -->
+- **Exploiter la dérivée** <!--si-09-->
 :::
 ::::
 
@@ -141,7 +141,7 @@ Chaque QCM comporte de sept à neuf questions, avec une seule réponse correcte.
 | Les modèles | exponentiel, logarithmique, périodique, demi-vie | [Ouvrir le deck](../remed_modeles/01-remediation.html) |
 | Les dérivées | limites, continuité, taux de variation, dérivée | [Ouvrir le deck](../remed_derivees/01-remediation.html) |
 | Le calcul différentiel | règles de dérivation, chain rule, contrôles, taux | [Ouvrir le deck](../remed_calcul/01-remediation.html) |
-<!--si-09 | Exploiter la dérivée | variations, extrema, convexité, optimisation, approximation | [Ouvrir le deck](../remed_exploiter/01-remediation.html) | -->
+| Exploiter la dérivée | variations, extrema, convexité, optimisation, approximation | [Ouvrir le deck](../remed_exploiter/01-remediation.html) | <!--si-09-->
 
 ## Comment ça se passe {#mecanisme}
 
