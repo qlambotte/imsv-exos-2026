@@ -7,8 +7,8 @@ subtitle: "Séance 9 · ce qu'on retient"
 
 À la fin du socle, la confrontation puis la correction de l'exercice S.2 dégagent la méthode pour **étudier les variations d'une fonction** :
 
-- **déterminer** le domaine, puis **calculer** $f'$ et la **factoriser** ;
-- **chercher** les racines de $f'$ et les valeurs exclues, puis **dresser** le tableau de signes de $f'$ ;
+- **déterminer** le domaine, puis **calculer** $f'$ ;
+- **chercher** les racines de $f'$ et les valeurs exclues, puis **dresser** le tableau de signes de $f'$ : pour une expression du second degré, ses racines et sa concavité suffisent ;
 - **traduire** chaque signe en un sens de variation, et **compléter** le tableau avec les valeurs de $f$ ;
 - **lire** les extrema locaux là où $f'$ change de signe, en donnant leur position et leur valeur.
 

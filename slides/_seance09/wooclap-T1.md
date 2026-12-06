@@ -2,7 +2,7 @@
 
 Un événement Wooclap, trois questions **QCM à réponse unique**, posées juste après le temps consacré
 au transfert. L'énoncé de T.1 est projeté pendant le vote (slide « Quelles réponses as-tu trouvées ? »).
-La question (d), un contrôle, est traitée oralement pendant la correction.
+La question (d) est traitée oralement pendant la correction.
 
 ---
 

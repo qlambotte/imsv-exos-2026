@@ -17,8 +17,8 @@ Dès qu'il faut savoir où une fonction croît et où elle décroît, ou trouver
 
 ::: {.etapes}
 1. **Domaine** : détermine $\mathrm{Dom}(f)$ et note les valeurs exclues.
-2. **Dériver et factoriser** : calcule $f'(x)$, puis écris-la comme un produit ou un quotient de facteurs simples.
-3. **Tableau de signes** : place les racines de $f'$ et les valeurs exclues, puis étudie le signe de chaque facteur sur chaque intervalle, comme dans la méthode « Étudier le signe d'une fonction » de la séance 5.
+2. **Dériver** : calcule $f'(x)$.
+3. **Tableau de signes** : place les racines de $f'$ et les valeurs exclues, puis étudie le signe de $f'$ sur chaque intervalle. Si $f'(x)$ est une expression du second degré, ses racines et sa concavité donnent son signe ; sinon, écris-la comme un produit ou un quotient de facteurs simples et étudie le signe de chacun, comme dans la méthode « Étudier le signe d'une fonction » de la séance 5.
 4. **Tableau de variations** : là où $f' > 0$, $f$ est croissante ($\nearrow$) ; là où $f' < 0$, elle est décroissante ($\searrow$). Complète avec les valeurs de $f$ aux racines de $f'$.
 5. **Extrema locaux** : là où $f'$ passe de $+$ à $-$, $f$ a un maximum local ; de $-$ à $+$, un minimum local. Donne la position $x$ et la valeur $f(x)$.
 :::

@@ -3,12 +3,12 @@
 Un seul événement Wooclap, trois questions **QCM à réponse unique**, dans l'ordre ci-dessous.
 Les distracteurs correspondent aux erreurs classiques. Durée visée : 4 à 5 minutes sur papier
 pour les trois questions, puis le vote. Les questions figurent uniquement dans les slides.
-Les trois questions portent sur des prérequis de la séance 9 : le signe d'un produit de facteurs,
+Les trois questions portent sur des prérequis de la séance 9 : le signe d'une expression du second degré,
 la dérivée seconde et l'équation d'une tangente.
 
 ---
 
-## Q1 — Signe d'un produit de facteurs
+## Q1 — Signe d'une expression du second degré
 
 **Type Wooclap :** QCM · réponse unique
 
@@ -21,10 +21,10 @@ la dérivée seconde et l'équation d'une tangente.
 - ( ) $x \in \,]-2,\,1[$
 - ( ) $x \in \,]2,\,+\infty[$
 
-**Justification (à dire après le vote) :** $2 - x > 0$ pour $x < 2$ et $x + 1 > 0$ pour $x > -1$ ; le produit est positif quand
-les deux facteurs ont le même signe, c'est-à-dire sur $]-1,\,2[$. Le deuxième choix oublie le signe $-$ devant $x$ dans $2 - x$,
+**Justification (à dire après le vote) :** $(2 - x)(x + 1)$ est une expression du second degré de racines $2$ et $-1$, concave car le
+coefficient de $x^{2}$ vaut $-1$ : elle est positive entre les racines, c'est-à-dire sur $]-1,\,2[$. Le deuxième choix oublie le signe $-$ devant $x$ dans $2 - x$,
 et raisonne comme pour $(x - 2)(x + 1)$ ; le troisième lit les racines avec le mauvais signe ; le dernier n'étudie qu'un facteur.
-Cette question prépare les tableaux de signes de $f'$ (S.1, S.2, R.1).
+Cette question prépare les tableaux de signes de $f'$ (S.1, S.2, S.4, R.1).
 
 ---
 
@@ -42,7 +42,7 @@ Cette question prépare les tableaux de signes de $f'$ (S.1, S.2, R.1).
 - ( ) $f''(x) = 6x^{2} - 6$
 
 **Justification :** $f'(x) = 3x^{2} - 6x$, puis $f''(x) = 6x - 6$. Le deuxième choix est $f'$, la dérivée première ; $6$ est la
-dérivée troisième ; $6x^{2} - 6$ multiplie par l'exposant sans l'abaisser. Cette question prépare l'étude de la convexité (S.4, T.2, R.6).
+dérivée troisième ; $6x^{2} - 6$ multiplie par l'exposant sans l'abaisser. Cette question prépare l'étude de la convexité (S.2, S.4, T.2, R.6).
 
 ---
 

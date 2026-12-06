@@ -14,7 +14,7 @@ où $N$ est l'effectif de la population et $g(N)$ le nombre de poissons gagnés 
 (a) Quelles valeurs de $N$ ont un sens dans ce problème ?
 (b) Pour quel effectif $N$ la vitesse de croissance $g(N)$ est-elle maximale ? Justifie que c'est bien un maximum global sur le domaine de (a).
 (c) Quel est le plus grand nombre de poissons que l'on peut pêcher chaque année sans faire diminuer l'effectif ? Écris la réponse dans une phrase, avec son unité.
-(d) Contrôle ta réponse : que valent $g(0)$ et $g(1000)$, et qu'est-ce que ces valeurs signifient pour la population ?
+(d) Que valent $g(0)$ et $g(1000)$ ? Que signifient ces valeurs pour la population ?
 
 [^peche-t1]: Ce modèle, qui applique la croissance logistique à la gestion des pêches, est dû à M. B. Schaefer, « Some aspects of the dynamics of populations important to the management of the commercial marine fisheries », *Bulletin of the Inter-American Tropical Tuna Commission*, 1(2), 1954. https://iattc.org/GetAttachment/62d510ee-13d0-40f2-847b-0fde415476b8/Vol-1-No-2-1954-SCHAEFER,-MILNER-B-_Some-aspects-of-the-dynamics-of-populations-important-to-the-management-of-the-commercial-marine-fisheries.pdf (consulté le 6 décembre 2026). Le taux de croissance $0{,}5$ par an et la capacité de $1000$ poissons sont des valeurs choisies.
 :::
@@ -63,7 +63,7 @@ Retourne à la théorie du cours : *Optimiser : une démarche, pas seulement une
 :::
 
 ::: {.reponse}
-**Réponse (d).** $g(0) = 0$ et $g(1000) = 0$ : une population sans poissons ne croît pas, et une population qui remplit le lac ne croît plus. La croissance maximale est donc bien atteinte entre les deux.
+**Réponse (d).** $g(0) = 0$ et $g(1000) = 0$ : une population sans poissons ne croît pas, et une population qui remplit le lac ne croît plus.
 :::
 
 ## Piège

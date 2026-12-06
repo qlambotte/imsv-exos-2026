@@ -3,7 +3,7 @@
      Faisable SANS calculatrice ; valeurs différentes du socle.
      Numéro AUTOMATIQUE (catégorie Renforcement -> R.1, R.2…). Mêmes aides que le socle : Indice 1 (théorie), Indice 2 (question),
      Indice 3 (étape), chacun avec une ligne par sous-question, puis Solution (Réponse + détails) et Piège.
-     R.9 prolonge S.6 (a). R.10 était au socle (S.3) : retiré le 04/12/2026 pour ramener le socle à 30 minutes ; il reprend la fonction de S.2. Résultats vérifiés par script (hors dépôt). -->
+     R.9 prolonge S.6 (a). R.10 était au socle (S.3) : retiré le 04/12/2026 pour ramener le socle à 30 minutes ; il reprend la fonction de S.2. R.11 et R.12 étaient au socle (S.6 c et S.4) : retirés le 06/12/2026. Résultats vérifiés par script (hors dépôt). -->
 
 ::: {.callout-note appearance="simple"}
 Ces exercices restent **dans les objectifs** de la séance : à faire une fois le socle et le transfert
@@ -587,5 +587,108 @@ Les bornes $-2$ et $4$ sont exclues. La valeur $-19$, atteinte en $2$, reste la 
 En (a), une erreur fréquente consiste à ne regarder que les points où $f'$ s'annule et à répondre « maximum $8$ en $-1$ » : sur un intervalle fermé, les bornes sont aussi des candidats.
 
 En (b), une autre erreur consiste à donner $33$ comme maximum : cette valeur serait atteinte en $4$, qui n'appartient pas à l'intervalle.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|1|O6"}
+À l'aide d'une approximation affine bien choisie, estime $(1{,}01)^{10}$. Précise la fonction $f$, le point d'appui $a$ et la valeur de $h$ que tu utilises. Dis ensuite si ton estimation est supérieure ou inférieure à la valeur exacte, en justifiant par la courbure de $f$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *La tangente comme approximation locale*, *Exemple : estimer une racine carrée* et *Convexité et concavité*.
+
+## Indice 2
+
+*Question à te poser.*
+
+De quelle fonction s'agit-il, et en quel point proche de $1{,}01$ connais-tu exactement la valeur de cette fonction et de sa dérivée ?
+
+## Indice 3
+
+*Étape.*
+
+Prends $f(x) = x^{10}$, $a = 1$ et $h = 0{,}01$, écris $f(a + h) \approx f(a) + f'(a) \cdot h$, puis étudie le signe de $f''$.
+
+## Solution
+
+::: {.reponse}
+**Réponse.** $(1{,}01)^{10} \approx 1{,}1$, inférieur à la valeur exacte.
+:::
+
+::: {.details}
+$f(x) = x^{10}$, $a = 1$, $h = 0{,}01$ : $f(1) = 1$ et $f'(x) = 10x^{9}$, donc $f'(1) = 10$ et $(1{,}01)^{10} \approx 1 + 10 \cdot 0{,}01 = 1{,}1$. Comme $f''(x) = 90x^{8} \geq 0$, $f$ est convexe : son graphe est au-dessus de sa tangente, et $1{,}1$ est inférieur à la valeur exacte.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à prendre $f'(1) = 1$, en oubliant l'exposant : $f'(x) = 10x^{9}$, donc $f'(1) = 10$.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O4"}
+Soit la fonction $f(x) = x^{4} - 6x^{2}$, de domaine $\mathbb{R}$.
+
+(a) Calcule $f''(x)$, puis dresse son tableau de signes. Donne les intervalles sur lesquels $f$ est convexe, ceux sur lesquels elle est concave, et les coordonnées des points d'inflexion de son graphe.
+(b) Détermine les points critiques de $f$, puis utilise le test de la dérivée seconde pour donner la nature de chacun.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours : *Convexité et concavité*, *Inflexion : un changement de courbure* et *Extrema : test de la dérivée seconde*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) En quelles valeurs $f''$ s'annule-t-elle, et change-t-elle de signe en ces valeurs ?
+(b) En quelles valeurs $f'$ s'annule-t-elle, et quel est le signe de $f''$ en chacune d'elles ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Écris $f'(x) = 4x^{3} - 12x$ et $f''(x) = 12x^{2} - 12 = 12(x - 1)(x + 1)$, puis calcule $f(-1)$ et $f(1)$.
+(b) Factorise $f'(x) = 4x(x^{2} - 3)$, puis calcule $f''(0)$ et $f''(\sqrt{3})$, en utilisant $(\sqrt{3})^{2} = 3$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $f''(x) = 12(x - 1)(x + 1)$. $f$ est convexe sur $]-\infty,\,-1]$ et sur $[1,\,+\infty[$, concave sur $[-1,\,1]$. Les points d'inflexion sont $(-1,\,-5)$ et $(1,\,-5)$.
+:::
+
+::: {.details}
+1. $f'(x) = 4x^{3} - 12x$ et $f''(x) = 12x^{2} - 12 = 12(x - 1)(x + 1)$.
+2. Tableau de signes de $f''$ :
+
+| $x$ | $-\infty$ | | $-1$ | | $1$ | | $+\infty$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| signe de $f''(x)$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| courbure de $f$ | | convexe | | concave | | convexe | |
+
+3. $f''$ change de signe en $-1$ et en $1$ : ce sont les abscisses des points d'inflexion. On calcule $f(-1) = 1 - 6 = -5$ et $f(1) = -5$.
+:::
+
+::: {.reponse}
+**Réponse (b).** Les points critiques sont $-\sqrt{3}$, $0$ et $\sqrt{3}$. $f$ admet un maximum local de valeur $0$ en $x = 0$, et un minimum local de valeur $-9$ en $x = -\sqrt{3}$ et en $x = \sqrt{3}$.
+:::
+
+::: {.details}
+1. $f'(x) = 4x(x^{2} - 3) = 0$ pour $x = 0$, $x = -\sqrt{3}$ ou $x = \sqrt{3}$.
+2. $f''(0) = -12 < 0$ : maximum local en $0$, de valeur $f(0) = 0$.
+3. $f''(\pm\sqrt{3}) = 12 \cdot 3 - 12 = 24 > 0$ : minimum local en $-\sqrt{3}$ et en $\sqrt{3}$, de valeur $f(\pm\sqrt{3}) = 9 - 18 = -9$.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à chercher les points d'inflexion là où $f'$ s'annule : c'est le changement de signe de $f''$ qui donne un changement de courbure.
+
+En (b), une autre erreur consiste à donner les valeurs de $f''$ comme valeurs des extrema : $f''(\sqrt{3}) = 24$ donne la nature du point, la valeur du minimum est $f(\sqrt{3}) = -9$.
 :::
 :::
