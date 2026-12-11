@@ -1,0 +1,630 @@
+<!-- FICHIER GÉNÉRÉ par slides/recap/make-wooclap.py depuis wooclap-recap.md : ne pas éditer. -->
+
+## Exploiter la dérivée : variations, optimisation et approximation (séance 9)
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S9"}
+Soit $f(x) = 2x^{3} - 9x^{2} + 12x$, définie sur $\mathbb{R}$.
+
+::: {.qcm-q data-correct="1"}
+**(a)** Sur quel intervalle $f$ est-elle décroissante ?
+
+::: {.qcm-choix}
+- $[1,\,2]$
+- $]-\infty,\,1] \cup [2,\,+\infty[$
+- $\left]-\infty,\,\dfrac{3}{2}\right]$
+- $[-2,\,-1]$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $[1,\,2]$ — **Bonne réponse.** $f'(x) = 6x^{2} - 18x + 12 = 6(x - 1)(x - 2)$. Cette expression du second degré est convexe : elle est négative entre ses racines $1$ et $2$, donc $f$ est décroissante sur $[1,\,2]$.
+- $]-\infty,\,1] \cup [2,\,+\infty[$ — **Faux.** Le signe est inversé : $f'$ est positive à l'extérieur de ses racines, donc $f$ est croissante sur $]-\infty,\,1]$ et sur $[2,\,+\infty[$.
+- $\left]-\infty,\,\dfrac{3}{2}\right]$ — **Faux.** On a étudié le signe de $f''(x) = 12x - 18$, négatif sur $\left]-\infty,\,\dfrac{3}{2}\right[$ : c'est la concavité de $f$, pas son sens de variation.
+- $[-2,\,-1]$ — **Faux.** On a changé le signe des racines de $6(x - 1)(x - 2)$ : elles valent $1$ et $2$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(b)** Quel est le maximum local de $f$ ?
+
+::: {.qcm-choix}
+- Valeur $1$, atteinte en $x = 5$
+- Valeur $5$, atteinte en $x = 1$
+- Valeur $4$, atteinte en $x = 2$
+- Valeur $0$, atteinte en $x = 1$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- Valeur $1$, atteinte en $x = 5$ — **Faux.** La position et la valeur sont échangées : le maximum est atteint en $x = 1$, et il vaut $5$.
+- Valeur $5$, atteinte en $x = 1$ — **Bonne réponse.** $f'$ passe de positive à négative en $x = 1$ : c'est un maximum local, de valeur $f(1) = 2 - 9 + 12 = 5$.
+- Valeur $4$, atteinte en $x = 2$ — **Faux.** En $x = 2$, $f'$ passe de négative à positive : c'est le minimum local, pas le maximum.
+- Valeur $0$, atteinte en $x = 1$ — **Faux.** $0$ est la valeur de $f'(1)$, pas celle de $f(1)$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(c)** Quel est le maximum global de $f$ sur $[0,\,3]$ ?
+
+::: {.qcm-choix}
+- Valeur $5$, atteinte en $x = 1$
+- Valeur $12$, atteinte en $x = 3$
+- Valeur $9$, atteinte en $x = 3$
+- Valeur $0$, atteinte en $x = 0$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- Valeur $5$, atteinte en $x = 1$ — **Faux.** C'est le maximum local, mais $f(3) = 9$ est plus grand : on a oublié de comparer avec les bornes.
+- Valeur $12$, atteinte en $x = 3$ — **Faux.** $12$ est la valeur de $f'(3)$, pas celle de $f(3)$.
+- Valeur $9$, atteinte en $x = 3$ — **Bonne réponse.** Sur $[0,\,3]$, les candidats sont les bornes et les points critiques : $f(0) = 0$, $f(1) = 5$, $f(2) = 4$ et $f(3) = 9$. Le maximum global est $9$, atteint en la borne $x = 3$.
+- Valeur $0$, atteinte en $x = 0$ — **Faux.** C'est le minimum global : $f(0) = 0$ est la plus petite des valeurs, pas la plus grande.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(d)** Quelles sont les coordonnées du point d'inflexion du graphe de $f$ ?
+
+::: {.qcm-choix}
+- $\left(\dfrac{3}{2},\,0\right)$
+- $(1,\,5)$
+- $(2,\,4)$
+- $\left(\dfrac{3}{2},\,\dfrac{9}{2}\right)$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\left(\dfrac{3}{2},\,0\right)$ — **Faux.** $0$ est la valeur de $f''\left(\dfrac{3}{2}\right)$ : l'ordonnée du point du graphe est $f\left(\dfrac{3}{2}\right)$.
+- $(1,\,5)$ — **Faux.** C'est le maximum local, qui se lit sur le signe de $f'$ : l'inflexion se lit sur celui de $f''$.
+- $(2,\,4)$ — **Faux.** C'est le minimum local : $f''$ ne change pas de signe en $2$, où elle vaut $6 > 0$.
+- $\left(\dfrac{3}{2},\,\dfrac{9}{2}\right)$ — **Bonne réponse.** $f''(x) = 12x - 18$ s'annule en $\dfrac{3}{2}$ en changeant de signe, et $f\left(\dfrac{3}{2}\right) = \dfrac{27}{4} - \dfrac{81}{4} + 18 = \dfrac{9}{2}$.
+:::
+:::
+:::
+
+:::
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S9"}
+Dans un lac qui ne peut pas nourrir plus de $800$ poissons, la vitesse de croissance de la population est modélisée par $g(N) = 0{,}5\,N\left(1 - \dfrac{N}{800}\right)$, où $N$ est l'effectif et $g(N)$ le nombre de poissons gagnés par an (valeurs choisies). Si l'on pêche chaque année exactement $g(N)$ poissons, l'effectif reste constant.
+
+::: {.qcm-q data-correct="1"}
+**(a)** Quelles valeurs de $N$ ont un sens dans ce problème ?
+
+::: {.qcm-choix}
+- $[0,\,800]$
+- $[0,\,+\infty[$
+- $[0,\,400]$
+- $\mathbb{R}$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $[0,\,800]$ — **Bonne réponse.** Un effectif n'est pas négatif, et le lac ne peut pas nourrir plus de $800$ poissons.
+- $[0,\,+\infty[$ — **Faux.** On a oublié la contrainte de capacité du lac : $N \leq 800$.
+- $[0,\,400]$ — **Faux.** $400$ est l'effectif pour lequel $g$ est maximale, pas la capacité du lac.
+- $\mathbb{R}$ — **Faux.** Un effectif ne peut pas être négatif.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(b)** Pour quel effectif $N$ la vitesse de croissance $g(N)$ est-elle maximale ?
+
+::: {.qcm-choix}
+- $N = 800$
+- $N = 400$
+- $N = 100$
+- $N = 200$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $N = 800$ — **Faux.** On a dérivé $\dfrac{N^{2}}{1600}$ en $\dfrac{N}{1600}$ : le facteur $2$ a été oublié.
+- $N = 400$ — **Bonne réponse.** $g(N) = 0{,}5\,N - \dfrac{N^{2}}{1600}$, donc $g'(N) = 0{,}5 - \dfrac{N}{800}$, qui s'annule en $N = 400$. Comme $g$ est une parabole tournée vers le bas, c'est un maximum global sur $[0,\,800]$.
+- $N = 100$ — **Faux.** $100$ est la valeur maximale de $g$, pas l'effectif pour lequel elle est atteinte.
+- $N = 200$ — **Faux.** $200$ est la valeur du terme $0{,}5\,N$ en $N = 400$ : on a oublié de retrancher le terme en $N^{2}$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(c)** Quel est le plus grand nombre de poissons que l'on peut pêcher chaque année sans faire diminuer l'effectif ?
+
+::: {.qcm-choix}
+- $400$ poissons par an
+- $200$ poissons par an
+- $100$ poissons par an
+- $0$ poisson par an
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $400$ poissons par an — **Faux.** $400$ est l'effectif qui rend la pêche maximale, pas le nombre de poissons pêchés.
+- $200$ poissons par an — **Faux.** On a calculé $0{,}5 \cdot 400$ sans le facteur $1 - \dfrac{N}{800}$, qui vaut $\dfrac{1}{2}$.
+- $100$ poissons par an — **Bonne réponse.** $g(400) = 0{,}5 \cdot 400 \cdot \left(1 - \dfrac{400}{800}\right) = 200 \cdot \dfrac{1}{2} = 100$.
+- $0$ poisson par an — **Faux.** C'est $g(800)$ : à la capacité du lac, la population ne croît plus, et la pêche durable est nulle.
+:::
+:::
+:::
+
+:::
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S9"}
+On estime $\dfrac{1}{1{,}2}$ à l'aide de l'approximation affine $L_{f,1}$ de $f(x) = \dfrac{1}{x}$ au point d'appui $a = 1$, avec $h = 0{,}2$.
+
+::: {.qcm-q data-correct="4"}
+**(a)** Que vaut $L_{f,1}(1{,}2)$ ?
+
+::: {.qcm-choix}
+- $1{,}2$
+- $-0{,}2$
+- $\dfrac{5}{6}$
+- $0{,}8$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $1{,}2$ — **Faux.** On a oublié le signe de la dérivée : la pente est $-1$, pas $1$.
+- $-0{,}2$ — **Faux.** On a oublié $f(1) = 1$ : l'approximation est $f(a) + f'(a) \cdot h$.
+- $\dfrac{5}{6}$ — **Faux.** C'est la valeur exacte de $\dfrac{1}{1{,}2}$, pas son estimation par l'approximation affine.
+- $0{,}8$ — **Bonne réponse.** $f'(x) = -\dfrac{1}{x^{2}}$, donc $f'(1) = -1$ et $L_{f,1}(1{,}2) = f(1) + f'(1) \cdot h = 1 - 0{,}2 = 0{,}8$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(b)** L'estimation $L_{f,1}(1{,}2)$ est-elle supérieure ou inférieure à $\dfrac{1}{1{,}2}$ ?
+
+::: {.qcm-choix}
+- Inférieure, car $f$ est convexe : la tangente est au-dessous du graphe.
+- Supérieure, car $f$ est convexe : la tangente est au-dessus du graphe.
+- Supérieure, car $f$ est décroissante.
+- On ne peut pas le savoir sans calculer $\dfrac{1}{1{,}2}$.
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- Inférieure, car $f$ est convexe : la tangente est au-dessous du graphe — **Bonne réponse.** $f''(x) = \dfrac{2}{x^{3}} > 0$ pour $x > 0$ : $f$ est convexe, donc sa tangente reste sous le graphe. Contrôle : $0{,}8 < \dfrac{5}{6}$.
+- Supérieure, car $f$ est convexe : la tangente est au-dessus du graphe — **Faux.** C'est l'inverse : pour une fonction convexe, la tangente est au-dessous du graphe.
+- Supérieure, car $f$ est décroissante — **Faux.** Le sens de l'erreur dépend de la courbure de $f$, pas de son sens de variation.
+- On ne peut pas le savoir sans calculer $\dfrac{1}{1{,}2}$ — **Faux.** Le signe de $f''$ suffit : il détermine de quel côté du graphe se trouve la tangente.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(c)** Que vaut l'erreur absolue $E_{\text{abs}}$ de cette estimation ?
+
+::: {.qcm-choix}
+- $\dfrac{1}{6}$
+- $\dfrac{1}{30}$
+- $\dfrac{1}{5}$
+- $\dfrac{1}{25}$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\dfrac{1}{6}$ — **Faux.** C'est l'écart entre $f(1) = 1$ et $f(1{,}2) = \dfrac{5}{6}$ : on n'a pas comparé la valeur exacte à l'estimation.
+- $\dfrac{1}{30}$ — **Bonne réponse.** $E_{\text{abs}} = \left|\dfrac{5}{6} - \dfrac{4}{5}\right| = \dfrac{25 - 24}{30} = \dfrac{1}{30}$.
+- $\dfrac{1}{5}$ — **Faux.** C'est l'écart entre l'estimation $0{,}8$ et $f(1) = 1$ : il faut comparer l'estimation à la valeur exacte $\dfrac{5}{6}$.
+- $\dfrac{1}{25}$ — **Faux.** C'est l'erreur relative : on a divisé $\dfrac{1}{30}$ par la valeur exacte $\dfrac{5}{6}$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(d)** Que vaut l'erreur relative $E_{\text{rel}}$ de cette estimation ?
+
+::: {.qcm-choix}
+- $\dfrac{1}{24}$
+- $\dfrac{1}{30}$
+- $\dfrac{1}{25}$, soit $4\,\%$
+- $\dfrac{1}{5}$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $\dfrac{1}{24}$ — **Faux.** On a divisé par l'estimation $\dfrac{4}{5}$ au lieu de la valeur exacte $\dfrac{5}{6}$.
+- $\dfrac{1}{30}$ — **Faux.** C'est l'erreur absolue : on n'a pas divisé par la valeur exacte.
+- $\dfrac{1}{25}$, soit $4\,\%$ — **Bonne réponse.** $E_{\text{rel}} = \dfrac{E_{\text{abs}}}{\left|f(1{,}2)\right|} = \dfrac{1/30}{5/6} = \dfrac{1}{25}$.
+- $\dfrac{1}{5}$ — **Faux.** C'est le rapport $\dfrac{h}{a}$ : une variation relative de $x$, pas l'erreur de l'estimation.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+
+## Intégrale : accumulation, calcul et applications (séance 10)
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S10"}
+Le débit $d(t)$ d'une perfusion, en mL par minute, est mesuré toutes les deux minutes : $d(0) = 12$, $d(2) = 10$, $d(4) = 6$ et $d(6) = 0$, où $t$ est le temps en minutes. On admet que $d$ est décroissante sur $[0,\,6]$ et que sa courbe est concave.
+
+::: {.qcm-q data-correct="4"}
+**(a)** Quel volume perfusé entre $0$ et $6$ minutes obtient-on avec des rectangles mesurés à gauche ?
+
+::: {.qcm-choix}
+- $32$ mL
+- $28$ mL
+- $44$ mL
+- $56$ mL
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $32$ mL — **Faux.** C'est l'estimation avec des rectangles mesurés à droite : $2 \cdot (10 + 6 + 0) = 32$.
+- $28$ mL — **Faux.** On a additionné les débits sans les multiplier par la largeur $2$ des rectangles.
+- $44$ mL — **Faux.** C'est l'estimation par la méthode des trapèzes, pas par des rectangles mesurés à gauche.
+- $56$ mL — **Bonne réponse.** Chaque rectangle a une largeur de $2$ minutes : $2 \cdot (12 + 10 + 6) = 56$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(b)** L'estimation par des rectangles mesurés à gauche est-elle une surestimation ou une sous-estimation ?
+
+::: {.qcm-choix}
+- Une surestimation : $d$ est décroissante, donc chaque rectangle mesuré à gauche dépasse la courbe.
+- Une sous-estimation : $d$ est décroissante, donc chaque rectangle mesuré à gauche reste sous la courbe.
+- Une surestimation, parce que $d$ est concave.
+- On ne peut pas le savoir sans connaître l'expression de $d$.
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- Une surestimation : $d$ est décroissante, donc chaque rectangle mesuré à gauche dépasse la courbe — **Bonne réponse.** Sur chaque intervalle, la valeur à gauche est la plus grande de l'intervalle : la hauteur du rectangle dépasse celle de la courbe.
+- Une sous-estimation : $d$ est décroissante, donc chaque rectangle mesuré à gauche reste sous la courbe — **Faux.** C'est l'inverse : pour une fonction décroissante, la valeur à gauche est la plus grande de l'intervalle.
+- Une surestimation, parce que $d$ est concave — **Faux.** La courbure intervient pour les trapèzes. Pour les rectangles, c'est le sens de variation de $d$ qui décide.
+- On ne peut pas le savoir sans connaître l'expression de $d$ — **Faux.** Le sens de variation de $d$ suffit à conclure.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(c)** Quelle estimation du volume perfusé entre $0$ et $6$ minutes obtient-on par la méthode des trapèzes ?
+
+::: {.qcm-choix}
+- $88$ mL
+- $44$ mL
+- $42$ mL
+- $56$ mL
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $88$ mL — **Faux.** On a oublié de diviser par $2$ dans chaque trapèze : l'aire d'un trapèze est la largeur multipliée par la moyenne des deux hauteurs.
+- $44$ mL — **Bonne réponse.** $A_i = (t_{i+1} - t_i)\,\dfrac{d_i + d_{i+1}}{2}$ donne $2 \cdot \dfrac{12 + 10}{2} + 2 \cdot \dfrac{10 + 6}{2} + 2 \cdot \dfrac{6 + 0}{2} = 22 + 16 + 6 = 44$.
+- $42$ mL — **Faux.** On a multiplié la moyenne des quatre débits par la durée totale : les valeurs aux extrémités comptent deux fois moins que les autres.
+- $56$ mL — **Faux.** C'est l'estimation avec des rectangles mesurés à gauche.
+:::
+:::
+:::
+
+:::
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S10"}
+Le nombre de poissons d'un lac, en milliers, varie à la vitesse $N'(t) = 6 - 2t$, en milliers par an, pour $t \in [0,\,6]$ en années. Au départ, $N(0) = 20$.
+
+::: {.qcm-q data-correct="3"}
+**(a)** Quelle est la variation du nombre de poissons entre $0$ et $6$ ans ?
+
+::: {.qcm-choix}
+- $18$ milliers
+- $9$ milliers
+- $0$ millier
+- $36$ milliers
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $18$ milliers — **Faux.** Les $9$ milliers gagnés et les $9$ milliers perdus ont été additionnés en valeur absolue : l'intégrale est un bilan signé.
+- $9$ milliers — **Faux.** On n'a compté que la phase de croissance, entre $0$ et $3$ ans.
+- $0$ millier — **Bonne réponse.** $\displaystyle\int_0^6 (6 - 2t)\,dt = \Big[6t - t^{2}\Big]_0^6 = 36 - 36 = 0$ : c'est $N(6) - N(0)$. Les $9$ milliers gagnés entre $0$ et $3$ ans sont perdus entre $3$ et $6$ ans.
+- $36$ milliers — **Faux.** On n'a intégré que le terme $6$ : le terme $-2t$ a été oublié.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(b)** Que vaut $N(t)$ ?
+
+::: {.qcm-choix}
+- $N(t) = 6t - t^{2}$
+- $N(t) = 26 - 2t$
+- $N(t) = 20 + 6t - 2t^{2}$
+- $N(t) = 20 + 6t - t^{2}$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $N(t) = 6t - t^{2}$ — **Faux.** On a oublié la condition initiale : la constante $c$ vaut $N(0) = 20$, pas $0$.
+- $N(t) = 26 - 2t$ — **Faux.** On a ajouté la constante à $N'(t)$ sans chercher une primitive.
+- $N(t) = 20 + 6t - 2t^{2}$ — **Faux.** Une primitive de $2t$ est $t^{2}$, pas $2t^{2}$ : on a oublié de diviser par l'exposant $2$.
+- $N(t) = 20 + 6t - t^{2}$ — **Bonne réponse.** Une primitive de $6 - 2t$ est $6t - t^{2} + c$, et $N(0) = 20$ donne $c = 20$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(c)** À quel instant le nombre de poissons est-il maximal ?
+
+::: {.qcm-choix}
+- En $t = 3$
+- En $t = 6$
+- En $t = 0$
+- En $t = 29$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- En $t = 3$ — **Bonne réponse.** $N'(t) = 6 - 2t$ est positive avant $3$ et négative après : $N$ croît, puis décroît, et son maximum est atteint en $t = 3$.
+- En $t = 6$ — **Faux.** On a pris la borne de l'intervalle, comme si $N$ était croissante. Or $N'(t) < 0$ pour $t > 3$.
+- En $t = 0$ — **Faux.** C'est l'instant où la vitesse $N'$ est maximale, pas celui où l'effectif $N$ l'est.
+- En $t = 29$ — **Faux.** $29$ est la valeur du maximum, $N(3) = 20 + 18 - 9$, pas l'instant où il est atteint.
+:::
+:::
+:::
+
+:::
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S10"}
+On sait que $\displaystyle\int_0^3 f(x)\,dx = 4$, $\displaystyle\int_3^5 f(x)\,dx = -1$ et $\displaystyle\int_0^3 g(x)\,dx = 2$.
+
+::: {.qcm-q data-correct="2"}
+**(a)** Que vaut $\displaystyle\int_0^3 \bigl(3f(x) - 2g(x)\bigr)\,dx$ ?
+
+::: {.qcm-choix}
+- $10$
+- $8$
+- $16$
+- $2$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $10$ — **Faux.** On a oublié le coefficient $2$ devant $g$ : $12 - 2$.
+- $8$ — **Bonne réponse.** Par linéarité, $3 \cdot 4 - 2 \cdot 2 = 12 - 4 = 8$.
+- $16$ — **Faux.** Erreur de signe : on a calculé $12 + 4$ au lieu de $12 - 4$.
+- $2$ — **Faux.** Les coefficients ont été oubliés : $4 - 2$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(b)** Que vaut $\displaystyle\int_5^0 f(x)\,dx$ ?
+
+::: {.qcm-choix}
+- $3$
+- $5$
+- $-3$
+- $-5$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $3$ — **Faux.** On a oublié que l'orientation est inversée : $\displaystyle\int_5^0 f(x)\,dx = -\displaystyle\int_0^5 f(x)\,dx$.
+- $5$ — **Faux.** On a lu $\displaystyle\int_3^5 f(x)\,dx$ comme $+1$, et on a oublié l'orientation.
+- $-3$ — **Bonne réponse.** Par additivité, $\displaystyle\int_0^5 f(x)\,dx = 4 + (-1) = 3$. Échanger les bornes change le signe : $\displaystyle\int_5^0 f(x)\,dx = -3$.
+- $-5$ — **Faux.** On a lu $\displaystyle\int_3^5 f(x)\,dx$ comme $+1$ : l'orientation a été prise en compte, mais pas le signe de cette intégrale.
+:::
+:::
+:::
+
+:::
+
+::: {.callout-caution .exo title="Exercice|Entraînement|1|S10"}
+::: {.qcm-q data-correct="4"}
+**(a)** Que vaut $\displaystyle\int_0^2 x\,e^{x^{2}}\,dx$ ?
+
+::: {.qcm-choix}
+- $e^{4} - 1$
+- $2\,(e^{4} - 1)$
+- $\dfrac{e^{2} - 1}{2}$
+- $\dfrac{e^{4} - 1}{2}$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $e^{4} - 1$ — **Faux.** On a oublié le facteur de compensation $\dfrac{1}{2}$ : $x\,dx = \dfrac{1}{2}\,du$.
+- $2\,(e^{4} - 1)$ — **Faux.** Le facteur de compensation a été multiplié au lieu d'être divisé : $du = 2x\,dx$, donc $x\,dx = \dfrac{1}{2}\,du$.
+- $\dfrac{e^{2} - 1}{2}$ — **Faux.** Les bornes n'ont pas été adaptées : après le changement de variable, elles valent $0$ et $4$, pas $0$ et $2$.
+- $\dfrac{e^{4} - 1}{2}$ — **Bonne réponse.** On pose $u = x^{2}$, donc $du = 2x\,dx$ et $x\,dx = \dfrac{1}{2}\,du$. Les bornes deviennent $u(0) = 0$ et $u(2) = 4$ : $\dfrac{1}{2}\Big[e^{u}\Big]_0^4$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(b)** Que vaut $\displaystyle\int_0^1 x\,e^{x}\,dx$ ?
+
+::: {.qcm-choix}
+- $1$
+- $e$
+- $2e - 1$
+- $\dfrac{e - 1}{2}$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $1$ — **Bonne réponse.** On pose $u(x) = x$ et $v'(x) = e^{x}$ : $\Big[x\,e^{x}\Big]_0^1 - \displaystyle\int_0^1 e^{x}\,dx = e - (e - 1) = 1$.
+- $e$ — **Faux.** Le terme $-\displaystyle\int_0^1 u'(x)\,v(x)\,dx = -(e - 1)$ a été oublié.
+- $2e - 1$ — **Faux.** Erreur de signe : on a ajouté $\displaystyle\int_0^1 e^{x}\,dx$ au lieu de le retrancher.
+- $\dfrac{e - 1}{2}$ — **Faux.** On a multiplié les intégrales de $x$ et de $e^{x}$ : l'intégrale d'un produit n'est pas le produit des intégrales.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(c)** La concentration d'une substance vaut $C(t) = 3t^{2}$, en mg/L, pour $t \in [0,\,4]$ en heures. Quelle est sa valeur moyenne $C_{\mathrm{m}}$ sur $[0,\,4]$ ?
+
+::: {.qcm-choix}
+- $64$ mg·h/L
+- $16$ mg/L
+- $48$ mg/L
+- $24$ mg/L
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $64$ mg·h/L — **Faux.** C'est l'exposition cumulée $\displaystyle\int_0^4 C(t)\,dt$ : on a oublié de diviser par la durée $b - a = 4$.
+- $16$ mg/L — **Bonne réponse.** $C_{\mathrm{m}} = \dfrac{1}{4 - 0}\displaystyle\int_0^4 3t^{2}\,dt = \dfrac{1}{4}\Big[t^{3}\Big]_0^4 = \dfrac{64}{4} = 16$.
+- $48$ mg/L — **Faux.** C'est la valeur finale $C(4)$, pas la valeur moyenne.
+- $24$ mg/L — **Faux.** On a pris la moyenne de $C(0) = 0$ et de $C(4) = 48$ : la valeur moyenne tient compte de toutes les valeurs de $C$ sur l'intervalle.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(d)** Quelle est l'aire comprise entre les courbes de $f(x) = 3x$ et de $g(x) = x^{2}$ sur $[0,\,3]$ ?
+
+::: {.qcm-choix}
+- $-\dfrac{9}{2}$
+- $\dfrac{27}{2}$
+- $\dfrac{9}{2}$
+- $9$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $-\dfrac{9}{2}$ — **Faux.** On a calculé « bas − haut » : l'aire est $\displaystyle\int_a^b (\text{haut} - \text{bas})$, donc positive.
+- $\dfrac{27}{2}$ — **Faux.** C'est l'aire sous la courbe de $f$ seule : il faut retrancher l'aire sous celle de $g$.
+- $\dfrac{9}{2}$ — **Bonne réponse.** Sur $[0,\,3]$, $3x \geq x^{2}$ : la courbe du haut est celle de $f$. L'aire vaut $\displaystyle\int_0^3 (3x - x^{2})\,dx = \left[\dfrac{3x^{2}}{2} - \dfrac{x^{3}}{3}\right]_0^3 = \dfrac{27}{2} - 9$.
+- $9$ — **Faux.** C'est l'aire sous la courbe de $g$ seule : on n'a intégré qu'une des deux courbes.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+
+## Une situation à modéliser (séances 9 et 10)
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Entraînement|2|S10 · S9"}
+Une plante absorbe un polluant du sol à la vitesse $v(t) = 12t - 3t^{2}$, en mg par heure, où $t \in [0,\,4]$ est le temps en heures (valeurs choisies). On note $A(t)$ la quantité absorbée, en mg, entre $0$ et $t$ : $A(0) = 0$ et $A'(t) = v(t)$.
+
+::: {.qcm-q data-correct="4"}
+**(a)** À quel instant la vitesse d'absorption est-elle maximale ?
+
+::: {.qcm-choix}
+- En $t = 4$
+- En $t = 12$
+- En $t = 6$
+- En $t = 2$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- En $t = 4$ — **Faux.** On a résolu $v(t) = 0$ au lieu de $v'(t) = 0$ : en $t = 4$, la vitesse est nulle.
+- En $t = 12$ — **Faux.** $12$ est la valeur maximale de $v$, pas l'instant où elle est atteinte.
+- En $t = 6$ — **Faux.** On a dérivé $3t^{2}$ en $2t$ : le coefficient $3$ a été oublié. De plus, $6$ n'appartient pas à $[0,\,4]$.
+- En $t = 2$ — **Bonne réponse.** $v'(t) = 12 - 6t$ s'annule en $t = 2$, et $v''(t) = -6 < 0$ : c'est un maximum. Il vaut $v(2) = 24 - 12 = 12$, plus grand que $v(0) = v(4) = 0$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(b)** On estime $v(2{,}1)$ par l'approximation affine de $v$ au point d'appui $a = 2$. Que vaut cette estimation ?
+
+::: {.qcm-choix}
+- $12$
+- $11{,}4$
+- $13{,}2$
+- $11{,}97$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $12$ — **Bonne réponse.** $v'(2) = 12 - 12 = 0$ : la tangente est horizontale au maximum, donc $L_{v,2}(2{,}1) = v(2) + v'(2) \cdot 0{,}1 = 12$.
+- $11{,}4$ — **Faux.** On a utilisé $v''(2) = -6$ comme pente : la pente est $v'(2) = 0$.
+- $13{,}2$ — **Faux.** On a utilisé $v(2) = 12$ comme pente : la pente est $v'(2) = 0$.
+- $11{,}97$ — **Faux.** C'est la valeur exacte de $v(2{,}1) = 25{,}2 - 13{,}23$, pas l'estimation par l'approximation affine.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(c)** Que vaut $A(t)$ ?
+
+::: {.qcm-choix}
+- $A(t) = 12 - 6t$
+- $A(t) = 6t^{2} - t^{3}$
+- $A(t) = 6t^{2} - 3t^{3}$
+- $A(t) = 12t^{2} - t^{3}$
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $A(t) = 12 - 6t$ — **Faux.** C'est la dérivée de $v$ : on a dérivé au lieu de chercher une primitive.
+- $A(t) = 6t^{2} - t^{3}$ — **Bonne réponse.** Une primitive de $12t - 3t^{2}$ est $6t^{2} - t^{3} + c$, et $A(0) = 0$ donne $c = 0$.
+- $A(t) = 6t^{2} - 3t^{3}$ — **Faux.** Une primitive de $3t^{2}$ est $t^{3}$, pas $3t^{3}$ : on a oublié de diviser par l'exposant $3$.
+- $A(t) = 12t^{2} - t^{3}$ — **Faux.** Une primitive de $12t$ est $6t^{2}$, pas $12t^{2}$ : on a oublié de diviser par l'exposant $2$.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(d)** Quelle quantité de polluant la plante a-t-elle absorbée entre $0$ et $4$ heures ?
+
+::: {.qcm-choix}
+- $12$ mg
+- $96$ mg
+- $32$ mg
+- $8$ mg
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $12$ mg — **Faux.** $12$ est la vitesse maximale, en mg par heure : ce n'est pas une quantité.
+- $96$ mg — **Faux.** On n'a intégré que le terme $12t$ : le terme $-3t^{2}$ a été oublié.
+- $32$ mg — **Bonne réponse.** $\displaystyle\int_0^4 (12t - 3t^{2})\,dt = \Big[6t^{2} - t^{3}\Big]_0^4 = 96 - 64 = 32$.
+- $8$ mg — **Faux.** C'est la valeur moyenne de $v$, en mg par heure : il faut la multiplier par la durée pour obtenir la quantité.
+:::
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(e)** Quelle est la valeur moyenne $v_{\mathrm{m}}$ de la vitesse d'absorption sur $[0,\,4]$ ?
+
+::: {.qcm-choix}
+- $32$ mg par heure
+- $12$ mg par heure
+- $0$ mg par heure
+- $8$ mg par heure
+:::
+
+::: {.content-visible when-meta="corrige-exos"}
+::: {.qcm-expl}
+- $32$ mg par heure — **Faux.** $32$ est la quantité absorbée, en mg : on a oublié de diviser par la durée $b - a = 4$.
+- $12$ mg par heure — **Faux.** C'est la vitesse maximale, pas la vitesse moyenne.
+- $0$ mg par heure — **Faux.** On a pris la moyenne de $v(0) = 0$ et de $v(4) = 0$ : la valeur moyenne tient compte de toutes les valeurs de $v$ sur l'intervalle.
+- $8$ mg par heure — **Bonne réponse.** $v_{\mathrm{m}} = \dfrac{1}{4 - 0}\displaystyle\int_0^4 v(t)\,dt = \dfrac{32}{4} = 8$.
+:::
+:::
+:::
+
+:::
+
+```{=html}
+<div class="qcm-actions"><button type="button" class="qcm-valider">Valider la série</button><button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>
+```
+
+:::
+

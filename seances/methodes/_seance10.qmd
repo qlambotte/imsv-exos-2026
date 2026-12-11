@@ -1,0 +1,20 @@
+---
+title: "Séance 10 — Intégrale : accumulation, calcul et applications"
+description: "Intégrale : accumulation, calcul et applications"
+order: 10
+nom: "[Intégrale : accumulation, calcul et applications](methodes/seance10.html)"
+correction: "✅ en ligne"
+filters:
+  - ../../methode.lua
+---
+
+::: {.content-visible when-format="html"}
+::: {.dl}
+<details class="dl-menu">
+<summary>Télécharger (PDF)</summary>
+<a href="../../pdf/feuille-seance10.pdf" download>Feuille à compléter — séance 10 (PDF)</a>
+</details>
+:::
+:::
+
+{{< include _corrige-seance10.qmd >}}

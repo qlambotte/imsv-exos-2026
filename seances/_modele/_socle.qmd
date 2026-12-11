@@ -9,6 +9,16 @@
      Faisable SANS calculatrice : valeurs rondes, fractions qui tombent juste.
      Figures : SVG dans img/ (copiés par build-pdf.sh), insérés avec une largeur en cm :
        ![](img/nom.svg){fig-alt="…" width="10cm" fig-align="center"}
+     QCM : entourer l'encadré de « ::: {.qcm} … ::: » ; chaque question est
+       ::: {.qcm-q data-correct="2"}   (rang de la bonne réponse)
+       **(a)** Question ?
+       ::: {.qcm-choix}
+       - choix 1
+       - choix 2 …
+       :::
+       :::
+     exercice.lua ajoute les boutons sur le site (js/qcm.js) et imprime (A)–(D) en PDF. Les coups de pouce
+     restent sous l'encadré, hors du bloc .qcm.
      Dupliquer le couple ci-dessous pour chaque exercice. -->
 
 ::: {.callout-caution .exo title="Exercice|Socle|1|O1"}

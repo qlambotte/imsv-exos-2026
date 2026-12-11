@@ -1,0 +1,29 @@
+---
+title: "Récap S9–S10"
+subtitle: "Séance récapitulative · séances 9 et 10"
+filters:
+  - ../../exercice.lua
+---
+
+<!-- Page « Récap S9–S10 » : publiée avec python3 seance-onoff.py recap-s9-s10 on.
+     Hors ligne, le fichier s'appelle _s9-s10.qmd (ignoré par Quarto) et sa ligne de _quarto.yml est commentée. -->
+
+Les séances 9 et 10 sont reprises en une série de questions chacune, et la série finale porte sur une situation à modéliser. Pour chaque question, coche une réponse, sans calculatrice. À la fin d'une série, clique sur **Valider la série** : chaque réponse s'affiche en vert si elle est bonne, en rouge sinon. Note tes erreurs et la séance dont elles viennent : c'est ta liste de travail.
+
+::: {.content-visible when-meta="corrige-exos"}
+Après validation, une explication s'affiche sous chaque question : pourquoi la bonne réponse est juste, et d'où vient chaque mauvaise réponse.
+:::
+
+{{< include _series-s9-s10.qmd >}}
+
+```{=html}
+<script>
+// QCM cliquables : js/qcm.js, chargé par rapport à la racine du site (comme js/annot.js).
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  var s = document.createElement('script');
+  s.src = (m ? m.getAttribute('content') : '') + 'js/qcm.js';
+  document.body.appendChild(s);
+})();
+</script>
+```

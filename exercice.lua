@@ -17,6 +17,8 @@
 --      solution / piège) en boîtes légères à filet de couleur, fond blanc, titre
 --      en gras coloré (« Indice 1 », pas « INDICE 1 »). En HTML, les onglets
 --      (.panel-tabset) sont laissés intacts.
+--  (5) QCM : un exercice entouré de « ::: {.qcm} » devient cochable sur le site (js/qcm.js, chargé
+--      automatiquement, boutons ajoutés) ; en PDF, ses choix sont imprimés en liste (A), (B), (C), (D).
 
 local SYMBOLE = "✎"
 local counters = {}   -- compteur par préfixe, pour la durée d'un rendu de document
@@ -82,7 +84,46 @@ local function aide_color(label)
   else return "#555555" end
 end
 
+-- QCM (structure de js/qcm.js : .qcm > encadré « Exercice » > .qcm-q[data-correct=k] > .qcm-choix > liste) :
+--  - en PDF, les choix deviennent une liste (A), (B), (C), (D) ;
+--  - sur le site, un bloc .qcm sans boutons reçoit « Valider » / « Recommencer » / score, et la page charge
+--    js/qcm.js (sauf si elle le charge déjà, comme les pages de la récap).
+local ACTIONS = '<div class="qcm-actions"><button type="button" class="qcm-valider">Valider</button>' ..
+  '<button type="button" class="qcm-reset">Recommencer</button><span class="qcm-score" aria-live="polite"></span></div>'
+local has_qcm = false
+
+local function has_class(el, name)
+  for _, c in ipairs(el.classes) do if c == name then return true end end
+  return false
+end
+
+local function qcm_div(el)
+  if has_class(el, "qcm-choix") and quarto.doc.is_format("typst") then
+    for i, b in ipairs(el.content) do
+      if b.t == "BulletList" then
+        el.content[i] = pandoc.OrderedList(b.content,
+          pandoc.ListAttributes(1, "UpperAlpha", "TwoParens"))
+      end
+    end
+    return el
+  end
+  if has_class(el, "qcm") and quarto.doc.is_format("html") then
+    has_qcm = true
+    local deja = false
+    -- les boutons écrits en HTML par make-wooclap.py (pages de la récap) sont lus par pandoc
+    -- comme un Div .qcm-actions (native_divs), pas comme un RawBlock : tester les deux
+    el:walk({
+      RawBlock = function(r) if r.text:find("qcm%-actions") then deja = true end end,
+      Div = function(d) if has_class(d, "qcm-actions") then deja = true end end })
+    if not deja then el.content:insert(pandoc.RawBlock("html", ACTIONS)) end
+    return el
+  end
+end
+
 function Div(el)
+  local q = qcm_div(el)
+  if q then return q end
+
   local is_aide = false
   for _, c in ipairs(el.classes) do if c == "aides" then is_aide = true end end
 
@@ -189,6 +230,21 @@ function Pandoc(doc)
   end
   -- Corrigé des exos masqué sur le SITE : « corrige-exos: false » dans
   -- seances/<seance>/_metadata.yml retire les blocs d'aides (coups de pouce + solutions).
+  if quarto.doc.is_format("html") and has_qcm then
+    local charge = false
+    doc:walk({ RawBlock = function(r) if r.text:find("qcm%.js") then charge = true end end })
+    if not charge then
+      doc.blocks:insert(pandoc.RawBlock("html", [[
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  var s = document.createElement('script');
+  s.src = (m ? m.getAttribute('content') : '') + 'js/qcm.js';
+  document.body.appendChild(s);
+})();
+</script>]]))
+    end
+  end
   if quarto.doc.is_format("html") then
     local m = doc.meta and doc.meta["corrige-exos"]
     local off = (m == false) or (m ~= nil and pandoc.utils.stringify(m) == "false")

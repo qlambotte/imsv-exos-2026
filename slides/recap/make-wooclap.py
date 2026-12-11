@@ -7,7 +7,10 @@
                                            puis une slide par question (énoncé, pause, bonne réponse, pause, détail) ;
   - seances/(_)recap/_series.qmd         : page « Récap S5–S8 » : chaque série dans sa version de la séance,
                                            puis, en fin de page, les questions [site] (« Exercices supplémentaires ») ;
-  - seances/(_)recap/_series-s1-s4.qmd   : page « Récap S1–S4 » (séries B1 à B4, site seulement).
+  - seances/(_)recap/_series-s1-s4.qmd   : page « Récap S1–S4 » (séries B1 à B4, site seulement) ;
+  - seances/(_)recap/_series-s9-s10.qmd  : page « Récap S9–S10 » (séries C1, C2 et CF, site seulement) ;
+  - seances/(_)recap/_series-globale.qmd : page « Récap globale » (séries G1 à G3, mélangées, site seulement ;
+                                           un import Wooclap par série, pour le mode autonome).
   Sur le site (QCM à cocher, js/qcm.js), l'analyse des réponses n'apparaît que si corrige-exos: true.
 
 Source : « # Série k — … » (B1…B4 et BF : séances 1 à 4, site seulement), « ## Ek.n — Titre » (+ contexte en
@@ -34,6 +37,10 @@ _SEANCES = os.path.join(HERE, "..", "..", "seances")
 _DOSSIER = "_recap" if os.path.isdir(os.path.join(_SEANCES, "_recap")) else "recap"
 SITE = os.path.join(_SEANCES, _DOSSIER, "_series.qmd")
 SITE_S14 = os.path.join(_SEANCES, _DOSSIER, "_series-s1-s4.qmd")
+# Séries « site seulement », par préfixe : B (séances 1 à 4), C (séances 9 et 10), G (récap globale).
+PAGES = {"B": SITE_S14,
+         "C": os.path.join(_SEANCES, _DOSSIER, "_series-s9-s10.qmd"),
+         "G": os.path.join(_SEANCES, _DOSSIER, "_series-globale.qmd")}
 
 WOOCLAP = "JKJODKE"   # code de l'événement Wooclap (import : wooclap-recap-import.xlsx) ; QR : img/qr-recap.png
 LETTRES = "ABCD"
@@ -103,7 +110,7 @@ def numeroter(series):
 
 
 def bonus(s):
-    return s["num"].startswith("B")
+    return s["num"][0] in PAGES
 
 
 def selection(s, garder):
@@ -140,7 +147,7 @@ def write_xlsx(series):
         if re.fullmatch(r"wooclap-recap-serie-.+\.xlsx", old):
             os.remove(os.path.join(HERE, old))
     for s in series:
-        if bonus(s):
+        if bonus(s) and not s["num"].startswith("G"):   # G : un import par série (mode autonome), hors import complet
             continue
         wb, ws = feuille()
         for e, qs in seance(s):
@@ -148,7 +155,8 @@ def write_xlsx(series):
                 titre = f"{e['id']}({q['ls']}). " + (e["contexte"] + " " if e["contexte"] else "") + q["enonce"]
                 row = ["MCQ", wooclap_tex(titre), q["correct"]] + [wooclap_tex(c[1]) for c in q["ordre"]]
                 ws.append(row)
-                ws_all.append(row)
+                if not bonus(s):
+                    ws_all.append(row)
         wb.save(XLSX_SERIE.format(s["num"].lower()))
     wb_all.save(XLSX)
 
@@ -242,11 +250,15 @@ def bloc_site(sel, niv, valider="Valider la série"):
 
 
 def write_site(series):
-    out, out14, supp = [GEN], [GEN], []
+    out, supp = [GEN], []
+    pages = {k: [GEN] for k in PAGES}
     for s in series:
         if bonus(s):
-            out14.append(f"## {s['titre'][0].upper() + s['titre'][1:]}\n\n")
-            out14.append(bloc_site(selection(s, lambda q: True), 2 if s["num"] == "BF" else 1))
+            k = s["num"][0]
+            titre = f"Série {s['num'][1:]}" if k == "G" else s["titre"][0].upper() + s["titre"][1:]
+            pages[k].append(f"## {titre}\n\n")
+            niv_b = 2 if (s["num"].endswith("F") or k == "G") else 1
+            pages[k].append(bloc_site(selection(s, lambda q: True), niv_b))
             continue
         niv = 2 if s["num"] == "finale" else 1
         out.append(f"## Série {s['num']} — {s['titre']}\n\n")
@@ -257,7 +269,8 @@ def write_site(series):
         out.append("## Exercices supplémentaires\n\n" + "".join(supp))
     os.makedirs(os.path.dirname(SITE), exist_ok=True)
     open(SITE, "w", encoding="utf-8").write("".join(out))
-    open(SITE_S14, "w", encoding="utf-8").write("".join(out14))
+    for k, f in PAGES.items():
+        open(f, "w", encoding="utf-8").write("".join(pages[k]))
 
 
 if __name__ == "__main__":
@@ -269,6 +282,6 @@ if __name__ == "__main__":
     write_site(series)
     n_seance = sum(len(qs) for s in series if not bonus(s) for _, qs in seance(s))
     n_tot = sum(len(e["questions"]) for s in series if not bonus(s) for e in s["exos"])
-    n_b = sum(len(e["questions"]) for s in series if bonus(s) for e in s["exos"])
+    n_p = {k: sum(len(e["questions"]) for s in series if s["num"][0] == k for e in s["exos"]) for k in PAGES}
     print(f"séance : {n_seance} questions (Wooclap, slides) · site : Récap S5–S8 {n_tot} questions, "
-          f"Récap S1–S4 {n_b} questions -> seances/{_DOSSIER}/")
+          f"Récap S1–S4 {n_p['B']}, Récap S9–S10 {n_p['C']}, Récap globale {n_p['G']} questions -> seances/{_DOSSIER}/")

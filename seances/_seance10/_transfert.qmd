@@ -1,0 +1,273 @@
+<!-- TRANSFERT : appliquer les savoir-faire du socle à un contexte nouveau (sciences de la vie). Environ 20 minutes, puis 10 minutes de correction de T.1.
+     VERSION 1 (énoncés validés le 11/12/2026 ; indices et solutions rédigés).
+     Durées visées (sans calculatrice) : T.1 12 min (corrigé en commun) · T.2 4 min (QCM) · T.3 4 min (QCM) = 20 min.
+     T.1 en tête, pour que tous l'atteignent. Modèles simplifiés, choisis pour que les calculs tombent juste.
+     Numéro AUTOMATIQUE. Faisable SANS calculatrice. -->
+
+<!-- T.1 — Réponses : (a) mg·h/L ; (b) u = t² + 1, du = 2t dt, bornes 1 et 10 : ∫_1^10 2/u² du = [−2/u]_1^10 = 2 − 1/5 = 9/5 mg·h/L ;
+     (c) C_m = (9/5)/3 = 3/5 mg/L ; (d) C(1) = 1 mg/L > 3/5 : la concentration monte puis redescend, et les valeurs faibles du début
+     et de la fin de l'intervalle tirent la moyenne vers le bas. -->
+
+::: {.callout-caution .exo title="Exercice|Transfert|3|O11 · O13"}
+Après une prise orale, la concentration sanguine d'un médicament vaut
+$$C(t) = \frac{4t}{(t^2 + 1)^2},$$
+en mg/L, où $t$ est le temps en heures.
+
+(a) Quelle est l'unité de l'exposition cumulée $\displaystyle\int_0^3 C(t)\,dt$ ?
+(b) Calcule cette exposition cumulée par un changement de variable, en adaptant les bornes de l'intégrale.
+(c) Déduis-en la concentration moyenne $C_{\mathrm{m}}$ sur les trois premières heures.
+(d) Compare $C_{\mathrm{m}}$ à $C(1)$. Comment expliques-tu l'écart à partir de l'évolution de la concentration ?
+:::
+
+::: {.callout-note appearance="simple"}
+L'exercice **T.1** est corrigé ensemble en séance, juste après le temps consacré au transfert. Cherche-le seul·e et repère l'endroit exact où tu bloques. Les coups de pouce ci-dessous donnent les indices et les réponses finales ; les détails seront donnés lors de la correction.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-11 : *Quelle exposition au médicament ?*, *Quel changement de variable effectuer ?*, *Intégrale définie : comment gérer les bornes ?* et *Valeur moyenne : quelle hauteur pour une aire équivalente ?*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelles unités multiplie-t-on dans $C(t)\,dt$ ?
+(b) Quelle expression intérieure voit-on au dénominateur, et sa dérivée apparaît-elle, à un facteur près, au numérateur ?
+(c) Par quelle durée faut-il diviser l'exposition cumulée ?
+(d) La concentration reste-t-elle proche de $C(1)$ sur toute la durée $[0,\,3]$ ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Multiplie des mg/L par des heures.
+(b) Pose $u = t^2 + 1$, écris $du$, puis exprime $4t\,dt$ à l'aide de $du$ ; transforme les bornes en $u(0)$ et $u(3)$.
+(c) Divise le résultat de (b) par $3 - 0$.
+(d) Calcule $C(0)$, $C(1)$ et $C(3)$, puis compare-les à $C_{\mathrm{m}}$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** mg·h/L.
+:::
+
+::: {.reponse}
+**Réponse (b).** $\displaystyle\int_0^3 C(t)\,dt = \int_1^{10} \dfrac{2}{u^2}\,du = \dfrac{9}{5}$ mg·h/L.
+:::
+
+::: {.reponse}
+**Réponse (c).** $C_{\mathrm{m}} = \dfrac{3}{5}$ mg/L.
+:::
+
+::: {.reponse}
+**Réponse (d).** $C(1) = 1$ mg/L, plus grand que $C_{\mathrm{m}}$ : la concentration monte puis redescend, et ses valeurs faibles au début et à la fin de l'intervalle font baisser la moyenne.
+:::
+
+## Piège
+
+En (b), une erreur fréquente consiste à garder les bornes $0$ et $3$ après le passage en $u$ : on mélange alors $u$ et $t$. Une autre erreur consiste à oublier le facteur $2$ qui vient de $4t\,dt = 2\,du$.
+
+En (c), une autre erreur consiste à donner à $C_{\mathrm{m}}$ l'unité de l'exposition cumulée : une valeur moyenne a l'unité de la fonction, ici des mg/L.
+:::
+:::
+
+<!-- T.2 — QCM. p − m = 8 − 2t. Réponses : (a) t = 4 ; (b) ∫_0^4 (p(t) − m(t)) dt ; (c) 12 t/ha ; (d) 20 t/ha.
+     Erreurs visées : (a) maximum de p (t = 0), accumulation supposée toujours croissante (t = 6), pertes oubliées (t = 10) ;
+     (b) pertes oubliées, taux lu comme une accumulation, ordre inversé ; (c) aire entre les courbes (20), bilan arrêté en t = 4 (16),
+     ordre inversé (−12) ; (d) bilan signé (12), une seule phase (16 ou 4). -->
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Transfert|2|O6 · O14"}
+Dans une forêt, la biomasse est produite à la vitesse $p(t) = 10 - t$ et elle est perdue (respiration, mortalité) à la vitesse $m(t) = t + 2$, en tonnes par hectare et par an, pour $t \in [0,\,6]$ en années. Pour chaque question, coche la bonne réponse.
+
+::: {.qcm-q data-correct="2"}
+**(a)** À quel instant la biomasse de la forêt est-elle maximale ?
+
+::: {.qcm-choix}
+- En $t = 0$.
+- En $t = 4$.
+- En $t = 6$.
+- En $t = 10$.
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(b)** Quelle expression donne la biomasse gagnée entre $0$ et $4$ ans ?
+
+::: {.qcm-choix}
+- $\displaystyle\int_0^4 p(t)\,dt$
+- $p(4) - m(4)$
+- $\displaystyle\int_0^4 \bigl(m(t) - p(t)\bigr)\,dt$
+- $\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt$
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(c)** Quel est le bilan net de biomasse sur $[0,\,6]$ ?
+
+::: {.qcm-choix}
+- $12$ t/ha
+- $20$ t/ha
+- $16$ t/ha
+- $-12$ t/ha
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(d)** Quelle est l'aire entre les courbes de $p$ et de $m$ sur $[0,\,6]$ ?
+
+::: {.qcm-choix}
+- $12$ t/ha
+- $20$ t/ha
+- $16$ t/ha
+- $4$ t/ha
+:::
+:::
+:::
+
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-10 : *Additivité : découper l'accumulation en phases* ; puis à celle du cours IMSV-11 : *Aire entre deux courbes* et *Aire entre deux courbes : application*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) La biomasse augmente-t-elle quand la production est grande, ou quand la production dépasse les pertes ?
+(b) Quelle grandeur s'accumule dans la forêt : la production, les pertes, ou leur différence ?
+(c) Le bilan net compte-t-il les années où les pertes l'emportent avec un signe négatif ?
+(d) Faut-il changer l'ordre des deux fonctions quelque part sur $[0,\,6]$ ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Étudie le signe de $p(t) - m(t) = 8 - 2t$.
+(b) Écris la vitesse nette à laquelle la biomasse varie.
+(c) Calcule $\displaystyle\int_0^6 (8 - 2t)\,dt$.
+(d) Calcule $\displaystyle\int_0^4 (8 - 2t)\,dt + \int_4^6 (2t - 8)\,dt$.
+
+## Solution
+
+::: {.reponse}
+**Réponse.** (a) En $t = 4$. (b) $\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt$. (c) $12$ t/ha. (d) $20$ t/ha.
+:::
+
+::: {.details}
+(a) La biomasse varie à la vitesse $p(t) - m(t) = 8 - 2t$, positive avant $4$ et négative après : la biomasse croît sur $[0,\,4]$ et décroît sur $[4,\,6]$. Elle est maximale en $t = 4$.
+
+(b) Ce qui s'accumule, c'est la différence entre ce qui est produit et ce qui est perdu : $\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt = \left[8t - t^2\right]_0^4 = 16$ t/ha.
+
+(c) $\displaystyle\int_0^6 (8 - 2t)\,dt = \left[8t - t^2\right]_0^6 = 48 - 36 = 12$ t/ha : la forêt a gagné $16$ t/ha, puis en a perdu $4$.
+
+(d) Les courbes se croisent en $t = 4$ : après, $m$ est au-dessus de $p$, et l'on change l'ordre. L'aire vaut $16 + \left[t^2 - 8t\right]_4^6 = 16 + 4 = 20$ t/ha. Elle mesure de combien les deux courbes s'écartent, en valeur absolue, alors que le bilan net de (c) compte la seconde phase négativement.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à placer le maximum de la biomasse là où la production est maximale, en $t = 0$ : la biomasse croît tant que la production dépasse les pertes.
+
+En (c) et (d), une autre erreur consiste à confondre le bilan net et l'aire entre les courbes : le bilan compte la phase de perte négativement ($12$ t/ha), l'aire la compte positivement ($20$ t/ha).
+:::
+:::
+
+<!-- T.3 — QCM. Primitive de r : 400 e^{t/2} (facteur de compensation). Réponses : (a) 400(e − 1) ; (b) le nombre de bactéries apparues
+     entre 0 et 2 h ; (c) 1000 + 400(e − 1).
+     Erreurs visées : (a) facteur de compensation oublié (200(e − 1)) ou multiplié au lieu de divisé (100(e − 1)), borne inférieure
+     oubliée (400e) ; (b) variation lue comme une valeur, intégrale lue comme un taux ; (c) condition initiale oubliée, F(0) oublié,
+     variation multipliée au lieu d'ajoutée. -->
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Transfert|2|O1 · O11"}
+Une culture de bactéries croît à la vitesse $r(t) = 200\,e^{t/2}$, en bactéries par heure, où $t$ est le temps en heures. Au temps $t = 0$, la culture compte $1000$ bactéries. Pour chaque question, coche la bonne réponse.
+
+::: {.qcm-q data-correct="2"}
+**(a)** Que vaut $\displaystyle\int_0^2 r(t)\,dt$ ?
+
+::: {.qcm-choix}
+- $200\,(e - 1)$
+- $400\,(e - 1)$
+- $100\,(e - 1)$
+- $400\,e$
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(b)** Que représente ce nombre ?
+
+::: {.qcm-choix}
+- Le nombre de bactéries au temps $t = 2$.
+- La vitesse de croissance moyenne entre $0$ et $2$ heures.
+- Le nombre de bactéries apparues entre $0$ et $2$ heures.
+- La vitesse de croissance au temps $t = 2$.
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(c)** Combien de bactéries la culture compte-t-elle au temps $t = 2$ ?
+
+::: {.qcm-choix}
+- $400\,(e - 1)$
+- $1000 + 400\,e$
+- $1000\,e$
+- $1000 + 400\,(e - 1)$
+:::
+:::
+:::
+
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-11 : *Le facteur de compensation* ; puis à celle du cours IMSV-10 : *Une intégrale calculée : que dit le résultat ?* et *Une condition initiale choisit une primitive*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelle fonction a pour dérivée $e^{t/2}$ ?
+(b) Que mesure l'intégrale d'une vitesse de croissance entre deux instants ?
+(c) Que faut-il ajouter au nombre de bactéries apparues pour obtenir le nombre de bactéries en $t = 2$ ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Dérive $e^{t/2}$ : le facteur qui apparaît donne le facteur de compensation. Évalue ensuite la primitive en $2$ et en $0$.
+(b) Regarde l'unité : des bactéries par heure multipliées par des heures.
+(c) En notant $N(t)$ le nombre de bactéries au temps $t$, écris $N(2) = N(0) + \displaystyle\int_0^2 r(t)\,dt$.
+
+## Solution
+
+::: {.reponse}
+**Réponse.** (a) $400\,(e - 1)$. (b) Le nombre de bactéries apparues entre $0$ et $2$ heures. (c) $1000 + 400\,(e - 1)$.
+:::
+
+::: {.details}
+(a) La dérivée de $e^{t/2}$ est $\dfrac{1}{2}e^{t/2}$ : une primitive de $200\,e^{t/2}$ est donc $400\,e^{t/2}$, avec le facteur de compensation $2$. Ainsi, $\displaystyle\int_0^2 200\,e^{t/2}\,dt = \left[400\,e^{t/2}\right]_0^2 = 400\,e - 400 = 400\,(e - 1)$.
+
+(b) L'intégrale de la vitesse de croissance mesure la variation du nombre de bactéries entre $0$ et $2$ heures : avec $e \approx 2{,}7$, environ $680$ bactéries sont apparues.
+
+(c) Le nombre de bactéries en $t = 2$ vaut la valeur de départ plus cette variation : $1000 + 400\,(e - 1)$, soit environ $1680$ bactéries.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à oublier le facteur de compensation, ce qui donne $200\,(e - 1)$, ou à multiplier par $\dfrac{1}{2}$ au lieu de diviser, ce qui donne $100\,(e - 1)$. Vérifie ta primitive par dérivation.
+
+En (b) et (c), une autre erreur consiste à lire l'intégrale comme le nombre de bactéries en $t = 2$ : elle donne combien de bactéries sont apparues, et il faut y ajouter la condition initiale.
+:::
+:::

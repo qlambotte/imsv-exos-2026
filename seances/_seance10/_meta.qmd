@@ -1,0 +1,5 @@
+::: {.seance-meta}
+**Thème.** Estimation d'une accumulation par des rectangles et des trapèzes, intégrale définie et aire signée, orientation, additivité et linéarité, fonction d'accumulation et théorème fondamental, primitives élémentaires et condition initiale, changement de variable, intégration par parties, valeur moyenne et aire entre deux courbes.
+
+**Théorie associée :** IMSV-10, *« Intégrale : mesurer une accumulation »*, et IMSV-11, *« Calcul intégral et applications »*.
+:::

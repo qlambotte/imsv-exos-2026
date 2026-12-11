@@ -1,0 +1,430 @@
+---
+title: "Séance 10 — Intégrale : accumulation, calcul et applications"
+subtitle: "IMSV · Introduction Mathématique aux Sciences de la Vie — séance d'exercices"
+description: "Déroulé complet de la séance — échauffement, corrections de S.5 et de T.1, deux méthodes"
+date: 12/14/2026
+author: "Quentin Lambotte - FMPB"
+date-format: "D MMMM YYYY"
+lang: fr
+format:
+  revealjs:
+    theme: [default, ../seance01/theme.scss]
+    slide-number: c/t
+    show-slide-number: all
+    width: 1280
+    height: 800
+    margin: 0.06
+    center: false
+    transition: fade
+    transition-speed: fast
+    hash: true
+    history: false
+    html-math-method: katex
+    embed-resources: true
+    fig-align: center
+    menu:
+      side: right
+    include-after-body: ../seance01/annotate.html
+---
+
+# Échauffement {.divider background-color="#14304a"}
+
+## Les questions
+
+::::::::::::::: columns
+::::: {.column width="62%"}
+:::: {style="font-size:.9em"}
+**Q1** [[Rappel]{.obj}]{style="float:right"} — que vaut la dérivée de $f(x) = (x^{2} + 1)^{3}$ ?
+
+**Q2** [[Rappel]{.obj}]{style="float:right"} — que vaut la dérivée de $f(x) = x\,e^{2x}$ ?
+
+**Q3** [[Rappel]{.obj}]{style="float:right"} — que vaut la dérivée de $F(x) = -\cos(x)$ ?
+::::
+:::::
+
+::::::::::: {.column .outils-serres width="38%"}
+::::: wooclap
+:::: wc-body
+**Vote sur Wooclap**
+
+::: wc-lien
+Code : XXXXXXX
+:::
+::::
+
+::: {.wc-qr}
+![](img/qr-echauffement.png)
+:::
+
+:::::
+
+::: {.minuteur data-minutes="5"}
+{{< include ../seance01/_minuteur.md >}}
+:::
+:::::::::::
+:::::::::::::::
+
+```{=html}
+<style>
+.outils-serres { display: flex; flex-direction: column; gap: .35em; }
+.outils-serres .wooclap { margin: 0; }
+.outils-serres .et-timer { margin-top: 0; }
+.outils-serres .et-timer, .outils-serres .et-box { width: 100%; box-sizing: border-box; }
+.tv table { margin: .3em auto; border-collapse: collapse; font-size: .8em; }
+.tv th, .tv td { border: 1px solid #cfd8e3; padding: .22em .9em; text-align: center; }
+.tv th { background: #f4f7fa; color: #14304a; }
+.reveal section.travail.sur-fond > h2 { display: block; color: #fff; text-align: center; margin-bottom: .2em; }
+.reveal section.sur-fond .tv-wrap { height: 560px; color: #fff; }
+.reveal section.sur-fond .tv-qr-svg { border-color: #fff; }
+</style>
+```
+
+::: notes
+Cinq minutes sur papier, puis le vote (les choix sont dans wooclap-echauffement.md). Les trois questions portent sur des prérequis de la séance : la dérivée d'une composée (changement de variable, S.5 (a), T.1), la règle de Leibniz (intégration par parties, S.5 (b)) et la dérivation d'une primitive pour la vérifier (O10).
+:::
+
+## Q1 [[Rappel]{.obj}]{style="float:right"}
+
+Que vaut la dérivée de $f(x) = (x^{2} + 1)^{3}$ ?
+
+. . .
+
+::: aretenir
+On dérive la puissance, $3\,(x^{2} + 1)^{2}$, puis on multiplie par la dérivée de l'expression intérieure, $2x$ : $f'(x) = 6x\,(x^{2} + 1)^{2}$.
+:::
+
+::: notes
+Erreurs classiques : $3\,(x^{2} + 1)^{2}$ (facteur $2x$ oublié), $6x\,(x^{2} + 1)^{3}$ (exposant non abaissé), $6x$. Lien avec la séance : c'est la structure de S.5 (a), où $2x$ apparaît en facteur dans l'intégrale.
+:::
+
+## Q2 [[Rappel]{.obj}]{style="float:right"}
+
+Que vaut la dérivée de $f(x) = x\,e^{2x}$ ?
+
+. . .
+
+::: aretenir
+$(u \cdot v)' = u' \cdot v + u \cdot v'$ avec $u(x) = x$ et $v(x) = e^{2x}$, donc $v'(x) = 2\,e^{2x}$ : $f'(x) = e^{2x} + 2x\,e^{2x} = (1 + 2x)\,e^{2x}$.
+:::
+
+::: notes
+Erreurs classiques : $2\,e^{2x}$ (chaque facteur dérivé à part), $(1 + x)\,e^{2x}$ (facteur $2$ oublié), $2x\,e^{2x}$ (terme $u' \cdot v$ oublié). Lien avec la séance : l'intégration par parties est la règle du produit lue à l'envers.
+:::
+
+## Q3 [[Rappel]{.obj}]{style="float:right"}
+
+Que vaut la dérivée de $F(x) = -\cos(x)$ ?
+
+. . .
+
+::: aretenir
+$(\cos)'(x) = -\sin(x)$, donc $F'(x) = \sin(x)$ : $-\cos$ est une primitive de $\sin$. C'est ainsi que l'on vérifie une primitive : on la dérive.
+:::
+
+::: notes
+Erreurs classiques : $\cos(x)$ (signe retiré sans dériver), $-\sin(x)$ (signe devant $\cos$ oublié), $-\cos(x)$ (aucune dérivation). Lien avec la séance : $v(x) = -\cos(x)$ en S.5 (b).
+:::
+
+## Socle — 35 minutes {.travail .sur-fond .sans-jauge data-minutes="35" background-color="#14304a"}
+
+{{< include ../seance01/_travail.md >}}
+
+::: notes
+Lancer le socle. Annoncer que l'exercice S.5 sera corrigé ensemble juste après le socle : chacun doit l'avoir cherché seul et repérer l'endroit exact où il bloque.
+:::
+
+# Exercice S.5 : correction, puis méthode {.divider background-color="#1f5fbf"}
+
+::: notes
+Quinze minutes : environ 8 minutes de correction, puis 7 minutes pour la carte « Choisir et mener un calcul d'intégrale ».
+:::
+
+## Quelles réponses as-tu trouvées ? [[O11]{.obj} [O12]{.obj}]{style="float:right"}
+
+::::::::::::::: columns
+::::: {.column width="58%"}
+\(a) Calcule $\displaystyle\int_0^1 2x\,(x^2 + 1)^3\,dx$ par un changement de variable, en adaptant les bornes de l'intégrale.
+
+\(b) Calcule $\displaystyle\int_0^{\pi} x \sin(x)\,dx$ par parties.
+:::::
+
+::::::::::: {.column .outils-serres width="42%"}
+::::: wooclap
+:::: wc-body
+**Vote sur Wooclap**.
+
+::: wc-lien
+Code : XXXXXXX
+:::
+::::
+
+::: {.wc-qr}
+![](img/qr-socle.png)
+:::
+:::::
+:::::::::::
+:::::::::::::::
+
+::: notes
+Une question Wooclap pour les bornes de (a), une pour la valeur de (a) et une pour la valeur de (b) (les choix sont dans wooclap-S5.md). Erreurs attendues : bornes gardées en $x$ après le passage en $u$ en (a), primitive de $\sin(x)$ prise égale à $\cos(x)$ en (b).
+:::
+
+## S.5 (a) [[O11]{.obj}]{style="float:right"}
+
+[1]{.step} **Choisir** : $x^2 + 1$ est l'expression intérieure, et sa dérivée $2x$ apparaît en facteur : changement de variable.
+
+. . .
+
+[2]{.step} **Poser** : $u = x^2 + 1$, donc $du = 2x\,dx$.
+
+. . .
+
+[3]{.step} **Bornes** : $u(0) = 1$ et $u(1) = 2$.
+
+. . .
+
+[4]{.step} **Calculer** : $\displaystyle\int_0^1 2x\,(x^2 + 1)^3\,dx = \int_1^2 u^3\,du = \left[\dfrac{u^4}{4}\right]_1^2 = \dfrac{16 - 1}{4} = \dfrac{15}{4}$.
+
+. . .
+
+::: aretenir
+**Piège** : passer en $u$ sans changer les bornes, et calculer $\left[\dfrac{u^4}{4}\right]_0^1$. On met tout en $x$ ou tout en $u$, mais on ne mélange pas.
+:::
+
+::: notes
+Contrôle possible : dériver $\dfrac{(x^2 + 1)^4}{4}$ donne $2x\,(x^2 + 1)^3$, et $\dfrac{16 - 1}{4} = \dfrac{15}{4}$ est bien la différence de cette primitive entre $1$ et $0$.
+:::
+
+## S.5 (b) [[O12]{.obj}]{style="float:right"}
+
+[1]{.step} **Choisir** : un produit sans lien de dérivation entre les facteurs : intégration par parties.
+
+. . .
+
+[2]{.step} **Poser** : $u(x) = x$, qui se simplifie en le dérivant, et $v'(x) = \sin(x)$, que l'on sait intégrer. Donc $u'(x) = 1$ et $v(x) = -\cos(x)$.
+
+. . .
+
+[3]{.step} **Appliquer** : $\displaystyle\int_0^{\pi} x\sin(x)\,dx = \left[-x\cos(x)\right]_0^{\pi} + \int_0^{\pi} \cos(x)\,dx$.
+
+. . .
+
+[4]{.step} **Calculer** : $\left[-x\cos(x)\right]_0^{\pi} = \pi$ et $\displaystyle\int_0^{\pi} \cos(x)\,dx = \left[\sin(x)\right]_0^{\pi} = 0$, donc l'intégrale vaut $\pi$.
+
+. . .
+
+::: aretenir
+**Piège** : prendre $\cos(x)$ comme primitive de $\sin(x)$, ce qui donne $-\pi$ ; choisir $v'(x) = x$, ce qui laisse $\displaystyle\int \dfrac{x^2}{2}\cos(x)\,dx$, plus difficile que l'intégrale de départ.
+:::
+
+::: notes
+On vérifie la primitive de $\sin(x)$ par dérivation, comme à la question Q3 de l'échauffement.
+:::
+
+## La carte « Choisir et mener un calcul d'intégrale » {.smaller}
+
+:::::::::::::: fiche
+::: fiche-head
+Choisir et mener un calcul d'intégrale [[O10 · O11 · O12]{.obj}]{style="float:right"}
+:::
+
+:::::::::::: fiche-body
+:::::: fiche-col
+::: {.fiche-field .empty}
+Exercices associés (numéros)
+
+*à noter toi-même*
+:::
+
+::: {.fiche-field .empty}
+Théorie associée (chapitre / slide)
+
+*à noter toi-même*
+:::
+
+::: {.fiche-field .fragment}
+Quand l'utiliser ?
+
+Dès qu'une primitive n'apparaît pas directement dans la table.
+:::
+::::::
+
+::::::: {.fiche-col style="font-size:.82em"}
+:::: fiche-field
+Étapes
+
+::: incremental
+1.  **Choisir** : table, changement de variable (la dérivée de l'expression intérieure apparaît en facteur) ou parties (produit sans ce lien).
+2.  **Changement de variable** : pose $u$, écris $du$, réécris tout en $u$ ; pour une intégrale définie, transforme les bornes en $u(a)$ et $u(b)$ ; on ne mélange pas.
+3.  **Parties** : $u(x)$ se simplifie en le dérivant, $v'(x)$ s'intègre ; $\displaystyle\int u(x)\cdot v'(x)\,dx = u(x)\cdot v(x) - \int u'(x)\cdot v(x)\,dx$.
+4.  **Vérifier** : dérive la primitive obtenue.
+:::
+::::
+
+::: {.fiche-field .fragment}
+Exemple
+
+$\displaystyle\int_0^{\pi/2} \sin(x)\cos(x)\,dx$ : $u = \sin(x)$, $du = \cos(x)\,dx$, bornes $0$ et $1$ : $\displaystyle\int_0^1 u\,du = \dfrac{1}{2}$.
+:::
+
+::: {.fiche-field .fragment}
+Le piège
+
+Garder les bornes en $x$ après être passé en $u$ ; choisir pour $u(x)$ le facteur que l'on sait intégrer.
+:::
+:::::::
+::::::::::::
+::::::::::::::
+
+::: footer-note
+Cette fiche rejoint ta **boîte à outils** sur le site.
+:::
+
+# Pause — 10 minutes {.divider background-color="#14304a"}
+
+::: {.minuteur data-minutes="10" data-auto="oui"}
+{{< include ../seance01/_minuteur.md >}}
+:::
+
+## Transfert — 20 minutes {.travail .sur-fond .sans-jauge data-minutes="20" background-color="#14304a"}
+
+{{< include ../seance01/_travail.md >}}
+
+::: notes
+Commencer par T.1, qui sera corrigé ensemble à la fin du transfert : chacun doit l'avoir cherché seul. Les autres exercices (T.2 et T.3) se font avec les coups de pouce du site.
+:::
+
+# Exercice T.1 : correction, puis méthode {.divider background-color="#1f5fbf"}
+
+::: notes
+Dix minutes : environ 5 minutes de correction, puis 5 minutes pour la carte « Calculer une valeur moyenne ou une aire entre deux courbes ».
+:::
+
+## Quelles réponses as-tu trouvées ? [[O11]{.obj} [O13]{.obj}]{style="float:right"}
+
+::::::::::::::: columns
+::::: {.column width="58%"}
+Après une prise orale, la concentration sanguine d'un médicament vaut $C(t) = \dfrac{4t}{(t^2 + 1)^2}$, en mg/L, où $t$ est le temps en heures.
+
+\(a) Quelle est l'unité de l'exposition cumulée $\displaystyle\int_0^3 C(t)\,dt$ ? \(b) Calcule cette exposition cumulée. \(c) Déduis-en la concentration moyenne $C_{\mathrm{m}}$ sur les trois premières heures. \(d) Compare $C_{\mathrm{m}}$ à $C(1)$.
+:::::
+
+::::::::::: {.column .outils-serres width="42%"}
+::::: wooclap
+:::: wc-body
+**Vote sur Wooclap**.
+
+::: wc-lien
+Code : XXXXXXX
+:::
+::::
+
+::: {.wc-qr}
+![](img/qr-transf.png)
+:::
+:::::
+:::::::::::
+:::::::::::::::
+
+::: notes
+Une question Wooclap pour chacune des sous-questions (a) à (d) (les choix sont dans wooclap-T1.md). Erreurs attendues : facteur $2$ oublié en (b), division par $3 - 0$ oubliée ou unité de l'intégrale gardée en (c), sens de variation de $C$ mal lu en (d).
+:::
+
+## T.1 (a) et (b) [[O11]{.obj}]{style="float:right"}
+
+[1]{.step} **Unité** : dans $C(t)\,dt$, on multiplie des mg/L par des heures : l'exposition cumulée s'exprime en **mg·h/L**.
+
+. . .
+
+[2]{.step} **Poser** : $u = t^2 + 1$, donc $du = 2t\,dt$ et $4t\,dt = 2\,du$.
+
+. . .
+
+[3]{.step} **Bornes** : $u(0) = 1$ et $u(3) = 10$.
+
+. . .
+
+[4]{.step} **Calculer** : $\displaystyle\int_0^3 \dfrac{4t}{(t^2 + 1)^2}\,dt = \int_1^{10} \dfrac{2}{u^2}\,du = \left[-\dfrac{2}{u}\right]_1^{10} = -\dfrac{1}{5} + 2 = \dfrac{9}{5}$ mg·h/L.
+
+. . .
+
+::: aretenir
+**Pièges** : garder les bornes $0$ et $3$ après le passage en $u$ ; oublier le facteur $2$ qui vient de $4t\,dt = 2\,du$.
+:::
+
+## T.1 (c) et (d) [[O13]{.obj}]{style="float:right"}
+
+[5]{.step} **Valeur moyenne** : $C_{\mathrm{m}} = \dfrac{1}{3 - 0}\cdot\dfrac{9}{5} = \dfrac{3}{5}$ mg/L, qui a l'unité de $C$, pas celle de l'exposition cumulée.
+
+. . .
+
+[6]{.step} **Comparer** : $C(0) = 0$, $C(1) = 1$ et $C(3) = \dfrac{3}{25}$ mg/L. La concentration monte puis redescend : ses valeurs faibles au début et à la fin de l'intervalle tirent la moyenne vers le bas, d'où $C_{\mathrm{m}} < C(1)$.
+
+. . .
+
+::: aretenir
+**Pièges** : oublier de diviser par $3 - 0$ ; donner à $C_{\mathrm{m}}$ l'unité de l'exposition cumulée.
+:::
+
+::: notes
+Contrôle : $\dfrac{3}{5}$ mg/L est bien inférieur à $C(1) = 1$ mg/L et supérieur à $C(3) = \dfrac{3}{25}$ mg/L.
+:::
+
+## La carte « Calculer une valeur moyenne ou une aire entre deux courbes » {.smaller}
+
+:::::::::::::: fiche
+::: fiche-head
+Calculer une valeur moyenne ou une aire entre deux courbes [[O13 · O14]{.obj}]{style="float:right"}
+:::
+
+:::::::::::: fiche-body
+:::::: fiche-col
+::: {.fiche-field .empty}
+Exercices associés (numéros)
+
+*à noter toi-même*
+:::
+
+::: {.fiche-field .empty}
+Théorie associée (chapitre / slide)
+
+*à noter toi-même*
+:::
+
+::: {.fiche-field .fragment}
+Quand l'utiliser ?
+
+Dès qu'il faut résumer une grandeur variable par une seule valeur, ou mesurer de combien deux courbes s'écartent sur un intervalle.
+:::
+::::::
+
+::::::: {.fiche-col style="font-size:.82em"}
+:::: fiche-field
+Étapes
+
+::: incremental
+1.  **Valeur moyenne** : $f_{\mathrm{m}} = \dfrac{1}{b - a}\displaystyle\int_a^b f(x)\,dx$, avec l'unité de $f$.
+2.  **Croisements** : où les deux courbes se croisent-elles sur $[a,\,b]$ ?
+3.  **Haut − bas** : sur chaque morceau, intègre la fonction du haut moins celle du bas, puis additionne : l'aire est positive.
+4.  **Interpréter** : l'aire mesure l'écart en valeur absolue, l'intégrale de la différence donne un bilan signé.
+:::
+::::
+
+::: {.fiche-field .fragment}
+Exemple
+
+Débit $q(t) = 3t^{2}$ mg/h pendant $2$ h : $\displaystyle\int_0^2 3t^{2}\,dt = 8$ mg, soit $\dfrac{8}{2} = 4$ mg/h en moyenne. Entre $x$ et $x^{3}$ sur $[-1,\,1]$ : aire $\dfrac{1}{2}$, mais $\displaystyle\int_{-1}^1 (x - x^{3})\,dx = 0$.
+:::
+
+::: {.fiche-field .fragment}
+Le piège
+
+Oublier de diviser par $b - a$, ou donner à la valeur moyenne l'unité de l'intégrale ; ne pas changer l'ordre là où les courbes se croisent.
+:::
+:::::::
+::::::::::::
+::::::::::::::
+
+::: footer-note
+Cette fiche rejoint ta **boîte à outils** sur le site.
+:::

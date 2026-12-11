@@ -1,0 +1,803 @@
+<!-- SOCLE = LE NOYAU, à faire par tous en séance : environ 35 minutes, puis 15 minutes de correction de S.5 et de la méthode.
+     VERSION 1 (énoncés validés le 11/12/2026 ; indices et solutions rédigés).
+     S.5 = l'exercice corrigé ensemble juste après le socle : indices et réponses finales (sans détails).
+     Durées visées (sans calculatrice) : S.1 5 min · S.2 4 min · S.3 5 min · S.4 3 min · S.5 6 min (corrigé en commun)
+     · S.6 2 min · S.7 3 min · S.8 4 min · S.9 3 min = 35 min.
+     QCM : S.2, S.4, S.7, S.9 (bloc « ::: {.qcm} » autour de l'encadré ; chaque question est un « .qcm-q » dont
+     data-correct = rang de la bonne réponse ; exercice.lua ajoute les boutons sur le site et les lettres (A)–(D) en PDF).
+     Les mauvaises réponses des QCM correspondent aux erreurs annoncées en commentaire : à reprendre dans l'onglet « Piège ».
+     Notations des cours IMSV-10 et IMSV-11 : Δ(t), [F(x)]_a^b, primitive, intégrale définie / indéfinie, condition initiale,
+     changement de variable u et du, facteur de compensation, u(x) et v'(x), valeur moyenne f_m (ici C_m), aire entre deux courbes
+     (« haut − bas »), trapèzes A_i = (t_{i+1} − t_i)(C_i + C_{i+1})/2, exposition cumulée (mg·h/L).
+     Objectifs : voir index.qmd (O1 à O15, AAV d'IMSV-10 et d'IMSV-11). O3 n'est travaillé que par l'aire signée (S.2).
+     Figures : img/figs.py. Faisable SANS calculatrice. Numéro AUTOMATIQUE. -->
+
+<!-- S.1 — Réponses : (a) 145 t/ha à gauche, 115 t/ha à droite ; (b) à gauche (r décroissante) ; (c) 130 t/ha ; (d) surestimation (courbe convexe). -->
+
+::: {.callout-caution .exo title="Exercice|Socle|1|O2 · O15"}
+Dans une jeune forêt, on mesure tous les cinq ans la vitesse $r(t)$ à laquelle la biomasse s'accumule, en tonnes par hectare et par an, où $t$ est le temps en années.
+
+| $t$ (années) | $0$ | $5$ | $10$ | $15$ | $20$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| $r(t)$ (t/ha par an) | $10$ | $8$ | $6$ | $5$ | $4$ |
+
+On admet que $r$ est décroissante sur $[0,\,20]$ et que sa courbe est convexe.
+
+(a) Estime la biomasse accumulée entre $0$ et $20$ ans à l'aide de rectangles mesurés à gauche, puis de rectangles mesurés à droite.
+(b) Laquelle de ces deux estimations est une surestimation ? Justifie.
+(c) Estime la même biomasse par la méthode des trapèzes.
+(d) L'estimation par les trapèzes est-elle une surestimation ou une sous-estimation ? Justifie.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-10 : *Rectangles mesurés à gauche : ici, une surestimation* et *Rectangles mesurés à droite : ici, une sous-estimation* ; puis à celle du cours IMSV-11 : *Estimer une intégrale via des mesures discrètes*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelle est la largeur de chaque rectangle, et quelle valeur de $r$ donne sa hauteur ?
+(b) Sur un intervalle où $r$ décroît, la valeur prise au début de l'intervalle est-elle plus grande ou plus petite que les autres valeurs de $r$ sur cet intervalle ?
+(c) Quelle est l'aire d'un trapèze de largeur $5$ dont les côtés parallèles mesurent $r(t_i)$ et $r(t_{i+1})$ ?
+(d) Pour une courbe convexe, le segment qui joint deux de ses points est-il au-dessus ou en dessous de la courbe ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Chaque rectangle a une largeur $\Delta(t) = 5$ ans. Additionne $r(0) + r(5) + r(10) + r(15)$, puis multiplie par $5$ ; fais de même avec $r(5) + r(10) + r(15) + r(20)$.
+(b) Sur chacun des quatre intervalles, compare la hauteur du rectangle mesuré à gauche à la courbe de $r$.
+(c) Calcule les quatre aires $A_i = 5 \cdot \dfrac{r(t_i) + r(t_{i+1})}{2}$, puis additionne-les.
+(d) Dessine une courbe décroissante et convexe, puis trace le segment qui joint ses points d'abscisses $0$ et $5$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** À gauche : $145$ t/ha. À droite : $115$ t/ha.
+:::
+
+::: {.reponse}
+**Réponse (b).** L'estimation à gauche, $145$ t/ha, est une surestimation.
+:::
+
+::: {.reponse}
+**Réponse (c).** $130$ t/ha.
+:::
+
+::: {.reponse}
+**Réponse (d).** C'est une surestimation.
+:::
+
+::: {.details}
+(a) À gauche, $5 \cdot (10 + 8 + 6 + 5) = 5 \cdot 29 = 145$ t/ha. À droite, $5 \cdot (8 + 6 + 5 + 4) = 5 \cdot 23 = 115$ t/ha. L'unité est celle de $r(t) \cdot \Delta(t)$ : des t/ha par an multipliées par des années donnent des t/ha.
+
+(b) Comme $r$ est décroissante, sa valeur au début de chaque intervalle est la plus grande de l'intervalle : chaque rectangle mesuré à gauche dépasse la courbe. À l'inverse, chaque rectangle mesuré à droite reste sous la courbe. La biomasse accumulée est donc comprise entre $115$ et $145$ t/ha.
+
+(c) $A_1 = 5 \cdot \dfrac{10 + 8}{2} = 45$, $A_2 = 5 \cdot \dfrac{8 + 6}{2} = 35$, $A_3 = 5 \cdot \dfrac{6 + 5}{2} = 27{,}5$ et $A_4 = 5 \cdot \dfrac{5 + 4}{2} = 22{,}5$, soit $130$ t/ha. On retrouve la moyenne des deux estimations de (a).
+
+(d) Comme la courbe de $r$ est convexe, le segment qui joint deux de ses points est au-dessus de la courbe : chaque trapèze contient un peu plus que l'aire sous la courbe, et $130$ t/ha est une surestimation.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à additionner les valeurs de $r$ sans les multiplier par la largeur $\Delta(t) = 5$ : on obtient $29$ ou $23$, qui ne sont pas des t/ha.
+
+En (b), une autre erreur consiste à croire que les rectangles mesurés à gauche donnent toujours une surestimation : c'est vrai ici parce que $r$ est décroissante ; pour une fonction croissante, c'est l'inverse.
+
+En (d), une autre erreur consiste à croire que la méthode des trapèzes donne la valeur exacte : elle remplace la courbe par des segments, ce qui n'est exact que si $r$ est affine par morceaux.
+:::
+:::
+
+<!-- S.2 — QCM. Réponses : (a) L ; (b) négatif ; (c) −2 L ; (d) le volume a diminué de 2 L ; (e) 10 L ; (f) 2 L.
+     Erreurs visées : (a) unité de q gardée, produit des unités non simplifié ; (b) signe confondu avec le sens de variation ;
+     (c) valeurs absolues additionnées (10), signe inversé (2), une seule phase (−6) ; (d) variation lue comme une valeur,
+     bilan lu comme un total, intégrale lue comme un débit ; (e) bilan signé (2), une phase oubliée (6, 8) ; (f) orientation oubliée. -->
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Socle|2|O3 · O4"}
+Le graphe ci-dessous représente le débit net $q(t)$ d'eau entrant dans un bassin, en L/min, pour $t \in [0,\,6]$ en minutes : un débit négatif correspond à une sortie d'eau. Pour chaque question, coche la bonne réponse.
+
+![](img/s2-debit.svg){fig-alt="Graphe du débit q(t), affine par morceaux : il descend en ligne droite de 4 en t = 0 à 0 en t = 2, puis de 0 à −2 en t = 4, et reste constant à −2 jusqu'en t = 6." width="10cm" fig-align="center"}
+
+::: {.qcm-q data-correct="2"}
+**(a)** Quelle est l'unité de $\displaystyle\int_0^6 q(t)\,dt$ ?
+
+::: {.qcm-choix}
+- L/min
+- L
+- L·min
+- min
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(b)** Sans calcul, quel est le signe de $\displaystyle\int_2^6 q(t)\,dt$ ?
+
+::: {.qcm-choix}
+- Positif.
+- Négatif.
+- Nul.
+- On ne peut pas le savoir sans connaître une primitive de $q$.
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(c)** Que vaut $\displaystyle\int_0^6 q(t)\,dt$ ?
+
+::: {.qcm-choix}
+- $10$ L
+- $2$ L
+- $-2$ L
+- $-6$ L
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(d)** Que signifie ce résultat ?
+
+::: {.qcm-choix}
+- Le volume d'eau du bassin a diminué de $2$ L entre $0$ et $6$ minutes.
+- Le bassin contient $2$ L d'eau après $6$ minutes.
+- $2$ L d'eau ont traversé la paroi du bassin entre $0$ et $6$ minutes.
+- Le débit vaut $-2$ L/min pendant les $6$ minutes.
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(e)** Quel volume d'eau total a traversé la paroi du bassin entre $0$ et $6$ minutes, dans un sens ou dans l'autre ?
+
+::: {.qcm-choix}
+- $2$ L
+- $6$ L
+- $8$ L
+- $10$ L
+:::
+:::
+
+::: {.qcm-q data-correct="2"}
+**(f)** Que vaut $\displaystyle\int_6^0 q(t)\,dt$ ?
+
+::: {.qcm-choix}
+- $-2$ L
+- $2$ L
+- $10$ L
+- $0$ L
+:::
+:::
+:::
+
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-10 : *Anatomie d'une intégrale*, *Aire signée : déplacement net ou distance parcourue ?*, *Orientation : que signifie inverser les bornes ?* et *Une intégrale calculée : que dit le résultat ?*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelles unités multiplie-t-on dans $q(t)\,dt$ ?
+(b) Sur $[2,\,6]$, la courbe de $q$ est-elle au-dessus ou en dessous de l'axe horizontal ?
+(c) Quelles figures simples la courbe délimite-t-elle avec l'axe horizontal, et lesquelles sont sous l'axe ?
+(d) L'intégrale d'un débit donne-t-elle un volume, ou une variation de volume ?
+(e) Pour compter le volume total échangé, comment faut-il compter l'eau qui sort ?
+(f) Que change l'inversion des bornes ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Multiplie des L/min par des min.
+(b) Lis le signe de $q(t)$ pour $t$ entre $2$ et $6$.
+(c) Découpe la région en un triangle sur $[0,\,2]$, un triangle sur $[2,\,4]$ et un rectangle sur $[4,\,6]$ ; calcule leurs aires, puis donne un signe $-$ à celles qui sont sous l'axe.
+(d) Demande-toi si l'on connaît le volume d'eau dans le bassin au temps $0$.
+(e) Additionne les trois aires de (c), sans leur signe.
+(f) Écris $\displaystyle\int_6^0 q(t)\,dt$ à l'aide de $\displaystyle\int_0^6 q(t)\,dt$.
+
+## Solution
+
+::: {.reponse}
+**Réponse.** (a) L. (b) Négatif. (c) $-2$ L. (d) Le volume d'eau du bassin a diminué de $2$ L entre $0$ et $6$ minutes. (e) $10$ L. (f) $2$ L.
+:::
+
+::: {.details}
+(a) $q(t)$ est en L/min et $dt$ en minutes : l'intégrale est en L/min $\cdot$ min, c'est-à-dire en litres.
+
+(b) Sur $]2,\,6]$, $q(t) < 0$ : la courbe est sous l'axe, et l'intégrale sur $[2,\,6]$ est négative.
+
+(c) Sur $[0,\,2]$, le triangle au-dessus de l'axe a pour aire $\dfrac{2 \cdot 4}{2} = 4$. Sur $[2,\,4]$, le triangle sous l'axe a pour aire $\dfrac{2 \cdot 2}{2} = 2$, et sur $[4,\,6]$, le rectangle sous l'axe a pour aire $2 \cdot 2 = 4$. Par additivité, $\displaystyle\int_0^6 q(t)\,dt = 4 - 2 - 4 = -2$ L.
+
+(d) L'intégrale du débit mesure la variation du volume entre $0$ et $6$ minutes, pas le volume final : on ne connaît pas le volume initial.
+
+(e) Le volume total échangé compte les sorties en valeur absolue : $4 + 2 + 4 = 10$ L.
+
+(f) Inverser les bornes change le signe : $\displaystyle\int_6^0 q(t)\,dt = -\displaystyle\int_0^6 q(t)\,dt = 2$ L.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à garder l'unité de $q$, les L/min : l'intégrale multiplie le débit par une durée.
+
+En (c), une autre erreur consiste à additionner les aires sans tenir compte de leur signe, ce qui donne $10$ : l'intégrale compte négativement les parties sous l'axe.
+
+En (d), une autre erreur consiste à lire $-2$ L comme le volume d'eau du bassin après $6$ minutes : une intégrale d'un débit donne une variation, pas une valeur.
+
+En (f), une autre erreur consiste à croire que l'ordre des bornes ne compte pas : inverser les bornes change le signe de l'intégrale.
+:::
+:::
+
+<!-- S.3 — Réponses : (a) x³ − 2x² + x + c, c ∈ ℝ ; (b) 14/3 ; (c) 2 ; (d) 1/2 ; (e) F'(x) = ln(x) + x · (1/x) − 1 = ln(x). -->
+
+::: {.callout-caution .exo title="Exercice|Socle|1|O8 · O10"}
+(a) Détermine $\displaystyle\int (3x^2 - 4x + 1)\,dx$.
+(b) Calcule $\displaystyle\int_1^4 \sqrt{x}\,dx$.
+(c) Calcule $\displaystyle\int_0^{\pi} \sin(x)\,dx$.
+(d) Calcule $\displaystyle\int_1^2 \frac{1}{x^2}\,dx$.
+(e) Vérifie par dérivation que $F(x) = x\ln(x) - x$ est une primitive de $f(x) = \ln(x)$ sur $\mathbb{R}^{+}_{0}$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-10 : *Primitives élémentaires : table de référence*, *Intégrale définie vs. indéfinie* et *Théorème fondamental : calculer par une primitive* ; puis à celle du cours IMSV-11 : *Réutiliser la table et la linéarité (Séance 10)*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelle primitive la table donne-t-elle pour $x^n$, et que faut-il ajouter quand on cherche l'intégrale indéfinie ?
+(b) Comment écrire $\sqrt{x}$ comme une puissance de $x$ ?
+(c) Quelle fonction a pour dérivée $\sin(x)$ ?
+(d) Comment écrire $\dfrac{1}{x^2}$ comme une puissance de $x$ ?
+(e) Quelle règle de dérivation faut-il utiliser pour dériver $x\ln(x)$ ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Intègre terme à terme grâce à la linéarité, puis ajoute une constante $c \in \mathbb{R}$.
+(b) Une primitive de $x^{1/2}$ est $\dfrac{2}{3}x^{3/2}$ ; évalue-la en $4$ et en $1$, sachant que $4^{3/2} = 8$.
+(c) Calcule $\left[-\cos(x)\right]_0^{\pi}$.
+(d) Une primitive de $x^{-2}$ est $-x^{-1}$ ; évalue-la en $2$ et en $1$.
+(e) Dérive $x\ln(x)$ par la règle de Leibniz, puis soustrais la dérivée de $x$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $\displaystyle\int (3x^2 - 4x + 1)\,dx = x^3 - 2x^2 + x + c$, $c \in \mathbb{R}$.
+:::
+
+::: {.reponse}
+**Réponse (b).** $\dfrac{14}{3}$.
+:::
+
+::: {.reponse}
+**Réponse (c).** $2$.
+:::
+
+::: {.reponse}
+**Réponse (d).** $\dfrac{1}{2}$.
+:::
+
+::: {.reponse}
+**Réponse (e).** $F'(x) = \ln(x) + x \cdot \dfrac{1}{x} - 1 = \ln(x) = f(x)$ sur $\mathbb{R}^{+}_{0}$.
+:::
+
+::: {.details}
+(a) Par linéarité, on intègre chaque terme : $3 \cdot \dfrac{x^3}{3} - 4 \cdot \dfrac{x^2}{2} + x$. Une intégrale indéfinie désigne toute la famille des primitives, d'où la constante $c$.
+
+(b) $\displaystyle\int_1^4 x^{1/2}\,dx = \left[\dfrac{2}{3}x^{3/2}\right]_1^4 = \dfrac{2}{3}(8 - 1) = \dfrac{14}{3}$.
+
+(c) $\displaystyle\int_0^{\pi} \sin(x)\,dx = \left[-\cos(x)\right]_0^{\pi} = -\cos(\pi) + \cos(0) = 1 + 1 = 2$.
+
+(d) $\displaystyle\int_1^2 x^{-2}\,dx = \left[-\dfrac{1}{x}\right]_1^2 = -\dfrac{1}{2} + 1 = \dfrac{1}{2}$.
+
+(e) Par la règle de Leibniz, $(x\ln(x))' = 1 \cdot \ln(x) + x \cdot \dfrac{1}{x} = \ln(x) + 1$. Donc $F'(x) = \ln(x) + 1 - 1 = \ln(x)$ : $F$ est bien une primitive de $\ln(x)$ sur $\mathbb{R}^{+}_{0}$, où $\ln$ est définie.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à oublier la constante $c$ : une intégrale indéfinie est une famille de primitives, pas une seule fonction. À l'inverse, une intégrale définie est un nombre, sans constante.
+
+En (c), une autre erreur consiste à prendre $\cos(x)$ comme primitive de $\sin(x)$ : sa dérivée est $-\sin(x)$, et l'on obtient $-2$ au lieu de $2$.
+
+En (d), une autre erreur consiste à appliquer la formule de $\dfrac{1}{x}$ et à écrire un logarithme : la table donne $\dfrac{x^{-n+1}}{-n+1}$ pour $x^{-n}$ avec $n \neq 1$.
+
+En (e), une autre erreur consiste à dériver $x\ln(x)$ en $1 \cdot \dfrac{1}{x}$, en dérivant chaque facteur : un produit se dérive par la règle de Leibniz.
+:::
+:::
+
+<!-- S.4 — QCM. Réponses : (a) simplifier ; (b) changement de variable (facteur de compensation) ; (c) changement de variable u = x³ ;
+     (d) parties ; (e) table et linéarité ; (f) u(x) = x et v'(x) = sin(x).
+     Erreurs visées : (a) quotient traité comme une composée ; (b) e^{2x−1} pris pour une primitive de lui-même ; (c) produit vu comme un cas
+     de parties ; (d) facteur x pris pour la dérivée d'une expression intérieure ; (e) 2/x traité par changement de variable ;
+     (f) le choix inverse du cours (u(x) = sin(x), v'(x) = x), qui ne simplifie pas. -->
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Socle|2|O10 · O12"}
+Sans calculer, choisis la stratégie qui permet de trouver une primitive.
+
+::: {.qcm-q data-correct="2"}
+**(a)** $\displaystyle\int \frac{x^3 + 2x}{x}\,dx$
+
+::: {.qcm-choix}
+- Utiliser directement la table et la linéarité.
+- Simplifier l'expression, puis utiliser la table et la linéarité.
+- Faire un changement de variable.
+- Intégrer par parties.
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(b)** $\displaystyle\int e^{2x - 1}\,dx$
+
+::: {.qcm-choix}
+- Utiliser directement la table et la linéarité.
+- Simplifier l'expression, puis utiliser la table et la linéarité.
+- Faire un changement de variable.
+- Intégrer par parties.
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(c)** $\displaystyle\int 3x^2 \cos(x^3)\,dx$
+
+::: {.qcm-choix}
+- Utiliser directement la table et la linéarité.
+- Simplifier l'expression, puis utiliser la table et la linéarité.
+- Faire un changement de variable.
+- Intégrer par parties.
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(d)** $\displaystyle\int x \sin(x)\,dx$
+
+::: {.qcm-choix}
+- Utiliser directement la table et la linéarité.
+- Simplifier l'expression, puis utiliser la table et la linéarité.
+- Faire un changement de variable.
+- Intégrer par parties.
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(e)** $\displaystyle\int \left(4x^3 - \frac{2}{x}\right)dx$
+
+::: {.qcm-choix}
+- Utiliser directement la table et la linéarité.
+- Simplifier l'expression, puis utiliser la table et la linéarité.
+- Faire un changement de variable.
+- Intégrer par parties.
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(f)** Pour intégrer $x \sin(x)$ par parties, quel choix rend l'intégrale plus simple ?
+
+::: {.qcm-choix}
+- $u(x) = x$ et $v'(x) = \sin(x)$
+- $u(x) = \sin(x)$ et $v'(x) = x$
+- $u(x) = x\sin(x)$ et $v'(x) = 1$
+- $u(x) = 1$ et $v'(x) = x\sin(x)$
+:::
+:::
+:::
+
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-11 : *Synthèse : choisir, vérifier, interpréter*, *Simplifier sans changer le domaine*, *Voir la fonction intérieure et sa dérivée*, *Le facteur de compensation* et *Comparer deux choix : quel produit laisser à intégrer ?*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) à (e) La fonction se trouve-t-elle dans la table telle quelle, ou après une simplification ? Sinon, est-ce une composée dont la dérivée de l'expression intérieure apparaît en facteur, ou un produit de deux facteurs sans ce lien ?
+(f) Lequel des deux facteurs devient plus simple quand on le dérive, et lequel sait-on intégrer ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Divise chaque terme du numérateur par $x$, en notant que $x \neq 0$.
+(b) Pose $u = 2x - 1$ et compare $du$ à $dx$.
+(c) Repère l'expression intérieure $x^3$, puis sa dérivée.
+(d) L'expression intérieure de $\sin(x)$ est $x$, de dérivée $1$ : le facteur $x$ n'en est pas la dérivée. Regarde ce que devient $x$ quand on le dérive.
+(e) Regarde si chaque terme figure dans la table.
+(f) Écris $u(x)\cdot v(x) - \displaystyle\int u'(x)\cdot v(x)\,dx$ pour les deux choix, et regarde laquelle des deux intégrales restantes est plus simple.
+
+## Solution
+
+::: {.reponse}
+**Réponse.** (a) Simplifier l'expression, puis utiliser la table et la linéarité. (b) Faire un changement de variable. (c) Faire un changement de variable. (d) Intégrer par parties. (e) Utiliser directement la table et la linéarité. (f) $u(x) = x$ et $v'(x) = \sin(x)$.
+:::
+
+::: {.details}
+(a) Pour $x \neq 0$, $\dfrac{x^3 + 2x}{x} = x^2 + 2$, dont une primitive est $\dfrac{x^3}{3} + 2x$, sur $\mathbb{R}_0$.
+
+(b) Avec $u = 2x - 1$, $du = 2\,dx$ : $\displaystyle\int e^{2x - 1}\,dx = \dfrac{1}{2}\int e^u\,du = \dfrac{1}{2}e^{2x - 1} + c$. Le $\dfrac{1}{2}$ est le facteur de compensation.
+
+(c) Avec $u = x^3$, $du = 3x^2\,dx$ apparaît tel quel : $\displaystyle\int 3x^2\cos(x^3)\,dx = \int \cos(u)\,du = \sin(x^3) + c$.
+
+(d) $x\sin(x)$ est un produit, et $x$ n'est pas la dérivée de l'expression intérieure de $\sin(x)$ : aucun changement de variable ne s'impose, on intègre par parties.
+
+(e) $\displaystyle\int \left(4x^3 - \dfrac{2}{x}\right)dx = x^4 - 2\ln(|x|) + c$, directement par la table et la linéarité.
+
+(f) Avec $u(x) = x$ et $v'(x) = \sin(x)$, on a $u'(x) = 1$ et $v(x) = -\cos(x)$ : il reste $\displaystyle\int -\cos(x)\,dx$, qui est dans la table. Le choix inverse fait apparaître $\dfrac{x^2}{2}$ et laisse une intégrale plus difficile que celle de départ.
+:::
+
+## Piège
+
+En (b), une erreur fréquente consiste à croire que $e^{2x - 1}$ est sa propre primitive : sa dérivée vaut $2e^{2x - 1}$, d'où le facteur de compensation $\dfrac{1}{2}$.
+
+En (d), une autre erreur consiste à chercher un changement de variable dès qu'on voit un produit : il ne marche que si la dérivée de l'expression intérieure apparaît en facteur.
+
+En (f), une autre erreur consiste à choisir $v'(x) = x$ : on intègre $x$ en $\dfrac{x^2}{2}$, et l'intégrale restante, $\displaystyle\int \dfrac{x^2}{2}\cos(x)\,dx$, est plus difficile que celle de départ. On privilégie le choix qui simplifie l'intégration.
+:::
+:::
+
+<!-- S.5 — Corrigé en commun (méthode « Choisir, vérifier, interpréter »). Réponses : (a) u = x² + 1, bornes 1 et 2 : ∫_1^2 u³ du = 15/4 ;
+     (b) u(x) = x, v'(x) = sin(x) : [−x cos(x)]_0^π + ∫_0^π cos(x) dx = π + 0 = π. -->
+
+::: {.callout-caution .exo title="Exercice|Socle|2|O11 · O12"}
+(a) Calcule $\displaystyle\int_0^1 2x\,(x^2 + 1)^3\,dx$ par un changement de variable, en adaptant les bornes de l'intégrale.
+(b) Calcule $\displaystyle\int_0^{\pi} x \sin(x)\,dx$ par parties.
+:::
+
+::: {.callout-note appearance="simple"}
+L'exercice **S.5** est corrigé ensemble en séance, juste après le temps consacré au socle. Cherche-le seul·e et repère l'endroit exact où tu bloques. Les coups de pouce ci-dessous donnent les indices et les réponses finales ; les détails seront donnés lors de la correction.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-11 : *Quel changement de variable effectuer ?*, *Intégrale définie : comment gérer les bornes ?*, *Intégration par parties* et *Comparer deux choix : quel produit laisser à intégrer ?*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelle expression intérieure voit-on, et sa dérivée apparaît-elle en facteur ? Que deviennent les bornes $0$ et $1$ quand on passe à la nouvelle variable ?
+(b) Lequel des deux facteurs devient plus simple quand on le dérive ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Pose $u = x^2 + 1$, écris $du$, puis transforme les bornes en $u(0)$ et $u(1)$.
+(b) Pose $u(x) = x$ et $v'(x) = \sin(x)$, puis trouve $u'(x)$ et $v(x)$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $\displaystyle\int_0^1 2x\,(x^2 + 1)^3\,dx = \int_1^2 u^3\,du = \dfrac{15}{4}$.
+:::
+
+::: {.reponse}
+**Réponse (b).** $\displaystyle\int_0^{\pi} x\sin(x)\,dx = \pi$.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à passer en $u$ sans changer les bornes, et à calculer $\left[\dfrac{u^4}{4}\right]_0^1$ : on mélange alors $u$ et $x$. On met tout en $x$ ou tout en $u$, mais on ne mélange pas.
+
+En (b), une autre erreur consiste à prendre $v(x) = \cos(x)$ comme primitive de $\sin(x)$ : on obtient $-\pi$ au lieu de $\pi$. Vérifie toujours une primitive par dérivation.
+:::
+:::
+
+<!-- S.6 — Réponses : (a) 2 ; (b) 1 ; (c) −6 ; (d) 5. -->
+
+::: {.callout-caution .exo title="Exercice|Socle|1|O5"}
+On sait que $\displaystyle\int_0^2 f(x)\,dx = 3$, $\displaystyle\int_2^5 f(x)\,dx = -1$ et $\displaystyle\int_0^2 g(x)\,dx = 4$. Calcule :
+
+(a) $\displaystyle\int_0^5 f(x)\,dx$ ;
+(b) $\displaystyle\int_5^2 f(x)\,dx$ ;
+(c) $\displaystyle\int_0^2 \bigl(2f(x) - 3g(x)\bigr)\,dx$ ;
+(d) $\displaystyle\int_0^2 \bigl(f(x) + 1\bigr)\,dx$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-10 : *Orientation : que signifie inverser les bornes ?*, *Additivité : découper l'accumulation en phases* et *Linéarité : additionner des débits, multiplier une contribution*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Comment découper l'intervalle $[0,\,5]$ en deux intervalles dont on connaît l'intégrale ?
+(b) Que se passe-t-il quand on inverse les bornes d'une intégrale ?
+(c) Peut-on sortir les constantes de l'intégrale et séparer une différence en deux intégrales ?
+(d) Que vaut l'intégrale de la fonction constante $1$ sur $[0,\,2]$ ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Écris $\displaystyle\int_0^5 f(x)\,dx = \int_0^2 f(x)\,dx + \int_2^5 f(x)\,dx$.
+(b) Écris $\displaystyle\int_5^2 f(x)\,dx = -\int_2^5 f(x)\,dx$.
+(c) Écris $2\displaystyle\int_0^2 f(x)\,dx - 3\int_0^2 g(x)\,dx$.
+(d) Sépare en $\displaystyle\int_0^2 f(x)\,dx + \int_0^2 1\,dx$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $3 + (-1) = 2$.
+:::
+
+::: {.reponse}
+**Réponse (b).** $-(-1) = 1$.
+:::
+
+::: {.reponse}
+**Réponse (c).** $2 \cdot 3 - 3 \cdot 4 = -6$.
+:::
+
+::: {.reponse}
+**Réponse (d).** $3 + 2 = 5$.
+:::
+
+## Piège
+
+En (b), une erreur fréquente consiste à garder le signe de $\displaystyle\int_2^5 f(x)\,dx$ : inverser les bornes change le signe.
+
+En (d), une autre erreur consiste à écrire $3 + 1 = 4$ : l'intégrale de la constante $1$ sur $[0,\,2]$ vaut $1 \cdot 2 = 2$, l'aire d'un rectangle de largeur $2$ et de hauteur $1$.
+:::
+:::
+
+<!-- S.7 — QCM. A(x) = 2x − x²/2. Réponses : (a) [0, 2] ; (b) graphe 3 (maximum (2 ; 2), A(4) = 0) ; (c) 0.
+     Graphes candidats (img/figs.py) : 1 = graphe de f (f et A confondues) ; 2 = accumulation toujours croissante ;
+     3 = la bonne ; 4 = −A (signe inversé).
+     Erreurs visées : (a) A croissante là où f est croissante ([2, 4] : faux, f est décroissante partout) ou partout ;
+     (c) aires des deux triangles additionnées en valeur absolue (4), une seule phase (2 ou −2). -->
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Socle|2|O6 · O9"}
+Le graphe ci-dessous est celui de $f(t) = 2 - t$ sur $[0,\,4]$. On note $A(x) = \displaystyle\int_0^x f(t)\,dt$, pour $x \in [0,\,4]$.
+
+![](img/s7-taux.svg){fig-alt="Graphe de f(t) = 2 − t sur l'intervalle de 0 à 4 : une droite décroissante qui part de 2 en t = 0, coupe l'axe horizontal en t = 2 et arrive à −2 en t = 4." width="7cm" fig-align="center"}
+
+::: {.qcm-q data-correct="2"}
+**(a)** Sur quel intervalle la fonction $A$ est-elle croissante ?
+
+::: {.qcm-choix}
+- Sur $[2,\,4]$.
+- Sur $[0,\,2]$.
+- Sur $[0,\,4]$.
+- Sur aucun intervalle, car $f$ est décroissante.
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(b)** Lequel de ces graphes est celui de $A$ ?
+
+![](img/s7-candidats.svg){.fig fig-alt="Quatre graphiques sur l'intervalle de 0 à 4. Graphe 1 : une droite décroissante de 2 en 0 à −2 en 4. Graphe 2 : une courbe croissante qui part de 0 et arrive à 4 en x = 4. Graphe 3 : une parabole tournée vers le bas qui part de 0, atteint son maximum 2 en x = 2 et revient à 0 en x = 4. Graphe 4 : une parabole tournée vers le haut qui part de 0, atteint son minimum −2 en x = 2 et revient à 0 en x = 4." width="12cm" fig-align="center"}
+
+::: {.qcm-choix}
+- Graphe 1.
+- Graphe 2.
+- Graphe 3.
+- Graphe 4.
+:::
+:::
+
+::: {.qcm-q data-correct="1"}
+**(c)** Que vaut $A(4)$ ?
+
+::: {.qcm-choix}
+- $0$
+- $2$
+- $-2$
+- $4$
+:::
+:::
+:::
+
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-10 : *Faire varier la borne : une nouvelle fonction*, *Théorème fondamental : dériver une accumulation* et *Retour à la perfusion : fonction d'accumulation*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Le sens de variation de $A$ dépend-il du signe de $f$, ou du sens de variation de $f$ ?
+(b) Que vaut $A(0)$, et en quel point $A$ passe-t-elle de croissante à décroissante ?
+(c) Quelles aires signées s'additionnent entre $0$ et $4$ ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Rappelle-toi que $A'(x) = f(x)$, puis lis le signe de $f$ sur $[0,\,2]$ et sur $[2,\,4]$.
+(b) Élimine les graphes qui ne valent pas $0$ en $0$, puis ceux qui ne croissent pas sur $[0,\,2]$ et ne décroissent pas sur $[2,\,4]$.
+(c) Calcule l'aire du triangle au-dessus de l'axe sur $[0,\,2]$ et celle du triangle sous l'axe sur $[2,\,4]$.
+
+## Solution
+
+::: {.reponse}
+**Réponse.** (a) Sur $[0,\,2]$. (b) Le graphe 3. (c) $A(4) = 0$.
+:::
+
+::: {.details}
+(a) Par le théorème fondamental, $A'(x) = f(x)$. Or $f(x) \geq 0$ sur $[0,\,2]$ et $f(x) \leq 0$ sur $[2,\,4]$ : $A$ est croissante sur $[0,\,2]$ et décroissante sur $[2,\,4]$.
+
+(b) $A(0) = 0$, ce qui élimine le graphe 1, qui est celui de $f$. $A$ croît puis décroît, avec un maximum en $2$ : le graphe 2 croît partout, et le graphe 4 décroît puis croît. Le graphe 3 convient : $A(2) = \dfrac{2 \cdot 2}{2} = 2$, l'aire du premier triangle.
+
+(c) Le triangle au-dessus de l'axe et celui sous l'axe ont la même aire, $2$ : $A(4) = 2 - 2 = 0$. On le vérifie avec $A(x) = 2x - \dfrac{x^2}{2}$, qui donne $A(4) = 8 - 8 = 0$.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à lire le sens de variation de $f$ au lieu de son signe : $f$ est décroissante partout, mais $A$ croît tant que $f$ est positive.
+
+En (b), une autre erreur consiste à confondre le graphe de $f$ et celui de son accumulation $A$ : $A$ part toujours de $A(0) = 0$.
+
+En (c), une autre erreur consiste à additionner les deux aires sans leur signe, ce qui donne $4$ : la partie sous l'axe compte négativement.
+:::
+:::
+
+<!-- S.8 — Réponses : (a) C(t) = 1 + 4t − t² ; (b) C(3) = 4 mg/L ; (c) ∫_0^3 C'(t) dt = C(3) − C(0) = 3 mg/L : la variation de la
+     concentration entre 0 et 3 h, pas sa valeur en t = 3. -->
+
+::: {.callout-caution .exo title="Exercice|Socle|2|O7 · O8"}
+La concentration sanguine $C(t)$ d'un médicament, en mg/L, varie à la vitesse $C'(t) = 4 - 2t$, en mg/L par heure, pour $t \in [0,\,4]$ en heures. Au départ, $C(0) = 1$ mg/L.
+
+(a) Détermine $C(t)$.
+(b) Calcule $C(3)$.
+(c) Calcule $\displaystyle\int_0^3 C'(t)\,dt$. Pourquoi ce nombre est-il différent de $C(3)$ ?
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-10 : *Une condition initiale choisit une primitive* et *Dériver et intégrer : que retrouve-t-on à l'aller-retour ?*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelles fonctions ont pour dérivée $4 - 2t$, et laquelle vaut $1$ en $t = 0$ ?
+(b) Dans quelle expression faut-il remplacer $t$ par $3$ : celle de $C$ ou celle de $C'$ ?
+(c) L'intégrale d'une vitesse de variation donne-t-elle une valeur, ou une variation ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Écris $C(t) = 4t - t^2 + c$, puis utilise $C(0) = 1$ pour trouver $c$.
+(b) Remplace $t$ par $3$ dans l'expression de $C(t)$ trouvée en (a).
+(c) Calcule $\left[4t - t^2\right]_0^3$, puis compare avec $C(3) - C(0)$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $C(t) = 1 + 4t - t^2$.
+:::
+
+::: {.reponse}
+**Réponse (b).** $C(3) = 4$ mg/L.
+:::
+
+::: {.reponse}
+**Réponse (c).** $\displaystyle\int_0^3 C'(t)\,dt = 3$ mg/L : c'est la variation de la concentration entre $0$ et $3$ heures, et non sa valeur en $t = 3$.
+:::
+
+::: {.details}
+(a) Les primitives de $4 - 2t$ sont les fonctions $4t - t^2 + c$, $c \in \mathbb{R}$. La condition initiale $C(0) = c = 1$ choisit l'une d'entre elles : $C(t) = 1 + 4t - t^2$.
+
+(b) $C(3) = 1 + 12 - 9 = 4$ mg/L.
+
+(c) $\displaystyle\int_0^3 C'(t)\,dt = \left[4t - t^2\right]_0^3 = 3$ mg/L. Par le théorème fondamental, cette intégrale vaut $C(3) - C(0) = 4 - 1$ : dériver puis intégrer redonne la variation, et il faut ajouter la valeur de départ pour retrouver $C(3)$.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à oublier la constante, puis à conclure que $C(3) = 3$ mg/L : sans la condition initiale, on ne connaît la concentration qu'à une constante près.
+
+En (c), une autre erreur consiste à croire que $\displaystyle\int_0^3 C'(t)\,dt$ donne la concentration en $t = 3$ : elle donne de combien la concentration a changé.
+:::
+:::
+
+<!-- S.9 — QCM. Réponses : (a) 6 mg/L ; (b) 4/3.
+     Erreurs visées : (a) pas de division par b − a (36), unité de l'intégrale (mg·h/L), maximum de C (9) ;
+     (b) ordre « bas − haut » (−4/3), une seule courbe intégrée (4 = ∫ 2x, 8/3 = ∫ x²). -->
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Socle|2|O13 · O14"}
+Pour chaque question, coche la bonne réponse.
+
+::: {.qcm-q data-correct="3"}
+**(a)** La concentration d'une substance dans le sang vaut $C(t) = 6t - t^2$, en mg/L, pour $t \in [0,\,6]$ en heures. Quelle est sa valeur moyenne $C_{\mathrm{m}}$ sur $[0,\,6]$ ?
+
+::: {.qcm-choix}
+- $36$ mg/L
+- $6$ mg·h/L
+- $6$ mg/L
+- $9$ mg/L
+:::
+:::
+
+::: {.qcm-q data-correct="4"}
+**(b)** Quelle est l'aire comprise entre les courbes de $f(x) = 2x$ et de $g(x) = x^2$ sur $[0,\,2]$ ?
+
+::: {.qcm-choix}
+- $-\dfrac{4}{3}$
+- $4$
+- $\dfrac{8}{3}$
+- $\dfrac{4}{3}$
+:::
+:::
+:::
+
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-11 : *Valeur moyenne : quelle hauteur pour une aire équivalente ?* et *Aire entre deux courbes*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Par quoi faut-il diviser l'intégrale, et quelle est l'unité d'une valeur moyenne ?
+(b) Laquelle des deux courbes est au-dessus de l'autre sur $[0,\,2]$ ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Calcule $\displaystyle\int_0^6 (6t - t^2)\,dt$, puis divise par la longueur de l'intervalle.
+(b) Compare $f(1)$ et $g(1)$, puis calcule $\displaystyle\int_0^2 \bigl(f(x) - g(x)\bigr)\,dx$ avec l'ordre « haut − bas ».
+
+## Solution
+
+::: {.reponse}
+**Réponse.** (a) $C_{\mathrm{m}} = 6$ mg/L. (b) $\dfrac{4}{3}$.
+:::
+
+::: {.details}
+(a) $\displaystyle\int_0^6 (6t - t^2)\,dt = \left[3t^2 - \dfrac{t^3}{3}\right]_0^6 = 108 - 72 = 36$ mg·h/L, donc $C_{\mathrm{m}} = \dfrac{36}{6 - 0} = 6$ mg/L. L'unité de $C_{\mathrm{m}}$ est celle de $C$, pas celle de l'intégrale.
+
+(b) Sur $[0,\,2]$, $2x - x^2 = x(2 - x) \geq 0$ : la courbe de $f$ est au-dessus. L'aire vaut $\displaystyle\int_0^2 (2x - x^2)\,dx = \left[x^2 - \dfrac{x^3}{3}\right]_0^2 = 4 - \dfrac{8}{3} = \dfrac{4}{3}$.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à oublier de diviser par la longueur de l'intervalle, ce qui donne $36$ : c'est l'intégrale, pas la moyenne. Une autre erreur consiste à donner à $C_{\mathrm{m}}$ l'unité de l'intégrale, les mg·h/L.
+
+En (b), une autre erreur consiste à calculer « bas − haut », ce qui donne $-\dfrac{4}{3}$ : une aire est toujours positive, et l'ordre est « haut − bas ».
+:::
+:::

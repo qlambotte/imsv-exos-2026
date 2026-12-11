@@ -1,0 +1,89 @@
+## Estimer par des rectangles ou des trapèzes {#cle-e1 .smaller}
+<!-- trame: Somme d'effets locaux : mesure × largeur. Rectangles à gauche ou à droite selon le sens de variation ; trapèzes = moyenne des deux à pas constant. Exemple 5, 4, 2 L/min : 9, 6, 7,5 L. -->
+
+Chaque mesure, multipliée par la largeur $\Delta(t)$ de son intervalle, estime une **accumulation locale** ; on les additionne.
+
+. . .
+
+Exemple : un débit mesuré à $5$, $4$ et $2$ L/min en $t = 0$, $1$ et $2$ min. Rectangles à gauche : $5 + 4 = 9$ L ; à droite : $4 + 2 = 6$ L ; trapèzes : $1 \cdot \dfrac{5 + 4}{2} + 1 \cdot \dfrac{4 + 2}{2} = 7{,}5$ L.
+
+. . .
+
+::: {.aretenir .smaller}
+Fonction **décroissante** : les rectangles à gauche surestiment, ceux à droite sous-estiment ; c'est l'inverse pour une fonction croissante. Courbe **convexe** : les trapèzes surestiment ; **concave** : ils sous-estiment.
+:::
+
+## Lire une intégrale définie {#cle-e2 .smaller}
+<!-- trame: Unité = unité de f × unité de t. Aire signée : bilan ; valeur absolue : total. Inverser les bornes change le signe. Exemple 2 L/min pendant 3 min puis −4 L/min pendant 1 min : bilan 2 L, total 10 L. -->
+
+$\displaystyle\int_a^b f(t)\,dt$ a pour unité celle de $f$ multipliée par celle de $t$. Les parties sous l'axe comptent **négativement** : c'est un **bilan signé**.
+
+. . .
+
+Exemple : un débit de $2$ L/min pendant $3$ min, puis de $-4$ L/min pendant $1$ min. Bilan : $6 - 4 = 2$ L ; volume total échangé : $6 + 4 = 10$ L. Et $\displaystyle\int_4^0 q(t)\,dt = -2$ L.
+
+. . .
+
+::: {.aretenir .smaller}
+L'intégrale d'un taux donne de combien la grandeur a **changé**, pas sa valeur finale. Additivité et linéarité permettent de découper l'intervalle et de sortir les constantes.
+:::
+
+## Accumulation et théorème fondamental {#cle-e3 .smaller}
+<!-- trame: A(x) = ∫_a^x f, A' = f : A croît là où f est positive. Deux lectures. Exemple f(t) = 3 − t : A maximale en 3. -->
+
+$$A(x) = \int_a^x f(t)\,dt \implies A'(x) = f(x) \qquad\qquad \int_a^b F'(t)\,dt = F(b) - F(a)$$
+
+. . .
+
+Exemple : $f(t) = 3 - t$ sur $[0,\,5]$. $A$ croît sur $[0,\,3]$, où $f \geq 0$, puis décroît : elle est maximale en $3$, alors que $f$ est maximale en $0$.
+
+. . .
+
+::: {.aretenir .smaller}
+Le **signe** de $f$ donne le sens de variation de $A$, pas le sens de variation de $f$. Dériver puis intégrer redonne une **variation** : pour retrouver la valeur, ajoute la valeur de départ.
+:::
+
+## Primitives et condition initiale {#cle-e4 .smaller}
+<!-- trame: Table : x^n, 1/x, e^x, sin, cos. Intégrale indéfinie = famille, + c ; intégrale définie = nombre. Exemple F' = 4x³, F(0) = 2 : x⁴ + 2. -->
+
+$\displaystyle\int f(x)\,dx = F(x) + c$ est une **famille** de primitives ; $\displaystyle\int_a^b f(x)\,dx = F(b) - F(a)$ est un **nombre**. Toujours **vérifier** une primitive par dérivation.
+
+. . .
+
+Exemple : $F'(x) = 4x^3$ et $F(0) = 2$. Les primitives sont $x^4 + c$, et $F(0) = c = 2$ : $F(x) = x^4 + 2$.
+
+. . .
+
+::: {.aretenir .smaller}
+Une **condition initiale** choisit une primitive dans la famille. Sans elle, on ne connaît la fonction qu'à une constante près.
+:::
+
+## Changement de variable et intégration par parties {#cle-e5 .smaller}
+<!-- trame: Composée dont la dérivée intérieure est en facteur : u, du, bornes u(a), u(b). Produit : u(x) qui se simplifie en dérivant. Exemples sin·cos², x e^{−x}. -->
+
+**Changement de variable** : $\displaystyle\int_0^{\pi} \sin(x)\cos^2(x)\,dx$, avec $u = \cos(x)$, $du = -\sin(x)\,dx$ et les bornes $u(0) = 1$, $u(\pi) = -1$ : $\displaystyle\int_1^{-1} -u^2\,du = \int_{-1}^{1} u^2\,du = \dfrac{2}{3}$.
+
+. . .
+
+**Parties** : $\displaystyle\int x\,e^{-x}\,dx$, avec $u(x) = x$ et $v'(x) = e^{-x}$, donc $v(x) = -e^{-x}$ : $-x\,e^{-x} - \displaystyle\int -e^{-x}\,dx = -x\,e^{-x} - e^{-x} + c$.
+
+. . .
+
+::: {.aretenir .smaller}
+On met tout en $x$ ou tout en $u$, mais on ne mélange pas. Pour les parties, on choisit pour $u(x)$ le facteur qui se **simplifie** en le dérivant.
+:::
+
+## Valeur moyenne et aire entre deux courbes {#cle-e6 .smaller}
+<!-- trame: f_m = intégrale / (b − a), unité de f. Aire = ∫ (haut − bas), on change l'ordre aux croisements. Exemples t² sur [0, 3] : 3 ; entre y = 4 et y = x² : 32/3. -->
+
+$$f_{\mathrm{m}} = \frac{1}{b - a}\int_a^b f(x)\,dx \qquad\qquad \text{aire} = \int_a^b \bigl(\text{haut} - \text{bas}\bigr)\,dx$$
+
+. . .
+
+Exemples : la valeur moyenne de $t^2$ sur $[0,\,3]$ vaut $\dfrac{9}{3} = 3$. L'aire entre $y = 4$ et $y = x^2$ sur $[-2,\,2]$ vaut $\displaystyle\int_{-2}^{2} (4 - x^2)\,dx = \dfrac{32}{3}$.
+
+. . .
+
+::: {.aretenir .smaller}
+La valeur moyenne a l'**unité de $f$**, pas celle de l'intégrale. Une aire est toujours positive : là où les courbes se croisent, on **change l'ordre**.
+:::

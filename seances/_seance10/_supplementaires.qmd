@@ -1,0 +1,661 @@
+<!-- RENFORCEMENT : variations du socle et du transfert (même compétence, entraînement en plus).
+     VERSION 1 (rédigée le 11/12/2026, à valider). Faisable SANS calculatrice ; valeurs différentes du socle.
+     Numéro AUTOMATIQUE (catégorie Renforcement -> R.1, R.2…). Mêmes aides que le socle : Indice 1 (théorie), Indice 2 (question),
+     Indice 3 (étape), chacun avec une ligne par sous-question, puis Solution (Réponse + détails) et Piège.
+     Objectifs : R.1 O1/O11 · R.2 O2/O15 · R.3 O4 · R.4 O5 · R.5 O6/O9 · R.6 O7/O8 · R.7 O10 · R.8 O11 · R.9 O12 · R.10 O13/O14 (O3 : socle seulement).
+     R.1 reprend T.3 ; R.2 reprend S.1 ; R.3 reprend S.2 ; R.4 reprend S.6 ; R.5 reprend S.7 ; R.6 reprend S.8 ; R.7 reprend S.3 et S.4 ;
+     R.8 et R.9 reprennent S.5 ; R.10 reprend S.9. Résultats vérifiés par script (hors dépôt). -->
+
+::: {.callout-note appearance="simple"}
+Ces exercices restent **dans les objectifs** de la séance : à faire une fois le socle et le transfert
+bouclés, en séance ou à la maison.
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|1|O1 · O11"}
+Une population de bactéries croît à la vitesse $r(t) = 300\,e^{t/3}$, en bactéries par heure, où $t$ est le temps en heures. Au temps $t = 0$, elle compte $2000$ bactéries.
+
+(a) Que représente $\displaystyle\int_0^3 r(t)\,dt$ ?
+(b) Calcule cette intégrale.
+(c) Combien de bactéries la population compte-t-elle au temps $t = 3$ ?
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-10 : *Écrire une somme d'accumulations locales* et *Une condition initiale choisit une primitive* ; puis à celle du cours IMSV-11 : *Le facteur de compensation*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Que représente chaque petit produit $r(t)\,\Delta(t)$, et que donne leur somme ?
+(b) Par quel nombre faut-il multiplier $e^{t/3}$ pour que sa dérivée redonne $e^{t/3}$ ?
+(c) La somme obtenue en (b) est-elle déjà le nombre de bactéries au temps $t = 3$ ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Interprète chaque terme $r(t)\,\Delta(t)$ comme un nombre de bactéries apparues pendant un petit intervalle de temps.
+(b) Cherche une primitive de $300\,e^{t/3}$, puis calcule $\left[F(t)\right]_0^3$.
+(c) Ajoute le nombre de bactéries présentes au temps $t = 0$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** C'est le nombre de bactéries apparues entre $t = 0$ et $t = 3$ heures.
+:::
+
+::: {.details}
+Chaque terme $r(t)\,\Delta(t)$ est le petit nombre de bactéries apparues pendant un court intervalle ; l'intégrale additionne ces effets locaux.
+:::
+
+::: {.reponse}
+**Réponse (b).** $\displaystyle\int_0^3 r(t)\,dt = 900\,(e - 1)$ bactéries.
+:::
+
+::: {.details}
+$F(t) = 900\,e^{t/3}$ est une primitive de $r$, car $F'(t) = 900 \cdot \dfrac{1}{3}\,e^{t/3} = 300\,e^{t/3}$. Donc $\left[900\,e^{t/3}\right]_0^3 = 900\,e - 900$.
+:::
+
+::: {.reponse}
+**Réponse (c).** La population compte $2000 + 900\,(e - 1)$ bactéries au temps $t = 3$.
+:::
+
+::: {.details}
+L'intégrale donne la variation de la population, pas sa valeur : on y ajoute la valeur initiale $2000$.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à donner $900\,(e - 1)$ comme nombre de bactéries au temps $t = 3$ : ce nombre est le gain entre $0$ et $3$ heures, et il faut encore ajouter les $2000$ bactéries du départ.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O2 · O15"}
+Une usine rejette un polluant dans une rivière. On mesure toutes les deux heures la vitesse de rejet $r(t)$, en kg par heure, où $t$ est le temps en heures.
+
+| $t$ (heures) | $0$ | $2$ | $4$ | $6$ |
+|:---:|:---:|:---:|:---:|:---:|
+| $r(t)$ (kg/h) | $12$ | $10$ | $6$ | $0$ |
+
+On admet que $r$ est décroissante sur $[0,\,6]$ et que sa courbe est concave.
+
+(a) Estime la masse rejetée entre $0$ et $6$ heures à l'aide de rectangles mesurés à gauche, puis de rectangles mesurés à droite.
+(b) Laquelle de ces deux estimations est une surestimation ? Justifie.
+(c) Estime la même masse par la méthode des trapèzes.
+(d) L'estimation par les trapèzes est-elle une surestimation ou une sous-estimation ? Justifie.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-10 : *Rectangles mesurés à gauche : ici, une surestimation*, *Rectangles mesurés à droite : ici, une sous-estimation* et *Encadrement de la valeur réelle* ; puis à celle du cours IMSV-11 : *Estimer une intégrale via des mesures discrètes*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelle valeur de $r$ choisis-tu pour la hauteur de chaque rectangle, et quelle est sa largeur ?
+(b) Sur un intervalle où $r$ décroît, la hauteur choisie à gauche est-elle plus grande ou plus petite que les valeurs de $r$ sur cet intervalle ?
+(c) Quelle est l'aire d'un trapèze entre deux mesures consécutives ?
+(d) Pour une courbe concave, le segment qui joint deux de ses points est-il au-dessus ou en dessous de la courbe ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Additionne les hauteurs choisies, puis multiplie la somme par la largeur $2$.
+(b) Compare chaque hauteur à gauche aux valeurs de $r$ sur le même intervalle.
+(c) Calcule $A_i = (t_{i+1} - t_i)\,\dfrac{r_i + r_{i+1}}{2}$ pour chacun des trois intervalles, puis additionne.
+(d) Remplace chaque morceau de courbe par le segment qui joint ses extrémités, et compare-le à la courbe.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** À gauche : $56$ kg. À droite : $32$ kg.
+:::
+
+::: {.details}
+À gauche : $2\,(12 + 10 + 6) = 56$. À droite : $2\,(10 + 6 + 0) = 32$.
+:::
+
+::: {.reponse}
+**Réponse (b).** L'estimation à gauche est une surestimation.
+:::
+
+::: {.details}
+Comme $r$ est décroissante, la valeur à l'extrémité gauche de chaque intervalle est la plus grande de l'intervalle : chaque rectangle dépasse la courbe. Par le même raisonnement, l'estimation à droite est une sous-estimation.
+:::
+
+::: {.reponse}
+**Réponse (c).** $44$ kg.
+:::
+
+::: {.details}
+$2 \cdot \dfrac{12 + 10}{2} + 2 \cdot \dfrac{10 + 6}{2} + 2 \cdot \dfrac{6 + 0}{2} = 22 + 16 + 6 = 44$.
+:::
+
+::: {.reponse}
+**Réponse (d).** C'est une sous-estimation.
+:::
+
+::: {.details}
+Comme la courbe est concave, le segment qui joint deux de ses points est en dessous de la courbe : chaque trapèze est sous la courbe. Le résultat est cohérent avec l'encadrement $32 \leq 44 \leq 56$.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à oublier la division par $2$ dans l'aire d'un trapèze, ce qui revient à additionner l'estimation à gauche et celle à droite. Une autre consiste à conclure sur le trapèze à partir du sens de variation de $r$, alors que c'est sa concavité qui décide.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O4"}
+Le débit net d'eau entrant dans un réservoir vaut $q(t) = 4 - 2t$, en L/min, pour $t \in [0,\,5]$ en minutes : un débit négatif correspond à une sortie d'eau.
+
+(a) Quelle est l'unité de $\displaystyle\int_0^5 q(t)\,dt$ ?
+(b) Sans calcul, quel est le signe de $\displaystyle\int_2^5 q(t)\,dt$ ?
+(c) Calcule $\displaystyle\int_0^5 q(t)\,dt$ et interprète ce résultat.
+(d) Quel volume d'eau total a traversé la paroi du réservoir entre $0$ et $5$ minutes, dans un sens ou dans l'autre ?
+(e) Que vaut $\displaystyle\int_5^0 q(t)\,dt$ ?
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-10 : *Anatomie d'une intégrale*, *Aire signée : déplacement net ou distance parcourue ?* et *Orientation : que signifie inverser les bornes ?*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelle est l'unité de $q(t)$, et quelle est l'unité de $dt$ ?
+(b) Quel est le signe de $q(t)$ sur $[2,\,5]$ ?
+(c) Où la droite coupe-t-elle l'axe horizontal, et quelle aire signée obtient-on de chaque côté ?
+(d) Faut-il compter les aires de signe négatif comme des aires négatives ou comme des aires ordinaires ?
+(e) Que se passe-t-il quand on échange les bornes ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Multiplie l'unité de $q$ par l'unité de $t$.
+(b) Détermine le signe de $q(t)$ pour $t > 2$.
+(c) Calcule séparément $\displaystyle\int_0^2 q(t)\,dt$ et $\displaystyle\int_2^5 q(t)\,dt$, puis additionne.
+(d) Additionne les valeurs absolues des deux intégrales de (c).
+(e) Applique la règle d'orientation à ton résultat de (c).
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** L'unité est le litre (L).
+:::
+
+::: {.details}
+On a $\text{L/min} \times \text{min} = \text{L}$.
+:::
+
+::: {.reponse}
+**Réponse (b).** L'intégrale est négative.
+:::
+
+::: {.details}
+Pour $t > 2$, on a $q(t) < 0$ : sur $[2,\,5]$, l'aire signée est sous l'axe horizontal.
+:::
+
+::: {.reponse}
+**Réponse (c).** $\displaystyle\int_0^5 q(t)\,dt = -5$ L : le volume d'eau du réservoir a diminué de $5$ L entre $0$ et $5$ minutes.
+:::
+
+::: {.details}
+$q$ s'annule en $t = 2$. Sur $[0,\,2]$, on gagne $\left[4t - t^2\right]_0^2 = 4$ L ; sur $[2,\,5]$, on obtient $\left[4t - t^2\right]_2^5 = -5 - 4 = -9$ L. Le bilan vaut $4 - 9 = -5$ L.
+:::
+
+::: {.reponse}
+**Réponse (d).** $13$ L.
+:::
+
+::: {.details}
+$4 + |-9| = 13$. Le bilan signé ($-5$ L) n'est pas le volume total qui a traversé la paroi.
+:::
+
+::: {.reponse}
+**Réponse (e).** $\displaystyle\int_5^0 q(t)\,dt = 5$ L.
+:::
+
+::: {.details}
+Inverser les bornes change le signe : $\displaystyle\int_5^0 q(t)\,dt = -\int_0^5 q(t)\,dt = 5$.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à lire le bilan signé comme le volume total échangé : ici $-5$ L et $13$ L décrivent deux choses différentes. Une autre consiste à croire que le signe négatif de l'intégrale signifie que le volume du réservoir est négatif, alors qu'il indique une diminution.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|1|O5"}
+On sait que $\displaystyle\int_0^3 f(x)\,dx = 5$, $\displaystyle\int_3^7 f(x)\,dx = -2$ et $\displaystyle\int_3^7 g(x)\,dx = 4$. Calcule :
+
+(a) $\displaystyle\int_0^7 f(x)\,dx$ ;
+(b) $\displaystyle\int_7^3 f(x)\,dx$ ;
+(c) $\displaystyle\int_3^7 \bigl(3f(x) - 2g(x)\bigr)\,dx$ ;
+(d) $\displaystyle\int_3^7 \bigl(g(x) - 1\bigr)\,dx$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-10 : *Orientation : que signifie inverser les bornes ?*, *Additivité : découper l'accumulation en phases* et *Linéarité : additionner des débits, multiplier une contribution*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) En quelles deux phases peut-on découper $[0,\,7]$ ?
+(b) Que devient une intégrale quand on échange ses bornes ?
+(c) Peut-on sortir un facteur constant et séparer une différence ?
+(d) Quelle est l'intégrale de la constante $1$ sur $[3,\,7]$ ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Écris $\displaystyle\int_0^7 f = \int_0^3 f + \int_3^7 f$.
+(b) Change les bornes et le signe.
+(c) Écris $3\displaystyle\int_3^7 f - 2\int_3^7 g$.
+(d) Sépare en $\displaystyle\int_3^7 g - \int_3^7 1\,dx$ et calcule la seconde intégrale comme l'aire d'un rectangle.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $3$.
+:::
+
+::: {.details}
+$\displaystyle\int_0^7 f = 5 + (-2) = 3$.
+:::
+
+::: {.reponse}
+**Réponse (b).** $2$.
+:::
+
+::: {.details}
+$\displaystyle\int_7^3 f = -\int_3^7 f = 2$.
+:::
+
+::: {.reponse}
+**Réponse (c).** $-14$.
+:::
+
+::: {.details}
+$3 \cdot (-2) - 2 \cdot 4 = -6 - 8 = -14$.
+:::
+
+::: {.reponse}
+**Réponse (d).** $0$.
+:::
+
+::: {.details}
+$\displaystyle\int_3^7 \bigl(g(x) - 1\bigr)\,dx = 4 - \int_3^7 1\,dx = 4 - 4 = 0$, car la constante $1$ sur un intervalle de longueur $4$ donne $4$.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à écrire $\displaystyle\int_3^7 \bigl(g(x) - 1\bigr)\,dx = 4 - 1 = 3$ : la constante $1$ s'intègre elle aussi sur $[3,\,7]$ et vaut $1 \cdot (7 - 3) = 4$.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O6 · O9"}
+Soit $f(t) = (t - 1)(t - 3)$ sur $[0,\,4]$, et $A(x) = \displaystyle\int_0^x f(t)\,dt$ pour $x \in [0,\,4]$.
+
+(a) Étudie le signe de $f$, puis déduis-en, sans calculer $A$, les intervalles sur lesquels $A$ est croissante et ceux sur lesquels elle est décroissante.
+(b) En quelles valeurs de $x$ la fonction $A$ admet-elle un maximum local et un minimum local ?
+(c) Calcule $A(3)$ et explique le résultat par un raisonnement sur les aires.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-10 : *Faire varier la borne : une nouvelle fonction*, *De l'accumulation au taux de variation* et *Théorème fondamental : dériver une accumulation*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelle relation y a-t-il entre $A'(x)$ et $f(x)$ ?
+(b) Que se passe-t-il pour le signe de $A'$ en un point où $f$ change de signe ?
+(c) Quelle aire signée $A(3)$ additionne-t-il, et de quel signe sont ses deux morceaux ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Dresse le tableau de signes du produit $(t - 1)(t - 3)$ sur $[0,\,4]$.
+(b) Repère les points où le signe passe de $+$ à $-$ puis de $-$ à $+$.
+(c) Cherche une primitive de $t^2 - 4t + 3$ et calcule $A(3)$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $A$ est croissante sur $[0,\,1]$ et sur $[3,\,4]$, et décroissante sur $[1,\,3]$.
+:::
+
+::: {.details}
+Le théorème fondamental donne $A'(x) = f(x)$. Or $f(t) > 0$ sur $[0,\,1[$ et sur $]3,\,4]$, et $f(t) < 0$ sur $]1,\,3[$.
+:::
+
+::: {.reponse}
+**Réponse (b).** $A$ admet un maximum local en $x = 1$ et un minimum local en $x = 3$.
+:::
+
+::: {.details}
+$A' = f$ passe de $+$ à $-$ en $1$ et de $-$ à $+$ en $3$.
+:::
+
+::: {.reponse}
+**Réponse (c).** $A(3) = 0$.
+:::
+
+::: {.details}
+Une primitive de $f$ est $t^3/3 - 2t^2 + 3t$, donc $A(3) = 9 - 18 + 9 = 0$. L'aire positive de $[0,\,1]$, qui vaut $A(1) = \dfrac{4}{3}$, est exactement compensée par l'aire négative de $[1,\,3]$, qui vaut $-\dfrac{4}{3}$.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à croire que $A$ est croissante là où $f$ est croissante : $A$ est croissante là où $f$ est positive, quelle que soit la monotonie de $f$.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O7 · O8"}
+La population de levures d'une culture, en millions d'individus, varie à la vitesse $N'(t) = 12\sqrt{t}$, en millions par heure, où $t$ est le temps en heures. Au départ, $N(0) = 50$.
+
+(a) Détermine $N(t)$.
+(b) Calcule $N(4)$.
+(c) Calcule $\displaystyle\int_1^4 N'(t)\,dt$ et interprète ce nombre.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-10 : *Primitive : chercher une fonction dont on connaît la dérivée*, *Une condition initiale choisit une primitive* et *Théorème fondamental : calculer par une primitive*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelle puissance de $t$ faut-il dériver pour obtenir $\sqrt{t} = t^{1/2}$, et quelle constante reste-t-il à déterminer ?
+(b) Que vaut $N(t)$ en $t = 4$ avec la formule trouvée ?
+(c) Quelle différence de valeurs de $N$ cette intégrale calcule-t-elle ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Écris $N(t) = 8\,t^{3/2} + c$, puis utilise $N(0) = 50$.
+(b) Remplace $t$ par $4$ en utilisant $4^{3/2} = 8$.
+(c) Applique $\displaystyle\int_1^4 N'(t)\,dt = \left[N(t)\right]_1^4$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $N(t) = 8\,t^{3/2} + 50$.
+:::
+
+::: {.details}
+Comme $\left(8\,t^{3/2}\right)' = 8 \cdot \dfrac{3}{2}\,t^{1/2} = 12\sqrt{t}$, on a $N(t) = 8\,t^{3/2} + c$. La condition $N(0) = 50$ donne $c = 50$.
+:::
+
+::: {.reponse}
+**Réponse (b).** $N(4) = 114$ millions.
+:::
+
+::: {.details}
+$N(4) = 8 \cdot 8 + 50 = 114$.
+:::
+
+::: {.reponse}
+**Réponse (c).** $\displaystyle\int_1^4 N'(t)\,dt = 56$ millions : c'est la variation de la population entre $t = 1$ et $t = 4$ heures.
+:::
+
+::: {.details}
+$\left[N(t)\right]_1^4 = N(4) - N(1) = 114 - 58 = 56$. Ce nombre ne dépend pas de la constante : elle disparaît dans la différence.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à confondre $N(4) = 114$ avec $\displaystyle\int_1^4 N'(t)\,dt = 56$ : le premier est une valeur de la population, le second une variation entre deux instants.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O10"}
+(a) Pour chacune des intégrales suivantes, indique sans calculer la stratégie qui permet de trouver une primitive : table et linéarité, simplification, changement de variable ou intégration par parties.
+
+$$\int \frac{x^4 - 6x^2}{x^2}\,dx \qquad \int \cos(x)\,\sin^2(x)\,dx \qquad \int (x + 1)\,e^{x}\,dx$$
+
+(b) Détermine $\displaystyle\int \frac{x^4 - 6x^2}{x^2}\,dx$.
+(c) Vérifie par dérivation que $F(x) = x\,e^{x}$ est une primitive de $f(x) = (x + 1)\,e^{x}$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-11 : *Simplifier sans changer le domaine*, *Voir la fonction intérieure et sa dérivée* et *Mobiliser la règle du produit à l'envers*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) L'expression se simplifie-t-elle ? Contient-elle une fonction intérieure accompagnée de sa dérivée ? Est-ce le produit de deux facteurs d'une nature différente ?
+(b) Que devient le quotient une fois le numérateur divisé par $x^2$ ?
+(c) Quelle règle de dérivation s'applique au produit $x\,e^{x}$ ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Examine chaque expression dans l'ordre : quotient, composée, produit.
+(b) Divise chaque terme du numérateur par $x^2$, puis utilise la table et la linéarité.
+(c) Dérive $F$ avec la règle du produit, puis simplifie.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** Première intégrale : simplification, puis table et linéarité. Deuxième : changement de variable. Troisième : intégration par parties.
+:::
+
+::: {.details}
+Dans $\cos(x)\,\sin^2(x)$, la fonction intérieure est $\sin(x)$ et sa dérivée $\cos(x)$ apparaît en facteur. Dans $(x + 1)\,e^{x}$, le facteur $x + 1$ n'est pas la dérivée de l'exposant, et il devient plus simple quand on le dérive.
+:::
+
+::: {.reponse}
+**Réponse (b).** $\displaystyle\int \frac{x^4 - 6x^2}{x^2}\,dx = \frac{x^3}{3} - 6x + c$, avec $c \in \mathbb{R}$.
+:::
+
+::: {.details}
+Pour $x \neq 0$, $\dfrac{x^4 - 6x^2}{x^2} = x^2 - 6$, dont une primitive est $\dfrac{x^3}{3} - 6x$.
+:::
+
+::: {.reponse}
+**Réponse (c).** $F'(x) = (x + 1)\,e^{x}$.
+:::
+
+::: {.details}
+$F'(x) = 1 \cdot e^{x} + x\,e^{x} = (x + 1)\,e^{x} = f(x)$.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à traiter le quotient $\dfrac{x^4 - 6x^2}{x^2}$ comme une composée, alors qu'il suffit de simplifier, et à prendre $(x + 1)\,e^{x}$ pour un cas de changement de variable.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O11"}
+Calcule par un changement de variable, en adaptant les bornes de l'intégrale :
+
+(a) $\displaystyle\int_0^1 x\,e^{x^2}\,dx$ ;
+(b) $\displaystyle\int_0^1 x^2\,(x^3 + 1)^2\,dx$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-11 : *Voir la fonction intérieure et sa dérivée*, *Le facteur de compensation* et *Intégrale définie : comment gérer les bornes ?*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelle est la fonction intérieure, quelle est sa dérivée, et quel facteur manque pour la faire apparaître ?
+(b) Quelle est la fonction intérieure, et par quel nombre faut-il multiplier $x^2$ pour obtenir sa dérivée ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Pose $u = x^2$, écris $du$ et ajoute le facteur de compensation, puis calcule les nouvelles bornes.
+(b) Pose $u = x^3 + 1$, écris $du$ et ajoute le facteur de compensation, puis calcule les nouvelles bornes.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $\dfrac{e - 1}{2}$.
+:::
+
+::: {.details}
+Avec $u = x^2$ et $du = 2x\,dx$, on a $x\,dx = \dfrac{1}{2}\,du$. Les bornes $0$ et $1$ deviennent $u = 0$ et $u = 1$ : $\displaystyle\int_0^1 x\,e^{x^2}\,dx = \frac{1}{2}\int_0^1 e^{u}\,du = \frac{1}{2}\left[e^{u}\right]_0^1 = \frac{e - 1}{2}$.
+:::
+
+::: {.reponse}
+**Réponse (b).** $\dfrac{7}{9}$.
+:::
+
+::: {.details}
+Avec $u = x^3 + 1$ et $du = 3x^2\,dx$, on a $x^2\,dx = \dfrac{1}{3}\,du$. Les bornes $0$ et $1$ deviennent $u = 1$ et $u = 2$ : $\displaystyle\frac{1}{3}\int_1^2 u^2\,du = \frac{1}{3}\left[\frac{u^3}{3}\right]_1^2 = \frac{1}{3}\cdot\frac{7}{3} = \frac{7}{9}$.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à oublier le facteur de compensation, ou à le multiplier au lieu de diviser : ici, $du = 2x\,dx$ est deux fois trop grand, et il faut donc diviser par $2$. Une autre consiste à garder les bornes en $x$ dans une intégrale devenue une intégrale en $u$.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|3|O12"}
+Calcule par parties :
+
+(a) $\displaystyle\int_0^{\pi/2} x \cos(x)\,dx$ ;
+(b) $\displaystyle\int_1^{e} x \ln(x)\,dx$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-11 : *Mobiliser la règle du produit à l'envers*, *Intégration par parties* et *Comparer deux choix : quel produit laisser à intégrer ?*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quel facteur devient plus simple quand on le dérive, et quel facteur sait-on intégrer ?
+(b) Lequel des deux facteurs $x$ et $\ln(x)$ devient plus simple quand on le dérive, et lequel est facile à intégrer ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Pose $u(x) = x$ et $v'(x) = \cos(x)$, puis applique la formule avec les bornes.
+(b) Pose $u(x) = \ln(x)$ et $v'(x) = x$, puis applique la formule avec les bornes.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $\dfrac{\pi}{2} - 1$.
+:::
+
+::: {.details}
+Avec $u(x) = x$ et $v'(x) = \cos(x)$, on a $u'(x) = 1$ et $v(x) = \sin(x)$ :
+$\displaystyle\int_0^{\pi/2} x\cos(x)\,dx = \left[x\sin(x)\right]_0^{\pi/2} - \int_0^{\pi/2} \sin(x)\,dx = \frac{\pi}{2} - \left[-\cos(x)\right]_0^{\pi/2} = \frac{\pi}{2} - 1$.
+:::
+
+::: {.reponse}
+**Réponse (b).** $\dfrac{e^{2} + 1}{4}$.
+:::
+
+::: {.details}
+Avec $u(x) = \ln(x)$ et $v'(x) = x$, on a $u'(x) = \dfrac{1}{x}$ et $v(x) = \dfrac{x^2}{2}$ :
+$\displaystyle\int_1^{e} x\ln(x)\,dx = \left[\frac{x^2}{2}\ln(x)\right]_1^{e} - \int_1^{e} \frac{x}{2}\,dx = \frac{e^2}{2} - \left[\frac{x^2}{4}\right]_1^{e} = \frac{e^2}{2} - \frac{e^2 - 1}{4} = \frac{e^2 + 1}{4}$.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à faire le choix inverse de celui du cours : avec $u(x) = \cos(x)$ et $v'(x) = x$, l'intégrale restante contient $x^2$ et elle est plus compliquée que l'intégrale de départ. Une autre consiste à oublier que le crochet $\left[u(x)\,v(x)\right]_a^b$ porte lui aussi sur les bornes.
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Renforcement|3|O13 · O14"}
+(a) La concentration d'un médicament dans le sang vaut $C(t) = 12t - 3t^2$, en mg/L, pour $t \in [0,\,4]$ en heures. Calcule sa valeur moyenne $C_{\mathrm{m}}$ sur $[0,\,4]$, et interprète ce nombre.
+(b) Soit $f(x) = x + 2$ et $g(x) = x^2$. Détermine les points d'intersection de leurs courbes, puis calcule l'aire comprise entre ces deux courbes.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-11 : *Valeur moyenne : quelle hauteur pour une aire équivalente ?* et *Aire entre deux courbes*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Par quel nombre faut-il diviser l'intégrale pour obtenir une hauteur, et quelle est l'unité de $C_{\mathrm{m}}$ ?
+(b) En quelles abscisses les deux expressions sont-elles égales, et quelle courbe est en haut entre ces abscisses ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Calcule $\displaystyle\int_0^4 C(t)\,dt$, puis divise par $4 - 0$.
+(b) Résous $x + 2 = x^2$, puis intègre « haut $-$ bas » entre les deux solutions.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $C_{\mathrm{m}} = 8$ mg/L : c'est la concentration constante qui donnerait la même exposition cumulée sur $[0,\,4]$.
+:::
+
+::: {.details}
+$\displaystyle\int_0^4 (12t - 3t^2)\,dt = \left[6t^2 - t^3\right]_0^4 = 96 - 64 = 32$ mg·h/L, donc $C_{\mathrm{m}} = \dfrac{32}{4} = 8$ mg/L.
+:::
+
+::: {.reponse}
+**Réponse (b).** Les courbes se coupent en $x = -1$ et en $x = 2$, et l'aire comprise entre elles vaut $\dfrac{9}{2}$.
+:::
+
+::: {.details}
+$x^2 = x + 2 \iff x^2 - x - 2 = 0 \iff (x - 2)(x + 1) = 0$. Sur $[-1,\,2]$, la droite est au-dessus de la parabole (en $x = 0$ : $2 > 0$), donc :
+$\displaystyle\int_{-1}^{2} \bigl(x + 2 - x^2\bigr)\,dx = \left[\frac{x^2}{2} + 2x - \frac{x^3}{3}\right]_{-1}^{2} = \frac{10}{3} - \left(-\frac{7}{6}\right) = \frac{9}{2}$.
+:::
+
+## Piège
+
+Une erreur fréquente consiste à oublier de diviser par la longueur de l'intervalle, et à donner $32$ comme valeur moyenne : l'intégrale a pour unité mg·h/L, tandis que $C_{\mathrm{m}}$ est en mg/L. Pour l'aire, une autre erreur consiste à intégrer « bas $-$ haut » et à obtenir une aire négative.
+:::
+:::

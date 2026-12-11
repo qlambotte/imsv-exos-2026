@@ -1,0 +1,48 @@
+---
+title: "Institutionnalisation — méthode & auto-évaluation"
+subtitle: "Séance 10 · ce qu'on retient"
+---
+
+## Les méthodes qu'on dégage ensemble
+
+À la fin du socle, la confrontation puis la correction de l'exercice S.5 dégagent la méthode pour **choisir et mener un calcul d'intégrale** :
+
+- **choisir** : la table, éventuellement après simplification, un changement de variable pour une composée, ou une intégration par parties pour un produit ;
+- **mener** un changement de variable en transformant aussi les bornes, sans mélanger $u$ et $x$ ;
+- **mener** une intégration par parties en choisissant pour $u(x)$ le facteur qui se simplifie en le dérivant ;
+- **vérifier** la primitive obtenue par dérivation.
+
+En fin de séance, la confrontation puis la correction de l'exercice de transfert T.1 dégagent la méthode pour **calculer une valeur moyenne ou une aire entre deux courbes** :
+
+- **calculer** l'intégrale, puis **diviser** par la longueur de l'intervalle pour la valeur moyenne ;
+- **donner** à la valeur moyenne l'unité de la fonction, et à l'intégrale l'unité de la fonction multipliée par celle de la variable ;
+- **chercher** les croisements des courbes, puis **intégrer** « haut − bas » sur chaque morceau ;
+- **distinguer** l'aire, toujours positive, du bilan signé.
+
+Ces méthodes rejoignent ta **[boîte à outils](../methode.qmd)** : elles resserviront. Tu y
+trouveras aussi trois autres méthodes de la séance 10 : estimer une intégrale à partir de mesures, lire une intégrale définie, et retrouver une grandeur à partir de son taux de variation.
+
+## Auto-évaluation — coche ce que tu sais faire
+
+Sois honnête : c'est pour *toi*, pas pour une note. Les cases suivent les **objectifs** de la séance.
+
+- [ ] **O1** — interpréter globalement une somme d'effets locaux ;
+- [ ] **O2** — estimer une accumulation par des rectangles et justifier une sous-estimation ou une surestimation ;
+- [ ] **O3** — comprendre l'intégrale comme limite de sommes et aire signée ;
+- [ ] **O4** — lire une intégrale définie, son signe, ses bornes et ses unités ; distinguer bilan signé et total des contributions en valeur absolue ;
+- [ ] **O5** — utiliser orientation, additivité et linéarité ;
+- [ ] **O6** — relier le signe d'un taux aux variations de sa fonction d'accumulation ;
+- [ ] **O7** — relier accumulation et primitive ; comprendre la dualité intégrale - dérivée ; expliquer et utiliser les deux lectures du théorème fondamental ;
+- [ ] **O8** — reconnaître une primitive élémentaire, distinguer une primitive d'une intégrale définie et déterminer une constante à partir d'une condition initiale ;
+- [ ] **O9** — associer intuitivement une fonction à son intégrale ;
+- [ ] **O10** — choisir et justifier une stratégie de calcul, puis vérifier une primitive par dérivation ;
+- [ ] **O11** — effectuer une substitution et adapter les bornes de l'intégrale ;
+- [ ] **O12** — intégrer par parties en reconnaissant l'application de la règle du produit ;
+- [ ] **O13** — calculer et interpréter une valeur moyenne ;
+- [ ] **O14** — calculer et interpréter l'aire entre deux courbes ;
+- [ ] **O15** — estimer une intégrale par la méthode des trapèzes.
+
+::: {.callout-important appearance="simple"}
+Tu coches **moins de la moitié** des cases ? Ce n'est pas un échec — c'est le signal d'aller à la
+**remédiation** (une séance chaque semaine pour reprendre les bases).
+:::

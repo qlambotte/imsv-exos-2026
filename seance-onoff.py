@@ -10,6 +10,8 @@ d'affichage dans le tableau d'accueil (« à relire », « en construction »…
     python3 seance-onoff.py 2 statut prête           # efface l'étiquette (redevient « en ligne »)
     python3 seance-onoff.py recap off                # séance récapitulative (non numérotée) : off / on
     python3 seance-onoff.py recap-s1-s4 on           # sa page « Récap S1–S4 », publiée en fin de séance
+    python3 seance-onoff.py recap-s9-s10 on          # sa page « Récap S9–S10 »
+    python3 seance-onoff.py recap-globale on         # sa page « Récap globale » (trois séries mélangées)
 
 Le dossier des slides (slides/seanceNN <-> slides/_seanceNN) suit le même interrupteur :
 une séance hors ligne n'est ni dans le livre ni dans /slides (visible seulement dans /prof/slides).
@@ -57,25 +59,29 @@ GARDER = "--garder-statut" in sys.argv
 args = [a for a in sys.argv[1:] if a != "--garder-statut"]
 if len(args) < 2 or args[1] not in ("off", "on", "statut"):
     sys.exit('Usage : python3 seance-onoff.py <numéro> <on|off|statut> [étiquette] [--garder-statut]')
-if args[0] == "recap-s1-s4":       # page « Récap S1–S4 » : fichier s1-s4.qmd <-> _s1-s4.qmd + ligne de _quarto.yml
+# Pages de la séance récapitulative, publiées à part : fichier X.qmd <-> _X.qmd + ligne de _quarto.yml
+RECAP_PAGES = {"recap-s1-s4": ("s1-s4", "#OFFR14# ", "Récap S1–S4"),
+               "recap-s9-s10": ("s9-s10", "#OFFR910# ", "Récap S9–S10"),
+               "recap-globale": ("globale", "#OFFRG# ", "Récap globale")}
+if args[0] in RECAP_PAGES:
+    nom, MARK, label = RECAP_PAGES[args[0]]
     if args[1] not in ("on", "off"):
-        sys.exit("Usage : python3 seance-onoff.py recap-s1-s4 <on|off>")
+        sys.exit(f"Usage : python3 seance-onoff.py {args[0]} <on|off>")
     d = "seances/recap" if os.path.isdir("seances/recap") else "seances/_recap"
-    p, u = f"{d}/s1-s4.qmd", f"{d}/_s1-s4.qmd"
+    p, u = f"{d}/{nom}.qmd", f"{d}/_{nom}.qmd"
     if args[1] == "on" and os.path.exists(u): os.rename(u, p); print(f"en ligne  : {u} -> {p}")
     if args[1] == "off" and os.path.exists(p): os.rename(p, u); print(f"hors ligne : {p} -> {u}")
-    MARK14 = "#OFFR14# "
     lines = open("_quarto.yml", encoding="utf-8").read().splitlines()
     out = []
     for l in lines:
-        if "seances/recap/s1-s4.qmd" in l:
+        if f"seances/recap/{nom}.qmd" in l:
             if args[1] == "on":
-                l = l.replace(MARK14, "", 1)
-            elif MARK14 not in l:
-                l = l.replace("- seances/recap/s1-s4.qmd", MARK14 + "- seances/recap/s1-s4.qmd", 1)
+                l = l.replace(MARK, "", 1)
+            elif MARK not in l:
+                l = l.replace(f"- seances/recap/{nom}.qmd", MARK + f"- seances/recap/{nom}.qmd", 1)
         out.append(l)
     open("_quarto.yml", "w", encoding="utf-8").write("\n".join(out) + "\n")
-    print(f"_quarto.yml : page Récap S1–S4 {'réactivée' if args[1] == 'on' else 'commentée (hors ligne)'}.")
+    print(f"_quarto.yml : page {label} {'réactivée' if args[1] == 'on' else 'commentée (hors ligne)'}.")
     print("→ lance maintenant : quarto render  (ou ./deploy.sh tout)")
     sys.exit(0)
 

@@ -1,0 +1,895 @@
+---
+title: "Remédiation IMSV"
+subtitle: "Thème : Intégrales (séance 10) · annexe (solutions rédigées)"
+description: "Questions de réserve, énoncés et solutions des exercices de renforcement, du socle et du transfert (séance 10)"
+author: "Quentin Lambotte · FMPB · UMONS"
+lang: fr
+format:
+  revealjs:
+    theme: [default, ../seance01/theme.scss]
+    slide-number: c/t
+    show-slide-number: all
+    width: 1280
+    height: 800
+    margin: 0.06
+    center: false
+    transition: fade
+    transition-speed: fast
+    hash: true
+    history: false
+    html-math-method: katex
+    embed-resources: true
+    fig-align: center
+    menu:
+      side: right
+    include-after-body: ../seance01/annotate.html
+---
+
+# Questions de réserve {.divider background-color="#14304a"}
+
+<style>
+.qrow{display:flex;gap:.8em;border-bottom:1px solid #e5e9ef;padding:.28em .2em;font-size:.6em;line-height:1.35;align-items:flex-start}
+.qrow .qans{flex:0 0 36%;font-weight:600}
+.qrow .qwhy{flex:1 1 auto}
+.qrow .qans p,.qrow .qwhy p{margin:0}
+.qrow.ok{background:#f2f7ff}
+.qrow.ok .qans::before{content:"✓ ";color:#276a2e;font-weight:700}
+.qstem{font-size:.78em}
+.qflex{display:flex;gap:1em;align-items:center}
+.qflex img{max-width:330px;max-height:230px;width:auto;height:auto}
+.reveal table.deroule a{font-weight:600}
+.et-box{display:flex;flex-direction:column;align-items:center;gap:.5em;padding:.6em 1.4em;background:#f2f7ff;border:1px solid #dbe7fb;border-radius:.6em}
+.et-timer{margin-top:.8em;display:flex;justify-content:center}
+@keyframes et-pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.back{margin-top:.5em}
+.qfoot{display:flex;gap:1.2em;align-items:center;margin-top:.45em;font-size:.55em}
+.qfoot .back-btn{font-size:1em}
+.qfoot .muted{color:#5a6b7b}
+.back-btn{display:inline-block;font-size:.5em;font-weight:600;padding:.3em .8em;border:1.5px solid #1f5fbf;border-radius:.5em;color:#1f5fbf;background:#fff}
+.back-btn:hover{background:#1f5fbf;color:#fff;text-decoration:none!important}
+.exo-foot{margin-top:.8em;font-size:.55em}
+.sol{font-size:.8em}
+.sol.long{font-size:.68em}
+.sol.xlong{font-size:.6em}
+.tv table{margin:.3em auto;border-collapse:collapse;font-size:.8em}
+.tv th,.tv td{border:1px solid #cfd8e3;padding:.22em .9em;text-align:center}
+.tv th{background:#f4f7fa;color:#14304a}
+.tv .f{color:#b5381f;font-weight:700}
+.sit table{font-size:.72em;margin:.3em auto;border-collapse:collapse}
+.sit th,.sit td{border:1px solid #cfd8e3;padding:.25em .7em}
+.sit th{background:#f4f7fa;color:#14304a}
+.sit .f{color:#b5381f;font-weight:700}
+.promesse{border:2px solid #1f5fbf;border-radius:14px;background:#f2f7ff;padding:.6em 1em;text-align:center;font-size:1.05em;margin:.5em 0}
+.xs { font-size: .7em; }
+.fig{display:block;margin:.3em auto;max-height:340px;width:auto}
+</style>
+<style>
+.cle-cols{display:flex;gap:1.2em;align-items:center}
+.reveal .columns{align-items:center}
+</style>
+
+## Réserve A1 · Distance ou déplacement {#q-RA1}
+
+::: {.qstem}
+Un mobile a pour vitesse $v(t) = 2t - 4$, en m/s, pour $t \in [0,\,4]$ en secondes. Quelle distance parcourt-il entre $0$ et $4$ secondes ?
+:::
+
+::::: {.qrow .ok}
+::: qans
+$8$ m
+:::
+::: qwhy
+$v$ change de signe en $2$ : $\displaystyle\int_0^4 |v(t)|\,dt = 4 + 4 = 8$ m.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$0$ m
+:::
+::: qwhy
+C'est le déplacement net, $\displaystyle\int_0^4 v(t)\,dt$ : les deux phases se compensent.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$4$ m
+:::
+::: qwhy
+Une seule des deux phases a été comptée.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$16$ m
+:::
+::: qwhy
+On a multiplié la vitesse finale $v(4) = 4$ m/s par la durée.
+:::
+:::::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="01-remediation.html#/ex-e-S2">S.2 (e)</a> · <a href="01-remediation.html#/ex-e-R3">R.3</a></span></div>
+
+## Réserve B1 · Un logarithme par changement de variable {#q-RB1}
+
+::: {.qstem}
+Que vaut $\displaystyle\int_0^1 \dfrac{2x}{x^2 + 1}\,dx$ ?
+:::
+
+::::: {.qrow .ok}
+::: qans
+$\ln(2)$
+:::
+::: qwhy
+Avec $u = x^2 + 1$, $du = 2x\,dx$ et les bornes deviennent $1$ et $2$ : $\left[\ln(u)\right]_1^2 = \ln(2)$.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$\dfrac{1}{2}\ln(2)$
+:::
+::: qwhy
+Un facteur de compensation a été ajouté à tort : $2x\,dx$ vaut exactement $du$.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$2\ln(2)$
+:::
+::: qwhy
+Le facteur $2$ a été compté deux fois.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$\dfrac{1}{2}$
+:::
+::: qwhy
+On a pris $-\dfrac{1}{u}$ comme primitive de $\dfrac{1}{u}$ : c'est une primitive de $\dfrac{1}{u^2}$. La table donne $\ln(|u|)$.
+:::
+:::::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="01-remediation.html#/ex-e-S5">S.5 (a)</a> · <a href="01-remediation.html#/ex-e-R8">R.8</a></span></div>
+
+## Réserve B2 · Intégration par parties : le calcul {#q-RB2}
+
+::: {.qstem}
+Que vaut $\displaystyle\int_0^1 (2x + 1)\,e^{x}\,dx$ ?
+:::
+
+::::: {.qrow .ok}
+::: qans
+$e + 1$
+:::
+::: qwhy
+Avec $u(x) = 2x + 1$ et $v'(x) = e^{x}$ : $\left[(2x + 1)\,e^{x}\right]_0^1 - \displaystyle\int_0^1 2e^{x}\,dx = (3e - 1) - 2(e - 1) = e + 1$.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$5e - 3$
+:::
+::: qwhy
+Le signe moins de l'intégration par parties a été oublié.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$3e - 1$
+:::
+::: qwhy
+Seul le terme $\left[(2x + 1)\,e^{x}\right]_0^1$ a été calculé, sans l'intégrale restante.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$2e$
+:::
+::: qwhy
+On a pris $u'(x) = 1$ au lieu de $2$.
+:::
+:::::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="01-remediation.html#/ex-e-S5">S.5 (b)</a> · <a href="01-remediation.html#/ex-e-R9">R.9</a></span></div>
+
+# Solutions des exercices {.divider background-color="#14304a"}
+
+## Énoncé R.1 (séance 10) <span class="obj">O1</span> {#st-e-R1 .smaller}
+
+Une population de bactéries croît à la vitesse $r(t) = 300\,e^{t/3}$, en bactéries par heure, où $t$ est le temps en heures. Au temps $t = 0$, elle compte $2000$ bactéries.
+
+\(a) Que représente $\displaystyle\int_0^3 r(t)\,dt$ ?
+
+\(b) Calcule cette intégrale.
+
+\(c) Combien de bactéries la population compte-t-elle au temps $t = 3$ ?
+
+## Solution R.1 (séance 10) {#sol-e-R1}
+
+::: {.sol .long}
+\(a) C'est le nombre de bactéries apparues entre $t = 0$ et $t = 3$ heures.
+
+Chaque terme $r(t)\,\Delta(t)$ est le petit nombre de bactéries apparues pendant un court intervalle ; l'intégrale additionne ces effets locaux.
+
+\(b) $\displaystyle\int_0^3 r(t)\,dt = 900\,(e - 1)$ bactéries.
+
+$F(t) = 900\,e^{t/3}$ est une primitive de $r$, car $F'(t) = 900 \cdot \dfrac{1}{3}\,e^{t/3} = 300\,e^{t/3}$. Donc $\left[900\,e^{t/3}\right]_0^3 = 900\,e - 900$.
+
+\(c) La population compte $2000 + 900\,(e - 1)$ bactéries au temps $t = 3$.
+
+L'intégrale donne la variation de la population, pas sa valeur : on y ajoute la valeur initiale $2000$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé R.2 (séance 10) <span class="obj">O2 · O15</span> {#st-e-R2 .smaller}
+
+Une usine rejette un polluant dans une rivière. On mesure toutes les deux heures la vitesse de rejet $r(t)$, en kg par heure, où $t$ est le temps en heures.
+
+| $t$ (heures) | $0$ | $2$ | $4$ | $6$ |
+|:---:|:---:|:---:|:---:|:---:|
+| $r(t)$ (kg/h) | $12$ | $10$ | $6$ | $0$ |
+
+On admet que $r$ est décroissante sur $[0,\,6]$ et que sa courbe est concave.
+
+\(a) Estime la masse rejetée entre $0$ et $6$ heures à l'aide de rectangles mesurés à gauche, puis de rectangles mesurés à droite.
+
+\(b) Laquelle de ces deux estimations est une surestimation ? Justifie.
+
+\(c) Estime la même masse par la méthode des trapèzes.
+
+\(d) L'estimation par les trapèzes est-elle une surestimation ou une sous-estimation ? Justifie.
+
+## Solution R.2 (séance 10) {#sol-e-R2}
+
+::: {.sol .long}
+\(a) À gauche : $56$ kg. À droite : $32$ kg.
+
+À gauche : $2\,(12 + 10 + 6) = 56$. À droite : $2\,(10 + 6 + 0) = 32$.
+
+\(b) L'estimation à gauche est une surestimation.
+
+Comme $r$ est décroissante, la valeur à l'extrémité gauche de chaque intervalle est la plus grande de l'intervalle : chaque rectangle dépasse la courbe. Par le même raisonnement, l'estimation à droite est une sous-estimation.
+
+\(c) $44$ kg.
+
+$2 \cdot \dfrac{12 + 10}{2} + 2 \cdot \dfrac{10 + 6}{2} + 2 \cdot \dfrac{6 + 0}{2} = 22 + 16 + 6 = 44$.
+
+\(d) C'est une sous-estimation.
+
+Comme la courbe est concave, le segment qui joint deux de ses points est en dessous de la courbe : chaque trapèze est sous la courbe. Le résultat est cohérent avec l'encadrement $32 \leq 44 \leq 56$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé R.3 (séance 10) <span class="obj">O4</span> {#st-e-R3 .smaller}
+
+Le débit net d'eau entrant dans un réservoir vaut $q(t) = 4 - 2t$, en L/min, pour $t \in [0,\,5]$ en minutes : un débit négatif correspond à une sortie d'eau.
+
+\(a) Quelle est l'unité de $\displaystyle\int_0^5 q(t)\,dt$ ?
+
+\(b) Sans calcul, quel est le signe de $\displaystyle\int_2^5 q(t)\,dt$ ?
+
+\(c) Calcule $\displaystyle\int_0^5 q(t)\,dt$ et interprète ce résultat.
+
+\(d) Quel volume d'eau total a traversé la paroi du réservoir entre $0$ et $5$ minutes, dans un sens ou dans l'autre ?
+
+\(e) Que vaut $\displaystyle\int_5^0 q(t)\,dt$ ?
+
+## Solution R.3 (séance 10) {#sol-e-R3}
+
+::: {.sol .long}
+\(a) L'unité est le litre (L).
+
+On a $\text{L/min} \times \text{min} = \text{L}$.
+
+\(b) L'intégrale est négative.
+
+Pour $t > 2$, on a $q(t) < 0$ : sur $[2,\,5]$, l'aire signée est sous l'axe horizontal.
+
+\(c) $\displaystyle\int_0^5 q(t)\,dt = -5$ L : le volume d'eau du réservoir a diminué de $5$ L entre $0$ et $5$ minutes.
+
+$q$ s'annule en $t = 2$. Sur $[0,\,2]$, on gagne $\left[4t - t^2\right]_0^2 = 4$ L ; sur $[2,\,5]$, on obtient $\left[4t - t^2\right]_2^5 = -5 - 4 = -9$ L. Le bilan vaut $4 - 9 = -5$ L.
+
+\(d) $13$ L.
+
+$4 + |-9| = 13$. Le bilan signé ($-5$ L) n'est pas le volume total qui a traversé la paroi.
+
+\(e) $\displaystyle\int_5^0 q(t)\,dt = 5$ L.
+
+Inverser les bornes change le signe : $\displaystyle\int_5^0 q(t)\,dt = -\int_0^5 q(t)\,dt = 5$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé R.4 (séance 10) <span class="obj">O5</span> {#st-e-R4 .smaller}
+
+On sait que $\displaystyle\int_0^3 f(x)\,dx = 5$, $\displaystyle\int_3^7 f(x)\,dx = -2$ et $\displaystyle\int_3^7 g(x)\,dx = 4$. Calcule :
+
+\(a) $\displaystyle\int_0^7 f(x)\,dx$ ;
+
+\(b) $\displaystyle\int_7^3 f(x)\,dx$ ;
+
+\(c) $\displaystyle\int_3^7 \bigl(3f(x) - 2g(x)\bigr)\,dx$ ;
+
+\(d) $\displaystyle\int_3^7 \bigl(g(x) - 1\bigr)\,dx$.
+
+## Solution R.4 (séance 10) {#sol-e-R4}
+
+::: {.sol}
+\(a) $3$.
+
+$\displaystyle\int_0^7 f = 5 + (-2) = 3$.
+
+\(b) $2$.
+
+$\displaystyle\int_7^3 f = -\int_3^7 f = 2$.
+
+\(c) $-14$.
+
+$3 \cdot (-2) - 2 \cdot 4 = -6 - 8 = -14$.
+
+\(d) $0$.
+
+$\displaystyle\int_3^7 \bigl(g(x) - 1\bigr)\,dx = 4 - \int_3^7 1\,dx = 4 - 4 = 0$, car la constante $1$ sur un intervalle de longueur $4$ donne $4$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé R.5 (séance 10) <span class="obj">O6 · O9</span> {#st-e-R5 .smaller}
+
+Soit $f(t) = (t - 1)(t - 3)$ sur $[0,\,4]$, et $A(x) = \displaystyle\int_0^x f(t)\,dt$ pour $x \in [0,\,4]$.
+
+\(a) Étudie le signe de $f$, puis déduis-en, sans calculer $A$, les intervalles sur lesquels $A$ est croissante et ceux sur lesquels elle est décroissante.
+
+\(b) En quelles valeurs de $x$ la fonction $A$ admet-elle un maximum local et un minimum local ?
+
+\(c) Calcule $A(3)$ et explique le résultat par un raisonnement sur les aires.
+
+## Solution R.5 (séance 10) {#sol-e-R5}
+
+::: {.sol .long}
+\(a) $A$ est croissante sur $[0,\,1]$ et sur $[3,\,4]$, et décroissante sur $[1,\,3]$.
+
+Le théorème fondamental donne $A'(x) = f(x)$. Or $f(t) > 0$ sur $[0,\,1[$ et sur $]3,\,4]$, et $f(t) < 0$ sur $]1,\,3[$.
+
+\(b) $A$ admet un maximum local en $x = 1$ et un minimum local en $x = 3$.
+
+$A' = f$ passe de $+$ à $-$ en $1$ et de $-$ à $+$ en $3$.
+
+\(c) $A(3) = 0$.
+
+Une primitive de $f$ est $t^3/3 - 2t^2 + 3t$, donc $A(3) = 9 - 18 + 9 = 0$. L'aire positive de $[0,\,1]$, qui vaut $A(1) = \dfrac{4}{3}$, est exactement compensée par l'aire négative de $[1,\,3]$, qui vaut $-\dfrac{4}{3}$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé R.6 (séance 10) <span class="obj">O7 · O8</span> {#st-e-R6 .smaller}
+
+La population de levures d'une culture, en millions d'individus, varie à la vitesse $N'(t) = 12\sqrt{t}$, en millions par heure, où $t$ est le temps en heures. Au départ, $N(0) = 50$.
+
+\(a) Détermine $N(t)$.
+
+\(b) Calcule $N(4)$.
+
+\(c) Calcule $\displaystyle\int_1^4 N'(t)\,dt$ et interprète ce nombre.
+
+## Solution R.6 (séance 10) {#sol-e-R6}
+
+::: {.sol}
+\(a) $N(t) = 8\,t^{3/2} + 50$.
+
+Comme $\left(8\,t^{3/2}\right)' = 8 \cdot \dfrac{3}{2}\,t^{1/2} = 12\sqrt{t}$, on a $N(t) = 8\,t^{3/2} + c$. La condition $N(0) = 50$ donne $c = 50$.
+
+\(b) $N(4) = 114$ millions.
+
+$N(4) = 8 \cdot 8 + 50 = 114$.
+
+\(c) $\displaystyle\int_1^4 N'(t)\,dt = 56$ millions : c'est la variation de la population entre $t = 1$ et $t = 4$ heures.
+
+$\left[N(t)\right]_1^4 = N(4) - N(1) = 114 - 58 = 56$. Ce nombre ne dépend pas de la constante : elle disparaît dans la différence.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé R.7 (séance 10) <span class="obj">O10</span> {#st-e-R7 .smaller}
+
+\(a) Pour chacune des intégrales suivantes, indique sans calculer la stratégie qui permet de trouver une primitive : table et linéarité, simplification, changement de variable ou intégration par parties.
+
+$$\int \frac{x^4 - 6x^2}{x^2}\,dx \qquad \int \cos(x)\,\sin^2(x)\,dx \qquad \int (x + 1)\,e^{x}\,dx$$
+
+\(b) Détermine $\displaystyle\int \frac{x^4 - 6x^2}{x^2}\,dx$.
+
+\(c) Vérifie par dérivation que $F(x) = x\,e^{x}$ est une primitive de $f(x) = (x + 1)\,e^{x}$.
+
+## Solution R.7 (séance 10) {#sol-e-R7}
+
+::: {.sol .long}
+\(a) Première intégrale : simplification, puis table et linéarité. Deuxième : changement de variable. Troisième : intégration par parties.
+
+Dans $\cos(x)\,\sin^2(x)$, la fonction intérieure est $\sin(x)$ et sa dérivée $\cos(x)$ apparaît en facteur. Dans $(x + 1)\,e^{x}$, le facteur $x + 1$ n'est pas la dérivée de l'exposant, et il devient plus simple quand on le dérive.
+
+\(b) $\displaystyle\int \frac{x^4 - 6x^2}{x^2}\,dx = \frac{x^3}{3} - 6x + c$, avec $c \in \mathbb{R}$.
+
+Pour $x \neq 0$, $\dfrac{x^4 - 6x^2}{x^2} = x^2 - 6$, dont une primitive est $\dfrac{x^3}{3} - 6x$.
+
+\(c) $F'(x) = (x + 1)\,e^{x}$.
+
+$F'(x) = 1 \cdot e^{x} + x\,e^{x} = (x + 1)\,e^{x} = f(x)$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé R.8 (séance 10) <span class="obj">O11</span> {#st-e-R8 .smaller}
+
+Calcule par un changement de variable, en adaptant les bornes de l'intégrale :
+
+\(a) $\displaystyle\int_0^1 x\,e^{x^2}\,dx$ ;
+
+\(b) $\displaystyle\int_0^1 x^2\,(x^3 + 1)^2\,dx$.
+
+## Solution R.8 (séance 10) {#sol-e-R8}
+
+::: {.sol}
+\(a) $\dfrac{e - 1}{2}$.
+
+Avec $u = x^2$ et $du = 2x\,dx$, on a $x\,dx = \dfrac{1}{2}\,du$. Les bornes $0$ et $1$ deviennent $u = 0$ et $u = 1$ : $\displaystyle\int_0^1 x\,e^{x^2}\,dx = \frac{1}{2}\int_0^1 e^{u}\,du = \frac{1}{2}\left[e^{u}\right]_0^1 = \frac{e - 1}{2}$.
+
+\(b) $\dfrac{7}{9}$.
+
+Avec $u = x^3 + 1$ et $du = 3x^2\,dx$, on a $x^2\,dx = \dfrac{1}{3}\,du$. Les bornes $0$ et $1$ deviennent $u = 1$ et $u = 2$ : $\displaystyle\frac{1}{3}\int_1^2 u^2\,du = \frac{1}{3}\left[\frac{u^3}{3}\right]_1^2 = \frac{1}{3}\cdot\frac{7}{3} = \frac{7}{9}$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé R.9 (séance 10) <span class="obj">O12</span> {#st-e-R9 .smaller}
+
+Calcule par parties :
+
+\(a) $\displaystyle\int_0^{\pi/2} x \cos(x)\,dx$ ;
+
+\(b) $\displaystyle\int_1^{e} x \ln(x)\,dx$.
+
+## Solution R.9 (séance 10) {#sol-e-R9}
+
+::: {.sol .long}
+\(a) $\dfrac{\pi}{2} - 1$.
+
+Avec $u(x) = x$ et $v'(x) = \cos(x)$, on a $u'(x) = 1$ et $v(x) = \sin(x)$ :
+$\displaystyle\int_0^{\pi/2} x\cos(x)\,dx = \left[x\sin(x)\right]_0^{\pi/2} - \int_0^{\pi/2} \sin(x)\,dx = \frac{\pi}{2} - \left[-\cos(x)\right]_0^{\pi/2} = \frac{\pi}{2} - 1$.
+
+\(b) $\dfrac{e^{2} + 1}{4}$.
+
+Avec $u(x) = \ln(x)$ et $v'(x) = x$, on a $u'(x) = \dfrac{1}{x}$ et $v(x) = \dfrac{x^2}{2}$ :
+$\displaystyle\int_1^{e} x\ln(x)\,dx = \left[\frac{x^2}{2}\ln(x)\right]_1^{e} - \int_1^{e} \frac{x}{2}\,dx = \frac{e^2}{2} - \left[\frac{x^2}{4}\right]_1^{e} = \frac{e^2}{2} - \frac{e^2 - 1}{4} = \frac{e^2 + 1}{4}$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé R.10 (séance 10) <span class="obj">O13 · O14</span> {#st-e-R10 .smaller}
+
+\(a) La concentration d'un médicament dans le sang vaut $C(t) = 12t - 3t^2$, en mg/L, pour $t \in [0,\,4]$ en heures. Calcule sa valeur moyenne $C_{\mathrm{m}}$ sur $[0,\,4]$, et interprète ce nombre.
+
+\(b) Soit $f(x) = x + 2$ et $g(x) = x^2$. Détermine les points d'intersection de leurs courbes, puis calcule l'aire comprise entre ces deux courbes.
+
+## Solution R.10 (séance 10) {#sol-e-R10}
+
+::: {.sol .long}
+\(a) $C_{\mathrm{m}} = 8$ mg/L : c'est la concentration constante qui donnerait la même exposition cumulée sur $[0,\,4]$.
+
+$\displaystyle\int_0^4 (12t - 3t^2)\,dt = \left[6t^2 - t^3\right]_0^4 = 96 - 64 = 32$ mg·h/L, donc $C_{\mathrm{m}} = \dfrac{32}{4} = 8$ mg/L.
+
+\(b) Les courbes se coupent en $x = -1$ et en $x = 2$, et l'aire comprise entre elles vaut $\dfrac{9}{2}$.
+
+$x^2 = x + 2 \iff x^2 - x - 2 = 0 \iff (x - 2)(x + 1) = 0$. Sur $[-1,\,2]$, la droite est au-dessus de la parabole (en $x = 0$ : $2 > 0$), donc :
+$\displaystyle\int_{-1}^{2} \bigl(x + 2 - x^2\bigr)\,dx = \left[\frac{x^2}{2} + 2x - \frac{x^3}{3}\right]_{-1}^{2} = \frac{10}{3} - \left(-\frac{7}{6}\right) = \frac{9}{2}$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé S.1 (séance 10, socle) <span class="obj">O2 · O15</span> {#st-e-S1 .smaller}
+
+Dans une jeune forêt, on mesure tous les cinq ans la vitesse $r(t)$ à laquelle la biomasse s'accumule, en tonnes par hectare et par an, où $t$ est le temps en années.
+
+| $t$ (années) | $0$ | $5$ | $10$ | $15$ | $20$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| $r(t)$ (t/ha par an) | $10$ | $8$ | $6$ | $5$ | $4$ |
+
+On admet que $r$ est décroissante sur $[0,\,20]$ et que sa courbe est convexe.
+
+\(a) Estime la biomasse accumulée entre $0$ et $20$ ans à l'aide de rectangles mesurés à gauche, puis de rectangles mesurés à droite.
+
+\(b) Laquelle de ces deux estimations est une surestimation ? Justifie.
+
+\(c) Estime la même biomasse par la méthode des trapèzes.
+
+\(d) L'estimation par les trapèzes est-elle une surestimation ou une sous-estimation ? Justifie.
+
+## Solution S.1 (séance 10, socle) {#sol-e-S1}
+
+::: {.sol .xlong}
+\(a) À gauche : $145$ t/ha. À droite : $115$ t/ha.
+
+\(b) L'estimation à gauche, $145$ t/ha, est une surestimation.
+
+\(c) $130$ t/ha.
+
+\(d) C'est une surestimation.
+
+\(a) À gauche, $5 \cdot (10 + 8 + 6 + 5) = 5 \cdot 29 = 145$ t/ha. À droite, $5 \cdot (8 + 6 + 5 + 4) = 5 \cdot 23 = 115$ t/ha. L'unité est celle de $r(t) \cdot \Delta(t)$ : des t/ha par an multipliées par des années donnent des t/ha.
+
+\(b) Comme $r$ est décroissante, sa valeur au début de chaque intervalle est la plus grande de l'intervalle : chaque rectangle mesuré à gauche dépasse la courbe. À l'inverse, chaque rectangle mesuré à droite reste sous la courbe. La biomasse accumulée est donc comprise entre $115$ et $145$ t/ha.
+
+\(c) $A_1 = 5 \cdot \dfrac{10 + 8}{2} = 45$, $A_2 = 5 \cdot \dfrac{8 + 6}{2} = 35$, $A_3 = 5 \cdot \dfrac{6 + 5}{2} = 27{,}5$ et $A_4 = 5 \cdot \dfrac{5 + 4}{2} = 22{,}5$, soit $130$ t/ha. On retrouve la moyenne des deux estimations de (a).
+
+\(d) Comme la courbe de $r$ est convexe, le segment qui joint deux de ses points est au-dessus de la courbe : chaque trapèze contient un peu plus que l'aire sous la courbe, et $130$ t/ha est une surestimation.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé S.2 (séance 10, socle) <span class="obj">O3 · O4</span> {#st-e-S2 .smaller}
+
+Le graphe ci-dessous représente le débit net $q(t)$ d'eau entrant dans un bassin, en L/min, pour $t \in [0,\,6]$ en minutes : un débit négatif correspond à une sortie d'eau. Pour chaque question, coche la bonne réponse.
+
+![](img/s2-debit.svg){.fig fig-alt="Graphe du débit q(t), affine par morceaux : il descend en ligne droite de 4 en t = 0 à 0 en t = 2, puis de 0 à −2 en t = 4, et reste constant à −2 jusqu'en t = 6."}
+
+**(a)** Quelle est l'unité de $\displaystyle\int_0^6 q(t)\,dt$ ?
+
+**A.** L/min · **B.** L · **C.** L·min · **D.** min
+
+**(b)** Sans calcul, quel est le signe de $\displaystyle\int_2^6 q(t)\,dt$ ?
+
+**A.** Positif. · **B.** Négatif. · **C.** Nul. · **D.** On ne peut pas le savoir sans connaître une primitive de $q$.
+
+**(c)** Que vaut $\displaystyle\int_0^6 q(t)\,dt$ ?
+
+**A.** $10$ L · **B.** $2$ L · **C.** $-2$ L · **D.** $-6$ L
+
+**(d)** Que signifie ce résultat ?
+
+**A.** Le volume d'eau du bassin a diminué de $2$ L entre $0$ et $6$ minutes. · **B.** Le bassin contient $2$ L d'eau après $6$ minutes. · **C.** $2$ L d'eau ont traversé la paroi du bassin entre $0$ et $6$ minutes. · **D.** Le débit vaut $-2$ L/min pendant les $6$ minutes.
+
+**(e)** Quel volume d'eau total a traversé la paroi du bassin entre $0$ et $6$ minutes, dans un sens ou dans l'autre ?
+
+**A.** $2$ L · **B.** $6$ L · **C.** $8$ L · **D.** $10$ L
+
+**(f)** Que vaut $\displaystyle\int_6^0 q(t)\,dt$ ?
+
+**A.** $-2$ L · **B.** $2$ L · **C.** $10$ L · **D.** $0$ L
+
+## Solution S.2 (séance 10, socle) {#sol-e-S2}
+
+::: {.sol .xlong}
+\(a) L. (b) Négatif. (c) $-2$ L. (d) Le volume d'eau du bassin a diminué de $2$ L entre $0$ et $6$ minutes. (e) $10$ L. (f) $2$ L.
+
+\(a) $q(t)$ est en L/min et $dt$ en minutes : l'intégrale est en L/min $\cdot$ min, c'est-à-dire en litres.
+
+\(b) Sur $]2,\,6]$, $q(t) < 0$ : la courbe est sous l'axe, et l'intégrale sur $[2,\,6]$ est négative.
+
+\(c) Sur $[0,\,2]$, le triangle au-dessus de l'axe a pour aire $\dfrac{2 \cdot 4}{2} = 4$. Sur $[2,\,4]$, le triangle sous l'axe a pour aire $\dfrac{2 \cdot 2}{2} = 2$, et sur $[4,\,6]$, le rectangle sous l'axe a pour aire $2 \cdot 2 = 4$. Par additivité, $\displaystyle\int_0^6 q(t)\,dt = 4 - 2 - 4 = -2$ L.
+
+\(d) L'intégrale du débit mesure la variation du volume entre $0$ et $6$ minutes, pas le volume final : on ne connaît pas le volume initial.
+
+\(e) Le volume total échangé compte les sorties en valeur absolue : $4 + 2 + 4 = 10$ L.
+
+\(f) Inverser les bornes change le signe : $\displaystyle\int_6^0 q(t)\,dt = -\displaystyle\int_0^6 q(t)\,dt = 2$ L.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé S.3 (séance 10, socle) <span class="obj">O8 · O10</span> {#st-e-S3 .smaller}
+
+\(a) Détermine $\displaystyle\int (3x^2 - 4x + 1)\,dx$.
+
+\(b) Calcule $\displaystyle\int_1^4 \sqrt{x}\,dx$.
+
+\(c) Calcule $\displaystyle\int_0^{\pi} \sin(x)\,dx$.
+
+\(d) Calcule $\displaystyle\int_1^2 \frac{1}{x^2}\,dx$.
+
+\(e) Vérifie par dérivation que $F(x) = x\ln(x) - x$ est une primitive de $f(x) = \ln(x)$ sur $\mathbb{R}^{+}_{0}$.
+
+## Solution S.3 (séance 10, socle) {#sol-e-S3}
+
+::: {.sol .xlong}
+\(a) $\displaystyle\int (3x^2 - 4x + 1)\,dx = x^3 - 2x^2 + x + c$, $c \in \mathbb{R}$.
+
+\(b) $\dfrac{14}{3}$.
+
+\(c) $2$.
+
+\(d) $\dfrac{1}{2}$.
+
+\(e) $F'(x) = \ln(x) + x \cdot \dfrac{1}{x} - 1 = \ln(x) = f(x)$ sur $\mathbb{R}^{+}_{0}$.
+
+\(a) Par linéarité, on intègre chaque terme : $3 \cdot \dfrac{x^3}{3} - 4 \cdot \dfrac{x^2}{2} + x$. Une intégrale indéfinie désigne toute la famille des primitives, d'où la constante $c$.
+
+\(b) $\displaystyle\int_1^4 x^{1/2}\,dx = \left[\dfrac{2}{3}x^{3/2}\right]_1^4 = \dfrac{2}{3}(8 - 1) = \dfrac{14}{3}$.
+
+\(c) $\displaystyle\int_0^{\pi} \sin(x)\,dx = \left[-\cos(x)\right]_0^{\pi} = -\cos(\pi) + \cos(0) = 1 + 1 = 2$.
+
+\(d) $\displaystyle\int_1^2 x^{-2}\,dx = \left[-\dfrac{1}{x}\right]_1^2 = -\dfrac{1}{2} + 1 = \dfrac{1}{2}$.
+
+\(e) Par la règle de Leibniz, $(x\ln(x))' = 1 \cdot \ln(x) + x \cdot \dfrac{1}{x} = \ln(x) + 1$. Donc $F'(x) = \ln(x) + 1 - 1 = \ln(x)$ : $F$ est bien une primitive de $\ln(x)$ sur $\mathbb{R}^{+}_{0}$, où $\ln$ est définie.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé S.4 (séance 10, socle) <span class="obj">O10 · O12</span> {#st-e-S4 .smaller}
+
+Sans calculer, choisis la stratégie qui permet de trouver une primitive.
+
+**(a)** $\displaystyle\int \frac{x^3 + 2x}{x}\,dx$
+
+**A.** Utiliser directement la table et la linéarité. · **B.** Simplifier l'expression, puis utiliser la table et la linéarité. · **C.** Faire un changement de variable. · **D.** Intégrer par parties.
+
+**(b)** $\displaystyle\int e^{2x - 1}\,dx$
+
+**A.** Utiliser directement la table et la linéarité. · **B.** Simplifier l'expression, puis utiliser la table et la linéarité. · **C.** Faire un changement de variable. · **D.** Intégrer par parties.
+
+**(c)** $\displaystyle\int 3x^2 \cos(x^3)\,dx$
+
+**A.** Utiliser directement la table et la linéarité. · **B.** Simplifier l'expression, puis utiliser la table et la linéarité. · **C.** Faire un changement de variable. · **D.** Intégrer par parties.
+
+**(d)** $\displaystyle\int x \sin(x)\,dx$
+
+**A.** Utiliser directement la table et la linéarité. · **B.** Simplifier l'expression, puis utiliser la table et la linéarité. · **C.** Faire un changement de variable. · **D.** Intégrer par parties.
+
+**(e)** $\displaystyle\int \left(4x^3 - \frac{2}{x}\right)dx$
+
+**A.** Utiliser directement la table et la linéarité. · **B.** Simplifier l'expression, puis utiliser la table et la linéarité. · **C.** Faire un changement de variable. · **D.** Intégrer par parties.
+
+**(f)** Pour intégrer $x \sin(x)$ par parties, quel choix rend l'intégrale plus simple ?
+
+**A.** $u(x) = x$ et $v'(x) = \sin(x)$ · **B.** $u(x) = \sin(x)$ et $v'(x) = x$ · **C.** $u(x) = x\sin(x)$ et $v'(x) = 1$ · **D.** $u(x) = 1$ et $v'(x) = x\sin(x)$
+
+## Solution S.4 (séance 10, socle) {#sol-e-S4}
+
+::: {.sol .xlong}
+\(a) Simplifier l'expression, puis utiliser la table et la linéarité. (b) Faire un changement de variable. (c) Faire un changement de variable. (d) Intégrer par parties. (e) Utiliser directement la table et la linéarité. (f) $u(x) = x$ et $v'(x) = \sin(x)$.
+
+\(a) Pour $x \neq 0$, $\dfrac{x^3 + 2x}{x} = x^2 + 2$, dont une primitive est $\dfrac{x^3}{3} + 2x$, sur $\mathbb{R}_0$.
+
+\(b) Avec $u = 2x - 1$, $du = 2\,dx$ : $\displaystyle\int e^{2x - 1}\,dx = \dfrac{1}{2}\int e^u\,du = \dfrac{1}{2}e^{2x - 1} + c$. Le $\dfrac{1}{2}$ est le facteur de compensation.
+
+\(c) Avec $u = x^3$, $du = 3x^2\,dx$ apparaît tel quel : $\displaystyle\int 3x^2\cos(x^3)\,dx = \int \cos(u)\,du = \sin(x^3) + c$.
+
+\(d) $x\sin(x)$ est un produit, et $x$ n'est pas la dérivée de l'expression intérieure de $\sin(x)$ : aucun changement de variable ne s'impose, on intègre par parties.
+
+\(e) $\displaystyle\int \left(4x^3 - \dfrac{2}{x}\right)dx = x^4 - 2\ln(|x|) + c$, directement par la table et la linéarité.
+
+\(f) Avec $u(x) = x$ et $v'(x) = \sin(x)$, on a $u'(x) = 1$ et $v(x) = -\cos(x)$ : il reste $\displaystyle\int -\cos(x)\,dx$, qui est dans la table. Le choix inverse fait apparaître $\dfrac{x^2}{2}$ et laisse une intégrale plus difficile que celle de départ.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé S.5 (séance 10, socle) <span class="obj">O11 · O12</span> {#st-e-S5 .smaller}
+
+\(a) Calcule $\displaystyle\int_0^1 2x\,(x^2 + 1)^3\,dx$ par un changement de variable, en adaptant les bornes de l'intégrale.
+
+\(b) Calcule $\displaystyle\int_0^{\pi} x \sin(x)\,dx$ par parties.
+
+## Solution S.5 (séance 10, socle) {#sol-e-S5}
+
+::: {.sol}
+\(a) $\displaystyle\int_0^1 2x\,(x^2 + 1)^3\,dx = \int_1^2 u^3\,du = \dfrac{15}{4}$.
+
+\(b) $\displaystyle\int_0^{\pi} x\sin(x)\,dx = \pi$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé S.6 (séance 10, socle) <span class="obj">O5</span> {#st-e-S6 .smaller}
+
+On sait que $\displaystyle\int_0^2 f(x)\,dx = 3$, $\displaystyle\int_2^5 f(x)\,dx = -1$ et $\displaystyle\int_0^2 g(x)\,dx = 4$. Calcule :
+
+\(a) $\displaystyle\int_0^5 f(x)\,dx$ ;
+
+\(b) $\displaystyle\int_5^2 f(x)\,dx$ ;
+
+\(c) $\displaystyle\int_0^2 \bigl(2f(x) - 3g(x)\bigr)\,dx$ ;
+
+\(d) $\displaystyle\int_0^2 \bigl(f(x) + 1\bigr)\,dx$.
+
+## Solution S.6 (séance 10, socle) {#sol-e-S6}
+
+::: {.sol}
+\(a) $3 + (-1) = 2$.
+
+\(b) $-(-1) = 1$.
+
+\(c) $2 \cdot 3 - 3 \cdot 4 = -6$.
+
+\(d) $3 + 2 = 5$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé S.7 (séance 10, socle) <span class="obj">O6 · O9</span> {#st-e-S7 .smaller}
+
+Le graphe ci-dessous est celui de $f(t) = 2 - t$ sur $[0,\,4]$. On note $A(x) = \displaystyle\int_0^x f(t)\,dt$, pour $x \in [0,\,4]$.
+
+![](img/s7-taux.svg){.fig fig-alt="Graphe de f(t) = 2 − t sur l'intervalle de 0 à 4 : une droite décroissante qui part de 2 en t = 0, coupe l'axe horizontal en t = 2 et arrive à −2 en t = 4."}
+
+**(a)** Sur quel intervalle la fonction $A$ est-elle croissante ?
+
+**A.** Sur $[2,\,4]$. · **B.** Sur $[0,\,2]$. · **C.** Sur $[0,\,4]$. · **D.** Sur aucun intervalle, car $f$ est décroissante.
+
+**(b)** Lequel de ces graphes est celui de $A$ ?
+
+![](img/s7-candidats.svg){.fig fig-alt="Quatre graphiques sur l'intervalle de 0 à 4. Graphe 1 : une droite décroissante de 2 en 0 à −2 en 4. Graphe 2 : une courbe croissante qui part de 0 et arrive à 4 en x = 4. Graphe 3 : une parabole tournée vers le bas qui part de 0, atteint son maximum 2 en x = 2 et revient à 0 en x = 4. Graphe 4 : une parabole tournée vers le haut qui part de 0, atteint son minimum −2 en x = 2 et revient à 0 en x = 4." width="12cm" fig-align="center"}
+
+**A.** Graphe 1. · **B.** Graphe 2. · **C.** Graphe 3. · **D.** Graphe 4.
+
+**(c)** Que vaut $A(4)$ ?
+
+**A.** $0$ · **B.** $2$ · **C.** $-2$ · **D.** $4$
+
+## Solution S.7 (séance 10, socle) {#sol-e-S7}
+
+::: {.sol .long}
+\(a) Sur $[0,\,2]$. (b) Le graphe 3. (c) $A(4) = 0$.
+
+\(a) Par le théorème fondamental, $A'(x) = f(x)$. Or $f(x) \geq 0$ sur $[0,\,2]$ et $f(x) \leq 0$ sur $[2,\,4]$ : $A$ est croissante sur $[0,\,2]$ et décroissante sur $[2,\,4]$.
+
+\(b) $A(0) = 0$, ce qui élimine le graphe 1, qui est celui de $f$. $A$ croît puis décroît, avec un maximum en $2$ : le graphe 2 croît partout, et le graphe 4 décroît puis croît. Le graphe 3 convient : $A(2) = \dfrac{2 \cdot 2}{2} = 2$, l'aire du premier triangle.
+
+\(c) Le triangle au-dessus de l'axe et celui sous l'axe ont la même aire, $2$ : $A(4) = 2 - 2 = 0$. On le vérifie avec $A(x) = 2x - \dfrac{x^2}{2}$, qui donne $A(4) = 8 - 8 = 0$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé S.8 (séance 10, socle) <span class="obj">O7 · O8</span> {#st-e-S8 .smaller}
+
+La concentration sanguine $C(t)$ d'un médicament, en mg/L, varie à la vitesse $C'(t) = 4 - 2t$, en mg/L par heure, pour $t \in [0,\,4]$ en heures. Au départ, $C(0) = 1$ mg/L.
+
+\(a) Détermine $C(t)$.
+
+\(b) Calcule $C(3)$.
+
+\(c) Calcule $\displaystyle\int_0^3 C'(t)\,dt$. Pourquoi ce nombre est-il différent de $C(3)$ ?
+
+## Solution S.8 (séance 10, socle) {#sol-e-S8}
+
+::: {.sol .long}
+\(a) $C(t) = 1 + 4t - t^2$.
+
+\(b) $C(3) = 4$ mg/L.
+
+\(c) $\displaystyle\int_0^3 C'(t)\,dt = 3$ mg/L : c'est la variation de la concentration entre $0$ et $3$ heures, et non sa valeur en $t = 3$.
+
+\(a) Les primitives de $4 - 2t$ sont les fonctions $4t - t^2 + c$, $c \in \mathbb{R}$. La condition initiale $C(0) = c = 1$ choisit l'une d'entre elles : $C(t) = 1 + 4t - t^2$.
+
+\(b) $C(3) = 1 + 12 - 9 = 4$ mg/L.
+
+\(c) $\displaystyle\int_0^3 C'(t)\,dt = \left[4t - t^2\right]_0^3 = 3$ mg/L. Par le théorème fondamental, cette intégrale vaut $C(3) - C(0) = 4 - 1$ : dériver puis intégrer redonne la variation, et il faut ajouter la valeur de départ pour retrouver $C(3)$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé S.9 (séance 10, socle) <span class="obj">O13 · O14</span> {#st-e-S9 .smaller}
+
+Pour chaque question, coche la bonne réponse.
+
+**(a)** La concentration d'une substance dans le sang vaut $C(t) = 6t - t^2$, en mg/L, pour $t \in [0,\,6]$ en heures. Quelle est sa valeur moyenne $C_{\mathrm{m}}$ sur $[0,\,6]$ ?
+
+**A.** $36$ mg/L · **B.** $6$ mg·h/L · **C.** $6$ mg/L · **D.** $9$ mg/L
+
+**(b)** Quelle est l'aire comprise entre les courbes de $f(x) = 2x$ et de $g(x) = x^2$ sur $[0,\,2]$ ?
+
+**A.** $-\dfrac{4}{3}$ · **B.** $4$ · **C.** $\dfrac{8}{3}$ · **D.** $\dfrac{4}{3}$
+
+## Solution S.9 (séance 10, socle) {#sol-e-S9}
+
+::: {.sol}
+\(a) $C_{\mathrm{m}} = 6$ mg/L. (b) $\dfrac{4}{3}$.
+
+\(a) $\displaystyle\int_0^6 (6t - t^2)\,dt = \left[3t^2 - \dfrac{t^3}{3}\right]_0^6 = 108 - 72 = 36$ mg·h/L, donc $C_{\mathrm{m}} = \dfrac{36}{6 - 0} = 6$ mg/L. L'unité de $C_{\mathrm{m}}$ est celle de $C$, pas celle de l'intégrale.
+
+\(b) Sur $[0,\,2]$, $2x - x^2 = x(2 - x) \geq 0$ : la courbe de $f$ est au-dessus. L'aire vaut $\displaystyle\int_0^2 (2x - x^2)\,dx = \left[x^2 - \dfrac{x^3}{3}\right]_0^2 = 4 - \dfrac{8}{3} = \dfrac{4}{3}$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé T.1 (séance 10, transfert) <span class="obj">O11 · O13</span> {#st-e-T1 .smaller}
+
+Après une prise orale, la concentration sanguine d'un médicament vaut
+$$C(t) = \frac{4t}{(t^2 + 1)^2},$$
+en mg/L, où $t$ est le temps en heures.
+
+\(a) Quelle est l'unité de l'exposition cumulée $\displaystyle\int_0^3 C(t)\,dt$ ?
+
+\(b) Calcule cette exposition cumulée par un changement de variable, en adaptant les bornes de l'intégrale.
+
+\(c) Déduis-en la concentration moyenne $C_{\mathrm{m}}$ sur les trois premières heures.
+
+\(d) Compare $C_{\mathrm{m}}$ à $C(1)$. Comment expliques-tu l'écart à partir de l'évolution de la concentration ?
+
+## Solution T.1 (séance 10, transfert) {#sol-e-T1}
+
+::: {.sol}
+\(a) mg·h/L.
+
+\(b) $\displaystyle\int_0^3 C(t)\,dt = \int_1^{10} \dfrac{2}{u^2}\,du = \dfrac{9}{5}$ mg·h/L.
+
+\(c) $C_{\mathrm{m}} = \dfrac{3}{5}$ mg/L.
+
+\(d) $C(1) = 1$ mg/L, plus grand que $C_{\mathrm{m}}$ : la concentration monte puis redescend, et ses valeurs faibles au début et à la fin de l'intervalle font baisser la moyenne.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé T.2 (séance 10, transfert) <span class="obj">O6 · O14</span> {#st-e-T2 .smaller}
+
+Dans une forêt, la biomasse est produite à la vitesse $p(t) = 10 - t$ et elle est perdue (respiration, mortalité) à la vitesse $m(t) = t + 2$, en tonnes par hectare et par an, pour $t \in [0,\,6]$ en années. Pour chaque question, coche la bonne réponse.
+
+**(a)** À quel instant la biomasse de la forêt est-elle maximale ?
+
+**A.** En $t = 0$. · **B.** En $t = 4$. · **C.** En $t = 6$. · **D.** En $t = 10$.
+
+**(b)** Quelle expression donne la biomasse gagnée entre $0$ et $4$ ans ?
+
+**A.** $\displaystyle\int_0^4 p(t)\,dt$ · **B.** $p(4) - m(4)$ · **C.** $\displaystyle\int_0^4 \bigl(m(t) - p(t)\bigr)\,dt$ · **D.** $\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt$
+
+**(c)** Quel est le bilan net de biomasse sur $[0,\,6]$ ?
+
+**A.** $12$ t/ha · **B.** $20$ t/ha · **C.** $16$ t/ha · **D.** $-12$ t/ha
+
+**(d)** Quelle est l'aire entre les courbes de $p$ et de $m$ sur $[0,\,6]$ ?
+
+**A.** $12$ t/ha · **B.** $20$ t/ha · **C.** $16$ t/ha · **D.** $4$ t/ha
+
+## Solution T.2 (séance 10, transfert) {#sol-e-T2}
+
+::: {.sol .xlong}
+\(a) En $t = 4$. (b) $\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt$. (c) $12$ t/ha. (d) $20$ t/ha.
+
+\(a) La biomasse varie à la vitesse $p(t) - m(t) = 8 - 2t$, positive avant $4$ et négative après : la biomasse croît sur $[0,\,4]$ et décroît sur $[4,\,6]$. Elle est maximale en $t = 4$.
+
+\(b) Ce qui s'accumule, c'est la différence entre ce qui est produit et ce qui est perdu : $\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt = \left[8t - t^2\right]_0^4 = 16$ t/ha.
+
+\(c) $\displaystyle\int_0^6 (8 - 2t)\,dt = \left[8t - t^2\right]_0^6 = 48 - 36 = 12$ t/ha : la forêt a gagné $16$ t/ha, puis en a perdu $4$.
+
+\(d) Les courbes se croisent en $t = 4$ : après, $m$ est au-dessus de $p$, et l'on change l'ordre. L'aire vaut $16 + \left[t^2 - 8t\right]_4^6 = 16 + 4 = 20$ t/ha. Elle mesure de combien les deux courbes s'écartent, en valeur absolue, alors que le bilan net de (c) compte la seconde phase négativement.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+
+## Énoncé T.3 (séance 10, transfert) <span class="obj">O1 · O8</span> {#st-e-T3 .smaller}
+
+Une culture de bactéries croît à la vitesse $r(t) = 200\,e^{t/2}$, en bactéries par heure, où $t$ est le temps en heures. Au temps $t = 0$, la culture compte $1000$ bactéries. Pour chaque question, coche la bonne réponse.
+
+**(a)** Que vaut $\displaystyle\int_0^2 r(t)\,dt$ ?
+
+**A.** $200\,(e - 1)$ · **B.** $400\,(e - 1)$ · **C.** $100\,(e - 1)$ · **D.** $400\,e$
+
+**(b)** Que représente ce nombre ?
+
+**A.** Le nombre de bactéries au temps $t = 2$. · **B.** La vitesse de croissance moyenne entre $0$ et $2$ heures. · **C.** Le nombre de bactéries apparues entre $0$ et $2$ heures. · **D.** La vitesse de croissance au temps $t = 2$.
+
+**(c)** Combien de bactéries la culture compte-t-elle au temps $t = 2$ ?
+
+**A.** $400\,(e - 1)$ · **B.** $1000 + 400\,e$ · **C.** $1000\,e$ · **D.** $1000 + 400\,(e - 1)$
+
+## Solution T.3 (séance 10, transfert) {#sol-e-T3}
+
+::: {.sol .long}
+\(a) $400\,(e - 1)$. (b) Le nombre de bactéries apparues entre $0$ et $2$ heures. (c) $1000 + 400\,(e - 1)$.
+
+\(a) La dérivée de $e^{t/2}$ est $\dfrac{1}{2}e^{t/2}$ : une primitive de $200\,e^{t/2}$ est donc $400\,e^{t/2}$, avec le facteur de compensation $2$. Ainsi, $\displaystyle\int_0^2 200\,e^{t/2}\,dt = \left[400\,e^{t/2}\right]_0^2 = 400\,e - 400 = 400\,(e - 1)$.
+
+\(b) L'intégrale de la vitesse de croissance mesure la variation du nombre de bactéries entre $0$ et $2$ heures : avec $e \approx 2{,}7$, environ $680$ bactéries sont apparues.
+
+\(c) Le nombre de bactéries en $t = 2$ vaut la valeur de départ plus cette variation : $1000 + 400\,(e - 1)$, soit environ $1680$ bactéries.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>
+

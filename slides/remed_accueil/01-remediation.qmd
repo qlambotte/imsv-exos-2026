@@ -105,8 +105,8 @@ Code : OBMKFUU
 :::
 :::
 
-Un seul code, **huit thèmes** : <!--si-09-->
-<!--sinon-09 Un seul code, **sept thèmes** : -->
+Un seul code, **huit thèmes** : <!--sinon-10-->
+<!--si-10 Un seul code, **dix thèmes** : -->
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -120,6 +120,8 @@ Un seul code, **huit thèmes** : <!--si-09-->
 - **Les dérivées**
 - **Le calcul différentiel**
 - **Exploiter la dérivée** <!--si-09-->
+<!--si-10 - **Intégrale : accumulation** -->
+<!--si-10 - **Intégrale : calcul et applications** -->
 :::
 ::::
 
@@ -142,6 +144,7 @@ Chaque QCM comporte de sept à neuf questions, avec une seule réponse correcte.
 | Les dérivées | limites, continuité, taux de variation, dérivée | [Ouvrir le deck](../remed_derivees/01-remediation.html) |
 | Le calcul différentiel | règles de dérivation, chain rule, contrôles, taux | [Ouvrir le deck](../remed_calcul/01-remediation.html) |
 | Exploiter la dérivée | variations, extrema, convexité, optimisation, approximation | [Ouvrir le deck](../remed_exploiter/01-remediation.html) | <!--si-09-->
+<!--si-10 | Intégrales | rectangles, aire signée, théorème fondamental, primitives, changement de variable, parties, valeur moyenne, aire entre deux courbes | [Ouvrir le deck](../remed_integrales/01-remediation.html) | -->
 
 ## Comment ça se passe {#mecanisme}
 

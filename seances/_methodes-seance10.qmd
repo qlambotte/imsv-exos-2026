@@ -1,0 +1,132 @@
+<!-- Cartes de méthode — SÉANCE 10 (Intégrale : accumulation, calcul et applications).
+     Fragment sans en-tête : inclus par la page methodes/seance10.qmd (site, correctif)
+     et par build-boite.sh pour le PDF « méthodes » (une méthode par page).
+     Mise en forme par le filtre methode.lua. Calc-free, notation des cours IMSV-10 et IMSV-11.
+     Les titres et objectifs (titre="…", obj="…") alimentent AUSSI la feuille à compléter
+     (feuille-auto.py) : ne les écris qu'ici. Pas de figure : build-boite.sh ne copie que ce fragment.
+     Les exemples sont différents des exercices de la séance et des slides IMSV-10 et IMSV-11. Résultats vérifiés par script (hors dépôt).
+     Méthodes corrigées en séance : « Choisir et mener un calcul d'intégrale » (S.5)
+     et « Calculer une valeur moyenne ou une aire entre deux courbes » (T.1). -->
+
+::: {.methode obj="O2 · O15" titre="Estimer une intégrale à partir de mesures"}
+
+::: {.quand}
+Dès qu'une grandeur n'est connue que par des mesures régulières, ou qu'il faut contrôler le résultat d'un calcul d'intégrale.
+:::
+
+::: {.etapes}
+1. **Largeur** : relève l'écart $\Delta(t)$ entre deux mesures successives.
+2. **Rectangles** : multiplie chaque mesure par $\Delta(t)$ et additionne, en prenant la valeur au début de chaque intervalle (à gauche) ou à la fin (à droite).
+3. **Trapèzes** : additionne les aires $A_i = (t_{i+1} - t_i) \cdot \dfrac{C_i + C_{i+1}}{2}$ ; à pas constant, c'est la moyenne des deux estimations par rectangles.
+4. **Sens de l'erreur** : pour une fonction décroissante, les rectangles à gauche surestiment et ceux à droite sous-estiment ; pour une fonction croissante, c'est l'inverse. Pour une courbe convexe, les trapèzes surestiment ; pour une courbe concave, ils sous-estiment.
+5. **Unité** : l'estimation a l'unité de la grandeur mesurée multipliée par celle de $t$.
+:::
+
+::: {.exemple}
+On mesure toutes les heures la concentration $C$ d'une substance, en mg/L : $8$, $6$, $4$, $3$ et $2$ en $t = 0$, $1$, $2$, $3$ et $4$. La courbe de $C$ est décroissante et convexe.
+
+Avec $\Delta(t) = 1$ h, les rectangles à gauche donnent $8 + 6 + 4 + 3 = 21$ mg·h/L, une surestimation, et ceux à droite $6 + 4 + 3 + 2 = 15$ mg·h/L, une sous-estimation. Les trapèzes donnent $\dfrac{21 + 15}{2} = 18$ mg·h/L, une légère surestimation, puisque la courbe est convexe.
+:::
+
+::: {.piege}
+Une erreur fréquente consiste à additionner les mesures sans les multiplier par $\Delta(t)$. Une autre consiste à croire que les rectangles à gauche surestiment toujours : cela dépend du sens de variation de la fonction.
+:::
+
+:::
+
+::: {.methode obj="O4 · O5" titre="Lire une intégrale définie"}
+
+::: {.quand}
+Dès qu'il faut interpréter une intégrale dans un contexte : son unité, son signe, ce qu'elle mesure.
+:::
+
+::: {.etapes}
+1. **Unité** : multiplie l'unité de la fonction par celle de la variable d'intégration.
+2. **Signe** : les parties de la courbe sous l'axe comptent négativement ; une intégrale peut être nulle sans que la fonction le soit.
+3. **Bilan ou total** : l'intégrale donne un bilan signé, c'est-à-dire une variation. Pour le total des contributions, intègre la valeur absolue, en découpant là où la fonction change de signe.
+4. **Bornes** : inverser les bornes change le signe ; découpe l'intervalle par additivité, et sors les constantes par linéarité.
+5. **Interpréter** : l'intégrale d'un taux donne de combien la grandeur a changé, pas sa valeur finale.
+:::
+
+::: {.exemple}
+Un mobile a une vitesse de $3$ m/s pendant $2$ s, puis de $-1$ m/s pendant $3$ s. Son déplacement net vaut $\displaystyle\int_0^5 v(t)\,dt = 3 \cdot 2 + (-1) \cdot 3 = 3$ m, alors que la distance parcourue vaut $\displaystyle\int_0^5 |v(t)|\,dt = 6 + 3 = 9$ m. Enfin, $\displaystyle\int_5^0 v(t)\,dt = -3$ m.
+:::
+
+::: {.piege}
+Une erreur fréquente consiste à lire l'intégrale d'un taux comme une valeur finale : sans valeur initiale, on ne connaît que la variation. Une autre consiste à additionner les aires sans leur signe quand on cherche un bilan.
+:::
+
+:::
+
+::: {.methode obj="O7 · O8" titre="Retrouver une grandeur à partir de son taux de variation"}
+
+::: {.quand}
+Dès qu'on connaît la vitesse à laquelle une grandeur varie et qu'on cherche la grandeur elle-même, ou sa variation sur un intervalle.
+:::
+
+::: {.etapes}
+1. **Primitive** : cherche toutes les primitives du taux, à l'aide de la table et de la linéarité, sans oublier la constante $c$.
+2. **Condition initiale** : utilise la valeur connue de la grandeur pour fixer $c$.
+3. **Vérifier** : dérive l'expression obtenue et retrouve le taux.
+4. **Variation ou valeur** : $\displaystyle\int_a^b F'(t)\,dt = F(b) - F(a)$ donne la variation ; pour la valeur en $b$, ajoute la valeur en $a$.
+:::
+
+::: {.exemple}
+Une population varie à la vitesse $P'(t) = 6t^2$ individus par an, et compte $P(0) = 100$ individus. Ses primitives sont $2t^3 + c$, et $P(0) = 100$ donne $c = 100$ : $P(t) = 2t^3 + 100$. En deux ans, la population a augmenté de $\displaystyle\int_0^2 6t^2\,dt = 16$ individus, et elle compte $P(2) = 116$ individus.
+:::
+
+::: {.piege}
+Une erreur fréquente consiste à oublier la constante, puis à prendre la variation pour la valeur : ici, à répondre $16$ individus au lieu de $116$.
+:::
+
+:::
+
+::: {.methode obj="O10 · O11 · O12" titre="Choisir et mener un calcul d'intégrale"}
+
+::: {.quand}
+Dès qu'une primitive n'apparaît pas directement dans la table.
+:::
+
+::: {.etapes}
+1. **Choisir** : la fonction est-elle dans la table, éventuellement après simplification ? Est-ce une composée dont la dérivée de l'expression intérieure apparaît en facteur ? Est-ce un produit de deux facteurs sans ce lien ?
+2. **Changement de variable** : pose $u$ égal à l'expression intérieure, écris $du$, et réécris tout en $u$, en ajoutant au besoin un facteur de compensation. Pour une intégrale définie, transforme les bornes $a$ et $b$ en $u(a)$ et $u(b)$, ou reviens en $x$ avant d'évaluer : on ne mélange pas.
+3. **Intégration par parties** : choisis pour $u(x)$ le facteur qui se simplifie en le dérivant, et pour $v'(x)$ un facteur que tu sais intégrer, puis applique $\displaystyle\int u(x)\cdot v'(x)\,dx = u(x)\cdot v(x) - \int u'(x)\cdot v(x)\,dx$.
+4. **Vérifier** : dérive la primitive obtenue et retrouve l'intégrande.
+:::
+
+::: {.exemple}
+Pour $\displaystyle\int_0^{\pi/2} \sin(x)\cos(x)\,dx$, on pose $u = \sin(x)$, donc $du = \cos(x)\,dx$, et les bornes deviennent $u(0) = 0$ et $u\left(\frac{\pi}{2}\right) = 1$ : $\displaystyle\int_0^1 u\,du = \dfrac{1}{2}$.
+
+Pour $\displaystyle\int x\,e^{2x}\,dx$, on choisit $u(x) = x$ et $v'(x) = e^{2x}$, donc $v(x) = \dfrac{1}{2}e^{2x}$ : $\displaystyle\int x\,e^{2x}\,dx = \dfrac{x}{2}e^{2x} - \int \dfrac{1}{2}e^{2x}\,dx = \dfrac{x}{2}e^{2x} - \dfrac{1}{4}e^{2x} + c$, $c \in \mathbb{R}$. En dérivant, on retrouve bien $x\,e^{2x}$.
+:::
+
+::: {.piege}
+Une erreur fréquente consiste à garder les bornes en $x$ après être passé en $u$. Une autre consiste à choisir pour $u(x)$ le facteur que l'on sait intégrer : l'intégrale restante devient alors plus difficile que celle de départ.
+:::
+
+:::
+
+::: {.methode obj="O13 · O14" titre="Calculer une valeur moyenne ou une aire entre deux courbes"}
+
+::: {.quand}
+Dès qu'il faut résumer une grandeur variable par une seule valeur, ou mesurer de combien deux courbes s'écartent sur un intervalle.
+:::
+
+::: {.etapes}
+1. **Valeur moyenne** : calcule $f_{\mathrm{m}} = \dfrac{1}{b - a}\displaystyle\int_a^b f(x)\,dx$ ; elle a l'unité de $f$, pas celle de l'intégrale.
+2. **Croisements** : pour une aire entre deux courbes, cherche où elles se croisent sur $[a,\,b]$.
+3. **Haut − bas** : sur chaque morceau, intègre la fonction du haut moins celle du bas, et additionne : l'aire est toujours positive.
+4. **Interpréter** : compare l'aire, qui mesure l'écart en valeur absolue, et l'intégrale de la différence, qui donne un bilan signé.
+:::
+
+::: {.exemple}
+Une perfusion délivre un médicament au débit $q(t) = 3t^2$ mg/h pendant $2$ h : elle délivre $\displaystyle\int_0^2 3t^2\,dt = 8$ mg, soit un débit moyen de $\dfrac{8}{2} = 4$ mg/h.
+
+Les courbes de $f(x) = x$ et de $g(x) = x^3$ se croisent en $-1$, $0$ et $1$. Sur $[0,\,1]$, $f$ est au-dessus : $\displaystyle\int_0^1 (x - x^3)\,dx = \dfrac{1}{4}$. Sur $[-1,\,0]$, $g$ est au-dessus : $\displaystyle\int_{-1}^0 (x^3 - x)\,dx = \dfrac{1}{4}$. L'aire entre les courbes sur $[-1,\,1]$ vaut $\dfrac{1}{2}$, alors que $\displaystyle\int_{-1}^1 (x - x^3)\,dx = 0$.
+:::
+
+::: {.piege}
+Une erreur fréquente consiste à oublier de diviser par $b - a$, ou à donner à la valeur moyenne l'unité de l'intégrale. Une autre consiste à ne pas changer l'ordre là où les courbes se croisent : on obtient alors un bilan, pas une aire.
+:::
+
+:::
