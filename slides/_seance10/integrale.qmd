@@ -29,29 +29,21 @@ format:
 
 # Échauffement {.divider background-color="#14304a"}
 
-## Les questions
+## Questionnaire Wooclap
 
 ::::::::::::::: columns
 ::::: {.column width="62%"}
-:::: {style="font-size:.72em"}
-**Q1** [[O3]{.obj}]{style="float:right"} — que vaut $\displaystyle\int_0^4 (2 - x)\,dx$ ?
+Six questions, **une seule réponse correcte** par question.
 
-**Q2** [[O4]{.obj}]{style="float:right"} — le débit d'une rivière $q(t)$ est en m³/h. Que signifie $\displaystyle\int_6^{12} q(t)\,dt = 900$ ?
+Réponds **seul·e**, au brouillon si besoin, avant la fin du minuteur.
 
-**Q3** [[O6]{.obj}]{style="float:right"} — une population varie à la vitesse $N'(t) = 10 - 2t$, en milliers par an, sur $[0,\,8]$. Quand est-elle maximale ?
-
-**Q4** [[O9]{.obj}]{style="float:right"} — $f$ est négative et croissante sur $[0,\,3]$. Comment se comporte $A(x) = \displaystyle\int_0^x f(t)\,dt$ ?
-
-**Q5** [[O14]{.obj}]{style="float:right"} — quelle est l'aire entre $y = 2x$ et $y = x^{2}$ sur $[0,\,3]$ ?
-
-**Q6** [[Rappel]{.obj}]{style="float:right"} — que vaut la dérivée de $f(x) = x\,e^{2x}$ ?
-::::
+On corrige ensemble ensuite.
 :::::
 
 ::::::::::: {.column .outils-serres width="38%"}
 ::::: wooclap
 :::: wc-body
-**Vote sur Wooclap**
+**Questionnaire sur Wooclap**
 
 ::: wc-lien
 Code : XXXXXXX
@@ -86,14 +78,10 @@ Code : XXXXXXX
 ```
 
 ::: notes
-Sept minutes sur papier, puis le vote (les choix sont dans wooclap-echauffement.md). Q1 à Q5 sont des variantes des QCM préparés à la maison (S.1, S.3, S.4 et T.1) : elles contrôlent les objectifs qui ne sont plus travaillés en séance (O3, O4, O6, O9 et O14). Les réponses disent ce qu'il faut reprendre. Q6 est un prérequis de l'intégration par parties (S.7 (b)).
+Questionnaire en autonomie sur Wooclap, sept minutes au minuteur, puis correction ensemble (les questions et les choix sont dans wooclap-echauffement.md ; ils ne sont pas projetés). Q1 à Q5 sont des variantes des QCM préparés à la maison (S.1, S.3, S.4 et T.1) : elles contrôlent les objectifs qui ne sont plus travaillés en séance (O3, O4, O6, O9 et O14). Les réponses disent ce qu'il faut reprendre. Q6 est un prérequis de l'intégration par parties (S.7 (b)).
 :::
 
-## Q1 [[O3]{.obj}]{style="float:right"}
-
-Que vaut $\displaystyle\int_0^4 (2 - x)\,dx$ ?
-
-. . .
+## Q1 · Aire signée [[O3]{.obj}]{style="float:right"}
 
 ::: aretenir
 Un triangle au-dessus de l'axe sur $[0,\,2]$, d'aire $2$, et un triangle sous l'axe sur $[2,\,4]$, d'aire $2$ : l'aire signée vaut $2 - 2 = 0$.
@@ -103,11 +91,7 @@ Un triangle au-dessus de l'axe sur $[0,\,2]$, d'aire $2$, et un triangle sous l'
 Erreurs classiques : $4$ (aires additionnées sans signe), $2$ ou $-2$ (un seul triangle). Variante de S.1.
 :::
 
-## Q2 [[O4]{.obj}]{style="float:right"}
-
-Le débit d'une rivière $q(t)$ est mesuré en m³/h. On sait que $\displaystyle\int_6^{12} q(t)\,dt = 900$. Que signifie ce nombre ?
-
-. . .
+## Q2 · Lire une intégrale [[O4]{.obj}]{style="float:right"}
 
 ::: aretenir
 Des m³/h multipliés par des heures donnent des m³ : $900$ m³ d'eau sont passés entre $6$ h et $12$ h. Le débit moyen vaut $\dfrac{900}{6} = 150$ m³/h.
@@ -117,11 +101,7 @@ Des m³/h multipliés par des heures donnent des m³ : $900$ m³ d'eau sont pass
 Erreurs classiques : débit moyen de $900$ m³/h (division oubliée), débit de $900$ m³/h à $12$ h (intégrale lue comme une valeur), « $900$ m³/h passés » (unité gardée). Variante de S.1.
 :::
 
-## Q3 [[O6]{.obj}]{style="float:right"}
-
-Une population varie à la vitesse $N'(t) = 10 - 2t$, en milliers d'individus par an, pour $t \in [0,\,8]$. Quand la population est-elle maximale ?
-
-. . .
+## Q3 · Signe du taux et variations [[O6]{.obj}]{style="float:right"}
 
 ::: aretenir
 $N'(t) > 0$ avant $5$ et $N'(t) < 0$ après : la population croît puis décroît. Elle est maximale en $t = 5$. Le moment du maximum ne dépend que du signe de $N'$, pas de $N(0)$.
@@ -131,11 +111,7 @@ $N'(t) > 0$ avant $5$ et $N'(t) < 0$ après : la population croît puis décroî
 Erreurs classiques : $t = 0$ (là où la vitesse est maximale), $t = 8$ (croissance supposée), « impossible sans $N(0)$ ». Variante de S.3 (a) et de T.1 (a).
 :::
 
-## Q4 [[O9]{.obj}]{style="float:right"}
-
-Une fonction $f$ est négative et croissante sur $[0,\,3]$. Comment se comporte $A(x) = \displaystyle\int_0^x f(t)\,dt$ sur $[0,\,3]$ ?
-
-. . .
+## Q4 · Associer une fonction à son intégrale [[O9]{.obj}]{style="float:right"}
 
 ::: aretenir
 $A' = f < 0$ : $A$ décroît. Comme $f$ croît vers $0$, la pente de $A$ est de moins en moins négative : $A$ décroît **de moins en moins vite**. Le signe de $f$ donne le sens de variation de $A$.
@@ -145,11 +121,7 @@ $A' = f < 0$ : $A$ décroît. Comme $f$ croît vers $0$, la pente de $A$ est de 
 Erreurs classiques : « $A$ croissante » (sens de variation de $f$ lu à la place de son signe), « de plus en plus vite ». Variante de S.3 (b).
 :::
 
-## Q5 [[O14]{.obj}]{style="float:right"}
-
-Quelle est l'aire comprise entre les courbes de $y = 2x$ et de $y = x^{2}$ sur $[0,\,3]$ ?
-
-. . .
+## Q5 · Aire entre deux courbes qui se croisent [[O14]{.obj}]{style="float:right"}
 
 ::: aretenir
 Les courbes se croisent en $0$ et en $2$ : $\displaystyle\int_0^2 (2x - x^{2})\,dx + \int_2^3 (x^{2} - 2x)\,dx = \dfrac{4}{3} + \dfrac{4}{3} = \dfrac{8}{3}$. Sans changer l'ordre au croisement, on obtient le bilan signé, $0$.
@@ -159,11 +131,7 @@ Les courbes se croisent en $0$ et en $2$ : $\displaystyle\int_0^2 (2x - x^{2})\,
 Erreurs classiques : $0$ (ordre non changé), $\dfrac{4}{3}$ (seulement $[0,\,2]$), $9$ (aire sous la droite seule). Variante de S.4 (b) et de T.1 (d).
 :::
 
-## Q6 [[Rappel]{.obj}]{style="float:right"}
-
-Que vaut la dérivée de $f(x) = x\,e^{2x}$ ?
-
-. . .
+## Q6 · Règle de Leibniz [[Rappel]{.obj}]{style="float:right"}
 
 ::: aretenir
 $(u \cdot v)' = u' \cdot v + u \cdot v'$ avec $u(x) = x$ et $v(x) = e^{2x}$, donc $v'(x) = 2\,e^{2x}$ : $f'(x) = e^{2x} + 2x\,e^{2x} = (1 + 2x)\,e^{2x}$.
@@ -173,7 +141,7 @@ $(u \cdot v)' = u' \cdot v + u \cdot v'$ avec $u(x) = x$ et $v(x) = e^{2x}$, don
 Erreurs classiques : $2\,e^{2x}$ (chaque facteur dérivé à part), $(1 + x)\,e^{2x}$ (facteur $2$ oublié), $2x\,e^{2x}$ (terme $u' \cdot v$ oublié). Lien avec la séance : l'intégration par parties est la règle du produit lue à l'envers.
 :::
 
-## Socle — 45 minutes {.travail .sur-fond .sans-jauge data-minutes="45" background-color="#14304a"}
+## Socle — 30 minutes {.travail .sur-fond .sans-jauge data-minutes="30" background-color="#14304a"}
 
 {{< include ../seance01/_travail.md >}}
 
@@ -334,7 +302,7 @@ Cette fiche rejoint ta **boîte à outils** sur le site.
 {{< include ../seance01/_minuteur.md >}}
 :::
 
-## Transfert — 15 minutes {.travail .sur-fond .sans-jauge data-minutes="15" background-color="#14304a"}
+## Transfert — 30 minutes {.travail .sur-fond .sans-jauge data-minutes="30" background-color="#14304a"}
 
 {{< include ../seance01/_travail.md >}}
 

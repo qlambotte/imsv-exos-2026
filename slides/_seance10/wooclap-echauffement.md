@@ -1,8 +1,9 @@
 # Wooclap — Échauffement (QCM)
 
-Un seul événement Wooclap, six questions **QCM à réponse unique**, dans l'ordre ci-dessous.
-Les distracteurs correspondent aux erreurs classiques. Durée visée : 7 minutes sur papier
-pour les six questions, puis le vote. Les questions figurent uniquement dans les slides.
+Un seul événement Wooclap, six questions **QCM à réponse unique**, dans l'ordre ci-dessous, en
+**questionnaire autonome** : chacun·e avance à son rythme pendant les 7 minutes du minuteur, puis on
+corrige ensemble. Les questions ne sont pas projetées : elles figurent uniquement dans Wooclap.
+Les distracteurs correspondent aux erreurs classiques.
 Q1 à Q5 sont des variantes des QCM préparés à la maison (S.1, S.3, S.4 et T.1) : elles contrôlent
 les objectifs qui ne sont plus travaillés en séance (O3, O4, O6, O9 et O14). Q6 est un prérequis
 de l'intégration par parties (S.7 (b)). Dans le Wooclap, la bonne réponse est placée au hasard.
@@ -113,5 +114,5 @@ de l'intégration par parties (S.7 (b)). Dans le Wooclap, la bonne réponse est 
 
 ## Réglages Wooclap suggérés
 
-- Affichage des résultats : après clôture du vote, pas en direct.
-- Chronomètre : 45 secondes par question.
+- Mode : questionnaire autonome (les participants avancent seuls), sans chronomètre par question ; le minuteur des slides donne les 7 minutes.
+- Ne pas afficher la bonne réponse aux participants : la correction se fait ensemble, avec les résultats projetés question par question.
