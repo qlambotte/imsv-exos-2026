@@ -1,7 +1,7 @@
 ---
 title: "Remédiation IMSV"
 subtitle: "Thème : Intégrales (séance 10)"
-description: "Deux QCM, notions clés, appli rectangles et trapèzes, corrections ciblées et exercices de renforcement sur l'accumulation, l'intégrale définie, le théorème fondamental, les primitives, le changement de variable, l'intégration par parties, la valeur moyenne et l'aire entre deux courbes (séance 10)"
+description: "Deux parties, une par cours théorique : QCM, notions clés, appli rectangles et trapèzes, corrections ciblées et exercices de renforcement (séance 10)"
 author: "Quentin Lambotte · FMPB · UMONS"
 lang: fr
 format:
@@ -68,72 +68,46 @@ format:
 .reveal .columns{align-items:center}
 </style>
 
-Tu as fait le QCM. Va directement à ce dont tu as besoin.
+Tu as fait les deux QCM. Choisis la partie, puis va directement à ce dont tu as besoin.
 
 :::: {.columns}
-::: {.column width="52%"}
-**Va là pour le correctif du QCM :**
+::: {.column width="50%"}
+**Partie A — Intégrale : accumulation (IMSV-10)**
 
 <ul>
-<li><b>QCM A — Intégrale : accumulation (IMSV-10)</b></li>
-<li><a href="#/q-A1">A1 · Une somme d'effets locaux</a></li>
-<li><a href="#/q-A2">A2 · Sous-estimation ou surestimation</a></li>
-<li><a href="#/q-A3">A3 · Aire signée</a></li>
-<li><a href="#/q-A4">A4 · Bilan signé et unités</a></li>
-<li><a href="#/q-A5">A5 · Orientation, additivité, linéarité</a></li>
-<li><a href="#/q-A6">A6 · Signe du taux et variations de l'accumulation</a></li>
-<li><a href="#/q-A7">A7 · Dériver une accumulation</a></li>
-<li><a href="#/q-A8">A8 · Condition initiale</a></li>
-<li><a href="#/q-A9">A9 · Associer une fonction à son intégrale</a></li>
-<li><b>QCM B — Intégrale : calcul et applications (IMSV-11)</b></li>
-<li><a href="#/q-B1">B1 · Vérifier une primitive</a></li>
-<li><a href="#/q-B2">B2 · Choisir une stratégie</a></li>
-<li><a href="#/q-B3">B3 · Changement de variable et bornes</a></li>
-<li><a href="#/q-B4">B4 · Intégration par parties : le choix</a></li>
-<li><a href="#/q-B5">B5 · Valeur moyenne</a></li>
-<li><a href="#/q-B6">B6 · Aire entre deux courbes qui se croisent</a></li>
-<li><a href="#/q-B7">B7 · Méthode des trapèzes</a></li>
-<li><a href="#/nav-e">Tout le correctif, avec les exercices de renforcement</a></li>
+<li><a href="#/nav-a">Correctif du QCM A</a> (A1 à A9)</li>
+<li><a href="#/cles-a">Notions clés</a> : <a href="#/cle-e1">Estimer par des rectangles ou des trapèzes</a> · <a href="#/cle-e2">Lire une intégrale définie</a> · <a href="#/cle-e3">Accumulation et théorème fondamental</a> · <a href="#/cle-e4">Primitives et condition initiale</a></li>
+<li><a href="#/cle-app">Appli : rectangles et trapèzes</a></li>
+<li><a href="#/ex-a">Exercices de renforcement</a></li>
 </ul>
 :::
-::: {.column width="48%"}
-**Va là pour un rappel théorique sur :**
+::: {.column width="50%"}
+**Partie B — Intégrale : calcul et applications (IMSV-11)**
 
 <ul>
-<li><a href="#/cle-e1">Estimer par des rectangles ou des trapèzes</a></li>
-<li><a href="#/cle-e2">Lire une intégrale définie</a></li>
-<li><a href="#/cle-e3">Accumulation et théorème fondamental</a></li>
-<li><a href="#/cle-e4">Primitives et condition initiale</a></li>
-<li><a href="#/cle-e5">Changement de variable et intégration par parties</a></li>
-<li><a href="#/cle-e6">Valeur moyenne et aire entre deux courbes</a></li>
-<li><a href="#/cle-app">Joue avec les rectangles et les trapèzes (appli)</a></li>
+<li><a href="#/nav-b">Correctif du QCM B</a> (B1 à B7)</li>
+<li><a href="#/cles-b">Notions clés</a> : <a href="#/cle-e7">Choisir une stratégie</a> · <a href="#/cle-e5">Changement de variable et intégration par parties</a> · <a href="#/cle-e6">Valeur moyenne et aire entre deux courbes</a></li>
+<li><a href="#/ex-b">Exercices de renforcement</a></li>
 </ul>
 :::
 ::::
 
-**Va là pour t'entraîner :** <a href="#/ex-e">exercices de renforcement</a> · **Pas encore fait le QCM ?** <a href="#/qcm-e">par ici</a>
+**Pas encore fait les QCM ?** <a href="#/qcm-e">par ici</a>
 
-# Corrections ciblées {.divider background-color="#14304a"}
+# Partie A — Intégrale : accumulation (IMSV-10) {.divider background-color="#14304a"}
 
-## Où aller selon les résultats {#nav-e}
+## QCM A : où aller selon les résultats {#nav-a}
 
 <table class="deroule" style="font-size:.6em"><thead><tr><th>QCM</th><th>Correction</th><th>Exercices</th></tr></thead><tbody>
 <tr><td class="ph">A1</td><td><a href="#/q-A1">Une somme d'effets locaux</a></td><td><a href="#/ex-e-S1">S.1 (a)</a> · <a href="#/ex-e-R1">R.1</a></td></tr>
-<tr><td class="ph">A2</td><td><a href="#/q-A2">Sous-estimation ou surestimation</a></td><td><a href="#/ex-e-S1">S.1 (b)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
-<tr><td class="ph">A3</td><td><a href="#/q-A3">Aire signée</a></td><td><a href="#/ex-e-S2">S.2 (c)</a> · <a href="#/ex-e-R3">R.3</a></td></tr>
-<tr><td class="ph">A4</td><td><a href="#/q-A4">Bilan signé et unités</a></td><td><a href="#/ex-e-S2">S.2 (d)</a> · <a href="#/ex-e-R3">R.3</a> · <a href="#/ex-e-T3">T.3 (b)</a></td></tr>
+<tr><td class="ph">A2</td><td><a href="#/q-A2">Sous-estimation ou surestimation</a></td><td><a href="#/ex-e-S1">S.1 (a)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
+<tr><td class="ph">A3</td><td><a href="#/q-A3">Aire signée</a></td><td><a href="#/ex-e-S2">S.2 (b)</a> · <a href="#/ex-e-R3">R.3</a></td></tr>
+<tr><td class="ph">A4</td><td><a href="#/q-A4">Bilan signé et unités</a></td><td><a href="#/ex-e-S2">S.2 (c)</a> · <a href="#/ex-e-R3">R.3</a> · <a href="#/ex-e-T2">T.2 (b)</a></td></tr>
 <tr><td class="ph">A5</td><td><a href="#/q-A5">Orientation, additivité, linéarité</a></td><td><a href="#/ex-e-S6">S.6</a> · <a href="#/ex-e-R4">R.4</a></td></tr>
-<tr><td class="ph">A6</td><td><a href="#/q-A6">Signe du taux et variations de l'accumulation</a></td><td><a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-R5">R.5</a> · <a href="#/ex-e-T2">T.2 (a)</a></td></tr>
-<tr><td class="ph">A7</td><td><a href="#/q-A7">Dériver une accumulation</a></td><td><a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-S8">S.8 (c)</a> · <a href="#/ex-e-R5">R.5</a></td></tr>
+<tr><td class="ph">A6</td><td><a href="#/q-A6">Signe du taux et variations de l'accumulation</a></td><td><a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-R5">R.5</a> · <a href="#/ex-e-T3">T.3 (a)</a></td></tr>
+<tr><td class="ph">A7</td><td><a href="#/q-A7">Dériver une accumulation</a></td><td><a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-S8">S.8 (b)</a> · <a href="#/ex-e-R5">R.5</a></td></tr>
 <tr><td class="ph">A8</td><td><a href="#/q-A8">Condition initiale</a></td><td><a href="#/ex-e-S3">S.3 (a)</a> · <a href="#/ex-e-S8">S.8 (a)</a> · <a href="#/ex-e-R6">R.6</a></td></tr>
 <tr><td class="ph">A9</td><td><a href="#/q-A9">Associer une fonction à son intégrale</a></td><td><a href="#/ex-e-S7">S.7 (b)</a> · <a href="#/ex-e-R5">R.5</a></td></tr>
-<tr><td class="ph">B1</td><td><a href="#/q-B1">Vérifier une primitive</a></td><td><a href="#/ex-e-S3">S.3 (e)</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
-<tr><td class="ph">B2</td><td><a href="#/q-B2">Choisir une stratégie</a></td><td><a href="#/ex-e-S4">S.4</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
-<tr><td class="ph">B3</td><td><a href="#/q-B3">Changement de variable et bornes</a></td><td><a href="#/ex-e-S5">S.5 (a)</a> · <a href="#/ex-e-R8">R.8</a> · <a href="#/ex-e-T1">T.1 (b)</a></td></tr>
-<tr><td class="ph">B4</td><td><a href="#/q-B4">Intégration par parties : le choix</a></td><td><a href="#/ex-e-S4">S.4 (f)</a> · <a href="#/ex-e-S5">S.5 (b)</a> · <a href="#/ex-e-R9">R.9</a></td></tr>
-<tr><td class="ph">B5</td><td><a href="#/q-B5">Valeur moyenne</a></td><td><a href="#/ex-e-S9">S.9 (a)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T1">T.1 (c)</a></td></tr>
-<tr><td class="ph">B6</td><td><a href="#/q-B6">Aire entre deux courbes qui se croisent</a></td><td><a href="#/ex-e-S9">S.9 (b)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T2">T.2 (d)</a></td></tr>
-<tr><td class="ph">B7</td><td><a href="#/q-B7">Méthode des trapèzes</a></td><td><a href="#/ex-e-S1">S.1 (c)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
 </tbody></table>
 
 ## A1 · Une somme d'effets locaux {#q-A1}
@@ -178,7 +152,7 @@ Le débit varie pendant chaque intervalle de $2$ minutes : la somme n'est qu'une
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S1">S.1 (a)</a> · <a href="#/ex-e-R1">R.1</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S1">S.1 (a)</a> · <a href="#/ex-e-R1">R.1</a></span></div>
 
 ## A2 · Sous-estimation ou surestimation {#q-A2}
 
@@ -222,7 +196,7 @@ Le sens de variation de $v$ suffit pour situer l'estimation.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S1">S.1 (b)</a> · <a href="#/ex-e-R2">R.2</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S1">S.1 (a)</a> · <a href="#/ex-e-R2">R.2</a></span></div>
 
 ## A3 · Aire signée {#q-A3}
 
@@ -266,7 +240,7 @@ Seul le triangle sur $[0,\,2]$ a été compté.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S2">S.2 (c)</a> · <a href="#/ex-e-R3">R.3</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S2">S.2 (b)</a> · <a href="#/ex-e-R3">R.3</a></span></div>
 
 ## A4 · Bilan signé et unités {#q-A4}
 
@@ -310,7 +284,7 @@ Le bilan est signé : des naissances et des morts peuvent se compenser. Il donne
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S2">S.2 (d)</a> · <a href="#/ex-e-R3">R.3</a> · <a href="#/ex-e-T3">T.3 (b)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S2">S.2 (c)</a> · <a href="#/ex-e-R3">R.3</a> · <a href="#/ex-e-T2">T.2 (b)</a></span></div>
 
 ## A5 · Orientation, additivité, linéarité {#q-A5}
 
@@ -354,7 +328,7 @@ On a additionné $6$ et $2$ au lieu de soustraire, et oublié l'inversion des bo
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S6">S.6</a> · <a href="#/ex-e-R4">R.4</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S6">S.6</a> · <a href="#/ex-e-R4">R.4</a></span></div>
 
 ## A6 · Signe du taux et variations de l'accumulation {#q-A6}
 
@@ -398,7 +372,7 @@ Après $4$, $m'(t) > 0$ : la masse y augmente.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-R5">R.5</a> · <a href="#/ex-e-T2">T.2 (a)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-R5">R.5</a> · <a href="#/ex-e-T3">T.3 (a)</a></span></div>
 
 ## A7 · Dériver une accumulation {#q-A7}
 
@@ -442,7 +416,7 @@ $A$ n'est pas un nombre fixé : elle dépend de sa borne supérieure $x$.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-S8">S.8 (c)</a> · <a href="#/ex-e-R5">R.5</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-S8">S.8 (b)</a> · <a href="#/ex-e-R5">R.5</a></span></div>
 
 ## A8 · Condition initiale {#q-A8}
 
@@ -486,7 +460,7 @@ On a dérivé $F'$ au lieu de chercher une primitive.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S3">S.3 (a)</a> · <a href="#/ex-e-S8">S.8 (a)</a> · <a href="#/ex-e-R6">R.6</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S3">S.3 (a)</a> · <a href="#/ex-e-S8">S.8 (a)</a> · <a href="#/ex-e-R6">R.6</a></span></div>
 
 ## A9 · Associer une fonction à son intégrale {#q-A9}
 
@@ -530,317 +504,17 @@ $A$ serait constante si $f$ était nulle.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S7">S.7 (b)</a> · <a href="#/ex-e-R5">R.5</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S7">S.7 (b)</a> · <a href="#/ex-e-R5">R.5</a></span></div>
 
-## B1 · Vérifier une primitive {#q-B1}
+## Partie A : notions clés {#cles-a}
 
-::: {.qstem}
-Laquelle de ces fonctions est une primitive de $f(x) = x^2\,e^{x^3}$ sur $\mathbb{R}$ ?
-:::
-
-::::: {.qrow .ok}
-::: qans
-$\dfrac{1}{3}e^{x^3}$
-:::
-::: qwhy
-Par la chain rule, $\left(\dfrac{1}{3}e^{x^3}\right)' = \dfrac{1}{3} \cdot 3x^2\,e^{x^3} = x^2\,e^{x^3}$.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$e^{x^3}$
-:::
-::: qwhy
-Sa dérivée vaut $3x^2\,e^{x^3}$ : il manque le facteur de compensation $\dfrac{1}{3}$.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$\dfrac{x^3}{3}\,e^{x^3}$
-:::
-::: qwhy
-On a intégré le facteur $x^2$ et gardé $e^{x^3}$ tel quel ; en dérivant ce produit, on ne retrouve pas $f$.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$\dfrac{x^3}{3}\,e^{\frac{x^4}{4}}$
-:::
-::: qwhy
-On a intégré chaque facteur et l'exposant : une primitive ne se calcule pas morceau par morceau.
-:::
-:::::
-
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S3">S.3 (e)</a> · <a href="#/ex-e-R7">R.7</a></span></div>
-
-## B2 · Choisir une stratégie {#q-B2}
-
-::: {.qstem}
-Quelle stratégie convient pour calculer $\displaystyle\int \cos(x)\,e^{\sin(x)}\,dx$ ?
-:::
-
-::::: {.qrow .ok}
-::: qans
-Un changement de variable, avec $u = \sin(x)$.
-:::
-::: qwhy
-La dérivée de l'expression intérieure $\sin(x)$ apparaît en facteur : $du = \cos(x)\,dx$ et l'intégrale devient $\displaystyle\int e^u\,du$.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-Une intégration par parties.
-:::
-::: qwhy
-Le produit contient la dérivée de l'expression intérieure : c'est le signe d'un changement de variable.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-La table et la linéarité, directement.
-:::
-::: qwhy
-$\cos(x)\,e^{\sin(x)}$ n'est pas dans la table.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-Simplifier l'expression, puis la table.
-:::
-::: qwhy
-Aucune simplification algébrique ne fait disparaître la composée.
-:::
-:::::
-
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S4">S.4</a> · <a href="#/ex-e-R7">R.7</a></span></div>
-
-## B3 · Changement de variable et bornes {#q-B3}
-
-::: {.qstem}
-Avec le changement de variable $u = x^4 + 1$, que devient $\displaystyle\int_0^1 4x^3\,(x^4 + 1)^2\,dx$ ?
-:::
-
-::::: {.qrow .ok}
-::: qans
-$\displaystyle\int_1^2 u^2\,du$
-:::
-::: qwhy
-$du = 4x^3\,dx$, et les bornes deviennent $u(0) = 1$ et $u(1) = 2$.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$\displaystyle\int_0^1 u^2\,du$
-:::
-::: qwhy
-Les bornes sont restées en $x$ : on ne mélange pas $u$ et $x$.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$\displaystyle\int_1^2 4x^3\,u^2\,du$
-:::
-::: qwhy
-Le facteur $4x^3\,dx$ est déjà remplacé par $du$ : il ne reste pas de $x$.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$\displaystyle\int_0^2 u^2\,du$
-:::
-::: qwhy
-Seule la borne supérieure a été transformée : $u(0) = 1$.
-:::
-:::::
-
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S5">S.5 (a)</a> · <a href="#/ex-e-R8">R.8</a> · <a href="#/ex-e-T1">T.1 (b)</a></span></div>
-
-## B4 · Intégration par parties : le choix {#q-B4}
-
-::: {.qstem}
-Pour calculer $\displaystyle\int x\,e^{3x}\,dx$ par parties, quel choix rend l'intégrale plus simple ?
-:::
-
-::::: {.qrow .ok}
-::: qans
-$u(x) = x$ et $v'(x) = e^{3x}$.
-:::
-::: qwhy
-$u'(x) = 1$ et $v(x) = \dfrac{1}{3}e^{3x}$ : il reste $\displaystyle\int \dfrac{1}{3}e^{3x}\,dx$, qui est simple.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$u(x) = e^{3x}$ et $v'(x) = x$.
-:::
-::: qwhy
-$v(x) = \dfrac{x^2}{2}$ : il reste $\displaystyle\int \dfrac{3x^2}{2}e^{3x}\,dx$, plus difficile que l'intégrale de départ.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$u(x) = x\,e^{3x}$ et $v'(x) = 1$.
-:::
-::: qwhy
-Il faudrait dériver tout le produit : l'intégrale restante n'est pas plus simple.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-Aucun : le changement de variable $u = 3x$ suffit.
-:::
-::: qwhy
-Il reste un facteur $x$ qui ne s'écrit pas avec $du$ seul : il faut une intégration par parties.
-:::
-:::::
-
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S4">S.4 (f)</a> · <a href="#/ex-e-S5">S.5 (b)</a> · <a href="#/ex-e-R9">R.9</a></span></div>
-
-## B5 · Valeur moyenne {#q-B5}
-
-::: {.qstem}
-Une perfusion délivre un médicament au débit $q(t) = 4t$, en mg/h, pendant $3$ heures. Quel est le débit moyen sur ces $3$ heures ?
-:::
-
-::::: {.qrow .ok}
-::: qans
-$6$ mg/h
-:::
-::: qwhy
-$\displaystyle\int_0^3 4t\,dt = 18$ mg, et $\dfrac{18}{3 - 0} = 6$ mg/h.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$18$ mg/h
-:::
-::: qwhy
-C'est l'intégrale : il faut encore diviser par la durée.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$6$ mg
-:::
-::: qwhy
-La valeur moyenne a l'unité de la fonction, le mg/h, pas celle de l'intégrale.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$12$ mg/h
-:::
-::: qwhy
-C'est le débit final $q(3)$.
-:::
-:::::
-
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S9">S.9 (a)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T1">T.1 (c)</a></span></div>
-
-## B6 · Aire entre deux courbes qui se croisent {#q-B6}
-
-::: {.qstem}
-Quelle est l'aire comprise entre les courbes de $f(x) = x$ et de $g(x) = 2 - x$ sur $[0,\,2]$ ?
-:::
-
-::::: {.qrow .ok}
-::: qans
-$2$
-:::
-::: qwhy
-Les courbes se croisent en $1$. Sur $[0,\,1]$, $g$ est au-dessus : $\displaystyle\int_0^1 (2 - 2x)\,dx = 1$. Sur $[1,\,2]$, $f$ est au-dessus : $\displaystyle\int_1^2 (2x - 2)\,dx = 1$.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$0$
-:::
-::: qwhy
-L'ordre n'a pas été changé au croisement : on obtient un bilan, pas une aire.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$1$
-:::
-::: qwhy
-Un seul des deux morceaux a été compté.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$4$
-:::
-::: qwhy
-On a additionné les aires sous chacune des courbes, au lieu d'intégrer « haut − bas ».
-:::
-:::::
-
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S9">S.9 (b)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T2">T.2 (d)</a></span></div>
-
-## B7 · Méthode des trapèzes {#q-B7}
-
-::: {.qstem}
-On mesure une concentration $C$, en mg/L : $C(0) = 6$, $C(2) = 4$ et $C(4) = 1$, pour $t$ en heures. Quelle estimation de $\displaystyle\int_0^4 C(t)\,dt$ donne la méthode des trapèzes ?
-:::
-
-::::: {.qrow .ok}
-::: qans
-$15$ mg·h/L
-:::
-::: qwhy
-$2 \cdot \dfrac{6 + 4}{2} + 2 \cdot \dfrac{4 + 1}{2} = 10 + 5 = 15$ mg·h/L.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$7{,}5$ mg·h/L
-:::
-::: qwhy
-La largeur $2$ des trapèzes a été oubliée.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$20$ mg·h/L
-:::
-::: qwhy
-C'est l'estimation par des rectangles mesurés à gauche.
-:::
-:::::
-
-::::: {.qrow}
-::: qans
-$10$ mg·h/L
-:::
-::: qwhy
-C'est l'estimation par des rectangles mesurés à droite.
-:::
-:::::
-
-<div class="qfoot"><a class="back-btn" href="#/nav-e">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S1">S.1 (c)</a> · <a href="#/ex-e-R2">R.2</a></span></div>
-
-# Notions clés {.divider background-color="#14304a"}
+<ul>
+<li><a href="#/cle-e1">Estimer par des rectangles ou des trapèzes</a></li>
+<li><a href="#/cle-e2">Lire une intégrale définie</a></li>
+<li><a href="#/cle-e3">Accumulation et théorème fondamental</a></li>
+<li><a href="#/cle-e4">Primitives et condition initiale</a></li>
+<li><a href="#/cle-app">Joue avec les rectangles et les trapèzes (appli)</a></li>
+</ul>
 
 ## Estimer par des rectangles ou des trapèzes {#cle-e1 .smaller}
 <!-- trame: Somme d'effets locaux : mesure × largeur. Rectangles à gauche ou à droite selon le sens de variation ; trapèzes = moyenne des deux à pas constant. Exemple 5, 4, 2 L/min : 9, 6, 7,5 L. -->
@@ -900,36 +574,6 @@ Exemple : $F'(x) = 4x^3$ et $F(0) = 2$. Les primitives sont $x^4 + c$, et $F(0) 
 
 ::: {.aretenir .smaller}
 Une **condition initiale** choisit une primitive dans la famille. Sans elle, on ne connaît la fonction qu'à une constante près.
-:::
-
-## Changement de variable et intégration par parties {#cle-e5 .smaller}
-<!-- trame: Composée dont la dérivée intérieure est en facteur : u, du, bornes u(a), u(b). Produit : u(x) qui se simplifie en dérivant. Exemples sin·cos², x e^{−x}. -->
-
-**Changement de variable** : $\displaystyle\int_0^{\pi} \sin(x)\cos^2(x)\,dx$, avec $u = \cos(x)$, $du = -\sin(x)\,dx$ et les bornes $u(0) = 1$, $u(\pi) = -1$ : $\displaystyle\int_1^{-1} -u^2\,du = \int_{-1}^{1} u^2\,du = \dfrac{2}{3}$.
-
-. . .
-
-**Parties** : $\displaystyle\int x\,e^{-x}\,dx$, avec $u(x) = x$ et $v'(x) = e^{-x}$, donc $v(x) = -e^{-x}$ : $-x\,e^{-x} - \displaystyle\int -e^{-x}\,dx = -x\,e^{-x} - e^{-x} + c$.
-
-. . .
-
-::: {.aretenir .smaller}
-On met tout en $x$ ou tout en $u$, mais on ne mélange pas. Pour les parties, on choisit pour $u(x)$ le facteur qui se **simplifie** en le dérivant.
-:::
-
-## Valeur moyenne et aire entre deux courbes {#cle-e6 .smaller}
-<!-- trame: f_m = intégrale / (b − a), unité de f. Aire = ∫ (haut − bas), on change l'ordre aux croisements. Exemples t² sur [0, 3] : 3 ; entre y = 4 et y = x² : 32/3. -->
-
-$$f_{\mathrm{m}} = \frac{1}{b - a}\int_a^b f(x)\,dx \qquad\qquad \text{aire} = \int_a^b \bigl(\text{haut} - \text{bas}\bigr)\,dx$$
-
-. . .
-
-Exemples : la valeur moyenne de $t^2$ sur $[0,\,3]$ vaut $\dfrac{9}{3} = 3$. L'aire entre $y = 4$ et $y = x^2$ sur $[-2,\,2]$ vaut $\displaystyle\int_{-2}^{2} (4 - x^2)\,dx = \dfrac{32}{3}$.
-
-. . .
-
-::: {.aretenir .smaller}
-La valeur moyenne a l'**unité de $f$**, pas celle de l'intégrale. Une aire est toujours positive : là où les courbes se croisent, on **change l'ordre**.
 :::
 
 ## Joue avec les rectangles et les trapèzes {#cle-app}
@@ -1037,37 +681,431 @@ La valeur moyenne a l'**unité de $f$**, pas celle de l'intégrale. Une aire est
 Choisir une fonction et une méthode, puis demander avant de lire la note : surestimation ou sous-estimation ? Pour 8 e^(−t/2), décroissante et convexe, les rectangles à gauche et les trapèzes surestiment. Pour √t, croissante et concave, c'est l'inverse. Augmenter n : l'écart diminue, et celui des trapèzes beaucoup plus vite. Pour 4 − t, les trapèzes sont exacts, et la partie sous l'axe compte négativement.
 :::
 
-# Exercices de renforcement {.divider background-color="#14304a"}
+## Partie A : exercices pour consolider {#ex-a}
 
-## Exercices à réaliser pour consolider {#ex-e}
-
-<table class="deroule" style="font-size:.5em"><thead><tr><th>QCM</th><th>Sujet</th><th>Exercices</th></tr></thead><tbody>
+<table class="deroule" style="font-size:.55em"><thead><tr><th>QCM</th><th>Sujet</th><th>Exercices</th></tr></thead><tbody>
 <tr><td class="ph">A1</td><td>Une somme d'effets locaux</td><td><a href="#/ex-e-S1">S.1 (a)</a> · <a href="#/ex-e-R1">R.1</a></td></tr>
-<tr><td class="ph">A2</td><td>Sous-estimation ou surestimation</td><td><a href="#/ex-e-S1">S.1 (b)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
-<tr><td class="ph">A3</td><td>Aire signée</td><td><a href="#/ex-e-S2">S.2 (c)</a> · <a href="#/ex-e-R3">R.3</a></td></tr>
-<tr><td class="ph">A4</td><td>Bilan signé et unités</td><td><a href="#/ex-e-S2">S.2 (d)</a> · <a href="#/ex-e-R3">R.3</a> · <a href="#/ex-e-T3">T.3 (b)</a></td></tr>
+<tr><td class="ph">A2</td><td>Sous-estimation ou surestimation</td><td><a href="#/ex-e-S1">S.1 (a)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
+<tr><td class="ph">A3</td><td>Aire signée</td><td><a href="#/ex-e-S2">S.2 (b)</a> · <a href="#/ex-e-R3">R.3</a></td></tr>
+<tr><td class="ph">A4</td><td>Bilan signé et unités</td><td><a href="#/ex-e-S2">S.2 (c)</a> · <a href="#/ex-e-R3">R.3</a> · <a href="#/ex-e-T2">T.2 (b)</a></td></tr>
 <tr><td class="ph">A5</td><td>Orientation, additivité, linéarité</td><td><a href="#/ex-e-S6">S.6</a> · <a href="#/ex-e-R4">R.4</a></td></tr>
-<tr><td class="ph">A6</td><td>Signe du taux et variations de l'accumulation</td><td><a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-R5">R.5</a> · <a href="#/ex-e-T2">T.2 (a)</a></td></tr>
-<tr><td class="ph">A7</td><td>Dériver une accumulation</td><td><a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-S8">S.8 (c)</a> · <a href="#/ex-e-R5">R.5</a></td></tr>
+<tr><td class="ph">A6</td><td>Signe du taux et variations de l'accumulation</td><td><a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-R5">R.5</a> · <a href="#/ex-e-T3">T.3 (a)</a></td></tr>
+<tr><td class="ph">A7</td><td>Dériver une accumulation</td><td><a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-S8">S.8 (b)</a> · <a href="#/ex-e-R5">R.5</a></td></tr>
 <tr><td class="ph">A8</td><td>Condition initiale</td><td><a href="#/ex-e-S3">S.3 (a)</a> · <a href="#/ex-e-S8">S.8 (a)</a> · <a href="#/ex-e-R6">R.6</a></td></tr>
 <tr><td class="ph">A9</td><td>Associer une fonction à son intégrale</td><td><a href="#/ex-e-S7">S.7 (b)</a> · <a href="#/ex-e-R5">R.5</a></td></tr>
-<tr><td class="ph">B1</td><td>Vérifier une primitive</td><td><a href="#/ex-e-S3">S.3 (e)</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
-<tr><td class="ph">B2</td><td>Choisir une stratégie</td><td><a href="#/ex-e-S4">S.4</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
-<tr><td class="ph">B3</td><td>Changement de variable et bornes</td><td><a href="#/ex-e-S5">S.5 (a)</a> · <a href="#/ex-e-R8">R.8</a> · <a href="#/ex-e-T1">T.1 (b)</a></td></tr>
-<tr><td class="ph">B4</td><td>Intégration par parties : le choix</td><td><a href="#/ex-e-S4">S.4 (f)</a> · <a href="#/ex-e-S5">S.5 (b)</a> · <a href="#/ex-e-R9">R.9</a></td></tr>
-<tr><td class="ph">B5</td><td>Valeur moyenne</td><td><a href="#/ex-e-S9">S.9 (a)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T1">T.1 (c)</a></td></tr>
-<tr><td class="ph">B6</td><td>Aire entre deux courbes qui se croisent</td><td><a href="#/ex-e-S9">S.9 (b)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T2">T.2 (d)</a></td></tr>
-<tr><td class="ph">B7</td><td>Méthode des trapèzes</td><td><a href="#/ex-e-S1">S.1 (c)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
 </tbody></table>
 
-<p style="font-size:.5em">Les exercices R.n sont les exercices de renforcement de la séance 10 ; les exercices S.n sont ceux du socle ; les exercices T.n sont ceux du transfert.</p>
+<p style="font-size:.5em">R.n : renforcement de la séance 10 ; S.n : socle ; T.n : transfert.</p>
 
-<div class="et-timer"><div class="et-box" data-default="1200">
-<div class="et-row"><button class="et-btn et-minus" type="button">−1 min</button><div class="et-display">20:00</div><button class="et-btn et-plus" type="button">+1 min</button></div>
+<div class="et-timer"><div class="et-box" data-default="600">
+<div class="et-row"><button class="et-btn et-minus" type="button">−1 min</button><div class="et-display">10:00</div><button class="et-btn et-plus" type="button">+1 min</button></div>
 <div class="et-row"><button class="et-btn et-primary et-toggle" type="button">Démarrer</button><button class="et-btn et-reset" type="button">↺ Réinitialiser</button></div>
 </div></div>
 
-## Exercice R.1 (séance 10) <span class="obj">O1</span> {#ex-e-R1 .smaller}
+# Partie B — Intégrale : calcul et applications (IMSV-11) {.divider background-color="#14304a"}
+
+## QCM B : où aller selon les résultats {#nav-b}
+
+<table class="deroule" style="font-size:.6em"><thead><tr><th>QCM</th><th>Correction</th><th>Exercices</th></tr></thead><tbody>
+<tr><td class="ph">B1</td><td><a href="#/q-B1">Vérifier une primitive</a></td><td><a href="#/ex-e-S3">S.3 (c)</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
+<tr><td class="ph">B2</td><td><a href="#/q-B2">Choisir une stratégie</a></td><td><a href="#/ex-e-S4">S.4</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
+<tr><td class="ph">B3</td><td><a href="#/q-B3">Changement de variable et bornes</a></td><td><a href="#/ex-e-S5">S.5 (a)</a> · <a href="#/ex-e-R8">R.8</a> · <a href="#/ex-e-T1">T.1 (a)</a></td></tr>
+<tr><td class="ph">B4</td><td><a href="#/q-B4">Intégration par parties : le choix</a></td><td><a href="#/ex-e-S4">S.4 (d)</a> · <a href="#/ex-e-S5">S.5 (b)</a> · <a href="#/ex-e-R9">R.9</a></td></tr>
+<tr><td class="ph">B5</td><td><a href="#/q-B5">Valeur moyenne</a></td><td><a href="#/ex-e-S9">S.9 (a)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T1">T.1 (b)</a></td></tr>
+<tr><td class="ph">B6</td><td><a href="#/q-B6">Aire entre deux courbes qui se croisent</a></td><td><a href="#/ex-e-S9">S.9 (b)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T3">T.3 (d)</a></td></tr>
+<tr><td class="ph">B7</td><td><a href="#/q-B7">Méthode des trapèzes</a></td><td><a href="#/ex-e-S1">S.1 (b)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
+</tbody></table>
+
+## B1 · Vérifier une primitive {#q-B1}
+
+::: {.qstem}
+Laquelle de ces fonctions est une primitive de $f(x) = x^2\,e^{x^3}$ sur $\mathbb{R}$ ?
+:::
+
+::::: {.qrow .ok}
+::: qans
+$\dfrac{1}{3}e^{x^3}$
+:::
+::: qwhy
+Par la chain rule, $\left(\dfrac{1}{3}e^{x^3}\right)' = \dfrac{1}{3} \cdot 3x^2\,e^{x^3} = x^2\,e^{x^3}$.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$e^{x^3}$
+:::
+::: qwhy
+Sa dérivée vaut $3x^2\,e^{x^3}$ : il manque le facteur de compensation $\dfrac{1}{3}$.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$\dfrac{x^3}{3}\,e^{x^3}$
+:::
+::: qwhy
+On a intégré le facteur $x^2$ et gardé $e^{x^3}$ tel quel ; en dérivant ce produit, on ne retrouve pas $f$.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$\dfrac{x^3}{3}\,e^{\frac{x^4}{4}}$
+:::
+::: qwhy
+On a intégré chaque facteur et l'exposant : une primitive ne se calcule pas morceau par morceau.
+:::
+:::::
+
+<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S3">S.3 (c)</a> · <a href="#/ex-e-R7">R.7</a></span></div>
+
+## B2 · Choisir une stratégie {#q-B2}
+
+::: {.qstem}
+Quelle stratégie convient pour calculer $\displaystyle\int \cos(x)\,e^{\sin(x)}\,dx$ ?
+:::
+
+::::: {.qrow .ok}
+::: qans
+Un changement de variable, avec $u = \sin(x)$.
+:::
+::: qwhy
+La dérivée de l'expression intérieure $\sin(x)$ apparaît en facteur : $du = \cos(x)\,dx$ et l'intégrale devient $\displaystyle\int e^u\,du$.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+Une intégration par parties.
+:::
+::: qwhy
+Le produit contient la dérivée de l'expression intérieure : c'est le signe d'un changement de variable.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+La table et la linéarité, directement.
+:::
+::: qwhy
+$\cos(x)\,e^{\sin(x)}$ n'est pas dans la table.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+Simplifier l'expression, puis la table.
+:::
+::: qwhy
+Aucune simplification algébrique ne fait disparaître la composée.
+:::
+:::::
+
+<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S4">S.4</a> · <a href="#/ex-e-R7">R.7</a></span></div>
+
+## B3 · Changement de variable et bornes {#q-B3}
+
+::: {.qstem}
+Avec le changement de variable $u = x^4 + 1$, que devient $\displaystyle\int_0^1 4x^3\,(x^4 + 1)^2\,dx$ ?
+:::
+
+::::: {.qrow .ok}
+::: qans
+$\displaystyle\int_1^2 u^2\,du$
+:::
+::: qwhy
+$du = 4x^3\,dx$, et les bornes deviennent $u(0) = 1$ et $u(1) = 2$.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$\displaystyle\int_0^1 u^2\,du$
+:::
+::: qwhy
+Les bornes sont restées en $x$ : on ne mélange pas $u$ et $x$.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$\displaystyle\int_1^2 4x^3\,u^2\,du$
+:::
+::: qwhy
+Le facteur $4x^3\,dx$ est déjà remplacé par $du$ : il ne reste pas de $x$.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$\displaystyle\int_0^2 u^2\,du$
+:::
+::: qwhy
+Seule la borne supérieure a été transformée : $u(0) = 1$.
+:::
+:::::
+
+<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S5">S.5 (a)</a> · <a href="#/ex-e-R8">R.8</a> · <a href="#/ex-e-T1">T.1 (a)</a></span></div>
+
+## B4 · Intégration par parties : le choix {#q-B4}
+
+::: {.qstem}
+Pour calculer $\displaystyle\int x\,e^{3x}\,dx$ par parties, quel choix rend l'intégrale plus simple ?
+:::
+
+::::: {.qrow .ok}
+::: qans
+$u(x) = x$ et $v'(x) = e^{3x}$.
+:::
+::: qwhy
+$u'(x) = 1$ et $v(x) = \dfrac{1}{3}e^{3x}$ : il reste $\displaystyle\int \dfrac{1}{3}e^{3x}\,dx$, qui est simple.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$u(x) = e^{3x}$ et $v'(x) = x$.
+:::
+::: qwhy
+$v(x) = \dfrac{x^2}{2}$ : il reste $\displaystyle\int \dfrac{3x^2}{2}e^{3x}\,dx$, plus difficile que l'intégrale de départ.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$u(x) = x\,e^{3x}$ et $v'(x) = 1$.
+:::
+::: qwhy
+Il faudrait dériver tout le produit : l'intégrale restante n'est pas plus simple.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+Aucun : le changement de variable $u = 3x$ suffit.
+:::
+::: qwhy
+Il reste un facteur $x$ qui ne s'écrit pas avec $du$ seul : il faut une intégration par parties.
+:::
+:::::
+
+<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S4">S.4 (d)</a> · <a href="#/ex-e-S5">S.5 (b)</a> · <a href="#/ex-e-R9">R.9</a></span></div>
+
+## B5 · Valeur moyenne {#q-B5}
+
+::: {.qstem}
+Une perfusion délivre un médicament au débit $q(t) = 4t$, en mg/h, pendant $3$ heures. Quel est le débit moyen sur ces $3$ heures ?
+:::
+
+::::: {.qrow .ok}
+::: qans
+$6$ mg/h
+:::
+::: qwhy
+$\displaystyle\int_0^3 4t\,dt = 18$ mg, et $\dfrac{18}{3 - 0} = 6$ mg/h.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$18$ mg/h
+:::
+::: qwhy
+C'est l'intégrale : il faut encore diviser par la durée.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$6$ mg
+:::
+::: qwhy
+La valeur moyenne a l'unité de la fonction, le mg/h, pas celle de l'intégrale.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$12$ mg/h
+:::
+::: qwhy
+C'est le débit final $q(3)$.
+:::
+:::::
+
+<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S9">S.9 (a)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T1">T.1 (b)</a></span></div>
+
+## B6 · Aire entre deux courbes qui se croisent {#q-B6}
+
+::: {.qstem}
+Quelle est l'aire comprise entre les courbes de $f(x) = x$ et de $g(x) = 2 - x$ sur $[0,\,2]$ ?
+:::
+
+::::: {.qrow .ok}
+::: qans
+$2$
+:::
+::: qwhy
+Les courbes se croisent en $1$. Sur $[0,\,1]$, $g$ est au-dessus : $\displaystyle\int_0^1 (2 - 2x)\,dx = 1$. Sur $[1,\,2]$, $f$ est au-dessus : $\displaystyle\int_1^2 (2x - 2)\,dx = 1$.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$0$
+:::
+::: qwhy
+L'ordre n'a pas été changé au croisement : on obtient un bilan, pas une aire.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$1$
+:::
+::: qwhy
+Un seul des deux morceaux a été compté.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$4$
+:::
+::: qwhy
+On a additionné les aires sous chacune des courbes, au lieu d'intégrer « haut − bas ».
+:::
+:::::
+
+<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S9">S.9 (b)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T3">T.3 (d)</a></span></div>
+
+## B7 · Méthode des trapèzes {#q-B7}
+
+::: {.qstem}
+On mesure une concentration $C$, en mg/L : $C(0) = 6$, $C(2) = 4$ et $C(4) = 1$, pour $t$ en heures. Quelle estimation de $\displaystyle\int_0^4 C(t)\,dt$ donne la méthode des trapèzes ?
+:::
+
+::::: {.qrow .ok}
+::: qans
+$15$ mg·h/L
+:::
+::: qwhy
+$2 \cdot \dfrac{6 + 4}{2} + 2 \cdot \dfrac{4 + 1}{2} = 10 + 5 = 15$ mg·h/L.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$7{,}5$ mg·h/L
+:::
+::: qwhy
+La largeur $2$ des trapèzes a été oubliée.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$20$ mg·h/L
+:::
+::: qwhy
+C'est l'estimation par des rectangles mesurés à gauche.
+:::
+:::::
+
+::::: {.qrow}
+::: qans
+$10$ mg·h/L
+:::
+::: qwhy
+C'est l'estimation par des rectangles mesurés à droite.
+:::
+:::::
+
+<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S1">S.1 (b)</a> · <a href="#/ex-e-R2">R.2</a></span></div>
+
+## Partie B : notions clés {#cles-b}
+
+<ul>
+<li><a href="#/cle-e7">Choisir une stratégie</a></li>
+<li><a href="#/cle-e5">Changement de variable et intégration par parties</a></li>
+<li><a href="#/cle-e6">Valeur moyenne et aire entre deux courbes</a></li>
+</ul>
+
+## Choisir une stratégie {#cle-e7 .smaller}
+<!-- trame: Quatre stratégies et leur signal : table, simplifier, changement de variable, parties. Exemples (ln x)/x et x cos x. Toujours vérifier en dérivant. -->
+
+::: {.tv}
+| Ce que tu vois | Stratégie | Exemple |
+|:---|:---|:---|
+| une somme de fonctions de la table | table et linéarité | $3x^2 + \dfrac{1}{x}$ |
+| un quotient ou un produit qui se développe | simplifier, puis la table | $\dfrac{x^3 - x}{x} = x^2 - 1$ |
+| une composée et la dérivée de son expression intérieure en facteur | changement de variable | $\dfrac{\ln(x)}{x}$, avec $u = \ln(x)$ |
+| un produit de deux facteurs sans ce lien | intégration par parties | $x\cos(x)$, avec $u(x) = x$ |
+:::
+
+. . .
+
+Exemple : avec $u = \ln(x)$, $du = \dfrac{1}{x}\,dx$, donc $\displaystyle\int \dfrac{\ln(x)}{x}\,dx = \int u\,du = \dfrac{\bigl(\ln(x)\bigr)^2}{2} + c$. On vérifie : $\left(\dfrac{\bigl(\ln(x)\bigr)^2}{2}\right)' = \ln(x) \cdot \dfrac{1}{x}$.
+
+. . .
+
+::: {.aretenir .smaller}
+Une primitive se **vérifie toujours en dérivant**. Si la dérivée ne redonne pas la fonction de départ, la stratégie ou le calcul est à revoir.
+:::
+
+## Changement de variable et intégration par parties {#cle-e5 .smaller}
+<!-- trame: Composée dont la dérivée intérieure est en facteur : u, du, bornes u(a), u(b). Produit : u(x) qui se simplifie en dérivant. Exemples sin·cos², x e^{−x}. -->
+
+**Changement de variable** : $\displaystyle\int_0^{\pi} \sin(x)\cos^2(x)\,dx$, avec $u = \cos(x)$, $du = -\sin(x)\,dx$ et les bornes $u(0) = 1$, $u(\pi) = -1$ : $\displaystyle\int_1^{-1} -u^2\,du = \int_{-1}^{1} u^2\,du = \dfrac{2}{3}$.
+
+. . .
+
+**Parties** : $\displaystyle\int x\,e^{-x}\,dx$, avec $u(x) = x$ et $v'(x) = e^{-x}$, donc $v(x) = -e^{-x}$ : $-x\,e^{-x} - \displaystyle\int -e^{-x}\,dx = -x\,e^{-x} - e^{-x} + c$.
+
+. . .
+
+::: {.aretenir .smaller}
+On met tout en $x$ ou tout en $u$, mais on ne mélange pas. Pour les parties, on choisit pour $u(x)$ le facteur qui se **simplifie** en le dérivant.
+:::
+
+## Valeur moyenne et aire entre deux courbes {#cle-e6 .smaller}
+<!-- trame: f_m = intégrale / (b − a), unité de f. Aire = ∫ (haut − bas), on change l'ordre aux croisements. Exemples t² sur [0, 3] : 3 ; entre y = 4 et y = x² : 32/3. -->
+
+$$f_{\mathrm{m}} = \frac{1}{b - a}\int_a^b f(x)\,dx \qquad\qquad \text{aire} = \int_a^b \bigl(\text{haut} - \text{bas}\bigr)\,dx$$
+
+. . .
+
+Exemples : la valeur moyenne de $t^2$ sur $[0,\,3]$ vaut $\dfrac{9}{3} = 3$. L'aire entre $y = 4$ et $y = x^2$ sur $[-2,\,2]$ vaut $\displaystyle\int_{-2}^{2} (4 - x^2)\,dx = \dfrac{32}{3}$.
+
+. . .
+
+::: {.aretenir .smaller}
+La valeur moyenne a l'**unité de $f$**, pas celle de l'intégrale. Une aire est toujours positive : là où les courbes se croisent, on **change l'ordre**.
+:::
+
+## Partie B : exercices pour consolider {#ex-b}
+
+<table class="deroule" style="font-size:.55em"><thead><tr><th>QCM</th><th>Sujet</th><th>Exercices</th></tr></thead><tbody>
+<tr><td class="ph">B1</td><td>Vérifier une primitive</td><td><a href="#/ex-e-S3">S.3 (c)</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
+<tr><td class="ph">B2</td><td>Choisir une stratégie</td><td><a href="#/ex-e-S4">S.4</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
+<tr><td class="ph">B3</td><td>Changement de variable et bornes</td><td><a href="#/ex-e-S5">S.5 (a)</a> · <a href="#/ex-e-R8">R.8</a> · <a href="#/ex-e-T1">T.1 (a)</a></td></tr>
+<tr><td class="ph">B4</td><td>Intégration par parties : le choix</td><td><a href="#/ex-e-S4">S.4 (d)</a> · <a href="#/ex-e-S5">S.5 (b)</a> · <a href="#/ex-e-R9">R.9</a></td></tr>
+<tr><td class="ph">B5</td><td>Valeur moyenne</td><td><a href="#/ex-e-S9">S.9 (a)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T1">T.1 (b)</a></td></tr>
+<tr><td class="ph">B6</td><td>Aire entre deux courbes qui se croisent</td><td><a href="#/ex-e-S9">S.9 (b)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T3">T.3 (d)</a></td></tr>
+<tr><td class="ph">B7</td><td>Méthode des trapèzes</td><td><a href="#/ex-e-S1">S.1 (b)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
+</tbody></table>
+
+<p style="font-size:.5em">R.n : renforcement de la séance 10 ; S.n : socle ; T.n : transfert.</p>
+
+<div class="et-timer"><div class="et-box" data-default="600">
+<div class="et-row"><button class="et-btn et-minus" type="button">−1 min</button><div class="et-display">10:00</div><button class="et-btn et-plus" type="button">+1 min</button></div>
+<div class="et-row"><button class="et-btn et-primary et-toggle" type="button">Démarrer</button><button class="et-btn et-reset" type="button">↺ Réinitialiser</button></div>
+</div></div>
+
+# Énoncés des exercices {.divider background-color="#14304a"}
+
+## Exercice R.1 (séance 10) <span class="obj">O1 · O11</span> {#ex-e-R1 .smaller .scrollable}
 
 Une population de bactéries croît à la vitesse $r(t) = 300\,e^{t/3}$, en bactéries par heure, où $t$ est le temps en heures. Au temps $t = 0$, elle compte $2000$ bactéries.
 
@@ -1077,9 +1115,9 @@ Une population de bactéries croît à la vitesse $r(t) = 300\,e^{t/3}$, en bact
 
 \(c) Combien de bactéries la population compte-t-elle au temps $t = 3$ ?
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R1">annexe — R.1 (séance 10)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R1">annexe — R.1 (séance 10)</a></span></div>
 
-## Exercice R.2 (séance 10) <span class="obj">O2 · O15</span> {#ex-e-R2 .smaller}
+## Exercice R.2 (séance 10) <span class="obj">O2 · O15</span> {#ex-e-R2 .smaller .scrollable}
 
 Une usine rejette un polluant dans une rivière. On mesure toutes les deux heures la vitesse de rejet $r(t)$, en kg par heure, où $t$ est le temps en heures.
 
@@ -1097,9 +1135,9 @@ On admet que $r$ est décroissante sur $[0,\,6]$ et que sa courbe est concave.
 
 \(d) L'estimation par les trapèzes est-elle une surestimation ou une sous-estimation ? Justifie.
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R2">annexe — R.2 (séance 10)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a> <a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R2">annexe — R.2 (séance 10)</a></span></div>
 
-## Exercice R.3 (séance 10) <span class="obj">O4</span> {#ex-e-R3 .smaller}
+## Exercice R.3 (séance 10) <span class="obj">O4</span> {#ex-e-R3 .smaller .scrollable}
 
 Le débit net d'eau entrant dans un réservoir vaut $q(t) = 4 - 2t$, en L/min, pour $t \in [0,\,5]$ en minutes : un débit négatif correspond à une sortie d'eau.
 
@@ -1113,9 +1151,9 @@ Le débit net d'eau entrant dans un réservoir vaut $q(t) = 4 - 2t$, en L/min, p
 
 \(e) Que vaut $\displaystyle\int_5^0 q(t)\,dt$ ?
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R3">annexe — R.3 (séance 10)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R3">annexe — R.3 (séance 10)</a></span></div>
 
-## Exercice R.4 (séance 10) <span class="obj">O5</span> {#ex-e-R4 .smaller}
+## Exercice R.4 (séance 10) <span class="obj">O5</span> {#ex-e-R4 .smaller .scrollable}
 
 On sait que $\displaystyle\int_0^3 f(x)\,dx = 5$, $\displaystyle\int_3^7 f(x)\,dx = -2$ et $\displaystyle\int_3^7 g(x)\,dx = 4$. Calcule :
 
@@ -1127,9 +1165,9 @@ On sait que $\displaystyle\int_0^3 f(x)\,dx = 5$, $\displaystyle\int_3^7 f(x)\,d
 
 \(d) $\displaystyle\int_3^7 \bigl(g(x) - 1\bigr)\,dx$.
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R4">annexe — R.4 (séance 10)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R4">annexe — R.4 (séance 10)</a></span></div>
 
-## Exercice R.5 (séance 10) <span class="obj">O6 · O9</span> {#ex-e-R5 .smaller}
+## Exercice R.5 (séance 10) <span class="obj">O6 · O9</span> {#ex-e-R5 .smaller .scrollable}
 
 Soit $f(t) = (t - 1)(t - 3)$ sur $[0,\,4]$, et $A(x) = \displaystyle\int_0^x f(t)\,dt$ pour $x \in [0,\,4]$.
 
@@ -1139,9 +1177,9 @@ Soit $f(t) = (t - 1)(t - 3)$ sur $[0,\,4]$, et $A(x) = \displaystyle\int_0^x f(t
 
 \(c) Calcule $A(3)$ et explique le résultat par un raisonnement sur les aires.
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R5">annexe — R.5 (séance 10)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R5">annexe — R.5 (séance 10)</a></span></div>
 
-## Exercice R.6 (séance 10) <span class="obj">O7 · O8</span> {#ex-e-R6 .smaller}
+## Exercice R.6 (séance 10) <span class="obj">O7 · O8</span> {#ex-e-R6 .smaller .scrollable}
 
 La population de levures d'une culture, en millions d'individus, varie à la vitesse $N'(t) = 12\sqrt{t}$, en millions par heure, où $t$ est le temps en heures. Au départ, $N(0) = 50$.
 
@@ -1151,9 +1189,9 @@ La population de levures d'une culture, en millions d'individus, varie à la vit
 
 \(c) Calcule $\displaystyle\int_1^4 N'(t)\,dt$ et interprète ce nombre.
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R6">annexe — R.6 (séance 10)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R6">annexe — R.6 (séance 10)</a></span></div>
 
-## Exercice R.7 (séance 10) <span class="obj">O10</span> {#ex-e-R7 .smaller}
+## Exercice R.7 (séance 10) <span class="obj">O10</span> {#ex-e-R7 .smaller .scrollable}
 
 \(a) Pour chacune des intégrales suivantes, indique sans calculer la stratégie qui permet de trouver une primitive : table et linéarité, simplification, changement de variable ou intégration par parties.
 
@@ -1163,9 +1201,9 @@ $$\int \frac{x^4 - 6x^2}{x^2}\,dx \qquad \int \cos(x)\,\sin^2(x)\,dx \qquad \int
 
 \(c) Vérifie par dérivation que $F(x) = x\,e^{x}$ est une primitive de $f(x) = (x + 1)\,e^{x}$.
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R7">annexe — R.7 (séance 10)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R7">annexe — R.7 (séance 10)</a></span></div>
 
-## Exercice R.8 (séance 10) <span class="obj">O11</span> {#ex-e-R8 .smaller}
+## Exercice R.8 (séance 10) <span class="obj">O11</span> {#ex-e-R8 .smaller .scrollable}
 
 Calcule par un changement de variable, en adaptant les bornes de l'intégrale :
 
@@ -1173,9 +1211,9 @@ Calcule par un changement de variable, en adaptant les bornes de l'intégrale :
 
 \(b) $\displaystyle\int_0^1 x^2\,(x^3 + 1)^2\,dx$.
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R8">annexe — R.8 (séance 10)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R8">annexe — R.8 (séance 10)</a></span></div>
 
-## Exercice R.9 (séance 10) <span class="obj">O12</span> {#ex-e-R9 .smaller}
+## Exercice R.9 (séance 10) <span class="obj">O12</span> {#ex-e-R9 .smaller .scrollable}
 
 Calcule par parties :
 
@@ -1183,17 +1221,17 @@ Calcule par parties :
 
 \(b) $\displaystyle\int_1^{e} x \ln(x)\,dx$.
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R9">annexe — R.9 (séance 10)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R9">annexe — R.9 (séance 10)</a></span></div>
 
-## Exercice R.10 (séance 10) <span class="obj">O13 · O14</span> {#ex-e-R10 .smaller}
+## Exercice R.10 (séance 10) <span class="obj">O13 · O14</span> {#ex-e-R10 .smaller .scrollable}
 
 \(a) La concentration d'un médicament dans le sang vaut $C(t) = 12t - 3t^2$, en mg/L, pour $t \in [0,\,4]$ en heures. Calcule sa valeur moyenne $C_{\mathrm{m}}$ sur $[0,\,4]$, et interprète ce nombre.
 
 \(b) Soit $f(x) = x + 2$ et $g(x) = x^2$. Détermine les points d'intersection de leurs courbes, puis calcule l'aire comprise entre ces deux courbes.
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R10">annexe — R.10 (séance 10)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R10">annexe — R.10 (séance 10)</a></span></div>
 
-## Exercice S.1 (séance 10, socle) <span class="obj">O2 · O15</span> {#ex-e-S1 .smaller}
+## Exercice S.1 (séance 10, socle) <span class="obj">O2 · O15</span> {#ex-e-S1 .smaller .scrollable}
 
 Dans une jeune forêt, on mesure tous les cinq ans la vitesse $r(t)$ à laquelle la biomasse s'accumule, en tonnes par hectare et par an, où $t$ est le temps en années.
 
@@ -1201,19 +1239,15 @@ Dans une jeune forêt, on mesure tous les cinq ans la vitesse $r(t)$ à laquelle
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | $r(t)$ (t/ha par an) | $10$ | $8$ | $6$ | $5$ | $4$ |
 
-On admet que $r$ est décroissante sur $[0,\,20]$ et que sa courbe est convexe.
+On admet que $r$ est décroissante sur $[0,\,20]$.
 
-\(a) Estime la biomasse accumulée entre $0$ et $20$ ans à l'aide de rectangles mesurés à gauche, puis de rectangles mesurés à droite.
+\(a) Estime la biomasse accumulée entre $0$ et $20$ ans à l'aide de rectangles mesurés à gauche. Est-ce une surestimation ou une sous-estimation ? Justifie.
 
-\(b) Laquelle de ces deux estimations est une surestimation ? Justifie.
+\(b) Estime la même biomasse par la méthode des trapèzes.
 
-\(c) Estime la même biomasse par la méthode des trapèzes.
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a> <a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S1">annexe — S.1 (séance 10, socle)</a></span></div>
 
-\(d) L'estimation par les trapèzes est-elle une surestimation ou une sous-estimation ? Justifie.
-
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S1">annexe — S.1 (séance 10, socle)</a></span></div>
-
-## Exercice S.2 (séance 10, socle) <span class="obj">O3 · O4</span> {#ex-e-S2 .smaller}
+## Exercice S.2 (séance 10, socle) <span class="obj">O3 · O4</span> {#ex-e-S2 .smaller .scrollable}
 
 Le graphe ci-dessous représente le débit net $q(t)$ d'eau entrant dans un bassin, en L/min, pour $t \in [0,\,6]$ en minutes : un débit négatif correspond à une sortie d'eau. Pour chaque question, coche la bonne réponse.
 
@@ -1223,95 +1257,73 @@ Le graphe ci-dessous représente le débit net $q(t)$ d'eau entrant dans un bass
 
 **A.** L/min · **B.** L · **C.** L·min · **D.** min
 
-**(b)** Sans calcul, quel est le signe de $\displaystyle\int_2^6 q(t)\,dt$ ?
-
-**A.** Positif. · **B.** Négatif. · **C.** Nul. · **D.** On ne peut pas le savoir sans connaître une primitive de $q$.
-
-**(c)** Que vaut $\displaystyle\int_0^6 q(t)\,dt$ ?
+**(b)** Que vaut $\displaystyle\int_0^6 q(t)\,dt$ ?
 
 **A.** $10$ L · **B.** $2$ L · **C.** $-2$ L · **D.** $-6$ L
 
-**(d)** Que signifie ce résultat ?
+**(c)** Que signifie ce résultat ?
 
 **A.** Le volume d'eau du bassin a diminué de $2$ L entre $0$ et $6$ minutes. · **B.** Le bassin contient $2$ L d'eau après $6$ minutes. · **C.** $2$ L d'eau ont traversé la paroi du bassin entre $0$ et $6$ minutes. · **D.** Le débit vaut $-2$ L/min pendant les $6$ minutes.
 
-**(e)** Quel volume d'eau total a traversé la paroi du bassin entre $0$ et $6$ minutes, dans un sens ou dans l'autre ?
+**(d)** Quel volume d'eau total a traversé la paroi du bassin entre $0$ et $6$ minutes, dans un sens ou dans l'autre ?
 
 **A.** $2$ L · **B.** $6$ L · **C.** $8$ L · **D.** $10$ L
 
-**(f)** Que vaut $\displaystyle\int_6^0 q(t)\,dt$ ?
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S2">annexe — S.2 (séance 10, socle)</a></span></div>
 
-**A.** $-2$ L · **B.** $2$ L · **C.** $10$ L · **D.** $0$ L
-
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S2">annexe — S.2 (séance 10, socle)</a></span></div>
-
-## Exercice S.3 (séance 10, socle) <span class="obj">O8 · O10</span> {#ex-e-S3 .smaller}
+## Exercice S.3 (séance 10, socle) <span class="obj">O8 · O10</span> {#ex-e-S3 .smaller .scrollable}
 
 \(a) Détermine $\displaystyle\int (3x^2 - 4x + 1)\,dx$.
 
 \(b) Calcule $\displaystyle\int_1^4 \sqrt{x}\,dx$.
 
-\(c) Calcule $\displaystyle\int_0^{\pi} \sin(x)\,dx$.
+\(c) Vérifie par dérivation que $F(x) = x\ln(x) - x$ est une primitive de $f(x) = \ln(x)$ sur $\mathbb{R}^{+}_{0}$.
 
-\(d) Calcule $\displaystyle\int_1^2 \frac{1}{x^2}\,dx$.
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a> <a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S3">annexe — S.3 (séance 10, socle)</a></span></div>
 
-\(e) Vérifie par dérivation que $F(x) = x\ln(x) - x$ est une primitive de $f(x) = \ln(x)$ sur $\mathbb{R}^{+}_{0}$.
-
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S3">annexe — S.3 (séance 10, socle)</a></span></div>
-
-## Exercice S.4 (séance 10, socle) <span class="obj">O10 · O12</span> {#ex-e-S4 .smaller}
+## Exercice S.4 (séance 10, socle) <span class="obj">O10 · O12</span> {#ex-e-S4 .smaller .scrollable}
 
 Sans calculer, choisis la stratégie qui permet de trouver une primitive.
 
-**(a)** $\displaystyle\int \frac{x^3 + 2x}{x}\,dx$
+**(a)** $\displaystyle\int e^{2x - 1}\,dx$
 
 **A.** Utiliser directement la table et la linéarité. · **B.** Simplifier l'expression, puis utiliser la table et la linéarité. · **C.** Faire un changement de variable. · **D.** Intégrer par parties.
 
-**(b)** $\displaystyle\int e^{2x - 1}\,dx$
+**(b)** $\displaystyle\int 3x^2 \cos(x^3)\,dx$
 
 **A.** Utiliser directement la table et la linéarité. · **B.** Simplifier l'expression, puis utiliser la table et la linéarité. · **C.** Faire un changement de variable. · **D.** Intégrer par parties.
 
-**(c)** $\displaystyle\int 3x^2 \cos(x^3)\,dx$
+**(c)** $\displaystyle\int x \sin(x)\,dx$
 
 **A.** Utiliser directement la table et la linéarité. · **B.** Simplifier l'expression, puis utiliser la table et la linéarité. · **C.** Faire un changement de variable. · **D.** Intégrer par parties.
 
-**(d)** $\displaystyle\int x \sin(x)\,dx$
-
-**A.** Utiliser directement la table et la linéarité. · **B.** Simplifier l'expression, puis utiliser la table et la linéarité. · **C.** Faire un changement de variable. · **D.** Intégrer par parties.
-
-**(e)** $\displaystyle\int \left(4x^3 - \frac{2}{x}\right)dx$
-
-**A.** Utiliser directement la table et la linéarité. · **B.** Simplifier l'expression, puis utiliser la table et la linéarité. · **C.** Faire un changement de variable. · **D.** Intégrer par parties.
-
-**(f)** Pour intégrer $x \sin(x)$ par parties, quel choix rend l'intégrale plus simple ?
+**(d)** Pour intégrer $x \sin(x)$ par parties, quel choix rend l'intégrale plus simple ?
 
 **A.** $u(x) = x$ et $v'(x) = \sin(x)$ · **B.** $u(x) = \sin(x)$ et $v'(x) = x$ · **C.** $u(x) = x\sin(x)$ et $v'(x) = 1$ · **D.** $u(x) = 1$ et $v'(x) = x\sin(x)$
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S4">annexe — S.4 (séance 10, socle)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S4">annexe — S.4 (séance 10, socle)</a></span></div>
 
-## Exercice S.5 (séance 10, socle) <span class="obj">O11 · O12</span> {#ex-e-S5 .smaller}
+## Exercice S.5 (séance 10, socle) <span class="obj">O11 · O12</span> {#ex-e-S5 .smaller .scrollable}
 
 \(a) Calcule $\displaystyle\int_0^1 2x\,(x^2 + 1)^3\,dx$ par un changement de variable, en adaptant les bornes de l'intégrale.
 
 \(b) Calcule $\displaystyle\int_0^{\pi} x \sin(x)\,dx$ par parties.
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S5">annexe — S.5 (séance 10, socle)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S5">annexe — S.5 (séance 10, socle)</a></span></div>
 
-## Exercice S.6 (séance 10, socle) <span class="obj">O5</span> {#ex-e-S6 .smaller}
+## Exercice S.6 (séance 10, socle) <span class="obj">O5</span> {#ex-e-S6 .smaller .scrollable}
 
-On sait que $\displaystyle\int_0^2 f(x)\,dx = 3$, $\displaystyle\int_2^5 f(x)\,dx = -1$ et $\displaystyle\int_0^2 g(x)\,dx = 4$. Calcule :
+On sait que $\displaystyle\int_0^2 f(x)\,dx = 3$, $\displaystyle\int_2^5 f(x)\,dx = -1$. Calcule :
 
 \(a) $\displaystyle\int_0^5 f(x)\,dx$ ;
 
 \(b) $\displaystyle\int_5^2 f(x)\,dx$ ;
 
-\(c) $\displaystyle\int_0^2 \bigl(2f(x) - 3g(x)\bigr)\,dx$ ;
+\(c) $\displaystyle\int_0^2 \bigl(f(x) + 1\bigr)\,dx$.
 
-\(d) $\displaystyle\int_0^2 \bigl(f(x) + 1\bigr)\,dx$.
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S6">annexe — S.6 (séance 10, socle)</a></span></div>
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S6">annexe — S.6 (séance 10, socle)</a></span></div>
-
-## Exercice S.7 (séance 10, socle) <span class="obj">O6 · O9</span> {#ex-e-S7 .smaller}
+## Exercice S.7 (séance 10, socle) <span class="obj">O6 · O9</span> {#ex-e-S7 .smaller .scrollable}
 
 Le graphe ci-dessous est celui de $f(t) = 2 - t$ sur $[0,\,4]$. On note $A(x) = \displaystyle\int_0^x f(t)\,dt$, pour $x \in [0,\,4]$.
 
@@ -1331,21 +1343,19 @@ Le graphe ci-dessous est celui de $f(t) = 2 - t$ sur $[0,\,4]$. On note $A(x) = 
 
 **A.** $0$ · **B.** $2$ · **C.** $-2$ · **D.** $4$
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S7">annexe — S.7 (séance 10, socle)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S7">annexe — S.7 (séance 10, socle)</a></span></div>
 
-## Exercice S.8 (séance 10, socle) <span class="obj">O7 · O8</span> {#ex-e-S8 .smaller}
+## Exercice S.8 (séance 10, socle) <span class="obj">O7 · O8</span> {#ex-e-S8 .smaller .scrollable}
 
 La concentration sanguine $C(t)$ d'un médicament, en mg/L, varie à la vitesse $C'(t) = 4 - 2t$, en mg/L par heure, pour $t \in [0,\,4]$ en heures. Au départ, $C(0) = 1$ mg/L.
 
 \(a) Détermine $C(t)$.
 
-\(b) Calcule $C(3)$.
+\(b) Calcule $\displaystyle\int_0^3 C'(t)\,dt$ et compare-le à $C(3)$. Pourquoi ces deux nombres sont-ils différents ?
 
-\(c) Calcule $\displaystyle\int_0^3 C'(t)\,dt$. Pourquoi ce nombre est-il différent de $C(3)$ ?
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S8">annexe — S.8 (séance 10, socle)</a></span></div>
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S8">annexe — S.8 (séance 10, socle)</a></span></div>
-
-## Exercice S.9 (séance 10, socle) <span class="obj">O13 · O14</span> {#ex-e-S9 .smaller}
+## Exercice S.9 (séance 10, socle) <span class="obj">O13 · O14</span> {#ex-e-S9 .smaller .scrollable}
 
 Pour chaque question, coche la bonne réponse.
 
@@ -1357,25 +1367,35 @@ Pour chaque question, coche la bonne réponse.
 
 **A.** $-\dfrac{4}{3}$ · **B.** $4$ · **C.** $\dfrac{8}{3}$ · **D.** $\dfrac{4}{3}$
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S9">annexe — S.9 (séance 10, socle)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S9">annexe — S.9 (séance 10, socle)</a></span></div>
 
-## Exercice T.1 (séance 10, transfert) <span class="obj">O11 · O13</span> {#ex-e-T1 .smaller}
+## Exercice T.1 (séance 10, transfert) <span class="obj">O11 · O13</span> {#ex-e-T1 .smaller .scrollable}
 
 Après une prise orale, la concentration sanguine d'un médicament vaut
 $$C(t) = \frac{4t}{(t^2 + 1)^2},$$
 en mg/L, où $t$ est le temps en heures.
 
-\(a) Quelle est l'unité de l'exposition cumulée $\displaystyle\int_0^3 C(t)\,dt$ ?
+\(a) Calcule l'exposition cumulée $\displaystyle\int_0^3 C(t)\,dt$, en mg·h/L, par un changement de variable, en adaptant les bornes de l'intégrale.
 
-\(b) Calcule cette exposition cumulée par un changement de variable, en adaptant les bornes de l'intégrale.
+\(b) Déduis-en la concentration moyenne $C_{\mathrm{m}}$ sur les trois premières heures, puis compare-la à $C(1)$. Comment expliques-tu l'écart à partir de l'évolution de la concentration ?
 
-\(c) Déduis-en la concentration moyenne $C_{\mathrm{m}}$ sur les trois premières heures.
+<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-T1">annexe — T.1 (séance 10, transfert)</a></span></div>
 
-\(d) Compare $C_{\mathrm{m}}$ à $C(1)$. Comment expliques-tu l'écart à partir de l'évolution de la concentration ?
+## Exercice T.2 (séance 10, transfert) <span class="obj">O1 · O11</span> {#ex-e-T2 .smaller .scrollable}
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-T1">annexe — T.1 (séance 10, transfert)</a></span></div>
+Une culture de bactéries croît à la vitesse $r(t) = 200\,e^{t/2}$, en bactéries par heure, où $t$ est le temps en heures. Pour chaque question, coche la bonne réponse.
 
-## Exercice T.2 (séance 10, transfert) <span class="obj">O6 · O14</span> {#ex-e-T2 .smaller}
+**(a)** Que vaut $\displaystyle\int_0^2 r(t)\,dt$ ?
+
+**A.** $200\,(e - 1)$ · **B.** $400\,(e - 1)$ · **C.** $100\,(e - 1)$ · **D.** $400\,e$
+
+**(b)** Que représente ce nombre ?
+
+**A.** Le nombre de bactéries au temps $t = 2$. · **B.** La vitesse de croissance moyenne entre $0$ et $2$ heures. · **C.** Le nombre de bactéries apparues entre $0$ et $2$ heures. · **D.** La vitesse de croissance au temps $t = 2$.
+
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-T2">annexe — T.2 (séance 10, transfert)</a></span></div>
+
+## Exercice T.3 (séance 10, transfert) <span class="obj">O6 · O14</span> {#ex-e-T3 .smaller .scrollable}
 
 Dans une forêt, la biomasse est produite à la vitesse $p(t) = 10 - t$ et elle est perdue (respiration, mortalité) à la vitesse $m(t) = t + 2$, en tonnes par hectare et par an, pour $t \in [0,\,6]$ en années. Pour chaque question, coche la bonne réponse.
 
@@ -1395,25 +1415,7 @@ Dans une forêt, la biomasse est produite à la vitesse $p(t) = 10 - t$ et elle 
 
 **A.** $12$ t/ha · **B.** $20$ t/ha · **C.** $16$ t/ha · **D.** $4$ t/ha
 
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-T2">annexe — T.2 (séance 10, transfert)</a></span></div>
-
-## Exercice T.3 (séance 10, transfert) <span class="obj">O1 · O8</span> {#ex-e-T3 .smaller}
-
-Une culture de bactéries croît à la vitesse $r(t) = 200\,e^{t/2}$, en bactéries par heure, où $t$ est le temps en heures. Au temps $t = 0$, la culture compte $1000$ bactéries. Pour chaque question, coche la bonne réponse.
-
-**(a)** Que vaut $\displaystyle\int_0^2 r(t)\,dt$ ?
-
-**A.** $200\,(e - 1)$ · **B.** $400\,(e - 1)$ · **C.** $100\,(e - 1)$ · **D.** $400\,e$
-
-**(b)** Que représente ce nombre ?
-
-**A.** Le nombre de bactéries au temps $t = 2$. · **B.** La vitesse de croissance moyenne entre $0$ et $2$ heures. · **C.** Le nombre de bactéries apparues entre $0$ et $2$ heures. · **D.** La vitesse de croissance au temps $t = 2$.
-
-**(c)** Combien de bactéries la culture compte-t-elle au temps $t = 2$ ?
-
-**A.** $400\,(e - 1)$ · **B.** $1000 + 400\,e$ · **C.** $1000\,e$ · **D.** $1000 + 400\,(e - 1)$
-
-<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-T3">annexe — T.3 (séance 10, transfert)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a> <a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-T3">annexe — T.3 (séance 10, transfert)</a></span></div>
 
 ## Pour la suite
 
@@ -1441,7 +1443,7 @@ Code : OBMKFUU
 :::
 :::
 
-Deux QCM, un par cours théorique : « Intégrale : accumulation (IMSV-10) » (9 questions) et « Intégrale : calcul et applications (IMSV-11) » (7 questions), une seule réponse correcte par question. Le Wooclap contient tous les thèmes : ouvre ces deux-là.
+Deux QCM, un par cours théorique (partie A puis partie B) : « Intégrale : accumulation (IMSV-10) » (9 questions) et « Intégrale : calcul et applications (IMSV-11) » (7 questions), une seule réponse correcte par question. Le Wooclap contient tous les thèmes : ouvre ces deux-là.
 
 <div class="et-timer"><div class="et-box" data-default="960">
 <div class="et-row"><button class="et-btn et-minus" type="button">−1 min</button><div class="et-display">16:00</div><button class="et-btn et-plus" type="button">+1 min</button></div>

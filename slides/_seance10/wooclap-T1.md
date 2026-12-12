@@ -1,29 +1,12 @@
 # Wooclap — Correction de T.1 (QCM)
 
-Un événement Wooclap, quatre questions **QCM à réponse unique**, posées juste après le temps consacré
+Un événement Wooclap, trois questions **QCM à réponse unique**, posées juste après le temps consacré
 au transfert. L'énoncé de T.1 est projeté pendant le vote (slide « Quelles réponses as-tu trouvées ? »).
 Les résultats disent par où commencer la correction.
 
 ---
 
-## Q1 — L'unité de l'exposition cumulée
-
-**Type Wooclap :** QCM · réponse unique
-
-**Énoncé à coller :**
-> La concentration $C(t)$ s'exprime en mg/L et $t$ en heures. Quelle est l'unité de $\displaystyle\int_0^3 C(t)\,dt$ ?
-
-**Choix :**
-- (X) mg·h/L
-- ( ) mg/L
-- ( ) mg/(L·h)
-- ( ) h
-
-**Justification :** dans $C(t)\,dt$, on multiplie des mg/L par des heures. Le deuxième choix donne l'unité de $C$ ; le troisième divise au lieu de multiplier ; le dernier ne retient que l'unité de la variable.
-
----
-
-## Q2 — L'exposition cumulée
+## Q1 — L'exposition cumulée
 
 **Type Wooclap :** QCM · réponse unique
 
@@ -40,7 +23,7 @@ Les résultats disent par où commencer la correction.
 
 ---
 
-## Q3 — La concentration moyenne
+## Q2 — La concentration moyenne
 
 **Type Wooclap :** QCM · réponse unique
 
@@ -57,7 +40,7 @@ Les résultats disent par où commencer la correction.
 
 ---
 
-## Q4 — Comparer $C_{\mathrm{m}}$ et $C(1)$
+## Q3 — Comparer $C_{\mathrm{m}}$ et $C(1)$
 
 **Type Wooclap :** QCM · réponse unique
 

@@ -180,48 +180,79 @@ def table_rows(prefix=""):
     return rows
 
 # ---------- deck 01 ----------
+# Deux parties réellement séparées : A = cours IMSV-10 (QA), B = cours IMSV-11 (QB). Chaque partie a sa page d'entrée,
+# ses corrections ciblées, ses notions clés et son tableau d'exercices ; les énoncés des exercices sont communs, en fin de deck.
 cles = open(os.path.join(HERE, "_cles.qmd"), encoding="utf-8").read()
 app = open(os.path.join(HERE, "_app.qmd"), encoding="utf-8").read()
-d = HEAD(f"Thème : {THEME} (séance 10)", "Deux QCM, notions clés, appli rectangles et trapèzes, corrections ciblées et exercices de renforcement sur l'accumulation, l'intégrale définie, le théorème fondamental, les primitives, le changement de variable, l'intégration par parties, la valeur moyenne et l'aire entre deux courbes (séance 10)")
-d += "\n## Par où commencer ? {#start .smaller}\n\n" + STYLE + "\nTu as fait le QCM. Va directement à ce dont tu as besoin.\n\n:::: {.columns}\n::: {.column width=\"52%\"}\n**Va là pour le correctif du QCM :**\n\n<ul>\n"
-for k_, QQ in (("A", QA), ("B", QB)):
-    d += f'<li><b>QCM {k_} — {THEMES[k_]}</b></li>\n'
-    for q in QQ: d += f'<li><a href="#/q-{q["id"]}">{q["id"]} · {q["titre"]}</a></li>\n'
-d += '<li><a href="#/nav-e">Tout le correctif, avec les exercices de renforcement</a></li>\n</ul>\n:::\n::: {.column width="48%"}\n**Va là pour un rappel théorique sur :**\n\n<ul>\n'
-for t, anc in re.findall(r"^## (.+?) \{#(cle-e\d+)", cles, re.M):
-    d += f'<li><a href="#/{anc}">{t}</a></li>\n'
-d += '<li><a href="#/cle-app">Joue avec les rectangles et les trapèzes (appli)</a></li>\n</ul>\n:::\n::::\n\n**Va là pour t\'entraîner :** <a href="#/ex-e">exercices de renforcement</a> · **Pas encore fait le QCM ?** <a href="#/qcm-e">par ici</a>\n\n'
-d += '# Corrections ciblées {.divider background-color="#14304a"}\n\n## Où aller selon les résultats {#nav-e}\n\n<table class="deroule" style="font-size:.6em"><thead><tr><th>QCM</th><th>Correction</th><th>Exercices</th></tr></thead><tbody>\n' + table_rows() + "</tbody></table>\n\n"
-for q in Q: d += qslide(q)
-d += '# Notions clés {.divider background-color="#14304a"}\n\n' + cles.strip() + "\n\n" + app.strip() + "\n\n"
-d += '# Exercices de renforcement {.divider background-color="#14304a"}\n\n## Exercices à réaliser pour consolider {#ex-e}\n\n<table class="deroule" style="font-size:.5em"><thead><tr><th>QCM</th><th>Sujet</th><th>Exercices</th></tr></thead><tbody>\n'
-for q in Q: d += f'<tr><td class="ph">{q["id"]}</td><td>{q["titre"]}</td><td>{" · ".join(exo_href(k) for k in q["ex"])}</td></tr>\n'
-d += '</tbody></table>\n\n<p style="font-size:.5em">Les exercices R.n sont les exercices de renforcement de la séance 10 ; les exercices S.n sont ceux du socle ; les exercices T.n sont ceux du transfert.</p>\n\n<div class="et-timer"><div class="et-box" data-default="1200">\n<div class="et-row"><button class="et-btn et-minus" type="button">−1 min</button><div class="et-display">20:00</div><button class="et-btn et-plus" type="button">+1 min</button></div>\n<div class="et-row"><button class="et-btn et-primary et-toggle" type="button">Démarrer</button><button class="et-btn et-reset" type="button">↺ Réinitialiser</button></div>\n</div></div>\n\n'
+CLE = {m.group(2): m.group(0).rstrip() for m in re.finditer(r"^## (.+?) \{#(cle-e\d+)[^\n]*\n.*?(?=^## |\Z)", cles, re.M | re.S)}
+CLE_TITRE = dict((anc, t) for t, anc in re.findall(r"^## (.+?) \{#(cle-e\d+)", cles, re.M))
+PART = {"A": dict(Q=QA, cles=["cle-e1", "cle-e2", "cle-e3", "cle-e4"], app=True),
+        "B": dict(Q=QB, cles=["cle-e7", "cle-e5", "cle-e6"], app=False)}
+assert sorted(CLE) == sorted(PART["A"]["cles"] + PART["B"]["cles"]), sorted(CLE)
+PART_OF = {k: p_ for p_, P in PART.items() for q in P["Q"] for k in map(base, q["ex"])}
+USED_BY = {}
+for p_, P in PART.items():
+    for q in P["Q"]:
+        for k in map(base, q["ex"]): USED_BY.setdefault(k, [])
+        for k in map(base, q["ex"]):
+            if p_ not in USED_BY[k]: USED_BY[k].append(p_)
+for q in R:
+    for k in map(base, q["ex"]): USED_BY.setdefault(k, [q["id"][1]])
+
+def rows_of(QQ):
+    return "".join(f'<tr><td class="ph">{q["id"]}</td><td><a href="#/q-{q["id"]}">{q["titre"]}</a></td><td>{" · ".join(exo_href(k) for k in q["ex"])}</td></tr>\n' for q in QQ)
+
+d = HEAD(f"Thème : {THEME} (séance 10)", "Deux parties, une par cours théorique : QCM, notions clés, appli rectangles et trapèzes, corrections ciblées et exercices de renforcement (séance 10)")
+d += "\n## Par où commencer ? {#start .smaller}\n\n" + STYLE + "\nTu as fait les deux QCM. Choisis la partie, puis va directement à ce dont tu as besoin.\n\n:::: {.columns}\n"
+for p_, P in PART.items():
+    d += f'::: {{.column width="50%"}}\n**Partie {p_} — {THEMES[p_]}**\n\n<ul>\n'
+    d += f'<li><a href="#/nav-{p_.lower()}">Correctif du QCM {p_}</a> ({P["Q"][0]["id"]} à {P["Q"][-1]["id"]})</li>\n'
+    d += f'<li><a href="#/cles-{p_.lower()}">Notions clés</a> : ' + " · ".join(f'<a href="#/{c}">{CLE_TITRE[c]}</a>' for c in P["cles"]) + "</li>\n"
+    if P["app"]: d += '<li><a href="#/cle-app">Appli : rectangles et trapèzes</a></li>\n'
+    d += f'<li><a href="#/ex-{p_.lower()}">Exercices de renforcement</a></li>\n</ul>\n:::\n'
+d += '::::\n\n**Pas encore fait les QCM ?** <a href="#/qcm-e">par ici</a>\n\n'
+TIMER20 = '<div class="et-timer"><div class="et-box" data-default="600">\n<div class="et-row"><button class="et-btn et-minus" type="button">−1 min</button><div class="et-display">10:00</div><button class="et-btn et-plus" type="button">+1 min</button></div>\n<div class="et-row"><button class="et-btn et-primary et-toggle" type="button">Démarrer</button><button class="et-btn et-reset" type="button">↺ Réinitialiser</button></div>\n</div></div>\n\n'
+for p_, P in PART.items():
+    l = p_.lower()
+    d += f'# Partie {p_} — {THEMES[p_]} {{.divider background-color="#14304a"}}\n\n'
+    d += f'## QCM {p_} : où aller selon les résultats {{#nav-{l}}}\n\n<table class="deroule" style="font-size:.6em"><thead><tr><th>QCM</th><th>Correction</th><th>Exercices</th></tr></thead><tbody>\n' + rows_of(P["Q"]) + "</tbody></table>\n\n"
+    for q in P["Q"]: d += qslide(q, back=f"#/nav-{l}")
+    d += f'## Partie {p_} : notions clés {{#cles-{l}}}\n\n<ul>\n' + "".join(f'<li><a href="#/{c}">{CLE_TITRE[c]}</a></li>\n' for c in P["cles"])
+    if P["app"]: d += '<li><a href="#/cle-app">Joue avec les rectangles et les trapèzes (appli)</a></li>\n'
+    d += "</ul>\n\n"
+    for c in P["cles"]: d += CLE[c] + "\n\n"
+    if P["app"]: d += app.strip() + "\n\n"
+    d += f'## Partie {p_} : exercices pour consolider {{#ex-{l}}}\n\n<table class="deroule" style="font-size:.55em"><thead><tr><th>QCM</th><th>Sujet</th><th>Exercices</th></tr></thead><tbody>\n'
+    for q in P["Q"]: d += f'<tr><td class="ph">{q["id"]}</td><td>{q["titre"]}</td><td>{" · ".join(exo_href(k) for k in q["ex"])}</td></tr>\n'
+    d += '</tbody></table>\n\n<p style="font-size:.5em">R.n : renforcement de la séance 10 ; S.n : socle ; T.n : transfert.</p>\n\n' + TIMER20
+d += '# Énoncés des exercices {.divider background-color="#14304a"}\n\n'
 used = []
 for q in Q + R:   # les questions de réserve renvoient aussi aux slides d'exercices du deck 01
     for k in map(base, q["ex"]):
         if k not in used: used.append(k)
 order = sorted(used, key=lambda k: ("RST".index(k[0]), int(k[1:])))
+def backs(k, prefix=""):
+    return " ".join(f'<a class="back-btn" href="{prefix}#/ex-{p_.lower()}">← Exercices {p_}</a>' for p_ in USED_BY[k])
 for k in order:
     e = EX[k]
-    d += f'## Exercice {e["num"]} {e["lab"]} <span class="obj">{e["obj"]}</span> {{#ex-e-{k} .smaller}}\n\n{statement(e)}\n\n'
-    d += f'<div class="qfoot"><a class="back-btn" href="#/ex-e">← Exercices à réaliser</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-{k}">annexe — {e["num"]} {e["lab"]}</a></span></div>\n\n'
+    d += f'## Exercice {e["num"]} {e["lab"]} <span class="obj">{e["obj"]}</span> {{#ex-e-{k} .smaller .scrollable}}\n\n{statement(e)}\n\n'
+    d += f'<div class="qfoot">{backs(k)}<span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-{k}">annexe — {e["num"]} {e["lab"]}</a></span></div>\n\n'
 d += '## Pour la suite\n\n- Les **solutions rédigées** des exercices et les corrections des questions de réserve sont dans le deck « Annexe » ([ouvrir l\'annexe](02-annexe.html)).\n- L\'**appli** reste disponible : <a href="#/cle-app">Joue avec les rectangles et les trapèzes</a>.\n- Les **cartes de méthode** de la séance 10 sont dans la boîte à outils du site.\n\n'
-d += f'## Pas encore fait le QCM ? {{#qcm-e}}\n\n::: wooclap\n::: wc-play\n▶\n:::\n\n:::: wc-body\n**Ouvre le Wooclap, réponds seul·e**\n\n::: wc-lien\nCode : {CODE}\n:::\n::::\n\n::: {{.wc-qr}}\n![](img/{QR}.png)\n:::\n:::\n\nDeux QCM, un par cours théorique : « {THEMES["A"]} » ({len(QA)} questions) et « {THEMES["B"]} » ({len(QB)} questions), une seule réponse correcte par question. Le Wooclap contient tous les thèmes : ouvre ces deux-là.\n\n<div class="et-timer"><div class="et-box" data-default="960">\n<div class="et-row"><button class="et-btn et-minus" type="button">−1 min</button><div class="et-display">16:00</div><button class="et-btn et-plus" type="button">+1 min</button></div>\n<div class="et-row"><button class="et-btn et-primary et-toggle" type="button">Démarrer</button><button class="et-btn et-reset" type="button">↺ Réinitialiser</button></div>\n</div></div>\n\n' + TIMER
+d += f'## Pas encore fait le QCM ? {{#qcm-e}}\n\n::: wooclap\n::: wc-play\n▶\n:::\n\n:::: wc-body\n**Ouvre le Wooclap, réponds seul·e**\n\n::: wc-lien\nCode : {CODE}\n:::\n::::\n\n::: {{.wc-qr}}\n![](img/{QR}.png)\n:::\n:::\n\nDeux QCM, un par cours théorique (partie A puis partie B) : « {THEMES["A"]} » ({len(QA)} questions) et « {THEMES["B"]} » ({len(QB)} questions), une seule réponse correcte par question. Le Wooclap contient tous les thèmes : ouvre ces deux-là.\n\n<div class="et-timer"><div class="et-box" data-default="960">\n<div class="et-row"><button class="et-btn et-minus" type="button">−1 min</button><div class="et-display">16:00</div><button class="et-btn et-plus" type="button">+1 min</button></div>\n<div class="et-row"><button class="et-btn et-primary et-toggle" type="button">Démarrer</button><button class="et-btn et-reset" type="button">↺ Réinitialiser</button></div>\n</div></div>\n\n' + TIMER
 os.makedirs(f"{OUT}/img", exist_ok=True)
 open(f"{OUT}/01-remediation.qmd", "w", encoding="utf-8").write(d)
 
 # ---------- annexe 02 ----------
 a = HEAD(f"Thème : {THEME} (séance 10) · annexe (solutions rédigées)", "Questions de réserve, énoncés et solutions des exercices de renforcement, du socle et du transfert (séance 10)")
 a += '\n# Questions de réserve {.divider background-color="#14304a"}\n\n' + STYLE + "\n"
-for q in R: a += qslide(q, prefix="01-remediation.html", back="#/nav-e")
+for q in R: a += qslide(q, prefix="01-remediation.html", back=f"#/nav-{q['id'][1].lower()}")
 a += '# Solutions des exercices {.divider background-color="#14304a"}\n\n'
 for k in order:
     e = EX[k]
-    a += f'## Énoncé {e["num"]} {e["lab"]} <span class="obj">{e["obj"]}</span> {{#st-e-{k} .smaller}}\n\n{statement(e)}\n\n'
+    a += f'## Énoncé {e["num"]} {e["lab"]} <span class="obj">{e["obj"]}</span> {{#st-e-{k} .smaller .scrollable}}\n\n{statement(e)}\n\n'
     for i, ch in enumerate(chunks(sol_units(e))):
         a += f'## Solution {e["num"]} {e["lab"]}{" (suite) " if i else ""}{"" if i else " {#sol-e-" + k + "}"}\n\n::: {{.{cls(ch).replace(" ", " .")}}}\n' + wrap_tables("\n\n".join(ch)) + "\n:::\n\n"
-        a += '<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-e">← Exercices à réaliser</a></div>\n\n'
+        a += f'<div class="qfoot">{backs(k, "01-remediation.html")}</div>\n\n'
 open(f"{OUT}/02-annexe.qmd", "w", encoding="utf-8").write(a)
 
 # ---------- wooclap .md ----------
@@ -264,12 +295,19 @@ T = open(f"{RC}/trame-remediation.html", encoding="utf-8").read()
 head = T[:T.index("<body>") + 6].replace("Le calcul différentiel", THEME)
 rows = [("0–1", 1, "Accueil", f"« Un seul thème aujourd'hui : les intégrales (séance 10). Deux QCM, un par cours, puis on revoit ce qu'il faut savoir, puis on reprend ce qui a été moins réussi, puis tu cherches des exercices. »", "« Par où commencer ? »"),
         ("1–17", 16, "Deux QCM Wooclap", f"« Seul·e, sans discuter. Deux QCM : {len(QA)} questions sur le cours 10, puis {len(QB)} sur le cours 11, une seule réponse correcte. » Je ne commente aucune question. Je lance le minuteur.", "« Pas encore fait le QCM ? » (code, QR, minuteur 16:00)")]
-cle_d = [("17–18", 1), ("18–19", 1), ("19–20", 1), ("20–21", 1), ("21–22", 1), ("22–23", 1)]
-cle_txt = re.findall(r"^## (.+?) \{#cle-e\d+.*?\n<!-- trame: (.*?) -->", cles, re.M | re.S)
-for (mn, du), (t, say) in zip(cle_d, cle_txt): rows.append((mn, du, t, say, f"« {t} »"))
-rows += [("23–25", 2, "Appli rectangles et trapèzes", "« Surestimation ou sous-estimation ? » Faire prédire avant de lire la note, puis augmenter n.", "« Joue avec les rectangles et les trapèzes »"),
-         ("25–34", 9, "Corrections ciblées", "Lire les résultats Wooclap, appliquer les seuils (section 2). « Voici les questions les moins réussies. » Corriger dans l'ordre des moins réussies.", "« Où aller selon les résultats », puis les slides Q concernées"),
-         ("34–56", 22, "Exercices", "« Choisis dans le tableau les exercices des questions que tu as ratées. Recherche sur papier, la solution rédigée est dans l'annexe. » Rappel : R.n = renforcement de la séance 10 ; S.n = socle ; T.n = transfert. Passer dans les rangs en posant des questions, sans donner la solution.", "« Exercices à réaliser pour consolider » (minuteur 20:00), puis les exercices"),
+cle_say = {anc: (t, say) for t, anc, say in re.findall(r"^## (.+?) \{#(cle-e\d+).*?\n<!-- trame: (.*?) -->", cles, re.M | re.S)}
+def cle_rows(P, t0, minutes):
+    out = []
+    for c, du in zip(P["cles"], minutes):
+        t, say = cle_say[c]; out.append((f"{t0}–{t0 + du}", du, t, say, f"« {t} »")); t0 += du
+    return out, t0
+corr = "Lire les résultats Wooclap du QCM {p}, appliquer les seuils (section 2). « Voici les questions les moins réussies. » Corriger dans l'ordre des moins réussies."
+r_, t = cle_rows(PART["A"], 17, [1, 1, 1, 1]); rows += r_
+rows += [(f"{t}–{t + 2}", 2, "Appli rectangles et trapèzes", "« Surestimation ou sous-estimation ? » Faire prédire avant de lire la note, puis augmenter n.", "« Joue avec les rectangles et les trapèzes »")]; t += 2
+rows += [(f"{t}–{t + 6}", 6, "Corrections ciblées, partie A", corr.format(p="A"), "« QCM A : où aller selon les résultats », puis les slides A concernées")]; t += 6
+r_, t = cle_rows(PART["B"], t, [1, 1, 1]); rows += r_
+rows += [(f"{t}–{t + 5}", 5, "Corrections ciblées, partie B", corr.format(p="B"), "« QCM B : où aller selon les résultats », puis les slides B concernées")]; t += 5
+rows += [(f"{t}–56", 56 - t, "Exercices", "« Choisis, dans le tableau de chaque partie, les exercices des questions que tu as ratées. Recherche sur papier, la solution rédigée est dans l'annexe. » Rappel : R.n = renforcement de la séance 10 ; S.n = socle ; T.n = transfert. Passer dans les rangs.", "« Partie A : exercices pour consolider », « Partie B : exercices pour consolider »"),
          ("56–60", 4, "Questions, clôture", "Traiter les questions du mur les plus votées. « Les solutions rédigées sont dans le deck Annexe. Pas de réponse écrite aux questions du mur. »", "« Pour la suite »")]
 h = head + f'\n<h1>Trame — Remédiation IMSV · {THEME} (séance 10)</h1>\n<table class="meta"><tr><td class="l">Date</td><td>À COMPLÉTER</td><td class="l">Effectif attendu</td><td>À COMPLÉTER</td></tr><tr><td class="l">Format</td><td>☐ présentiel &nbsp; ☐ distanciel (Teams) — À COMPLÉTER</td><td class="l">Durée</td><td>60 min (hypothèse de travail, à confirmer)</td></tr><tr><td class="l">Wooclap mur</td><td>Code : XELAEPI</td><td class="l">Wooclap QCM</td><td>Code : {CODE} (en autonomie ; deux thèmes à ajouter à l\'événement)</td></tr><tr><td class="l">Decks</td><td colspan="3">01-remediation.html · 02-annexe.html</td></tr></table>\n<h2>1. Déroulé minute par minute</h2>\n<table class="g t1"><tr><th class="nw">Min</th><th>Durée</th><th>Étape</th><th>Ce que je dis</th><th>Ce que je montre</th><th>Fait</th></tr>\n'
 for mn, du, et, say, show in rows:
@@ -281,7 +319,7 @@ h += '<h2>3. Résultats du QCM à remplir</h2>\n<p>Répondants : ………… &n
 for q in Q: h += f'<tr><td class="b">{q["id"]}</td><td>{q["titre"]}</td><td class="blank"></td><td></td><td class="c">☐</td><td class="c">☐</td><td class="c">☐</td><td class="c">☐</td></tr>\n'
 h += '</table>\n<p>Réserve (annexe) : questions utilisées ?</p>\n<table class="g t1"><tr><th>Réserve</th><th>Sujet</th><th class="c">Utilisée</th><th>Remplace</th></tr>\n'
 for q in R: h += f'<tr><td class="b">{q["id"]}</td><td>{q["titre"]}</td><td class="c">☐</td><td></td></tr>\n'
-h += '</table>\n<h2 class="pb">4. QCM → exercices à réaliser, et écarts de couverture</h2>\n<p>Exercices de renforcement (R.n), du socle (S.n) et de transfert (T.n) de la séance 10, repris tels quels du site (état du 11/12/2026).</p>\n<table class="g t1"><tr><th>QCM</th><th>Notion</th><th>Exercices</th><th>Couverture</th></tr>\n'
+h += '</table>\n<h2 class="pb">4. QCM → exercices à réaliser, et écarts de couverture</h2>\n<p>Exercices de renforcement (R.n), du socle (S.n) et de transfert (T.n) de la séance 10, repris tels quels du site (état du 12/12/2026).</p>\n<table class="g t1"><tr><th>QCM</th><th>Notion</th><th>Exercices</th><th>Couverture</th></tr>\n'
 for q in Q + R: h += f'<tr><td class="b">{q["id"]}</td><td>{q["titre"]}{" (réserve)" if q in R else ""}</td><td class="nw">{" · ".join(lab(k) for k in q["ex"])}</td><td>{plain(COUV[q["id"]])}</td></tr>\n'
 h += '</table>\n<h2>5. Points de vigilance</h2>\n<ul><li>Valeurs des questions du QCM : choisies pour les questions, sans donnée réelle. Les exercices sont ceux du site.</li><li>Notation : celle des slides IMSV-10 et IMSV-11 (Δ(t), primitive, condition initiale, changement de variable u et du, u(x) et v\'(x), f<sub>m</sub>, « haut − bas », trapèzes).</li><li>L\'appli « Joue avec les rectangles et les trapèzes » fonctionne hors ligne (tout est dans le deck) ; les flèches du clavier règlent le curseur sans changer de slide.</li><li>Les énoncés et solutions des exercices sont générés depuis les fragments de la séance 10 : à régénérer si le site change.</li></ul>\n<h2>6. Questions du mur, à trier</h2>\n<table class="g"><tr><th class="c">Votes</th><th>Question</th><th class="c">Traitée</th></tr>' + '<tr><td class="blank"></td><td></td><td class="c">☐</td></tr>' * 4 + '</table>\n</body>\n</html>\n'
 open(f"{OUT}/trame-remediation.html", "w", encoding="utf-8").write(h)

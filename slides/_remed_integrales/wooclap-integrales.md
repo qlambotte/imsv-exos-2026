@@ -44,7 +44,7 @@ Aucune question ne comporte de figure.
 
 **Justification (à dire à voix haute après le vote) :** $v$ étant croissante, la valeur au début de chaque intervalle est la plus petite de l'intervalle : chaque rectangle reste sous la courbe. Distracteurs — « une surestimation. » : C'est le cas d'une fonction décroissante : ici, $v$ croît, et les rectangles à gauche restent sous la courbe. « exacte, car les rectangles recouvrent tout l'intervalle. » : Recouvrir l'intervalle ne suffit pas : sur chaque rectangle, $v$ n'est pas constante. « impossible à situer sans l'expression de $v$. » : Le sens de variation de $v$ suffit pour situer l'estimation.
 
-**Exercices associés :** S.1 (b), R.2.
+**Exercices associés :** S.1 (a), R.2.
 
 ---
 
@@ -63,7 +63,7 @@ Aucune question ne comporte de figure.
 
 **Justification (à dire à voix haute après le vote) :** La droite délimite un triangle sous l'axe sur $[0,\,2]$, d'aire $2$, et un triangle au-dessus sur $[2,\,3]$, d'aire $\dfrac{1}{2}$ : $-2 + \dfrac{1}{2} = -\dfrac{3}{2}$. Distracteurs — « $\dfrac{5}{2}$ » : Les deux aires ont été additionnées sans signe : la partie sous l'axe compte négativement. « $\dfrac{3}{2}$ » : Le signe a été inversé : la plus grande des deux aires est sous l'axe. « $-2$ » : Seul le triangle sur $[0,\,2]$ a été compté.
 
-**Exercices associés :** S.2 (c), R.3.
+**Exercices associés :** S.2 (b), R.3.
 
 ---
 
@@ -82,7 +82,7 @@ Aucune question ne comporte de figure.
 
 **Justification (à dire à voix haute après le vote) :** L'intégrale d'une vitesse de variation donne la variation de la population : un bilan signé, en bactéries. Distracteurs — « Après $5$ heures, il reste $200$ bactéries. » : L'intégrale donne une variation, pas une valeur : on ne connaît pas l'effectif de départ. « La population a diminué de $200$ bactéries par heure. » : Des bactéries par heure multipliées par des heures donnent des bactéries : $-200$ n'est pas une vitesse. « Exactement $200$ bactéries sont mortes entre $0$ et $5$ heures. » : Le bilan est signé : des naissances et des morts peuvent se compenser. Il donne la variation nette, pas le nombre de morts.
 
-**Exercices associés :** S.2 (d), R.3, T.3 (b).
+**Exercices associés :** S.2 (c), R.3, T.2 (b).
 
 ---
 
@@ -120,7 +120,7 @@ Aucune question ne comporte de figure.
 
 **Justification (à dire à voix haute après le vote) :** $m'(t) < 0$ entre les racines $1$ et $4$ : la masse y diminue. Distracteurs — « Sur $[0,\,1]$ et sur $[4,\,5]$. » : C'est là que $m'(t) > 0$ : la masse y augmente. « Sur $\left[0,\,\dfrac{5}{2}\right]$. » : C'est là que $m'$ décroît. La masse diminue là où $m'$ est négative, pas là où $m'$ décroît. « Sur $[4,\,5]$. » : Après $4$, $m'(t) > 0$ : la masse y augmente.
 
-**Exercices associés :** S.7 (a), R.5, T.2 (a).
+**Exercices associés :** S.7 (a), R.5, T.3 (a).
 
 ---
 
@@ -139,7 +139,7 @@ Aucune question ne comporte de figure.
 
 **Justification (à dire à voix haute après le vote) :** Par le théorème fondamental, $A'(x) = x^2 + 1$, donc $A'(2) = 5$. Distracteurs — « $\dfrac{10}{3}$ » : C'est la valeur $A(2)$, pas celle de $A'(2)$. « $4$ » : On a dérivé l'intégrande $t^2 + 1$ : $A'$ est l'intégrande lui-même, évalué en $x$. « $0$ » : $A$ n'est pas un nombre fixé : elle dépend de sa borne supérieure $x$.
 
-**Exercices associés :** S.7 (a), S.8 (c), R.5.
+**Exercices associés :** S.7 (a), S.8 (b), R.5.
 
 ---
 
@@ -198,7 +198,7 @@ Aucune question ne comporte de figure.
 
 **Justification (à dire à voix haute après le vote) :** Par la chain rule, $\left(\dfrac{1}{3}e^{x^3}\right)' = \dfrac{1}{3} \cdot 3x^2\,e^{x^3} = x^2\,e^{x^3}$. Distracteurs — « $e^{x^3}$ » : Sa dérivée vaut $3x^2\,e^{x^3}$ : il manque le facteur de compensation $\dfrac{1}{3}$. « $\dfrac{x^3}{3}\,e^{x^3}$ » : On a intégré le facteur $x^2$ et gardé $e^{x^3}$ tel quel ; en dérivant ce produit, on ne retrouve pas $f$. « $\dfrac{x^3}{3}\,e^{\frac{x^4}{4}}$ » : On a intégré chaque facteur et l'exposant : une primitive ne se calcule pas morceau par morceau.
 
-**Exercices associés :** S.3 (e), R.7.
+**Exercices associés :** S.3 (c), R.7.
 
 ---
 
@@ -236,7 +236,7 @@ Aucune question ne comporte de figure.
 
 **Justification (à dire à voix haute après le vote) :** $du = 4x^3\,dx$, et les bornes deviennent $u(0) = 1$ et $u(1) = 2$. Distracteurs — « $\displaystyle\int_0^1 u^2\,du$ » : Les bornes sont restées en $x$ : on ne mélange pas $u$ et $x$. « $\displaystyle\int_1^2 4x^3\,u^2\,du$ » : Le facteur $4x^3\,dx$ est déjà remplacé par $du$ : il ne reste pas de $x$. « $\displaystyle\int_0^2 u^2\,du$ » : Seule la borne supérieure a été transformée : $u(0) = 1$.
 
-**Exercices associés :** S.5 (a), R.8, T.1 (b).
+**Exercices associés :** S.5 (a), R.8, T.1 (a).
 
 ---
 
@@ -255,7 +255,7 @@ Aucune question ne comporte de figure.
 
 **Justification (à dire à voix haute après le vote) :** $u'(x) = 1$ et $v(x) = \dfrac{1}{3}e^{3x}$ : il reste $\displaystyle\int \dfrac{1}{3}e^{3x}\,dx$, qui est simple. Distracteurs — « $u(x) = e^{3x}$ et $v'(x) = x$. » : $v(x) = \dfrac{x^2}{2}$ : il reste $\displaystyle\int \dfrac{3x^2}{2}e^{3x}\,dx$, plus difficile que l'intégrale de départ. « $u(x) = x\,e^{3x}$ et $v'(x) = 1$. » : Il faudrait dériver tout le produit : l'intégrale restante n'est pas plus simple. « Aucun : le changement de variable $u = 3x$ suffit. » : Il reste un facteur $x$ qui ne s'écrit pas avec $du$ seul : il faut une intégration par parties.
 
-**Exercices associés :** S.4 (f), S.5 (b), R.9.
+**Exercices associés :** S.4 (d), S.5 (b), R.9.
 
 ---
 
@@ -274,7 +274,7 @@ Aucune question ne comporte de figure.
 
 **Justification (à dire à voix haute après le vote) :** $\displaystyle\int_0^3 4t\,dt = 18$ mg, et $\dfrac{18}{3 - 0} = 6$ mg/h. Distracteurs — « $18$ mg/h » : C'est l'intégrale : il faut encore diviser par la durée. « $6$ mg » : La valeur moyenne a l'unité de la fonction, le mg/h, pas celle de l'intégrale. « $12$ mg/h » : C'est le débit final $q(3)$.
 
-**Exercices associés :** S.9 (a), R.10, T.1 (c).
+**Exercices associés :** S.9 (a), R.10, T.1 (b).
 
 ---
 
@@ -293,7 +293,7 @@ Aucune question ne comporte de figure.
 
 **Justification (à dire à voix haute après le vote) :** Les courbes se croisent en $1$. Sur $[0,\,1]$, $g$ est au-dessus : $\displaystyle\int_0^1 (2 - 2x)\,dx = 1$. Sur $[1,\,2]$, $f$ est au-dessus : $\displaystyle\int_1^2 (2x - 2)\,dx = 1$. Distracteurs — « $0$ » : L'ordre n'a pas été changé au croisement : on obtient un bilan, pas une aire. « $1$ » : Un seul des deux morceaux a été compté. « $4$ » : On a additionné les aires sous chacune des courbes, au lieu d'intégrer « haut − bas ».
 
-**Exercices associés :** S.9 (b), R.10, T.2 (d).
+**Exercices associés :** S.9 (b), R.10, T.3 (d).
 
 ---
 
@@ -312,7 +312,7 @@ Aucune question ne comporte de figure.
 
 **Justification (à dire à voix haute après le vote) :** $2 \cdot \dfrac{6 + 4}{2} + 2 \cdot \dfrac{4 + 1}{2} = 10 + 5 = 15$ mg·h/L. Distracteurs — « $7{,}5$ mg·h/L » : La largeur $2$ des trapèzes a été oubliée. « $20$ mg·h/L » : C'est l'estimation par des rectangles mesurés à gauche. « $10$ mg·h/L » : C'est l'estimation par des rectangles mesurés à droite.
 
-**Exercices associés :** S.1 (c), R.2.
+**Exercices associés :** S.1 (b), R.2.
 
 ---
 
@@ -333,7 +333,7 @@ Aucune question ne comporte de figure.
 
 **Justification (à dire à voix haute après le vote) :** $v$ change de signe en $2$ : $\displaystyle\int_0^4 |v(t)|\,dt = 4 + 4 = 8$ m. Distracteurs — « $0$ m » : C'est le déplacement net, $\displaystyle\int_0^4 v(t)\,dt$ : les deux phases se compensent. « $4$ m » : Une seule des deux phases a été comptée. « $16$ m » : On a multiplié la vitesse finale $v(4) = 4$ m/s par la durée.
 
-**Exercices associés :** S.2 (e), R.3.
+**Exercices associés :** S.2 (d), R.3.
 
 ---
 

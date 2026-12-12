@@ -58,6 +58,28 @@ Exemple : $F'(x) = 4x^3$ et $F(0) = 2$. Les primitives sont $x^4 + c$, et $F(0) 
 Une **condition initiale** choisit une primitive dans la famille. Sans elle, on ne connaît la fonction qu'à une constante près.
 :::
 
+## Choisir une stratégie {#cle-e7 .smaller}
+<!-- trame: Quatre stratégies et leur signal : table, simplifier, changement de variable, parties. Exemples (ln x)/x et x cos x. Toujours vérifier en dérivant. -->
+
+::: {.tv}
+| Ce que tu vois | Stratégie | Exemple |
+|:---|:---|:---|
+| une somme de fonctions de la table | table et linéarité | $3x^2 + \dfrac{1}{x}$ |
+| un quotient ou un produit qui se développe | simplifier, puis la table | $\dfrac{x^3 - x}{x} = x^2 - 1$ |
+| une composée et la dérivée de son expression intérieure en facteur | changement de variable | $\dfrac{\ln(x)}{x}$, avec $u = \ln(x)$ |
+| un produit de deux facteurs sans ce lien | intégration par parties | $x\cos(x)$, avec $u(x) = x$ |
+:::
+
+. . .
+
+Exemple : avec $u = \ln(x)$, $du = \dfrac{1}{x}\,dx$, donc $\displaystyle\int \dfrac{\ln(x)}{x}\,dx = \int u\,du = \dfrac{\bigl(\ln(x)\bigr)^2}{2} + c$. On vérifie : $\left(\dfrac{\bigl(\ln(x)\bigr)^2}{2}\right)' = \ln(x) \cdot \dfrac{1}{x}$.
+
+. . .
+
+::: {.aretenir .smaller}
+Une primitive se **vérifie toujours en dérivant**. Si la dérivée ne redonne pas la fonction de départ, la stratégie ou le calcul est à revoir.
+:::
+
 ## Changement de variable et intégration par parties {#cle-e5 .smaller}
 <!-- trame: Composée dont la dérivée intérieure est en facteur : u, du, bornes u(a), u(b). Produit : u(x) qui se simplifie en dérivant. Exemples sin·cos², x e^{−x}. -->
 
