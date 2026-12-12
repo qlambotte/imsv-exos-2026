@@ -2411,7 +2411,7 @@ B7
 <tr class="even">
 <td style="text-align: left;">un quotient ou un produit qui se développe</td>
 <td style="text-align: left;">simplifier, puis la table</td>
-<td style="text-align: left;"><span class="math inline">\dfrac{x^3 - x}{x} = x^2 - 1</span></td>
+<td style="text-align: left;"><span class="math inline">\dfrac{x^3 - x}{x} = x^2 - 1</span>, pour <span class="math inline">x \neq 0</span></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">une composée et la dérivée de son expression intérieure en facteur</td>
@@ -2427,7 +2427,7 @@ B7
 </table>
 </div>
 <div class="fragment">
-<p>Exemple : avec <span class="math inline">u = \ln(x)</span>, <span class="math inline">du = \dfrac{1}{x}\,dx</span>, donc <span class="math inline">\displaystyle\int \dfrac{\ln(x)}{x}\,dx = \int u\,du = \dfrac{\bigl(\ln(x)\bigr)^2}{2} + c</span>. On vérifie : <span class="math inline">\left(\dfrac{\bigl(\ln(x)\bigr)^2}{2}\right)&#39; = \ln(x) \cdot \dfrac{1}{x}</span>.</p>
+<p>Exemple : avec <span class="math inline">u = \ln(x)</span>, <span class="math inline">du = \dfrac{1}{x}\,dx</span>, donc <span class="math inline">\displaystyle\int \dfrac{\ln(x)}{x}\,dx = \int u\,du = \dfrac{\bigl(\ln(x)\bigr)^2}{2} + c</span>, avec <span class="math inline">c \in \mathbb{R}</span>. On vérifie : <span class="math inline">\left(\dfrac{\bigl(\ln(x)\bigr)^2}{2}\right)&#39; = \ln(x) \cdot \dfrac{1}{x}</span>.</p>
 </div>
 <div class="fragment">
 <div class="aretenir smaller">
@@ -2438,9 +2438,9 @@ B7
 <section id="cle-e5" class="slide level2 smaller">
 <h2>Changement de variable et intégration par parties</h2>
 <!-- trame: Composée dont la dérivée intérieure est en facteur : u, du, bornes u(a), u(b). Produit : u(x) qui se simplifie en dérivant. Exemples sin·cos², x e^{−x}. -->
-<p><strong>Changement de variable</strong> : <span class="math inline">\displaystyle\int_0^{\pi} \sin(x)\cos^2(x)\,dx</span>, avec <span class="math inline">u = \cos(x)</span>, <span class="math inline">du = -\sin(x)\,dx</span> et les bornes <span class="math inline">u(0) = 1</span>, <span class="math inline">u(\pi) = -1</span> : <span class="math inline">\displaystyle\int_1^{-1} -u^2\,du = \int_{-1}^{1} u^2\,du = \dfrac{2}{3}</span>.</p>
+<p><strong>Changement de variable</strong> : <span class="math inline">\displaystyle\int_0^{\pi} \sin(x)\bigl(\cos(x)\bigr)^2\,dx</span>, avec <span class="math inline">u = \cos(x)</span>, <span class="math inline">du = -\sin(x)\,dx</span> et les bornes <span class="math inline">u(0) = 1</span>, <span class="math inline">u(\pi) = -1</span> : <span class="math inline">\displaystyle\int_1^{-1} -u^2\,du = \int_{-1}^{1} u^2\,du = \dfrac{2}{3}</span>.</p>
 <div class="fragment">
-<p><strong>Parties</strong> : <span class="math inline">\displaystyle\int x\,e^{-x}\,dx</span>, avec <span class="math inline">u(x) = x</span> et <span class="math inline">v&#39;(x) = e^{-x}</span>, donc <span class="math inline">v(x) = -e^{-x}</span> : <span class="math inline">-x\,e^{-x} - \displaystyle\int -e^{-x}\,dx = -x\,e^{-x} - e^{-x} + c</span>.</p>
+<p><strong>Parties</strong> : <span class="math inline">\displaystyle\int x\,e^{-x}\,dx</span>, avec <span class="math inline">u(x) = x</span> et <span class="math inline">v&#39;(x) = e^{-x}</span>, donc <span class="math inline">v(x) = -e^{-x}</span> : <span class="math inline">-x\,e^{-x} - \displaystyle\int -e^{-x}\,dx = -x\,e^{-x} - e^{-x} + c</span>, avec <span class="math inline">c \in \mathbb{R}</span>.</p>
 </div>
 <div class="fragment">
 <div class="aretenir smaller">
@@ -2590,7 +2590,7 @@ Démarrer
 
 </section>
 <section id="ex-e-R1" class="slide level2 smaller scrollable">
-<h2>Exercice R.1 (séance 10) <span class="obj">O1 · O11</span></h2>
+<h2>Exercice R.1 (séance 10) <span class="obj">O1 · O8</span></h2>
 <p>Une population de bactéries croît à la vitesse <span class="math inline">r(t) = 300\,e^{t/3}</span>, en bactéries par heure, où <span class="math inline">t</span> est le temps en heures. Au temps <span class="math inline">t = 0</span>, elle compte <span class="math inline">2000</span> bactéries.</p>
 <p>(a) Que représente <span class="math inline">\displaystyle\int_0^3 r(t)\,dt</span> ?</p>
 <p>(b) Calcule cette intégrale.</p>
@@ -2655,7 +2655,7 @@ Démarrer
 </div>
 </section>
 <section id="ex-e-R5" class="slide level2 smaller scrollable">
-<h2>Exercice R.5 (séance 10) <span class="obj">O6 · O9</span></h2>
+<h2>Exercice R.5 (séance 10) <span class="obj">O6 · O7</span></h2>
 <p>Soit <span class="math inline">f(t) = (t - 1)(t - 3)</span> sur <span class="math inline">[0,\,4]</span>, et <span class="math inline">A(x) = \displaystyle\int_0^x f(t)\,dt</span> pour <span class="math inline">x \in [0,\,4]</span>.</p>
 <p>(a) Étudie le signe de <span class="math inline">f</span>, puis déduis-en, sans calculer <span class="math inline">A</span>, les intervalles sur lesquels <span class="math inline">A</span> est croissante et ceux sur lesquels elle est décroissante.</p>
 <p>(b) En quelles valeurs de <span class="math inline">x</span> la fonction <span class="math inline">A</span> admet-elle un maximum local et un minimum local ?</p>
@@ -2677,7 +2677,7 @@ Démarrer
 <section id="ex-e-R7" class="slide level2 smaller scrollable">
 <h2>Exercice R.7 (séance 10) <span class="obj">O10</span></h2>
 <p>(a) Pour chacune des intégrales suivantes, indique sans calculer la stratégie qui permet de trouver une primitive : table et linéarité, simplification, changement de variable ou intégration par parties.</p>
-<p><span class="math display">\int \frac{x^4 - 6x^2}{x^2}\,dx \qquad \int \cos(x)\,\sin^2(x)\,dx \qquad \int (x + 1)\,e^{x}\,dx</span></p>
+<p><span class="math display">\int \frac{x^4 - 6x^2}{x^2}\,dx \qquad \int \cos(x)\,\bigl(\sin(x)\bigr)^2\,dx \qquad \int (x + 1)\,e^{x}\,dx</span></p>
 <p>(b) Détermine <span class="math inline">\displaystyle\int \frac{x^4 - 6x^2}{x^2}\,dx</span>.</p>
 <p>(c) Vérifie par dérivation que <span class="math inline">F(x) = x\,e^{x}</span> est une primitive de <span class="math inline">f(x) = (x + 1)\,e^{x}</span>.</p>
 <div class="qfoot">
@@ -2687,7 +2687,7 @@ Démarrer
 <section id="ex-e-R8" class="slide level2 smaller scrollable">
 <h2>Exercice R.8 (séance 10) <span class="obj">O11</span></h2>
 <p>Calcule par un changement de variable, en adaptant les bornes de l’intégrale :</p>
-<p>(a) <span class="math inline">\displaystyle\int_0^1 x\,e^{x^2}\,dx</span> ;</p>
+<p>(a) <span class="math inline">\displaystyle\int_1^2 x\,e^{x^2}\,dx</span> ;</p>
 <p>(b) <span class="math inline">\displaystyle\int_0^1 x^2\,(x^3 + 1)^2\,dx</span>.</p>
 <div class="qfoot">
 <a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R8">annexe — R.8 (séance 10)</a></span>
@@ -2733,10 +2733,10 @@ Démarrer
 <p><strong>A.</strong> Utiliser directement la table et la linéarité. · <strong>B.</strong> Simplifier l’expression, puis utiliser la table et la linéarité. · <strong>C.</strong> Faire un changement de variable. · <strong>D.</strong> Intégrer par parties.</p>
 <p><strong>(b)</strong> <span class="math inline">\displaystyle\int 3x^2 \cos(x^3)\,dx</span></p>
 <p><strong>A.</strong> Utiliser directement la table et la linéarité. · <strong>B.</strong> Simplifier l’expression, puis utiliser la table et la linéarité. · <strong>C.</strong> Faire un changement de variable. · <strong>D.</strong> Intégrer par parties.</p>
-<p><strong>(c)</strong> <span class="math inline">\displaystyle\int x \sin(x)\,dx</span></p>
+<p><strong>(c)</strong> <span class="math inline">\displaystyle\int x \cos(x)\,dx</span></p>
 <p><strong>A.</strong> Utiliser directement la table et la linéarité. · <strong>B.</strong> Simplifier l’expression, puis utiliser la table et la linéarité. · <strong>C.</strong> Faire un changement de variable. · <strong>D.</strong> Intégrer par parties.</p>
-<p><strong>(d)</strong> Pour intégrer <span class="math inline">x \sin(x)</span> par parties, quel choix rend l’intégrale plus simple ?</p>
-<p><strong>A.</strong> <span class="math inline">u(x) = x</span> et <span class="math inline">v&#39;(x) = \sin(x)</span> · <strong>B.</strong> <span class="math inline">u(x) = \sin(x)</span> et <span class="math inline">v&#39;(x) = x</span> · <strong>C.</strong> <span class="math inline">u(x) = x\sin(x)</span> et <span class="math inline">v&#39;(x) = 1</span> · <strong>D.</strong> <span class="math inline">u(x) = 1</span> et <span class="math inline">v&#39;(x) = x\sin(x)</span></p>
+<p><strong>(d)</strong> Pour intégrer <span class="math inline">x \cos(x)</span> par parties, quel choix rend l’intégrale plus simple ?</p>
+<p><strong>A.</strong> <span class="math inline">u(x) = x</span> et <span class="math inline">v&#39;(x) = \cos(x)</span> · <strong>B.</strong> <span class="math inline">u(x) = \cos(x)</span> et <span class="math inline">v&#39;(x) = x</span> · <strong>C.</strong> <span class="math inline">u(x) = x\cos(x)</span> et <span class="math inline">v&#39;(x) = 1</span> · <strong>D.</strong> <span class="math inline">u(x) = 1</span> et <span class="math inline">v&#39;(x) = x\cos(x)</span></p>
 <div class="qfoot">
 <a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S2">annexe — S.2 (séance 10, socle)</a></span>
 </div>
@@ -2846,7 +2846,7 @@ Démarrer
 <p><strong>A.</strong> En <span class="math inline">t = 0</span>. · <strong>B.</strong> En <span class="math inline">t = 4</span>. · <strong>C.</strong> En <span class="math inline">t = 6</span>. · <strong>D.</strong> En <span class="math inline">t = 10</span>.</p>
 <p><strong>(b)</strong> Quelle expression donne la biomasse gagnée entre <span class="math inline">0</span> et <span class="math inline">4</span> ans ?</p>
 <p><strong>A.</strong> <span class="math inline">\displaystyle\int_0^4 p(t)\,dt</span> · <strong>B.</strong> <span class="math inline">p(4) - m(4)</span> · <strong>C.</strong> <span class="math inline">\displaystyle\int_0^4 \bigl(m(t) - p(t)\bigr)\,dt</span> · <strong>D.</strong> <span class="math inline">\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt</span></p>
-<p><strong>(c)</strong> Quel est le bilan net de biomasse sur <span class="math inline">[0,\,6]</span> ?</p>
+<p><strong>(c)</strong> Quel est le bilan signé de biomasse sur <span class="math inline">[0,\,6]</span> ?</p>
 <p><strong>A.</strong> <span class="math inline">12</span> t/ha · <strong>B.</strong> <span class="math inline">20</span> t/ha · <strong>C.</strong> <span class="math inline">16</span> t/ha · <strong>D.</strong> <span class="math inline">-12</span> t/ha</p>
 <p><strong>(d)</strong> Quelle est l’aire entre les courbes de <span class="math inline">p</span> et de <span class="math inline">m</span> sur <span class="math inline">[0,\,6]</span> ?</p>
 <p><strong>A.</strong> <span class="math inline">12</span> t/ha · <strong>B.</strong> <span class="math inline">20</span> t/ha · <strong>C.</strong> <span class="math inline">16</span> t/ha · <strong>D.</strong> <span class="math inline">4</span> t/ha</p>
@@ -2855,7 +2855,7 @@ Démarrer
 </div>
 </section>
 <section id="ex-e-T2" class="slide level2 smaller scrollable">
-<h2>Exercice T.2 (séance 10, transfert) <span class="obj">O1 · O11</span></h2>
+<h2>Exercice T.2 (séance 10, transfert) <span class="obj">O4 · O10</span></h2>
 <p>Une culture de bactéries croît à la vitesse <span class="math inline">r(t) = 200\,e^{t/2}</span>, en bactéries par heure, où <span class="math inline">t</span> est le temps en heures. Pour chaque question, coche la bonne réponse.</p>
 <p><strong>(a)</strong> Que vaut <span class="math inline">\displaystyle\int_0^2 r(t)\,dt</span> ?</p>
 <p><strong>A.</strong> <span class="math inline">200\,(e - 1)</span> · <strong>B.</strong> <span class="math inline">400\,(e - 1)</span> · <strong>C.</strong> <span class="math inline">100\,(e - 1)</span> · <strong>D.</strong> <span class="math inline">400\,e</span></p>

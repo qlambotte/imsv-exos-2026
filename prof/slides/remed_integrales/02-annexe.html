@@ -1228,7 +1228,7 @@ Quentin Lambotte · FMPB · UMONS
 
 </section>
 <section id="st-e-R1" class="slide level2 smaller scrollable">
-<h2>Énoncé R.1 (séance 10) <span class="obj">O1 · O11</span></h2>
+<h2>Énoncé R.1 (séance 10) <span class="obj">O1 · O8</span></h2>
 <p>Une population de bactéries croît à la vitesse <span class="math inline">r(t) = 300\,e^{t/3}</span>, en bactéries par heure, où <span class="math inline">t</span> est le temps en heures. Au temps <span class="math inline">t = 0</span>, elle compte <span class="math inline">2000</span> bactéries.</p>
 <p>(a) Que représente <span class="math inline">\displaystyle\int_0^3 r(t)\,dt</span> ?</p>
 <p>(b) Calcule cette intégrale.</p>
@@ -1345,7 +1345,7 @@ Quentin Lambotte · FMPB · UMONS
 </div>
 </section>
 <section id="st-e-R5" class="slide level2 smaller scrollable">
-<h2>Énoncé R.5 (séance 10) <span class="obj">O6 · O9</span></h2>
+<h2>Énoncé R.5 (séance 10) <span class="obj">O6 · O7</span></h2>
 <p>Soit <span class="math inline">f(t) = (t - 1)(t - 3)</span> sur <span class="math inline">[0,\,4]</span>, et <span class="math inline">A(x) = \displaystyle\int_0^x f(t)\,dt</span> pour <span class="math inline">x \in [0,\,4]</span>.</p>
 <p>(a) Étudie le signe de <span class="math inline">f</span>, puis déduis-en, sans calculer <span class="math inline">A</span>, les intervalles sur lesquels <span class="math inline">A</span> est croissante et ceux sur lesquels elle est décroissante.</p>
 <p>(b) En quelles valeurs de <span class="math inline">x</span> la fonction <span class="math inline">A</span> admet-elle un maximum local et un minimum local ?</p>
@@ -1389,7 +1389,7 @@ Quentin Lambotte · FMPB · UMONS
 <section id="st-e-R7" class="slide level2 smaller scrollable">
 <h2>Énoncé R.7 (séance 10) <span class="obj">O10</span></h2>
 <p>(a) Pour chacune des intégrales suivantes, indique sans calculer la stratégie qui permet de trouver une primitive : table et linéarité, simplification, changement de variable ou intégration par parties.</p>
-<p><span class="math display">\int \frac{x^4 - 6x^2}{x^2}\,dx \qquad \int \cos(x)\,\sin^2(x)\,dx \qquad \int (x + 1)\,e^{x}\,dx</span></p>
+<p><span class="math display">\int \frac{x^4 - 6x^2}{x^2}\,dx \qquad \int \cos(x)\,\bigl(\sin(x)\bigr)^2\,dx \qquad \int (x + 1)\,e^{x}\,dx</span></p>
 <p>(b) Détermine <span class="math inline">\displaystyle\int \frac{x^4 - 6x^2}{x^2}\,dx</span>.</p>
 <p>(c) Vérifie par dérivation que <span class="math inline">F(x) = x\,e^{x}</span> est une primitive de <span class="math inline">f(x) = (x + 1)\,e^{x}</span>.</p>
 </section>
@@ -1397,7 +1397,7 @@ Quentin Lambotte · FMPB · UMONS
 <h2>Solution R.7 (séance 10)</h2>
 <div class="sol long">
 <p>(a) Première intégrale : simplification, puis table et linéarité. Deuxième : changement de variable. Troisième : intégration par parties.</p>
-<p>Dans <span class="math inline">\cos(x)\,\sin^2(x)</span>, la fonction intérieure est <span class="math inline">\sin(x)</span> et sa dérivée <span class="math inline">\cos(x)</span> apparaît en facteur. Dans <span class="math inline">(x + 1)\,e^{x}</span>, le facteur <span class="math inline">x + 1</span> n’est pas la dérivée de l’exposant, et il devient plus simple quand on le dérive.</p>
+<p>Dans <span class="math inline">\cos(x)\,\bigl(\sin(x)\bigr)^2</span>, la fonction intérieure est <span class="math inline">\sin(x)</span> et sa dérivée <span class="math inline">\cos(x)</span> apparaît en facteur. Dans <span class="math inline">(x + 1)\,e^{x}</span>, le facteur <span class="math inline">x + 1</span> n’est pas la dérivée de l’exposant, et il devient plus simple quand on le dérive.</p>
 <p>(b) <span class="math inline">\displaystyle\int \frac{x^4 - 6x^2}{x^2}\,dx = \frac{x^3}{3} - 6x + c</span>, avec <span class="math inline">c \in \mathbb{R}</span>.</p>
 <p>Pour <span class="math inline">x \neq 0</span>, <span class="math inline">\dfrac{x^4 - 6x^2}{x^2} = x^2 - 6</span>, dont une primitive est <span class="math inline">\dfrac{x^3}{3} - 6x</span>.</p>
 <p>(c) <span class="math inline">F&#39;(x) = (x + 1)\,e^{x}</span>.</p>
@@ -1410,14 +1410,14 @@ Quentin Lambotte · FMPB · UMONS
 <section id="st-e-R8" class="slide level2 smaller scrollable">
 <h2>Énoncé R.8 (séance 10) <span class="obj">O11</span></h2>
 <p>Calcule par un changement de variable, en adaptant les bornes de l’intégrale :</p>
-<p>(a) <span class="math inline">\displaystyle\int_0^1 x\,e^{x^2}\,dx</span> ;</p>
+<p>(a) <span class="math inline">\displaystyle\int_1^2 x\,e^{x^2}\,dx</span> ;</p>
 <p>(b) <span class="math inline">\displaystyle\int_0^1 x^2\,(x^3 + 1)^2\,dx</span>.</p>
 </section>
 <section id="sol-e-R8" class="slide level2">
 <h2>Solution R.8 (séance 10)</h2>
-<div class="sol">
-<p>(a) <span class="math inline">\dfrac{e - 1}{2}</span>.</p>
-<p>Avec <span class="math inline">u = x^2</span> et <span class="math inline">du = 2x\,dx</span>, on a <span class="math inline">x\,dx = \dfrac{1}{2}\,du</span>. Les bornes <span class="math inline">0</span> et <span class="math inline">1</span> deviennent <span class="math inline">u = 0</span> et <span class="math inline">u = 1</span> : <span class="math inline">\displaystyle\int_0^1 x\,e^{x^2}\,dx = \frac{1}{2}\int_0^1 e^{u}\,du = \frac{1}{2}\left[e^{u}\right]_0^1 = \frac{e - 1}{2}</span>.</p>
+<div class="sol long">
+<p>(a) <span class="math inline">\dfrac{e^4 - e}{2}</span>.</p>
+<p>Avec <span class="math inline">u = x^2</span> et <span class="math inline">du = 2x\,dx</span>, on a <span class="math inline">x\,dx = \dfrac{1}{2}\,du</span>. Les bornes <span class="math inline">1</span> et <span class="math inline">2</span> deviennent <span class="math inline">u = 1</span> et <span class="math inline">u = 4</span> : <span class="math inline">\displaystyle\int_1^2 x\,e^{x^2}\,dx = \frac{1}{2}\int_1^4 e^{u}\,du = \frac{1}{2}\left[e^{u}\right]_1^4 = \frac{e^4 - e}{2}</span>.</p>
 <p>(b) <span class="math inline">\dfrac{7}{9}</span>.</p>
 <p>Avec <span class="math inline">u = x^3 + 1</span> et <span class="math inline">du = 3x^2\,dx</span>, on a <span class="math inline">x^2\,dx = \dfrac{1}{3}\,du</span>. Les bornes <span class="math inline">0</span> et <span class="math inline">1</span> deviennent <span class="math inline">u = 1</span> et <span class="math inline">u = 2</span> : <span class="math inline">\displaystyle\frac{1}{3}\int_1^2 u^2\,du = \frac{1}{3}\left[\frac{u^3}{3}\right]_1^2 = \frac{1}{3}\cdot\frac{7}{3} = \frac{7}{9}</span>.</p>
 </div>
@@ -1493,19 +1493,19 @@ Quentin Lambotte · FMPB · UMONS
 <p><strong>A.</strong> Utiliser directement la table et la linéarité. · <strong>B.</strong> Simplifier l’expression, puis utiliser la table et la linéarité. · <strong>C.</strong> Faire un changement de variable. · <strong>D.</strong> Intégrer par parties.</p>
 <p><strong>(b)</strong> <span class="math inline">\displaystyle\int 3x^2 \cos(x^3)\,dx</span></p>
 <p><strong>A.</strong> Utiliser directement la table et la linéarité. · <strong>B.</strong> Simplifier l’expression, puis utiliser la table et la linéarité. · <strong>C.</strong> Faire un changement de variable. · <strong>D.</strong> Intégrer par parties.</p>
-<p><strong>(c)</strong> <span class="math inline">\displaystyle\int x \sin(x)\,dx</span></p>
+<p><strong>(c)</strong> <span class="math inline">\displaystyle\int x \cos(x)\,dx</span></p>
 <p><strong>A.</strong> Utiliser directement la table et la linéarité. · <strong>B.</strong> Simplifier l’expression, puis utiliser la table et la linéarité. · <strong>C.</strong> Faire un changement de variable. · <strong>D.</strong> Intégrer par parties.</p>
-<p><strong>(d)</strong> Pour intégrer <span class="math inline">x \sin(x)</span> par parties, quel choix rend l’intégrale plus simple ?</p>
-<p><strong>A.</strong> <span class="math inline">u(x) = x</span> et <span class="math inline">v&#39;(x) = \sin(x)</span> · <strong>B.</strong> <span class="math inline">u(x) = \sin(x)</span> et <span class="math inline">v&#39;(x) = x</span> · <strong>C.</strong> <span class="math inline">u(x) = x\sin(x)</span> et <span class="math inline">v&#39;(x) = 1</span> · <strong>D.</strong> <span class="math inline">u(x) = 1</span> et <span class="math inline">v&#39;(x) = x\sin(x)</span></p>
+<p><strong>(d)</strong> Pour intégrer <span class="math inline">x \cos(x)</span> par parties, quel choix rend l’intégrale plus simple ?</p>
+<p><strong>A.</strong> <span class="math inline">u(x) = x</span> et <span class="math inline">v&#39;(x) = \cos(x)</span> · <strong>B.</strong> <span class="math inline">u(x) = \cos(x)</span> et <span class="math inline">v&#39;(x) = x</span> · <strong>C.</strong> <span class="math inline">u(x) = x\cos(x)</span> et <span class="math inline">v&#39;(x) = 1</span> · <strong>D.</strong> <span class="math inline">u(x) = 1</span> et <span class="math inline">v&#39;(x) = x\cos(x)</span></p>
 </section>
 <section id="sol-e-S2" class="slide level2">
 <h2>Solution S.2 (séance 10, socle)</h2>
-<div class="sol long">
-<p>(a) Faire un changement de variable. (b) Faire un changement de variable. (c) Intégrer par parties. (d) <span class="math inline">u(x) = x</span> et <span class="math inline">v&#39;(x) = \sin(x)</span>.</p>
-<p>(a) Avec <span class="math inline">u = 2x - 1</span>, <span class="math inline">du = 2\,dx</span> : <span class="math inline">\displaystyle\int e^{2x - 1}\,dx = \dfrac{1}{2}\int e^u\,du = \dfrac{1}{2}e^{2x - 1} + c</span>. Le <span class="math inline">\dfrac{1}{2}</span> est le facteur de compensation.</p>
-<p>(b) Avec <span class="math inline">u = x^3</span>, <span class="math inline">du = 3x^2\,dx</span> apparaît tel quel : <span class="math inline">\displaystyle\int 3x^2\cos(x^3)\,dx = \int \cos(u)\,du = \sin(x^3) + c</span>.</p>
-<p>(c) <span class="math inline">x\sin(x)</span> est un produit, et <span class="math inline">x</span> n’est pas la dérivée de l’expression intérieure de <span class="math inline">\sin(x)</span> : aucun changement de variable ne s’impose, on intègre par parties.</p>
-<p>(d) Avec <span class="math inline">u(x) = x</span> et <span class="math inline">v&#39;(x) = \sin(x)</span>, on a <span class="math inline">u&#39;(x) = 1</span> et <span class="math inline">v(x) = -\cos(x)</span> : il reste <span class="math inline">\displaystyle\int -\cos(x)\,dx</span>, qui est dans la table. Le choix inverse fait apparaître <span class="math inline">\dfrac{x^2}{2}</span> et laisse une intégrale plus difficile que celle de départ.</p>
+<div class="sol xlong">
+<p>(a) Faire un changement de variable. (b) Faire un changement de variable. (c) Intégrer par parties. (d) <span class="math inline">u(x) = x</span> et <span class="math inline">v&#39;(x) = \cos(x)</span>.</p>
+<p>(a) Avec <span class="math inline">u = 2x - 1</span>, <span class="math inline">du = 2\,dx</span> : <span class="math inline">\displaystyle\int e^{2x - 1}\,dx = \dfrac{1}{2}\int e^u\,du = \dfrac{1}{2}e^{2x - 1} + c</span>, avec <span class="math inline">c \in \mathbb{R}</span>. Le <span class="math inline">\dfrac{1}{2}</span> est le facteur de compensation.</p>
+<p>(b) Avec <span class="math inline">u = x^3</span>, <span class="math inline">du = 3x^2\,dx</span> apparaît tel quel : <span class="math inline">\displaystyle\int 3x^2\cos(x^3)\,dx = \int \cos(u)\,du = \sin(x^3) + c</span>, avec <span class="math inline">c \in \mathbb{R}</span>.</p>
+<p>(c) <span class="math inline">x\cos(x)</span> est un produit, et <span class="math inline">x</span> n’est pas la dérivée de l’expression intérieure de <span class="math inline">\cos(x)</span> : aucun changement de variable ne s’impose, on intègre par parties.</p>
+<p>(d) Avec <span class="math inline">u(x) = x</span> et <span class="math inline">v&#39;(x) = \cos(x)</span>, on a <span class="math inline">u&#39;(x) = 1</span> et <span class="math inline">v(x) = \sin(x)</span> : il reste <span class="math inline">\displaystyle\int \sin(x)\,dx</span>, qui est dans la table. Le choix inverse fait apparaître <span class="math inline">\dfrac{x^2}{2}</span> et laisse une intégrale plus difficile que celle de départ.</p>
 </div>
 <div class="qfoot">
 <a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a>
@@ -1677,7 +1677,7 @@ Quentin Lambotte · FMPB · UMONS
 <p><strong>A.</strong> En <span class="math inline">t = 0</span>. · <strong>B.</strong> En <span class="math inline">t = 4</span>. · <strong>C.</strong> En <span class="math inline">t = 6</span>. · <strong>D.</strong> En <span class="math inline">t = 10</span>.</p>
 <p><strong>(b)</strong> Quelle expression donne la biomasse gagnée entre <span class="math inline">0</span> et <span class="math inline">4</span> ans ?</p>
 <p><strong>A.</strong> <span class="math inline">\displaystyle\int_0^4 p(t)\,dt</span> · <strong>B.</strong> <span class="math inline">p(4) - m(4)</span> · <strong>C.</strong> <span class="math inline">\displaystyle\int_0^4 \bigl(m(t) - p(t)\bigr)\,dt</span> · <strong>D.</strong> <span class="math inline">\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt</span></p>
-<p><strong>(c)</strong> Quel est le bilan net de biomasse sur <span class="math inline">[0,\,6]</span> ?</p>
+<p><strong>(c)</strong> Quel est le bilan signé de biomasse sur <span class="math inline">[0,\,6]</span> ?</p>
 <p><strong>A.</strong> <span class="math inline">12</span> t/ha · <strong>B.</strong> <span class="math inline">20</span> t/ha · <strong>C.</strong> <span class="math inline">16</span> t/ha · <strong>D.</strong> <span class="math inline">-12</span> t/ha</p>
 <p><strong>(d)</strong> Quelle est l’aire entre les courbes de <span class="math inline">p</span> et de <span class="math inline">m</span> sur <span class="math inline">[0,\,6]</span> ?</p>
 <p><strong>A.</strong> <span class="math inline">12</span> t/ha · <strong>B.</strong> <span class="math inline">20</span> t/ha · <strong>C.</strong> <span class="math inline">16</span> t/ha · <strong>D.</strong> <span class="math inline">4</span> t/ha</p>
@@ -1689,14 +1689,14 @@ Quentin Lambotte · FMPB · UMONS
 <p>(a) La biomasse varie à la vitesse <span class="math inline">p(t) - m(t) = 8 - 2t</span>, positive avant <span class="math inline">4</span> et négative après : la biomasse croît sur <span class="math inline">[0,\,4]</span> et décroît sur <span class="math inline">[4,\,6]</span>. Elle est maximale en <span class="math inline">t = 4</span>.</p>
 <p>(b) Ce qui s’accumule, c’est la différence entre ce qui est produit et ce qui est perdu : <span class="math inline">\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt = \left[8t - t^2\right]_0^4 = 16</span> t/ha.</p>
 <p>(c) <span class="math inline">\displaystyle\int_0^6 (8 - 2t)\,dt = \left[8t - t^2\right]_0^6 = 48 - 36 = 12</span> t/ha : la forêt a gagné <span class="math inline">16</span> t/ha, puis en a perdu <span class="math inline">4</span>.</p>
-<p>(d) Les courbes se croisent en <span class="math inline">t = 4</span> : après, <span class="math inline">m</span> est au-dessus de <span class="math inline">p</span>, et l’on change l’ordre. L’aire vaut <span class="math inline">16 + \left[t^2 - 8t\right]_4^6 = 16 + 4 = 20</span> t/ha. Elle mesure de combien les deux courbes s’écartent, en valeur absolue, alors que le bilan net de (c) compte la seconde phase négativement.</p>
+<p>(d) Les courbes se croisent en <span class="math inline">t = 4</span> : après, <span class="math inline">m</span> est au-dessus de <span class="math inline">p</span>, et l’on change l’ordre. L’aire vaut <span class="math inline">16 + \left[t^2 - 8t\right]_4^6 = 16 + 4 = 20</span> t/ha. Elle mesure de combien les deux courbes s’écartent, en valeur absolue, alors que le bilan signé de (c) compte la seconde phase négativement.</p>
 </div>
 <div class="qfoot">
 <a class="back-btn" href="01-remediation.html#/ex-a">← Exercices A</a> <a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a>
 </div>
 </section>
 <section id="st-e-T2" class="slide level2 smaller scrollable">
-<h2>Énoncé T.2 (séance 10, transfert) <span class="obj">O1 · O11</span></h2>
+<h2>Énoncé T.2 (séance 10, transfert) <span class="obj">O4 · O10</span></h2>
 <p>Une culture de bactéries croît à la vitesse <span class="math inline">r(t) = 200\,e^{t/2}</span>, en bactéries par heure, où <span class="math inline">t</span> est le temps en heures. Pour chaque question, coche la bonne réponse.</p>
 <p><strong>(a)</strong> Que vaut <span class="math inline">\displaystyle\int_0^2 r(t)\,dt</span> ?</p>
 <p><strong>A.</strong> <span class="math inline">200\,(e - 1)</span> · <strong>B.</strong> <span class="math inline">400\,(e - 1)</span> · <strong>C.</strong> <span class="math inline">100\,(e - 1)</span> · <strong>D.</strong> <span class="math inline">400\,e</span></p>
