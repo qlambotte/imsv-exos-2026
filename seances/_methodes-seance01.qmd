@@ -85,7 +85,7 @@ Dès qu'on te demande si un nombre appartient à un intervalle, par exemple « $
 :::
 
 ::: {.exemple}
-On a $7\notin[3,\ 7[$ : en effet $7$ bien supérieur ou égal à $3$ ($3\le 7$), mais il n'est pas strictement inférieur à $7$ ($\neg(7<7)$). En revanche, $-2 \in\ ]{-}\infty,\ -2]$ : on a bien $-\infty<2$ et $2\le 2$ .
+On a $7\notin[3,\ 7[$ : en effet $7$ bien supérieur ou égal à $3$ ($3\le 7$), mais il n'est pas strictement inférieur à $7$ ($\neg(7<7)$). En revanche, $-2 \in\ ]{-}\infty,\ -2]$ : on a bien $-\infty<-2$ et $-2\le -2$.
 :::
 
 ::: {.piege}
@@ -117,7 +117,7 @@ impair, alors $n$ n'est pas multiple de 4 » : elle est vraie, tout comme l'impl
 **réciproque** est « si $n$ est pair, alors $n$ est multiple de 4 » : elle est fausse, et $n = 6$ le
 montre ($6$ est pair, mais pas multiple de 4).
 
-Voici un exemple d'une implication vraie dont la réciproque est vraie. Considérons « si $n$ est divisible par 6, alors $n$ est divisible par 2 et par 3 ». Sa réciproque « si $n$ est divisible par 2 et 6, alors $n$ est divisible par 6 » est vraie aussi.
+Voici un exemple d'une implication vraie dont la réciproque est vraie. Considérons « si $n$ est divisible par 6, alors $n$ est divisible par 2 et par 3 ». Sa réciproque « si $n$ est divisible par 2 et par 3, alors $n$ est divisible par 6 » est vraie aussi.
 
 :::
 

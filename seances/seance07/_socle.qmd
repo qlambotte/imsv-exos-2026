@@ -278,7 +278,7 @@ On utilise la règle de la composée.
 :::
 
 ::: {.details}
-On a $f(1) = 1^{2} - 1 = 0$, donc la limite du dénominateur est nulle. La règle du quotient ne s'applique pas : on ne divise jamais par une limite nulle, et il faut une autre méthode, par exemple lire le graphique.
+On a $f(1) = 1^{2} - 1 = 0$, donc la limite du dénominateur est nulle. La règle du quotient ne s'applique pas : on ne divise jamais par une limite nulle, et il faut une autre méthode.
 :::
 
 ## Piège

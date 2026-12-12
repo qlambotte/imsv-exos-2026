@@ -69,8 +69,8 @@ qui est rationnel non entier ? qui est irrationnel ?
 (a) $A\cup B=\{a,b,c,d\}$ ; $A\cap B=\{c\}$ ; $A\setminus B=\{a,b\}$ ; $B\setminus A=\{d\}$.
 (b) $A\times B=\{(a,c),(a,d),(b,c),(b,d),(c,c),(c,d)\}$.
 (c) 
-    - $a\in A$ est **vraie**. En effet, l'élément $a$ est dans l'ensemble $A=\{a,b,c,d\}$.
-    - $\{a\}\in A$ est **fausse**. En effet, $\{a\}$ désigne un ensemble dont l'unique élément est $a$. Cet ensemble n'est pas un élément de l'ensemble $A=\{a,b,c,d\}$.
+    - $a\in A$ est **vraie**. En effet, l'élément $a$ est dans l'ensemble $A=\{a,b,c\}$.
+    - $\{a\}\in A$ est **fausse**. En effet, $\{a\}$ désigne un ensemble dont l'unique élément est $a$. Cet ensemble n'est pas un élément de l'ensemble $A=\{a,b,c\}$.
     - $\{a\}\subseteq A$ est **vraie**. En effet, $\{a\}\subseteq A$ signifie $\forall x\big(x\in\{a\}\Rightarrow x\in A\big)$. Cette phrase est vraie car le seul élément de l'ensemble $\{a\}$ est l'élément $a$, qui est bien un élément de l'ensemble $A$.
     - $\varnothing\subseteq A$ est **vraie**. En effet, $\varnothing\subseteq A$ signifie $\forall x\big(x\in\varnothing\Rightarrow x\in A\big)$. Cette phrase est vraie car il n'y a aucun élément dans $\varnothing$: la prémisse de l'implication étant fausse, l'implication est vraie.
     - $c\in A\cap B$ est **vraie**. En effet, l'élément $c$ est un élément commun aux ensemble $A$ et $B$: $c$ est donc dans l'intersection $A\cap B$.
@@ -168,7 +168,7 @@ $$\lnot(\alpha\lor\beta)\ \Leftrightarrow\ \lnot\alpha\land\lnot\beta.$$
 
 ## Indice
 
-Dans ton tableau, il y a 5 lignes. La proposition $\alpha\lor\beta$ n'est **fausse** que lorsque $\alpha$ **et** $\beta$ sont fausses,
+Dans ton tableau, il y a 4 lignes de valeurs. La proposition $\alpha\lor\beta$ n'est **fausse** que lorsque $\alpha$ **et** $\beta$ sont fausses,
 donc $\lnot(\alpha\lor\beta)$ n'est **vraie** que sur cette ligne.
 
 ## Solution
@@ -293,8 +293,7 @@ prémisse) et laquelle est fausse (la conclusion) ?
 ## Solution
 
 « ? » vaut F seulement à la ligne $a=V,\ b=F$ : prémisse $a$ (V), conclusion $b$ (F). C'est donc
-$a\Rightarrow b$ — réponse **(A)**. (Cette fois la direction est $a\Rightarrow b$, l'inverse de
-l'exercice S.7 du socle : c'est toujours la **ligne fausse** qui tranche.)
+$a\Rightarrow b$ — réponse **(A)**. (C'est toujours la **ligne fausse** qui tranche.)
 
 :::
 :::
@@ -313,7 +312,7 @@ constater qu'elles coïncident.
 
 ## Indice
 
-La table aura 5 lignes et une colonne par proposition. Pour (b), nie $\lnot\alpha\lor\beta$
+La table aura 4 lignes de valeurs et une colonne par proposition. Pour (b), nie $\lnot\alpha\lor\beta$
 et applique De Morgan : $\lnot(\alpha\lor \beta)\Leftrightarrow\lnot \alpha\land\lnot \beta$.
 
 ## Solution
@@ -344,7 +343,7 @@ trois autres : elles sont identiques, donc $\alpha\Rightarrow\beta\Leftrightarro
 ## Indice
 
 Une table de vérité tranche à coup sûr : tautologie = colonne finale tout **V**, contradiction = tout
-**F**. Pour (b), regarde ce que $\lnot\beta\Rightarrow\lnot\alpha$ représente par rapport à
+**F**. Pour (c), regarde ce que $\lnot\beta\Rightarrow\lnot\alpha$ représente par rapport à
 $\alpha\Rightarrow\beta$.
 
 ## Solution

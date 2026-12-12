@@ -97,7 +97,7 @@ Dès que les vecteurs sont donnés par leurs coordonnées, dans $\mathbb{R}^2$, 
 1. La somme, différence et multiple de vecteurs se calculent **coordonnée par coordonnée**.
 2. Les coordonnées de $\overrightarrow{AB}$ sont $(x_B-x_A, y_B-y_A)$: on soustrait aux coordonnées de l'extrémité $B$ les coordonnées de l'origine $A$.
 3. La norme : c'est la racine de la somme des **carrés** des coordonnées.
-4. Colinéarité : cherche un réel $\lambda$ tel que $\vec v = \lambda\,\vec u$. On peut d'abord chercher un tel réel pour les premières coordonnées, puis vérifier si ce réel marche pour les autres. Si c'est le cas, les vecteurs sont colinéaires et si ce n'est pas le cas, ils ne le sont pas.
+4. Colinéarité : cherche un réel $\lambda$ tel que $\vec v = \lambda\,\vec u$. On peut d'abord chercher un tel réel à partir d'une coordonnée non nulle de $\vec u$, puis vérifier si ce réel marche pour les autres. Là où une coordonnée de $\vec u$ est nulle, celle de $\vec v$ doit l'être aussi. Si c'est le cas, les vecteurs sont colinéaires et si ce n'est pas le cas, ils ne le sont pas.
 :::
 
 ::: {.exemple}

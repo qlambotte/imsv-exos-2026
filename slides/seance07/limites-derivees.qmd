@@ -172,7 +172,7 @@ $(2 + h)^{2} - 4 = 4 + 4h + h^{2} - 4 = h\,(4 + h)$.
 
 . . .
 
-Donc, comme $h \neq 0$, $\dfrac{(2 + h)^{2} - 4}{h} = $\dfrac{h(4+h)}{h}=4 + h$.
+Donc, comme $h \neq 0$, $\dfrac{(2 + h)^{2} - 4}{h} = \dfrac{h(4+h)}{h}=4 + h$.
 
 . . .
 

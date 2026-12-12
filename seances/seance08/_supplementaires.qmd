@@ -514,7 +514,7 @@ $f(1) = e^{-1}$ et $f'(1) = 1 \cdot 1 \cdot e^{-1} = e^{-1}$. La tangente a pour
 
 ## Piège
 
-Une erreur fréquente consiste à oublier le signe moins de $\left(e^{-x}\right)' = -e^{-x}$, ce qui donne $f'(x) = (2x + x^{2}) \cdot e^{-x}$ et une seule tangente horizontale.
+Une erreur fréquente consiste à oublier le signe moins de $\left(e^{-x}\right)' = -e^{-x}$, ce qui donne $f'(x) = (2x + x^{2}) \cdot e^{-x}$ et des tangentes horizontales en $0$ et en $-2$ au lieu de $0$ et $2$.
 
 En (b), une autre erreur consiste à chercher les solutions de $e^{-x} = 0$ : cette équation n'en a pas.
 :::

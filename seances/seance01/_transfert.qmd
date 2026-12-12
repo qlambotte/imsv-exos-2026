@@ -31,8 +31,8 @@ Peux-tu enchaîner (R1) puis (R2) : que donne $\beta\Rightarrow \alpha$ suivi de
 
 *Étape.*
 
-$\gamma\Rightarrow \alpha$ et $\alpha\Rightarrow \lnot \beta$. Et la contraposée de $\beta\Rightarrow \alpha$ est
-$\lnot A\Rightarrow\lnot \beta$.
+$\gamma\Rightarrow \lnot \alpha$ et $\lnot \alpha\Rightarrow \lnot \beta$. Et la contraposée de $\beta\Rightarrow \alpha$ est
+$\lnot \alpha\Rightarrow\lnot \beta$.
 
 ## Solution
 

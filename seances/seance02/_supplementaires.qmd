@@ -208,7 +208,7 @@ Retourne à la théorie du cours : *Notation scientifique*, *Ordres de grandeur 
 
 (a) $4 \cdot 2{,}5 \times 10^{7 - 3} = 10 \times 10^{4} = 1 \times 10^{5}$.
 (b) $\approx \dfrac{5 \times 10^{6}}{2 \times 10^{2}} = 2{,}5 \times 10^{4}$.
-(c) **Non** : un résultat calculé ne peut pas être plus précis que les données qui l'alimentent (règle des **chiffres significatifs**). Le dixième de millimètre ($10^{-4}$ m) est un million de fois plus grossier que le nanomètre ($10^{-9}$ m) ; annoncer le résultat « au nanomètre près » afficherait des décimales que la mesure ne garantit pas — c'est une **fausse précision**.
+(c) **Non** : un résultat calculé ne peut pas être plus précis que les données qui l'alimentent (règle des **chiffres significatifs**). Le dixième de millimètre ($10^{-4}$ m) est cent mille fois plus grossier que le nanomètre ($10^{-9}$ m) ; annoncer le résultat « au nanomètre près » afficherait des décimales que la mesure ne garantit pas — c'est une **fausse précision**.
 
 ## Piège
 
