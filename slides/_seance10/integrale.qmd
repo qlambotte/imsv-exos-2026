@@ -2,7 +2,7 @@
 title: "Séance 10 — Intégrale : accumulation, calcul et applications"
 subtitle: "IMSV · Introduction Mathématique aux Sciences de la Vie — séance d'exercices"
 description: "Déroulé complet de la séance — échauffement, corrections de S.7 et de T.3, deux méthodes"
-date: 12/14/2026
+date: 12/16/2026
 author: "Quentin Lambotte - FMPB"
 date-format: "D MMMM YYYY"
 lang: fr
