@@ -126,10 +126,10 @@ En (c), une autre erreur consiste à lire $-2$ L comme le volume d'eau du bassin
 :::
 
 <!-- S.2 — QCM. Réponses : (a) changement de variable (facteur de compensation) ; (b) changement de variable u = x³ ;
-     (c) parties ; (d) u(x) = x et v'(x) = sin(x).
+     (c) parties ; (d) u(x) = x et v'(x) = cos(x).
      Erreurs visées : (a) e^{2x−1} pris pour une primitive de lui-même ; (b) produit vu comme un cas
      de parties ; (c) facteur x pris pour la dérivée d'une expression intérieure ;
-     (d) le choix inverse du cours (u(x) = sin(x), v'(x) = x), qui ne simplifie pas. -->
+     (d) le choix inverse du cours (u(x) = cos(x), v'(x) = x), qui ne simplifie pas. -->
 
 ::: {.qcm}
 
@@ -159,7 +159,7 @@ Sans calculer, choisis la stratégie qui permet de trouver une primitive.
 :::
 
 ::: {.qcm-q data-correct="4"}
-**(c)** $\displaystyle\int x \sin(x)\,dx$
+**(c)** $\displaystyle\int x \cos(x)\,dx$
 
 ::: {.qcm-choix}
 - Utiliser directement la table et la linéarité.
@@ -170,13 +170,13 @@ Sans calculer, choisis la stratégie qui permet de trouver une primitive.
 :::
 
 ::: {.qcm-q data-correct="1"}
-**(d)** Pour intégrer $x \sin(x)$ par parties, quel choix rend l'intégrale plus simple ?
+**(d)** Pour intégrer $x \cos(x)$ par parties, quel choix rend l'intégrale plus simple ?
 
 ::: {.qcm-choix}
-- $u(x) = x$ et $v'(x) = \sin(x)$
-- $u(x) = \sin(x)$ et $v'(x) = x$
-- $u(x) = x\sin(x)$ et $v'(x) = 1$
-- $u(x) = 1$ et $v'(x) = x\sin(x)$
+- $u(x) = x$ et $v'(x) = \cos(x)$
+- $u(x) = \cos(x)$ et $v'(x) = x$
+- $u(x) = x\cos(x)$ et $v'(x) = 1$
+- $u(x) = 1$ et $v'(x) = x\cos(x)$
 :::
 :::
 :::
@@ -203,23 +203,23 @@ Retourne à la théorie du cours IMSV-11 : *Synthèse : choisir, vérifier, inte
 
 (a) Pose $u = 2x - 1$ et compare $du$ à $dx$.
 (b) Repère l'expression intérieure $x^3$, puis sa dérivée.
-(c) L'expression intérieure de $\sin(x)$ est $x$, de dérivée $1$ : le facteur $x$ n'en est pas la dérivée. Regarde ce que devient $x$ quand on le dérive.
+(c) L'expression intérieure de $\cos(x)$ est $x$, de dérivée $1$ : le facteur $x$ n'en est pas la dérivée. Regarde ce que devient $x$ quand on le dérive.
 (d) Écris $u(x)\cdot v(x) - \displaystyle\int u'(x)\cdot v(x)\,dx$ pour les deux choix, et regarde laquelle des deux intégrales restantes est plus simple.
 
 ## Solution
 
 ::: {.reponse}
-**Réponse.** (a) Faire un changement de variable. (b) Faire un changement de variable. (c) Intégrer par parties. (d) $u(x) = x$ et $v'(x) = \sin(x)$.
+**Réponse.** (a) Faire un changement de variable. (b) Faire un changement de variable. (c) Intégrer par parties. (d) $u(x) = x$ et $v'(x) = \cos(x)$.
 :::
 
 ::: {.details}
-(a) Avec $u = 2x - 1$, $du = 2\,dx$ : $\displaystyle\int e^{2x - 1}\,dx = \dfrac{1}{2}\int e^u\,du = \dfrac{1}{2}e^{2x - 1} + c$. Le $\dfrac{1}{2}$ est le facteur de compensation.
+(a) Avec $u = 2x - 1$, $du = 2\,dx$ : $\displaystyle\int e^{2x - 1}\,dx = \dfrac{1}{2}\int e^u\,du = \dfrac{1}{2}e^{2x - 1} + c$, avec $c \in \mathbb{R}$. Le $\dfrac{1}{2}$ est le facteur de compensation.
 
-(b) Avec $u = x^3$, $du = 3x^2\,dx$ apparaît tel quel : $\displaystyle\int 3x^2\cos(x^3)\,dx = \int \cos(u)\,du = \sin(x^3) + c$.
+(b) Avec $u = x^3$, $du = 3x^2\,dx$ apparaît tel quel : $\displaystyle\int 3x^2\cos(x^3)\,dx = \int \cos(u)\,du = \sin(x^3) + c$, avec $c \in \mathbb{R}$.
 
-(c) $x\sin(x)$ est un produit, et $x$ n'est pas la dérivée de l'expression intérieure de $\sin(x)$ : aucun changement de variable ne s'impose, on intègre par parties.
+(c) $x\cos(x)$ est un produit, et $x$ n'est pas la dérivée de l'expression intérieure de $\cos(x)$ : aucun changement de variable ne s'impose, on intègre par parties.
 
-(d) Avec $u(x) = x$ et $v'(x) = \sin(x)$, on a $u'(x) = 1$ et $v(x) = -\cos(x)$ : il reste $\displaystyle\int -\cos(x)\,dx$, qui est dans la table. Le choix inverse fait apparaître $\dfrac{x^2}{2}$ et laisse une intégrale plus difficile que celle de départ.
+(d) Avec $u(x) = x$ et $v'(x) = \cos(x)$, on a $u'(x) = 1$ et $v(x) = \sin(x)$ : il reste $\displaystyle\int \sin(x)\,dx$, qui est dans la table. Le choix inverse fait apparaître $\dfrac{x^2}{2}$ et laisse une intégrale plus difficile que celle de départ.
 :::
 
 ## Piège
@@ -228,7 +228,7 @@ En (a), une erreur fréquente consiste à croire que $e^{2x - 1}$ est sa propre 
 
 En (c), une autre erreur consiste à chercher un changement de variable dès qu'on voit un produit : il ne marche que si la dérivée de l'expression intérieure apparaît en facteur.
 
-En (d), une autre erreur consiste à choisir $v'(x) = x$ : on intègre $x$ en $\dfrac{x^2}{2}$, et l'intégrale restante, $\displaystyle\int \dfrac{x^2}{2}\cos(x)\,dx$, est plus difficile que celle de départ. On privilégie le choix qui simplifie l'intégration.
+En (d), une autre erreur consiste à choisir $v'(x) = x$ : on intègre $x$ en $\dfrac{x^2}{2}$, et l'intégrale restante, $\displaystyle\int -\dfrac{x^2}{2}\sin(x)\,dx$, est plus difficile que celle de départ. On privilégie le choix qui simplifie l'intégration.
 :::
 :::
 

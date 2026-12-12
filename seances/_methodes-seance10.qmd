@@ -6,7 +6,7 @@
      (feuille-auto.py) : ne les écris qu'ici. Pas de figure : build-boite.sh ne copie que ce fragment.
      Les exemples sont différents des exercices de la séance et des slides IMSV-10 et IMSV-11. Résultats vérifiés par script (hors dépôt).
      Méthodes corrigées en séance : « Choisir et mener un calcul d'intégrale » (S.7)
-     et « Calculer une valeur moyenne ou une aire entre deux courbes » (T.3). -->
+     et « Calculer une valeur moyenne ou une aire entre deux courbes » (T.3, puis T.1 (d) repris en séance). -->
 
 ::: {.methode obj="O2 · O15" titre="Estimer une intégrale à partir de mesures"}
 

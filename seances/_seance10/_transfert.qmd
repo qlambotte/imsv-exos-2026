@@ -1,7 +1,7 @@
-<!-- TRANSFERT : appliquer les savoir-faire du socle à un contexte nouveau (sciences de la vie). Environ 15 minutes, puis 8 minutes de correction de T.3.
+<!-- TRANSFERT : appliquer les savoir-faire du socle à un contexte nouveau (sciences de la vie). Environ 15 minutes, puis 10 minutes : correction de T.3 et reprise de T.1 (d).
      VERSION 2 (12/12/2026 : allégé ; QCM d'abord, T.1 et T.2 ; question ouverte ensuite, T.3, corrigée en commun).
-     Durées estimées (sans calculatrice) : T.1 4 min (QCM, préparé à la maison : voir le message Moodle) · T.2 3 min (QCM, le seul exercice
-     de la séance qui travaille O1) · T.3 7 min (corrigé en commun). Modèles simplifiés, choisis pour que les calculs tombent juste.
+     Durées estimées (sans calculatrice) : T.1 4 min (QCM, préparé à la maison : voir le message Moodle) · T.2 3 min (QCM)
+     · T.3 7 min (corrigé en commun). Modèles simplifiés, choisis pour que les calculs tombent juste.
      Numéro AUTOMATIQUE. Faisable SANS calculatrice. -->
 
 Les deux premiers exercices, T.1 et T.2, sont des **QCM** : pour chaque question, une seule réponse est correcte. Le dernier, T.3, est une **question ouverte**.
@@ -39,7 +39,7 @@ Dans une forêt, la biomasse est produite à la vitesse $p(t) = 10 - t$ et elle 
 :::
 
 ::: {.qcm-q data-correct="1"}
-**(c)** Quel est le bilan net de biomasse sur $[0,\,6]$ ?
+**(c)** Quel est le bilan signé de biomasse sur $[0,\,6]$ ?
 
 ::: {.qcm-choix}
 - $12$ t/ha
@@ -76,7 +76,7 @@ Retourne à la théorie du cours IMSV-10 : *Additivité : découper l'accumulati
 
 (a) La biomasse augmente-t-elle quand la production est grande, ou quand la production dépasse les pertes ?
 (b) Quelle grandeur s'accumule dans la forêt : la production, les pertes, ou leur différence ?
-(c) Le bilan net compte-t-il les années où les pertes l'emportent avec un signe négatif ?
+(c) Le bilan signé compte-t-il les années où les pertes l'emportent avec un signe négatif ?
 (d) Faut-il changer l'ordre des deux fonctions quelque part sur $[0,\,6]$ ?
 
 ## Indice 3
@@ -84,7 +84,7 @@ Retourne à la théorie du cours IMSV-10 : *Additivité : découper l'accumulati
 *Étape.*
 
 (a) Étudie le signe de $p(t) - m(t) = 8 - 2t$.
-(b) Écris la vitesse nette à laquelle la biomasse varie.
+(b) Écris la vitesse à laquelle la biomasse varie, en tenant compte de la production et des pertes.
 (c) Calcule $\displaystyle\int_0^6 (8 - 2t)\,dt$.
 (d) Calcule $\displaystyle\int_0^4 (8 - 2t)\,dt + \int_4^6 (2t - 8)\,dt$.
 
@@ -101,14 +101,14 @@ Retourne à la théorie du cours IMSV-10 : *Additivité : découper l'accumulati
 
 (c) $\displaystyle\int_0^6 (8 - 2t)\,dt = \left[8t - t^2\right]_0^6 = 48 - 36 = 12$ t/ha : la forêt a gagné $16$ t/ha, puis en a perdu $4$.
 
-(d) Les courbes se croisent en $t = 4$ : après, $m$ est au-dessus de $p$, et l'on change l'ordre. L'aire vaut $16 + \left[t^2 - 8t\right]_4^6 = 16 + 4 = 20$ t/ha. Elle mesure de combien les deux courbes s'écartent, en valeur absolue, alors que le bilan net de (c) compte la seconde phase négativement.
+(d) Les courbes se croisent en $t = 4$ : après, $m$ est au-dessus de $p$, et l'on change l'ordre. L'aire vaut $16 + \left[t^2 - 8t\right]_4^6 = 16 + 4 = 20$ t/ha. Elle mesure de combien les deux courbes s'écartent, en valeur absolue, alors que le bilan signé de (c) compte la seconde phase négativement.
 :::
 
 ## Piège
 
 En (a), une erreur fréquente consiste à placer le maximum de la biomasse là où la production est maximale, en $t = 0$ : la biomasse croît tant que la production dépasse les pertes.
 
-En (c) et (d), une autre erreur consiste à confondre le bilan net et l'aire entre les courbes : le bilan compte la phase de perte négativement ($12$ t/ha), l'aire la compte positivement ($20$ t/ha).
+En (c) et (d), une autre erreur consiste à confondre le bilan signé et l'aire entre les courbes : le bilan compte la phase de perte négativement ($12$ t/ha), l'aire la compte positivement ($20$ t/ha).
 :::
 :::
 
@@ -119,7 +119,7 @@ En (c) et (d), une autre erreur consiste à confondre le bilan net et l'aire ent
 
 ::: {.qcm}
 
-::: {.callout-caution .exo title="Exercice|Transfert|2|O1 · O11"}
+::: {.callout-caution .exo title="Exercice|Transfert|2|O4 · O10"}
 Une culture de bactéries croît à la vitesse $r(t) = 200\,e^{t/2}$, en bactéries par heure, où $t$ est le temps en heures. Pour chaque question, coche la bonne réponse.
 
 ::: {.qcm-q data-correct="2"}

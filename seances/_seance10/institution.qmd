@@ -12,7 +12,7 @@ subtitle: "Séance 10 · ce qu'on retient"
 - **mener** une intégration par parties en choisissant pour $u(x)$ le facteur qui se simplifie en le dérivant ;
 - **vérifier** la primitive obtenue par dérivation.
 
-En fin de séance, la confrontation puis la correction de l'exercice de transfert T.3 dégagent la méthode pour **calculer une valeur moyenne ou une aire entre deux courbes** :
+En fin de séance, la correction de l'exercice de transfert T.3, puis la reprise de la question (d) de T.1, dégagent la méthode pour **calculer une valeur moyenne ou une aire entre deux courbes** :
 
 - **calculer** l'intégrale, puis **diviser** par la longueur de l'intervalle pour la valeur moyenne ;
 - **donner** à la valeur moyenne l'unité de la fonction, et à l'intégrale l'unité de la fonction multipliée par celle de la variable ;

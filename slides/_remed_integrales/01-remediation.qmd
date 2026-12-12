@@ -1039,14 +1039,14 @@ C'est l'estimation par des rectangles mesurés à droite.
 | Ce que tu vois | Stratégie | Exemple |
 |:---|:---|:---|
 | une somme de fonctions de la table | table et linéarité | $3x^2 + \dfrac{1}{x}$ |
-| un quotient ou un produit qui se développe | simplifier, puis la table | $\dfrac{x^3 - x}{x} = x^2 - 1$ |
+| un quotient ou un produit qui se développe | simplifier, puis la table | $\dfrac{x^3 - x}{x} = x^2 - 1$, pour $x \neq 0$ |
 | une composée et la dérivée de son expression intérieure en facteur | changement de variable | $\dfrac{\ln(x)}{x}$, avec $u = \ln(x)$ |
 | un produit de deux facteurs sans ce lien | intégration par parties | $x\cos(x)$, avec $u(x) = x$ |
 :::
 
 . . .
 
-Exemple : avec $u = \ln(x)$, $du = \dfrac{1}{x}\,dx$, donc $\displaystyle\int \dfrac{\ln(x)}{x}\,dx = \int u\,du = \dfrac{\bigl(\ln(x)\bigr)^2}{2} + c$. On vérifie : $\left(\dfrac{\bigl(\ln(x)\bigr)^2}{2}\right)' = \ln(x) \cdot \dfrac{1}{x}$.
+Exemple : avec $u = \ln(x)$, $du = \dfrac{1}{x}\,dx$, donc $\displaystyle\int \dfrac{\ln(x)}{x}\,dx = \int u\,du = \dfrac{\bigl(\ln(x)\bigr)^2}{2} + c$, avec $c \in \mathbb{R}$. On vérifie : $\left(\dfrac{\bigl(\ln(x)\bigr)^2}{2}\right)' = \ln(x) \cdot \dfrac{1}{x}$.
 
 . . .
 
@@ -1057,11 +1057,11 @@ Une primitive se **vérifie toujours en dérivant**. Si la dérivée ne redonne 
 ## Changement de variable et intégration par parties {#cle-e5 .smaller}
 <!-- trame: Composée dont la dérivée intérieure est en facteur : u, du, bornes u(a), u(b). Produit : u(x) qui se simplifie en dérivant. Exemples sin·cos², x e^{−x}. -->
 
-**Changement de variable** : $\displaystyle\int_0^{\pi} \sin(x)\cos^2(x)\,dx$, avec $u = \cos(x)$, $du = -\sin(x)\,dx$ et les bornes $u(0) = 1$, $u(\pi) = -1$ : $\displaystyle\int_1^{-1} -u^2\,du = \int_{-1}^{1} u^2\,du = \dfrac{2}{3}$.
+**Changement de variable** : $\displaystyle\int_0^{\pi} \sin(x)\bigl(\cos(x)\bigr)^2\,dx$, avec $u = \cos(x)$, $du = -\sin(x)\,dx$ et les bornes $u(0) = 1$, $u(\pi) = -1$ : $\displaystyle\int_1^{-1} -u^2\,du = \int_{-1}^{1} u^2\,du = \dfrac{2}{3}$.
 
 . . .
 
-**Parties** : $\displaystyle\int x\,e^{-x}\,dx$, avec $u(x) = x$ et $v'(x) = e^{-x}$, donc $v(x) = -e^{-x}$ : $-x\,e^{-x} - \displaystyle\int -e^{-x}\,dx = -x\,e^{-x} - e^{-x} + c$.
+**Parties** : $\displaystyle\int x\,e^{-x}\,dx$, avec $u(x) = x$ et $v'(x) = e^{-x}$, donc $v(x) = -e^{-x}$ : $-x\,e^{-x} - \displaystyle\int -e^{-x}\,dx = -x\,e^{-x} - e^{-x} + c$, avec $c \in \mathbb{R}$.
 
 . . .
 
@@ -1105,7 +1105,7 @@ La valeur moyenne a l'**unité de $f$**, pas celle de l'intégrale. Une aire est
 
 # Énoncés des exercices {.divider background-color="#14304a"}
 
-## Exercice R.1 (séance 10) <span class="obj">O1 · O11</span> {#ex-e-R1 .smaller .scrollable}
+## Exercice R.1 (séance 10) <span class="obj">O1 · O8</span> {#ex-e-R1 .smaller .scrollable}
 
 Une population de bactéries croît à la vitesse $r(t) = 300\,e^{t/3}$, en bactéries par heure, où $t$ est le temps en heures. Au temps $t = 0$, elle compte $2000$ bactéries.
 
@@ -1167,7 +1167,7 @@ On sait que $\displaystyle\int_0^3 f(x)\,dx = 5$, $\displaystyle\int_3^7 f(x)\,d
 
 <div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R4">annexe — R.4 (séance 10)</a></span></div>
 
-## Exercice R.5 (séance 10) <span class="obj">O6 · O9</span> {#ex-e-R5 .smaller .scrollable}
+## Exercice R.5 (séance 10) <span class="obj">O6 · O7</span> {#ex-e-R5 .smaller .scrollable}
 
 Soit $f(t) = (t - 1)(t - 3)$ sur $[0,\,4]$, et $A(x) = \displaystyle\int_0^x f(t)\,dt$ pour $x \in [0,\,4]$.
 
@@ -1195,7 +1195,7 @@ La population de levures d'une culture, en millions d'individus, varie à la vit
 
 \(a) Pour chacune des intégrales suivantes, indique sans calculer la stratégie qui permet de trouver une primitive : table et linéarité, simplification, changement de variable ou intégration par parties.
 
-$$\int \frac{x^4 - 6x^2}{x^2}\,dx \qquad \int \cos(x)\,\sin^2(x)\,dx \qquad \int (x + 1)\,e^{x}\,dx$$
+$$\int \frac{x^4 - 6x^2}{x^2}\,dx \qquad \int \cos(x)\,\bigl(\sin(x)\bigr)^2\,dx \qquad \int (x + 1)\,e^{x}\,dx$$
 
 \(b) Détermine $\displaystyle\int \frac{x^4 - 6x^2}{x^2}\,dx$.
 
@@ -1207,7 +1207,7 @@ $$\int \frac{x^4 - 6x^2}{x^2}\,dx \qquad \int \cos(x)\,\sin^2(x)\,dx \qquad \int
 
 Calcule par un changement de variable, en adaptant les bornes de l'intégrale :
 
-\(a) $\displaystyle\int_0^1 x\,e^{x^2}\,dx$ ;
+\(a) $\displaystyle\int_1^2 x\,e^{x^2}\,dx$ ;
 
 \(b) $\displaystyle\int_0^1 x^2\,(x^3 + 1)^2\,dx$.
 
@@ -1267,13 +1267,13 @@ Sans calculer, choisis la stratégie qui permet de trouver une primitive.
 
 **A.** Utiliser directement la table et la linéarité. · **B.** Simplifier l'expression, puis utiliser la table et la linéarité. · **C.** Faire un changement de variable. · **D.** Intégrer par parties.
 
-**(c)** $\displaystyle\int x \sin(x)\,dx$
+**(c)** $\displaystyle\int x \cos(x)\,dx$
 
 **A.** Utiliser directement la table et la linéarité. · **B.** Simplifier l'expression, puis utiliser la table et la linéarité. · **C.** Faire un changement de variable. · **D.** Intégrer par parties.
 
-**(d)** Pour intégrer $x \sin(x)$ par parties, quel choix rend l'intégrale plus simple ?
+**(d)** Pour intégrer $x \cos(x)$ par parties, quel choix rend l'intégrale plus simple ?
 
-**A.** $u(x) = x$ et $v'(x) = \sin(x)$ · **B.** $u(x) = \sin(x)$ et $v'(x) = x$ · **C.** $u(x) = x\sin(x)$ et $v'(x) = 1$ · **D.** $u(x) = 1$ et $v'(x) = x\sin(x)$
+**A.** $u(x) = x$ et $v'(x) = \cos(x)$ · **B.** $u(x) = \cos(x)$ et $v'(x) = x$ · **C.** $u(x) = x\cos(x)$ et $v'(x) = 1$ · **D.** $u(x) = 1$ et $v'(x) = x\cos(x)$
 
 <div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S2">annexe — S.2 (séance 10, socle)</a></span></div>
 
@@ -1381,7 +1381,7 @@ Dans une forêt, la biomasse est produite à la vitesse $p(t) = 10 - t$ et elle 
 
 **A.** $\displaystyle\int_0^4 p(t)\,dt$ · **B.** $p(4) - m(4)$ · **C.** $\displaystyle\int_0^4 \bigl(m(t) - p(t)\bigr)\,dt$ · **D.** $\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt$
 
-**(c)** Quel est le bilan net de biomasse sur $[0,\,6]$ ?
+**(c)** Quel est le bilan signé de biomasse sur $[0,\,6]$ ?
 
 **A.** $12$ t/ha · **B.** $20$ t/ha · **C.** $16$ t/ha · **D.** $-12$ t/ha
 
@@ -1391,7 +1391,7 @@ Dans une forêt, la biomasse est produite à la vitesse $p(t) = 10 - t$ et elle 
 
 <div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a> <a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-T1">annexe — T.1 (séance 10, transfert)</a></span></div>
 
-## Exercice T.2 (séance 10, transfert) <span class="obj">O1 · O11</span> {#ex-e-T2 .smaller .scrollable}
+## Exercice T.2 (séance 10, transfert) <span class="obj">O4 · O10</span> {#ex-e-T2 .smaller .scrollable}
 
 Une culture de bactéries croît à la vitesse $r(t) = 200\,e^{t/2}$, en bactéries par heure, où $t$ est le temps en heures. Pour chaque question, coche la bonne réponse.
 

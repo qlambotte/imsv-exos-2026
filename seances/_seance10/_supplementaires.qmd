@@ -2,7 +2,7 @@
      VERSION 1 (rédigée le 11/12/2026, à valider). Faisable SANS calculatrice ; valeurs différentes du socle.
      Numéro AUTOMATIQUE (catégorie Renforcement -> R.1, R.2…). Mêmes aides que le socle : Indice 1 (théorie), Indice 2 (question),
      Indice 3 (étape), chacun avec une ligne par sous-question, puis Solution (Réponse + détails) et Piège.
-     Objectifs : R.1 O1/O11 · R.2 O2/O15 · R.3 O4 · R.4 O5 · R.5 O6/O9 · R.6 O7/O8 · R.7 O10 · R.8 O11 · R.9 O12 · R.10 O13/O14 (O3 : socle seulement).
+     Objectifs : R.1 O1/O8 · R.2 O2/O15 · R.3 O4 · R.4 O5 · R.5 O6/O7 · R.6 O7/O8 · R.7 O10 · R.8 O11 · R.9 O12 · R.10 O13/O14 (O3 : socle seulement).
      R.1 reprend T.2 ; R.2 reprend S.5 ; R.3 reprend S.1 ; R.4 reprend S.8 ; R.5 reprend S.3 ; R.6 reprend S.9 ; R.7 reprend S.6 et S.2 ;
      R.8 et R.9 reprennent S.7 ; R.10 reprend S.4. Résultats vérifiés par script (hors dépôt). -->
 
@@ -11,7 +11,7 @@ Ces exercices restent **dans les objectifs** de la séance : à faire une fois l
 bouclés, en séance ou à la maison.
 :::
 
-::: {.callout-caution .exo title="Exercice|Renforcement|1|O1 · O11"}
+::: {.callout-caution .exo title="Exercice|Renforcement|1|O1 · O8"}
 Une population de bactéries croît à la vitesse $r(t) = 300\,e^{t/3}$, en bactéries par heure, où $t$ est le temps en heures. Au temps $t = 0$, elle compte $2000$ bactéries.
 
 (a) Que représente $\displaystyle\int_0^3 r(t)\,dt$ ?
@@ -111,7 +111,7 @@ Retourne à la théorie du cours IMSV-10 : *Rectangles mesurés à gauche : ici,
 
 (a) Additionne les hauteurs choisies, puis multiplie la somme par la largeur $2$.
 (b) Compare chaque hauteur à gauche aux valeurs de $r$ sur le même intervalle.
-(c) Calcule $A_i = (t_{i+1} - t_i)\,\dfrac{r_i + r_{i+1}}{2}$ pour chacun des trois intervalles, puis additionne.
+(c) Calcule $A_i = (t_{i+1} - t_i)\,\dfrac{r(t_i) + r(t_{i+1})}{2}$ pour chacun des trois intervalles, puis additionne.
 (d) Remplace chaque morceau de courbe par le segment qui joint ses extrémités, et compare-le à la courbe.
 
 ## Solution
@@ -313,7 +313,7 @@ Une erreur fréquente consiste à écrire $\displaystyle\int_3^7 \bigl(g(x) - 1\
 :::
 :::
 
-::: {.callout-caution .exo title="Exercice|Renforcement|2|O6 · O9"}
+::: {.callout-caution .exo title="Exercice|Renforcement|2|O6 · O7"}
 Soit $f(t) = (t - 1)(t - 3)$ sur $[0,\,4]$, et $A(x) = \displaystyle\int_0^x f(t)\,dt$ pour $x \in [0,\,4]$.
 
 (a) Étudie le signe de $f$, puis déduis-en, sans calculer $A$, les intervalles sur lesquels $A$ est croissante et ceux sur lesquels elle est décroissante.
@@ -442,7 +442,7 @@ Une erreur fréquente consiste à confondre $N(4) = 114$ avec $\displaystyle\int
 ::: {.callout-caution .exo title="Exercice|Renforcement|2|O10"}
 (a) Pour chacune des intégrales suivantes, indique sans calculer la stratégie qui permet de trouver une primitive : table et linéarité, simplification, changement de variable ou intégration par parties.
 
-$$\int \frac{x^4 - 6x^2}{x^2}\,dx \qquad \int \cos(x)\,\sin^2(x)\,dx \qquad \int (x + 1)\,e^{x}\,dx$$
+$$\int \frac{x^4 - 6x^2}{x^2}\,dx \qquad \int \cos(x)\,\bigl(\sin(x)\bigr)^2\,dx \qquad \int (x + 1)\,e^{x}\,dx$$
 
 (b) Détermine $\displaystyle\int \frac{x^4 - 6x^2}{x^2}\,dx$.
 (c) Vérifie par dérivation que $F(x) = x\,e^{x}$ est une primitive de $f(x) = (x + 1)\,e^{x}$.
@@ -478,7 +478,7 @@ Retourne à la théorie du cours IMSV-11 : *Simplifier sans changer le domaine*,
 :::
 
 ::: {.details}
-Dans $\cos(x)\,\sin^2(x)$, la fonction intérieure est $\sin(x)$ et sa dérivée $\cos(x)$ apparaît en facteur. Dans $(x + 1)\,e^{x}$, le facteur $x + 1$ n'est pas la dérivée de l'exposant, et il devient plus simple quand on le dérive.
+Dans $\cos(x)\,\bigl(\sin(x)\bigr)^2$, la fonction intérieure est $\sin(x)$ et sa dérivée $\cos(x)$ apparaît en facteur. Dans $(x + 1)\,e^{x}$, le facteur $x + 1$ n'est pas la dérivée de l'exposant, et il devient plus simple quand on le dérive.
 :::
 
 ::: {.reponse}
@@ -506,7 +506,7 @@ Une erreur fréquente consiste à traiter le quotient $\dfrac{x^4 - 6x^2}{x^2}$ 
 ::: {.callout-caution .exo title="Exercice|Renforcement|2|O11"}
 Calcule par un changement de variable, en adaptant les bornes de l'intégrale :
 
-(a) $\displaystyle\int_0^1 x\,e^{x^2}\,dx$ ;
+(a) $\displaystyle\int_1^2 x\,e^{x^2}\,dx$ ;
 (b) $\displaystyle\int_0^1 x^2\,(x^3 + 1)^2\,dx$.
 :::
 
@@ -534,11 +534,11 @@ Retourne à la théorie du cours IMSV-11 : *Voir la fonction intérieure et sa d
 ## Solution
 
 ::: {.reponse}
-**Réponse (a).** $\dfrac{e - 1}{2}$.
+**Réponse (a).** $\dfrac{e^4 - e}{2}$.
 :::
 
 ::: {.details}
-Avec $u = x^2$ et $du = 2x\,dx$, on a $x\,dx = \dfrac{1}{2}\,du$. Les bornes $0$ et $1$ deviennent $u = 0$ et $u = 1$ : $\displaystyle\int_0^1 x\,e^{x^2}\,dx = \frac{1}{2}\int_0^1 e^{u}\,du = \frac{1}{2}\left[e^{u}\right]_0^1 = \frac{e - 1}{2}$.
+Avec $u = x^2$ et $du = 2x\,dx$, on a $x\,dx = \dfrac{1}{2}\,du$. Les bornes $1$ et $2$ deviennent $u = 1$ et $u = 4$ : $\displaystyle\int_1^2 x\,e^{x^2}\,dx = \frac{1}{2}\int_1^4 e^{u}\,du = \frac{1}{2}\left[e^{u}\right]_1^4 = \frac{e^4 - e}{2}$.
 :::
 
 ::: {.reponse}

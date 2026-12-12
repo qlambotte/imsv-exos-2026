@@ -202,7 +202,7 @@ On a pris $u'(x) = 1$ au lieu de $2$.
 
 # Solutions des exercices {.divider background-color="#14304a"}
 
-## Énoncé R.1 (séance 10) <span class="obj">O1 · O11</span> {#st-e-R1 .smaller .scrollable}
+## Énoncé R.1 (séance 10) <span class="obj">O1 · O8</span> {#st-e-R1 .smaller .scrollable}
 
 Une population de bactéries croît à la vitesse $r(t) = 300\,e^{t/3}$, en bactéries par heure, où $t$ est le temps en heures. Au temps $t = 0$, elle compte $2000$ bactéries.
 
@@ -344,7 +344,7 @@ $\displaystyle\int_3^7 \bigl(g(x) - 1\bigr)\,dx = 4 - \int_3^7 1\,dx = 4 - 4 = 0
 
 <div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-a">← Exercices A</a></div>
 
-## Énoncé R.5 (séance 10) <span class="obj">O6 · O9</span> {#st-e-R5 .smaller .scrollable}
+## Énoncé R.5 (séance 10) <span class="obj">O6 · O7</span> {#st-e-R5 .smaller .scrollable}
 
 Soit $f(t) = (t - 1)(t - 3)$ sur $[0,\,4]$, et $A(x) = \displaystyle\int_0^x f(t)\,dt$ pour $x \in [0,\,4]$.
 
@@ -404,7 +404,7 @@ $\left[N(t)\right]_1^4 = N(4) - N(1) = 114 - 58 = 56$. Ce nombre ne dépend pas 
 
 \(a) Pour chacune des intégrales suivantes, indique sans calculer la stratégie qui permet de trouver une primitive : table et linéarité, simplification, changement de variable ou intégration par parties.
 
-$$\int \frac{x^4 - 6x^2}{x^2}\,dx \qquad \int \cos(x)\,\sin^2(x)\,dx \qquad \int (x + 1)\,e^{x}\,dx$$
+$$\int \frac{x^4 - 6x^2}{x^2}\,dx \qquad \int \cos(x)\,\bigl(\sin(x)\bigr)^2\,dx \qquad \int (x + 1)\,e^{x}\,dx$$
 
 \(b) Détermine $\displaystyle\int \frac{x^4 - 6x^2}{x^2}\,dx$.
 
@@ -415,7 +415,7 @@ $$\int \frac{x^4 - 6x^2}{x^2}\,dx \qquad \int \cos(x)\,\sin^2(x)\,dx \qquad \int
 ::: {.sol .long}
 \(a) Première intégrale : simplification, puis table et linéarité. Deuxième : changement de variable. Troisième : intégration par parties.
 
-Dans $\cos(x)\,\sin^2(x)$, la fonction intérieure est $\sin(x)$ et sa dérivée $\cos(x)$ apparaît en facteur. Dans $(x + 1)\,e^{x}$, le facteur $x + 1$ n'est pas la dérivée de l'exposant, et il devient plus simple quand on le dérive.
+Dans $\cos(x)\,\bigl(\sin(x)\bigr)^2$, la fonction intérieure est $\sin(x)$ et sa dérivée $\cos(x)$ apparaît en facteur. Dans $(x + 1)\,e^{x}$, le facteur $x + 1$ n'est pas la dérivée de l'exposant, et il devient plus simple quand on le dérive.
 
 \(b) $\displaystyle\int \frac{x^4 - 6x^2}{x^2}\,dx = \frac{x^3}{3} - 6x + c$, avec $c \in \mathbb{R}$.
 
@@ -432,16 +432,16 @@ $F'(x) = 1 \cdot e^{x} + x\,e^{x} = (x + 1)\,e^{x} = f(x)$.
 
 Calcule par un changement de variable, en adaptant les bornes de l'intégrale :
 
-\(a) $\displaystyle\int_0^1 x\,e^{x^2}\,dx$ ;
+\(a) $\displaystyle\int_1^2 x\,e^{x^2}\,dx$ ;
 
 \(b) $\displaystyle\int_0^1 x^2\,(x^3 + 1)^2\,dx$.
 
 ## Solution R.8 (séance 10) {#sol-e-R8}
 
-::: {.sol}
-\(a) $\dfrac{e - 1}{2}$.
+::: {.sol .long}
+\(a) $\dfrac{e^4 - e}{2}$.
 
-Avec $u = x^2$ et $du = 2x\,dx$, on a $x\,dx = \dfrac{1}{2}\,du$. Les bornes $0$ et $1$ deviennent $u = 0$ et $u = 1$ : $\displaystyle\int_0^1 x\,e^{x^2}\,dx = \frac{1}{2}\int_0^1 e^{u}\,du = \frac{1}{2}\left[e^{u}\right]_0^1 = \frac{e - 1}{2}$.
+Avec $u = x^2$ et $du = 2x\,dx$, on a $x\,dx = \dfrac{1}{2}\,du$. Les bornes $1$ et $2$ deviennent $u = 1$ et $u = 4$ : $\displaystyle\int_1^2 x\,e^{x^2}\,dx = \frac{1}{2}\int_1^4 e^{u}\,du = \frac{1}{2}\left[e^{u}\right]_1^4 = \frac{e^4 - e}{2}$.
 
 \(b) $\dfrac{7}{9}$.
 
@@ -545,26 +545,26 @@ Sans calculer, choisis la stratégie qui permet de trouver une primitive.
 
 **A.** Utiliser directement la table et la linéarité. · **B.** Simplifier l'expression, puis utiliser la table et la linéarité. · **C.** Faire un changement de variable. · **D.** Intégrer par parties.
 
-**(c)** $\displaystyle\int x \sin(x)\,dx$
+**(c)** $\displaystyle\int x \cos(x)\,dx$
 
 **A.** Utiliser directement la table et la linéarité. · **B.** Simplifier l'expression, puis utiliser la table et la linéarité. · **C.** Faire un changement de variable. · **D.** Intégrer par parties.
 
-**(d)** Pour intégrer $x \sin(x)$ par parties, quel choix rend l'intégrale plus simple ?
+**(d)** Pour intégrer $x \cos(x)$ par parties, quel choix rend l'intégrale plus simple ?
 
-**A.** $u(x) = x$ et $v'(x) = \sin(x)$ · **B.** $u(x) = \sin(x)$ et $v'(x) = x$ · **C.** $u(x) = x\sin(x)$ et $v'(x) = 1$ · **D.** $u(x) = 1$ et $v'(x) = x\sin(x)$
+**A.** $u(x) = x$ et $v'(x) = \cos(x)$ · **B.** $u(x) = \cos(x)$ et $v'(x) = x$ · **C.** $u(x) = x\cos(x)$ et $v'(x) = 1$ · **D.** $u(x) = 1$ et $v'(x) = x\cos(x)$
 
 ## Solution S.2 (séance 10, socle) {#sol-e-S2}
 
-::: {.sol .long}
-\(a) Faire un changement de variable. (b) Faire un changement de variable. (c) Intégrer par parties. (d) $u(x) = x$ et $v'(x) = \sin(x)$.
+::: {.sol .xlong}
+\(a) Faire un changement de variable. (b) Faire un changement de variable. (c) Intégrer par parties. (d) $u(x) = x$ et $v'(x) = \cos(x)$.
 
-\(a) Avec $u = 2x - 1$, $du = 2\,dx$ : $\displaystyle\int e^{2x - 1}\,dx = \dfrac{1}{2}\int e^u\,du = \dfrac{1}{2}e^{2x - 1} + c$. Le $\dfrac{1}{2}$ est le facteur de compensation.
+\(a) Avec $u = 2x - 1$, $du = 2\,dx$ : $\displaystyle\int e^{2x - 1}\,dx = \dfrac{1}{2}\int e^u\,du = \dfrac{1}{2}e^{2x - 1} + c$, avec $c \in \mathbb{R}$. Le $\dfrac{1}{2}$ est le facteur de compensation.
 
-\(b) Avec $u = x^3$, $du = 3x^2\,dx$ apparaît tel quel : $\displaystyle\int 3x^2\cos(x^3)\,dx = \int \cos(u)\,du = \sin(x^3) + c$.
+\(b) Avec $u = x^3$, $du = 3x^2\,dx$ apparaît tel quel : $\displaystyle\int 3x^2\cos(x^3)\,dx = \int \cos(u)\,du = \sin(x^3) + c$, avec $c \in \mathbb{R}$.
 
-\(c) $x\sin(x)$ est un produit, et $x$ n'est pas la dérivée de l'expression intérieure de $\sin(x)$ : aucun changement de variable ne s'impose, on intègre par parties.
+\(c) $x\cos(x)$ est un produit, et $x$ n'est pas la dérivée de l'expression intérieure de $\cos(x)$ : aucun changement de variable ne s'impose, on intègre par parties.
 
-\(d) Avec $u(x) = x$ et $v'(x) = \sin(x)$, on a $u'(x) = 1$ et $v(x) = -\cos(x)$ : il reste $\displaystyle\int -\cos(x)\,dx$, qui est dans la table. Le choix inverse fait apparaître $\dfrac{x^2}{2}$ et laisse une intégrale plus difficile que celle de départ.
+\(d) Avec $u(x) = x$ et $v'(x) = \cos(x)$, on a $u'(x) = 1$ et $v(x) = \sin(x)$ : il reste $\displaystyle\int \sin(x)\,dx$, qui est dans la table. Le choix inverse fait apparaître $\dfrac{x^2}{2}$ et laisse une intégrale plus difficile que celle de départ.
 :::
 
 <div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
@@ -753,7 +753,7 @@ Dans une forêt, la biomasse est produite à la vitesse $p(t) = 10 - t$ et elle 
 
 **A.** $\displaystyle\int_0^4 p(t)\,dt$ · **B.** $p(4) - m(4)$ · **C.** $\displaystyle\int_0^4 \bigl(m(t) - p(t)\bigr)\,dt$ · **D.** $\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt$
 
-**(c)** Quel est le bilan net de biomasse sur $[0,\,6]$ ?
+**(c)** Quel est le bilan signé de biomasse sur $[0,\,6]$ ?
 
 **A.** $12$ t/ha · **B.** $20$ t/ha · **C.** $16$ t/ha · **D.** $-12$ t/ha
 
@@ -772,12 +772,12 @@ Dans une forêt, la biomasse est produite à la vitesse $p(t) = 10 - t$ et elle 
 
 \(c) $\displaystyle\int_0^6 (8 - 2t)\,dt = \left[8t - t^2\right]_0^6 = 48 - 36 = 12$ t/ha : la forêt a gagné $16$ t/ha, puis en a perdu $4$.
 
-\(d) Les courbes se croisent en $t = 4$ : après, $m$ est au-dessus de $p$, et l'on change l'ordre. L'aire vaut $16 + \left[t^2 - 8t\right]_4^6 = 16 + 4 = 20$ t/ha. Elle mesure de combien les deux courbes s'écartent, en valeur absolue, alors que le bilan net de (c) compte la seconde phase négativement.
+\(d) Les courbes se croisent en $t = 4$ : après, $m$ est au-dessus de $p$, et l'on change l'ordre. L'aire vaut $16 + \left[t^2 - 8t\right]_4^6 = 16 + 4 = 20$ t/ha. Elle mesure de combien les deux courbes s'écartent, en valeur absolue, alors que le bilan signé de (c) compte la seconde phase négativement.
 :::
 
 <div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-a">← Exercices A</a> <a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
 
-## Énoncé T.2 (séance 10, transfert) <span class="obj">O1 · O11</span> {#st-e-T2 .smaller .scrollable}
+## Énoncé T.2 (séance 10, transfert) <span class="obj">O4 · O10</span> {#st-e-T2 .smaller .scrollable}
 
 Une culture de bactéries croît à la vitesse $r(t) = 200\,e^{t/2}$, en bactéries par heure, où $t$ est le temps en heures. Pour chaque question, coche la bonne réponse.
 
