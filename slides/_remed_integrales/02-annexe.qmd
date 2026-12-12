@@ -110,7 +110,7 @@ On a multiplié la vitesse finale $v(4) = 4$ m/s par la durée.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="01-remediation.html#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="01-remediation.html#/ex-e-S2">S.2 (d)</a> · <a href="01-remediation.html#/ex-e-R3">R.3</a></span></div>
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="01-remediation.html#/ex-e-S1">S.1 (d)</a> · <a href="01-remediation.html#/ex-e-R3">R.3</a></span></div>
 
 ## Réserve B1 · Un logarithme par changement de variable {#q-RB1}
 
@@ -154,7 +154,7 @@ On a pris $-\dfrac{1}{u}$ comme primitive de $\dfrac{1}{u}$ : c'est une primitiv
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="01-remediation.html#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="01-remediation.html#/ex-e-S5">S.5 (a)</a> · <a href="01-remediation.html#/ex-e-R8">R.8</a></span></div>
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="01-remediation.html#/ex-e-S7">S.7 (a)</a> · <a href="01-remediation.html#/ex-e-R8">R.8</a></span></div>
 
 ## Réserve B2 · Intégration par parties : le calcul {#q-RB2}
 
@@ -198,7 +198,7 @@ On a pris $u'(x) = 1$ au lieu de $2$.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="01-remediation.html#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="01-remediation.html#/ex-e-S5">S.5 (b)</a> · <a href="01-remediation.html#/ex-e-R9">R.9</a></span></div>
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="01-remediation.html#/ex-e-S7">S.7 (b)</a> · <a href="01-remediation.html#/ex-e-R9">R.9</a></span></div>
 
 # Solutions des exercices {.divider background-color="#14304a"}
 
@@ -495,35 +495,7 @@ $\displaystyle\int_{-1}^{2} \bigl(x + 2 - x^2\bigr)\,dx = \left[\frac{x^2}{2} + 
 
 <div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
 
-## Énoncé S.1 (séance 10, socle) <span class="obj">O2 · O15</span> {#st-e-S1 .smaller .scrollable}
-
-Dans une jeune forêt, on mesure tous les cinq ans la vitesse $r(t)$ à laquelle la biomasse s'accumule, en tonnes par hectare et par an, où $t$ est le temps en années.
-
-| $t$ (années) | $0$ | $5$ | $10$ | $15$ | $20$ |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| $r(t)$ (t/ha par an) | $10$ | $8$ | $6$ | $5$ | $4$ |
-
-On admet que $r$ est décroissante sur $[0,\,20]$.
-
-\(a) Estime la biomasse accumulée entre $0$ et $20$ ans à l'aide de rectangles mesurés à gauche. Est-ce une surestimation ou une sous-estimation ? Justifie.
-
-\(b) Estime la même biomasse par la méthode des trapèzes.
-
-## Solution S.1 (séance 10, socle) {#sol-e-S1}
-
-::: {.sol .long}
-\(a) $145$ t/ha, une surestimation.
-
-\(b) $130$ t/ha.
-
-\(a) $5 \cdot (10 + 8 + 6 + 5) = 5 \cdot 29 = 145$ t/ha. L'unité est celle de $r(t) \cdot \Delta(t)$ : des t/ha par an multipliées par des années donnent des t/ha. Comme $r$ est décroissante, sa valeur au début de chaque intervalle est la plus grande de l'intervalle : chaque rectangle mesuré à gauche dépasse la courbe, et $145$ t/ha est une surestimation.
-
-\(b) $A_1 = 5 \cdot \dfrac{10 + 8}{2} = 45$, $A_2 = 5 \cdot \dfrac{8 + 6}{2} = 35$, $A_3 = 5 \cdot \dfrac{6 + 5}{2} = 27{,}5$ et $A_4 = 5 \cdot \dfrac{5 + 4}{2} = 22{,}5$, soit $130$ t/ha.
-:::
-
-<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-a">← Exercices A</a> <a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
-
-## Énoncé S.2 (séance 10, socle) <span class="obj">O3 · O4</span> {#st-e-S2 .smaller .scrollable}
+## Énoncé S.1 (séance 10, socle) <span class="obj">O3 · O4</span> {#st-e-S1 .smaller .scrollable}
 
 Le graphe ci-dessous représente le débit net $q(t)$ d'eau entrant dans un bassin, en L/min, pour $t \in [0,\,6]$ en minutes : un débit négatif correspond à une sortie d'eau. Pour chaque question, coche la bonne réponse.
 
@@ -545,7 +517,7 @@ Le graphe ci-dessous représente le débit net $q(t)$ d'eau entrant dans un bass
 
 **A.** $2$ L · **B.** $6$ L · **C.** $8$ L · **D.** $10$ L
 
-## Solution S.2 (séance 10, socle) {#sol-e-S2}
+## Solution S.1 (séance 10, socle) {#sol-e-S1}
 
 ::: {.sol .long}
 \(a) L. (b) $-2$ L. (c) Le volume d'eau du bassin a diminué de $2$ L entre $0$ et $6$ minutes. (d) $10$ L.
@@ -561,33 +533,7 @@ Le graphe ci-dessous représente le débit net $q(t)$ d'eau entrant dans un bass
 
 <div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-a">← Exercices A</a></div>
 
-## Énoncé S.3 (séance 10, socle) <span class="obj">O8 · O10</span> {#st-e-S3 .smaller .scrollable}
-
-\(a) Détermine $\displaystyle\int (3x^2 - 4x + 1)\,dx$.
-
-\(b) Calcule $\displaystyle\int_1^4 \sqrt{x}\,dx$.
-
-\(c) Vérifie par dérivation que $F(x) = x\ln(x) - x$ est une primitive de $f(x) = \ln(x)$ sur $\mathbb{R}^{+}_{0}$.
-
-## Solution S.3 (séance 10, socle) {#sol-e-S3}
-
-::: {.sol .long}
-\(a) $\displaystyle\int (3x^2 - 4x + 1)\,dx = x^3 - 2x^2 + x + c$, $c \in \mathbb{R}$.
-
-\(b) $\dfrac{14}{3}$.
-
-\(c) $F'(x) = \ln(x) + x \cdot \dfrac{1}{x} - 1 = \ln(x) = f(x)$ sur $\mathbb{R}^{+}_{0}$.
-
-\(a) Par linéarité, on intègre chaque terme : $3 \cdot \dfrac{x^3}{3} - 4 \cdot \dfrac{x^2}{2} + x$. Une intégrale indéfinie désigne toute la famille des primitives, d'où la constante $c$.
-
-\(b) $\displaystyle\int_1^4 x^{1/2}\,dx = \left[\dfrac{2}{3}x^{3/2}\right]_1^4 = \dfrac{2}{3}(8 - 1) = \dfrac{14}{3}$.
-
-\(c) Par la règle de Leibniz, $(x\ln(x))' = 1 \cdot \ln(x) + x \cdot \dfrac{1}{x} = \ln(x) + 1$. Donc $F'(x) = \ln(x) + 1 - 1 = \ln(x)$ : $F$ est bien une primitive de $\ln(x)$ sur $\mathbb{R}^{+}_{0}$, où $\ln$ est définie.
-:::
-
-<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-a">← Exercices A</a> <a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
-
-## Énoncé S.4 (séance 10, socle) <span class="obj">O10 · O12</span> {#st-e-S4 .smaller .scrollable}
+## Énoncé S.2 (séance 10, socle) <span class="obj">O10 · O12</span> {#st-e-S2 .smaller .scrollable}
 
 Sans calculer, choisis la stratégie qui permet de trouver une primitive.
 
@@ -607,7 +553,7 @@ Sans calculer, choisis la stratégie qui permet de trouver une primitive.
 
 **A.** $u(x) = x$ et $v'(x) = \sin(x)$ · **B.** $u(x) = \sin(x)$ et $v'(x) = x$ · **C.** $u(x) = x\sin(x)$ et $v'(x) = 1$ · **D.** $u(x) = 1$ et $v'(x) = x\sin(x)$
 
-## Solution S.4 (séance 10, socle) {#sol-e-S4}
+## Solution S.2 (séance 10, socle) {#sol-e-S2}
 
 ::: {.sol .long}
 \(a) Faire un changement de variable. (b) Faire un changement de variable. (c) Intégrer par parties. (d) $u(x) = x$ et $v'(x) = \sin(x)$.
@@ -623,45 +569,7 @@ Sans calculer, choisis la stratégie qui permet de trouver une primitive.
 
 <div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
 
-## Énoncé S.5 (séance 10, socle) <span class="obj">O11 · O12</span> {#st-e-S5 .smaller .scrollable}
-
-\(a) Calcule $\displaystyle\int_0^1 2x\,(x^2 + 1)^3\,dx$ par un changement de variable, en adaptant les bornes de l'intégrale.
-
-\(b) Calcule $\displaystyle\int_0^{\pi} x \sin(x)\,dx$ par parties.
-
-## Solution S.5 (séance 10, socle) {#sol-e-S5}
-
-::: {.sol}
-\(a) $\displaystyle\int_0^1 2x\,(x^2 + 1)^3\,dx = \int_1^2 u^3\,du = \dfrac{15}{4}$.
-
-\(b) $\displaystyle\int_0^{\pi} x\sin(x)\,dx = \pi$.
-:::
-
-<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
-
-## Énoncé S.6 (séance 10, socle) <span class="obj">O5</span> {#st-e-S6 .smaller .scrollable}
-
-On sait que $\displaystyle\int_0^2 f(x)\,dx = 3$, $\displaystyle\int_2^5 f(x)\,dx = -1$. Calcule :
-
-\(a) $\displaystyle\int_0^5 f(x)\,dx$ ;
-
-\(b) $\displaystyle\int_5^2 f(x)\,dx$ ;
-
-\(c) $\displaystyle\int_0^2 \bigl(f(x) + 1\bigr)\,dx$.
-
-## Solution S.6 (séance 10, socle) {#sol-e-S6}
-
-::: {.sol}
-\(a) $3 + (-1) = 2$.
-
-\(b) $-(-1) = 1$.
-
-\(c) $3 + 2 = 5$.
-:::
-
-<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-a">← Exercices A</a></div>
-
-## Énoncé S.7 (séance 10, socle) <span class="obj">O6 · O9</span> {#st-e-S7 .smaller .scrollable}
+## Énoncé S.3 (séance 10, socle) <span class="obj">O6 · O9</span> {#st-e-S3 .smaller .scrollable}
 
 Le graphe ci-dessous est celui de $f(t) = 2 - t$ sur $[0,\,4]$. On note $A(x) = \displaystyle\int_0^x f(t)\,dt$, pour $x \in [0,\,4]$.
 
@@ -681,7 +589,7 @@ Le graphe ci-dessous est celui de $f(t) = 2 - t$ sur $[0,\,4]$. On note $A(x) = 
 
 **A.** $0$ · **B.** $2$ · **C.** $-2$ · **D.** $4$
 
-## Solution S.7 (séance 10, socle) {#sol-e-S7}
+## Solution S.3 (séance 10, socle) {#sol-e-S3}
 
 ::: {.sol .long}
 \(a) Sur $[0,\,2]$. (b) Le graphe 3. (c) $A(4) = 0$.
@@ -695,7 +603,123 @@ Le graphe ci-dessous est celui de $f(t) = 2 - t$ sur $[0,\,4]$. On note $A(x) = 
 
 <div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-a">← Exercices A</a></div>
 
-## Énoncé S.8 (séance 10, socle) <span class="obj">O7 · O8</span> {#st-e-S8 .smaller .scrollable}
+## Énoncé S.4 (séance 10, socle) <span class="obj">O13 · O14</span> {#st-e-S4 .smaller .scrollable}
+
+Pour chaque question, coche la bonne réponse.
+
+**(a)** La concentration d'une substance dans le sang vaut $C(t) = 6t - t^2$, en mg/L, pour $t \in [0,\,6]$ en heures. Quelle est sa valeur moyenne $C_{\mathrm{m}}$ sur $[0,\,6]$ ?
+
+**A.** $36$ mg/L · **B.** $6$ mg·h/L · **C.** $6$ mg/L · **D.** $9$ mg/L
+
+**(b)** Quelle est l'aire comprise entre les courbes de $f(x) = 2x$ et de $g(x) = x^2$ sur $[0,\,2]$ ?
+
+**A.** $-\dfrac{4}{3}$ · **B.** $4$ · **C.** $\dfrac{8}{3}$ · **D.** $\dfrac{4}{3}$
+
+## Solution S.4 (séance 10, socle) {#sol-e-S4}
+
+::: {.sol}
+\(a) $C_{\mathrm{m}} = 6$ mg/L. (b) $\dfrac{4}{3}$.
+
+\(a) $\displaystyle\int_0^6 (6t - t^2)\,dt = \left[3t^2 - \dfrac{t^3}{3}\right]_0^6 = 108 - 72 = 36$ mg·h/L, donc $C_{\mathrm{m}} = \dfrac{36}{6 - 0} = 6$ mg/L. L'unité de $C_{\mathrm{m}}$ est celle de $C$, pas celle de l'intégrale.
+
+\(b) Sur $[0,\,2]$, $2x - x^2 = x(2 - x) \geq 0$ : la courbe de $f$ est au-dessus. L'aire vaut $\displaystyle\int_0^2 (2x - x^2)\,dx = \left[x^2 - \dfrac{x^3}{3}\right]_0^2 = 4 - \dfrac{8}{3} = \dfrac{4}{3}$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
+
+## Énoncé S.5 (séance 10, socle) <span class="obj">O2 · O15</span> {#st-e-S5 .smaller .scrollable}
+
+Dans une jeune forêt, on mesure tous les cinq ans la vitesse $r(t)$ à laquelle la biomasse s'accumule, en tonnes par hectare et par an, où $t$ est le temps en années.
+
+| $t$ (années) | $0$ | $5$ | $10$ | $15$ | $20$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| $r(t)$ (t/ha par an) | $10$ | $8$ | $6$ | $5$ | $4$ |
+
+On admet que $r$ est décroissante sur $[0,\,20]$.
+
+\(a) Estime la biomasse accumulée entre $0$ et $20$ ans à l'aide de rectangles mesurés à gauche. Est-ce une surestimation ou une sous-estimation ? Justifie.
+
+\(b) Estime la même biomasse par la méthode des trapèzes.
+
+## Solution S.5 (séance 10, socle) {#sol-e-S5}
+
+::: {.sol .long}
+\(a) $145$ t/ha, une surestimation.
+
+\(b) $130$ t/ha.
+
+\(a) $5 \cdot (10 + 8 + 6 + 5) = 5 \cdot 29 = 145$ t/ha. L'unité est celle de $r(t) \cdot \Delta(t)$ : des t/ha par an multipliées par des années donnent des t/ha. Comme $r$ est décroissante, sa valeur au début de chaque intervalle est la plus grande de l'intervalle : chaque rectangle mesuré à gauche dépasse la courbe, et $145$ t/ha est une surestimation.
+
+\(b) $A_1 = 5 \cdot \dfrac{10 + 8}{2} = 45$, $A_2 = 5 \cdot \dfrac{8 + 6}{2} = 35$, $A_3 = 5 \cdot \dfrac{6 + 5}{2} = 27{,}5$ et $A_4 = 5 \cdot \dfrac{5 + 4}{2} = 22{,}5$, soit $130$ t/ha.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-a">← Exercices A</a> <a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
+
+## Énoncé S.6 (séance 10, socle) <span class="obj">O8 · O10</span> {#st-e-S6 .smaller .scrollable}
+
+\(a) Détermine $\displaystyle\int (3x^2 - 4x + 1)\,dx$.
+
+\(b) Calcule $\displaystyle\int_1^4 \sqrt{x}\,dx$.
+
+\(c) Vérifie par dérivation que $F(x) = x\ln(x) - x$ est une primitive de $f(x) = \ln(x)$ sur $\mathbb{R}^{+}_{0}$.
+
+## Solution S.6 (séance 10, socle) {#sol-e-S6}
+
+::: {.sol .long}
+\(a) $\displaystyle\int (3x^2 - 4x + 1)\,dx = x^3 - 2x^2 + x + c$, $c \in \mathbb{R}$.
+
+\(b) $\dfrac{14}{3}$.
+
+\(c) $F'(x) = \ln(x) + x \cdot \dfrac{1}{x} - 1 = \ln(x) = f(x)$ sur $\mathbb{R}^{+}_{0}$.
+
+\(a) Par linéarité, on intègre chaque terme : $3 \cdot \dfrac{x^3}{3} - 4 \cdot \dfrac{x^2}{2} + x$. Une intégrale indéfinie désigne toute la famille des primitives, d'où la constante $c$.
+
+\(b) $\displaystyle\int_1^4 x^{1/2}\,dx = \left[\dfrac{2}{3}x^{3/2}\right]_1^4 = \dfrac{2}{3}(8 - 1) = \dfrac{14}{3}$.
+
+\(c) Par la règle de Leibniz, $(x\ln(x))' = 1 \cdot \ln(x) + x \cdot \dfrac{1}{x} = \ln(x) + 1$. Donc $F'(x) = \ln(x) + 1 - 1 = \ln(x)$ : $F$ est bien une primitive de $\ln(x)$ sur $\mathbb{R}^{+}_{0}$, où $\ln$ est définie.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-a">← Exercices A</a> <a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
+
+## Énoncé S.7 (séance 10, socle) <span class="obj">O11 · O12</span> {#st-e-S7 .smaller .scrollable}
+
+\(a) Calcule $\displaystyle\int_0^1 2x\,(x^2 + 1)^3\,dx$ par un changement de variable, en adaptant les bornes de l'intégrale.
+
+\(b) Calcule $\displaystyle\int_0^{\pi} x \sin(x)\,dx$ par parties.
+
+## Solution S.7 (séance 10, socle) {#sol-e-S7}
+
+::: {.sol}
+\(a) $\displaystyle\int_0^1 2x\,(x^2 + 1)^3\,dx = \int_1^2 u^3\,du = \dfrac{15}{4}$.
+
+\(b) $\displaystyle\int_0^{\pi} x\sin(x)\,dx = \pi$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
+
+## Énoncé S.8 (séance 10, socle) <span class="obj">O5</span> {#st-e-S8 .smaller .scrollable}
+
+On sait que $\displaystyle\int_0^2 f(x)\,dx = 3$, $\displaystyle\int_2^5 f(x)\,dx = -1$. Calcule :
+
+\(a) $\displaystyle\int_0^5 f(x)\,dx$ ;
+
+\(b) $\displaystyle\int_5^2 f(x)\,dx$ ;
+
+\(c) $\displaystyle\int_0^2 \bigl(f(x) + 1\bigr)\,dx$.
+
+## Solution S.8 (séance 10, socle) {#sol-e-S8}
+
+::: {.sol}
+\(a) $3 + (-1) = 2$.
+
+\(b) $-(-1) = 1$.
+
+\(c) $3 + 2 = 5$.
+:::
+
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-a">← Exercices A</a></div>
+
+## Énoncé S.9 (séance 10, socle) <span class="obj">O7 · O8</span> {#st-e-S9 .smaller .scrollable}
 
 La concentration sanguine $C(t)$ d'un médicament, en mg/L, varie à la vitesse $C'(t) = 4 - 2t$, en mg/L par heure, pour $t \in [0,\,4]$ en heures. Au départ, $C(0) = 1$ mg/L.
 
@@ -703,7 +727,7 @@ La concentration sanguine $C(t)$ d'un médicament, en mg/L, varie à la vitesse 
 
 \(b) Calcule $\displaystyle\int_0^3 C'(t)\,dt$ et compare-le à $C(3)$. Pourquoi ces deux nombres sont-ils différents ?
 
-## Solution S.8 (séance 10, socle) {#sol-e-S8}
+## Solution S.9 (séance 10, socle) {#sol-e-S9}
 
 ::: {.sol .long}
 \(a) $C(t) = 1 + 4t - t^2$.
@@ -717,49 +741,41 @@ La concentration sanguine $C(t)$ d'un médicament, en mg/L, varie à la vitesse 
 
 <div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-a">← Exercices A</a></div>
 
-## Énoncé S.9 (séance 10, socle) <span class="obj">O13 · O14</span> {#st-e-S9 .smaller .scrollable}
+## Énoncé T.1 (séance 10, transfert) <span class="obj">O6 · O14</span> {#st-e-T1 .smaller .scrollable}
 
-Pour chaque question, coche la bonne réponse.
+Dans une forêt, la biomasse est produite à la vitesse $p(t) = 10 - t$ et elle est perdue (respiration, mortalité) à la vitesse $m(t) = t + 2$, en tonnes par hectare et par an, pour $t \in [0,\,6]$ en années. Pour chaque question, coche la bonne réponse.
 
-**(a)** La concentration d'une substance dans le sang vaut $C(t) = 6t - t^2$, en mg/L, pour $t \in [0,\,6]$ en heures. Quelle est sa valeur moyenne $C_{\mathrm{m}}$ sur $[0,\,6]$ ?
+**(a)** À quel instant la biomasse de la forêt est-elle maximale ?
 
-**A.** $36$ mg/L · **B.** $6$ mg·h/L · **C.** $6$ mg/L · **D.** $9$ mg/L
+**A.** En $t = 0$. · **B.** En $t = 4$. · **C.** En $t = 6$. · **D.** En $t = 10$.
 
-**(b)** Quelle est l'aire comprise entre les courbes de $f(x) = 2x$ et de $g(x) = x^2$ sur $[0,\,2]$ ?
+**(b)** Quelle expression donne la biomasse gagnée entre $0$ et $4$ ans ?
 
-**A.** $-\dfrac{4}{3}$ · **B.** $4$ · **C.** $\dfrac{8}{3}$ · **D.** $\dfrac{4}{3}$
+**A.** $\displaystyle\int_0^4 p(t)\,dt$ · **B.** $p(4) - m(4)$ · **C.** $\displaystyle\int_0^4 \bigl(m(t) - p(t)\bigr)\,dt$ · **D.** $\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt$
 
-## Solution S.9 (séance 10, socle) {#sol-e-S9}
+**(c)** Quel est le bilan net de biomasse sur $[0,\,6]$ ?
 
-::: {.sol}
-\(a) $C_{\mathrm{m}} = 6$ mg/L. (b) $\dfrac{4}{3}$.
+**A.** $12$ t/ha · **B.** $20$ t/ha · **C.** $16$ t/ha · **D.** $-12$ t/ha
 
-\(a) $\displaystyle\int_0^6 (6t - t^2)\,dt = \left[3t^2 - \dfrac{t^3}{3}\right]_0^6 = 108 - 72 = 36$ mg·h/L, donc $C_{\mathrm{m}} = \dfrac{36}{6 - 0} = 6$ mg/L. L'unité de $C_{\mathrm{m}}$ est celle de $C$, pas celle de l'intégrale.
+**(d)** Quelle est l'aire entre les courbes de $p$ et de $m$ sur $[0,\,6]$ ?
 
-\(b) Sur $[0,\,2]$, $2x - x^2 = x(2 - x) \geq 0$ : la courbe de $f$ est au-dessus. L'aire vaut $\displaystyle\int_0^2 (2x - x^2)\,dx = \left[x^2 - \dfrac{x^3}{3}\right]_0^2 = 4 - \dfrac{8}{3} = \dfrac{4}{3}$.
-:::
-
-<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
-
-## Énoncé T.1 (séance 10, transfert) <span class="obj">O11 · O13</span> {#st-e-T1 .smaller .scrollable}
-
-Après une prise orale, la concentration sanguine d'un médicament vaut
-$$C(t) = \frac{4t}{(t^2 + 1)^2},$$
-en mg/L, où $t$ est le temps en heures.
-
-\(a) Calcule l'exposition cumulée $\displaystyle\int_0^3 C(t)\,dt$, en mg·h/L, par un changement de variable, en adaptant les bornes de l'intégrale.
-
-\(b) Déduis-en la concentration moyenne $C_{\mathrm{m}}$ sur les trois premières heures, puis compare-la à $C(1)$. Comment expliques-tu l'écart à partir de l'évolution de la concentration ?
+**A.** $12$ t/ha · **B.** $20$ t/ha · **C.** $16$ t/ha · **D.** $4$ t/ha
 
 ## Solution T.1 (séance 10, transfert) {#sol-e-T1}
 
-::: {.sol}
-\(a) $\displaystyle\int_0^3 C(t)\,dt = \int_1^{10} \dfrac{2}{u^2}\,du = \dfrac{9}{5}$ mg·h/L.
+::: {.sol .xlong}
+\(a) En $t = 4$. (b) $\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt$. (c) $12$ t/ha. (d) $20$ t/ha.
 
-\(b) $C_{\mathrm{m}} = \dfrac{3}{5}$ mg/L. $C(1) = 1$ mg/L est plus grand que $C_{\mathrm{m}}$ : la concentration monte puis redescend, et ses valeurs faibles au début et à la fin de l'intervalle font baisser la moyenne.
+\(a) La biomasse varie à la vitesse $p(t) - m(t) = 8 - 2t$, positive avant $4$ et négative après : la biomasse croît sur $[0,\,4]$ et décroît sur $[4,\,6]$. Elle est maximale en $t = 4$.
+
+\(b) Ce qui s'accumule, c'est la différence entre ce qui est produit et ce qui est perdu : $\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt = \left[8t - t^2\right]_0^4 = 16$ t/ha.
+
+\(c) $\displaystyle\int_0^6 (8 - 2t)\,dt = \left[8t - t^2\right]_0^6 = 48 - 36 = 12$ t/ha : la forêt a gagné $16$ t/ha, puis en a perdu $4$.
+
+\(d) Les courbes se croisent en $t = 4$ : après, $m$ est au-dessus de $p$, et l'on change l'ordre. L'aire vaut $16 + \left[t^2 - 8t\right]_4^6 = 16 + 4 = 20$ t/ha. Elle mesure de combien les deux courbes s'écartent, en valeur absolue, alors que le bilan net de (c) compte la seconde phase négativement.
 :::
 
-<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-a">← Exercices A</a> <a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
 
 ## Énoncé T.2 (séance 10, transfert) <span class="obj">O1 · O11</span> {#st-e-T2 .smaller .scrollable}
 
@@ -785,39 +801,23 @@ Une culture de bactéries croît à la vitesse $r(t) = 200\,e^{t/2}$, en bactér
 
 <div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-a">← Exercices A</a></div>
 
-## Énoncé T.3 (séance 10, transfert) <span class="obj">O6 · O14</span> {#st-e-T3 .smaller .scrollable}
+## Énoncé T.3 (séance 10, transfert) <span class="obj">O11 · O13</span> {#st-e-T3 .smaller .scrollable}
 
-Dans une forêt, la biomasse est produite à la vitesse $p(t) = 10 - t$ et elle est perdue (respiration, mortalité) à la vitesse $m(t) = t + 2$, en tonnes par hectare et par an, pour $t \in [0,\,6]$ en années. Pour chaque question, coche la bonne réponse.
+Après une prise orale, la concentration sanguine d'un médicament vaut
+$$C(t) = \frac{4t}{(t^2 + 1)^2},$$
+en mg/L, où $t$ est le temps en heures.
 
-**(a)** À quel instant la biomasse de la forêt est-elle maximale ?
+\(a) Calcule l'exposition cumulée $\displaystyle\int_0^3 C(t)\,dt$, en mg·h/L, par un changement de variable, en adaptant les bornes de l'intégrale.
 
-**A.** En $t = 0$. · **B.** En $t = 4$. · **C.** En $t = 6$. · **D.** En $t = 10$.
-
-**(b)** Quelle expression donne la biomasse gagnée entre $0$ et $4$ ans ?
-
-**A.** $\displaystyle\int_0^4 p(t)\,dt$ · **B.** $p(4) - m(4)$ · **C.** $\displaystyle\int_0^4 \bigl(m(t) - p(t)\bigr)\,dt$ · **D.** $\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt$
-
-**(c)** Quel est le bilan net de biomasse sur $[0,\,6]$ ?
-
-**A.** $12$ t/ha · **B.** $20$ t/ha · **C.** $16$ t/ha · **D.** $-12$ t/ha
-
-**(d)** Quelle est l'aire entre les courbes de $p$ et de $m$ sur $[0,\,6]$ ?
-
-**A.** $12$ t/ha · **B.** $20$ t/ha · **C.** $16$ t/ha · **D.** $4$ t/ha
+\(b) Déduis-en la concentration moyenne $C_{\mathrm{m}}$ sur les trois premières heures, puis compare-la à $C(1)$. Comment expliques-tu l'écart à partir de l'évolution de la concentration ?
 
 ## Solution T.3 (séance 10, transfert) {#sol-e-T3}
 
-::: {.sol .xlong}
-\(a) En $t = 4$. (b) $\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt$. (c) $12$ t/ha. (d) $20$ t/ha.
+::: {.sol}
+\(a) $\displaystyle\int_0^3 C(t)\,dt = \int_1^{10} \dfrac{2}{u^2}\,du = \dfrac{9}{5}$ mg·h/L.
 
-\(a) La biomasse varie à la vitesse $p(t) - m(t) = 8 - 2t$, positive avant $4$ et négative après : la biomasse croît sur $[0,\,4]$ et décroît sur $[4,\,6]$. Elle est maximale en $t = 4$.
-
-\(b) Ce qui s'accumule, c'est la différence entre ce qui est produit et ce qui est perdu : $\displaystyle\int_0^4 \bigl(p(t) - m(t)\bigr)\,dt = \left[8t - t^2\right]_0^4 = 16$ t/ha.
-
-\(c) $\displaystyle\int_0^6 (8 - 2t)\,dt = \left[8t - t^2\right]_0^6 = 48 - 36 = 12$ t/ha : la forêt a gagné $16$ t/ha, puis en a perdu $4$.
-
-\(d) Les courbes se croisent en $t = 4$ : après, $m$ est au-dessus de $p$, et l'on change l'ordre. L'aire vaut $16 + \left[t^2 - 8t\right]_4^6 = 16 + 4 = 20$ t/ha. Elle mesure de combien les deux courbes s'écartent, en valeur absolue, alors que le bilan net de (c) compte la seconde phase négativement.
+\(b) $C_{\mathrm{m}} = \dfrac{3}{5}$ mg/L. $C(1) = 1$ mg/L est plus grand que $C_{\mathrm{m}}$ : la concentration monte puis redescend, et ses valeurs faibles au début et à la fin de l'intervalle font baisser la moyenne.
 :::
 
-<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-a">← Exercices A</a> <a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
+<div class="qfoot"><a class="back-btn" href="01-remediation.html#/ex-b">← Exercices B</a></div>
 

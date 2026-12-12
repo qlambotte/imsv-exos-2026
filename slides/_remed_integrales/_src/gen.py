@@ -121,9 +121,9 @@ def cls(ps):
     w = sum(weight(p) for p in ps)
     return "sol" if w < 550 else ("sol long" if w < 900 else "sol xlong")
 
-def base(k):   # « S3(a) » -> « S3 » : renvoi à une sous-question
+def base(k):   # « S6(a) » -> « S3 » : renvoi à une sous-question
     return re.match(r"[A-Z]\d+", k).group(0)
-def lab(k):    # « S3(a) » -> « S.3 (a) »
+def lab(k):    # « S6(a) » -> « S.6 (a) »
     b = base(k); return EX[b]["num"] + (" " + k[len(b):] if k != b else "")
 def exo_href(k, prefix=""):
     return f'<a href="{prefix}#/ex-e-{base(k)}">{lab(k)}</a>'
@@ -325,5 +325,5 @@ h += '</table>\n<h2>5. Points de vigilance</h2>\n<ul><li>Valeurs des questions d
 open(f"{OUT}/trame-remediation.html", "w", encoding="utf-8").write(h)
 print("ok :", OUT, "exercices :", ", ".join(EX[k]["num"] for k in order))
 import shutil, glob
-for svg in glob.glob(os.path.join(SD, "img", "*.svg")):   # figures des exercices (S.2, S.7), source unique dans la séance
+for svg in glob.glob(os.path.join(SD, "img", "*.svg")):   # figures des exercices (S.1, S.3), source unique dans la séance
     shutil.copy(svg, os.path.join(OUT, "img", os.path.basename(svg)))

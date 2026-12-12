@@ -1,147 +1,12 @@
-<!-- TRANSFERT : appliquer les savoir-faire du socle à un contexte nouveau (sciences de la vie). Environ 15 minutes, puis 8 minutes de correction de T.1.
-     VERSION 2 (12/12/2026 : allégé ; T.1 en deux questions, T.2 sans la condition initiale, T.3 « si tu as le temps »).
-     Durées estimées (sans calculatrice) : T.1 7 min (corrigé en commun) · T.2 3 min (QCM) · T.3 4 min (QCM, si tu as le temps).
-     T.1 en tête, pour que tous l'atteignent ; T.2 ensuite, car c'est le seul exercice de la séance qui travaille O1. Modèles simplifiés, choisis pour que les calculs tombent juste.
+<!-- TRANSFERT : appliquer les savoir-faire du socle à un contexte nouveau (sciences de la vie). Environ 15 minutes, puis 8 minutes de correction de T.3.
+     VERSION 2 (12/12/2026 : allégé ; QCM d'abord, T.1 et T.2 ; question ouverte ensuite, T.3, corrigée en commun).
+     Durées estimées (sans calculatrice) : T.1 4 min (QCM, préparé à la maison : voir le message Moodle) · T.2 3 min (QCM, le seul exercice
+     de la séance qui travaille O1) · T.3 7 min (corrigé en commun). Modèles simplifiés, choisis pour que les calculs tombent juste.
      Numéro AUTOMATIQUE. Faisable SANS calculatrice. -->
 
-<!-- T.1 — Réponses : (a) u = t² + 1, du = 2t dt, bornes 1 et 10 : ∫_1^10 2/u² du = [−2/u]_1^10 = 2 − 1/5 = 9/5 mg·h/L ;
-     (b) C_m = (9/5)/3 = 3/5 mg/L ; C(1) = 1 mg/L > 3/5 : la concentration monte puis redescend, et les valeurs faibles du début
-     et de la fin de l'intervalle tirent la moyenne vers le bas. -->
+Les deux premiers exercices, T.1 et T.2, sont des **QCM** : pour chaque question, une seule réponse est correcte. Le dernier, T.3, est une **question ouverte**.
 
-::: {.callout-caution .exo title="Exercice|Transfert|3|O11 · O13"}
-Après une prise orale, la concentration sanguine d'un médicament vaut
-$$C(t) = \frac{4t}{(t^2 + 1)^2},$$
-en mg/L, où $t$ est le temps en heures.
-
-(a) Calcule l'exposition cumulée $\displaystyle\int_0^3 C(t)\,dt$, en mg·h/L, par un changement de variable, en adaptant les bornes de l'intégrale.
-(b) Déduis-en la concentration moyenne $C_{\mathrm{m}}$ sur les trois premières heures, puis compare-la à $C(1)$. Comment expliques-tu l'écart à partir de l'évolution de la concentration ?
-:::
-
-::: {.callout-note appearance="simple"}
-L'exercice **T.1** est corrigé ensemble en séance, juste après le temps consacré au transfert. Cherche-le seul·e et repère l'endroit exact où tu bloques. Les coups de pouce ci-dessous donnent les indices et les réponses finales ; les détails seront donnés lors de la correction.
-:::
-
-::: {.aides}
-::: {.panel-tabset}
-
-## Indice 1
-
-Retourne à la théorie du cours IMSV-11 : *Quelle exposition au médicament ?*, *Quel changement de variable effectuer ?*, *Intégrale définie : comment gérer les bornes ?* et *Valeur moyenne : quelle hauteur pour une aire équivalente ?*.
-
-## Indice 2
-
-*Question à te poser.*
-
-(a) Quelle expression intérieure voit-on au dénominateur, et sa dérivée apparaît-elle, à un facteur près, au numérateur ?
-(b) Par quelle durée faut-il diviser l'exposition cumulée ? La concentration reste-t-elle proche de $C(1)$ sur toute la durée $[0,\,3]$ ?
-
-## Indice 3
-
-*Étape.*
-
-(a) Pose $u = t^2 + 1$, écris $du$, puis exprime $4t\,dt$ à l'aide de $du$ ; transforme les bornes en $u(0)$ et $u(3)$.
-(b) Divise le résultat de (a) par $3 - 0$. Calcule ensuite $C(0)$, $C(1)$ et $C(3)$, puis compare-les à $C_{\mathrm{m}}$.
-
-## Solution
-
-::: {.reponse}
-**Réponse (a).** $\displaystyle\int_0^3 C(t)\,dt = \int_1^{10} \dfrac{2}{u^2}\,du = \dfrac{9}{5}$ mg·h/L.
-:::
-
-::: {.reponse}
-**Réponse (b).** $C_{\mathrm{m}} = \dfrac{3}{5}$ mg/L. $C(1) = 1$ mg/L est plus grand que $C_{\mathrm{m}}$ : la concentration monte puis redescend, et ses valeurs faibles au début et à la fin de l'intervalle font baisser la moyenne.
-:::
-
-## Piège
-
-En (a), une erreur fréquente consiste à garder les bornes $0$ et $3$ après le passage en $u$ : on mélange alors $u$ et $t$. Une autre erreur consiste à oublier le facteur $2$ qui vient de $4t\,dt = 2\,du$.
-
-En (b), une autre erreur consiste à donner à $C_{\mathrm{m}}$ l'unité de l'exposition cumulée : une valeur moyenne a l'unité de la fonction, ici des mg/L.
-:::
-:::
-
-<!-- T.2 — QCM. Primitive de r : 400 e^{t/2} (facteur de compensation). Réponses : (a) 400(e − 1) ; (b) le nombre de bactéries apparues
-     entre 0 et 2 h.
-     Erreurs visées : (a) facteur de compensation oublié (200(e − 1)) ou multiplié au lieu de divisé (100(e − 1)), borne inférieure
-     oubliée (400e) ; (b) variation lue comme une valeur, intégrale lue comme un taux. -->
-
-::: {.qcm}
-
-::: {.callout-caution .exo title="Exercice|Transfert|2|O1 · O11"}
-Une culture de bactéries croît à la vitesse $r(t) = 200\,e^{t/2}$, en bactéries par heure, où $t$ est le temps en heures. Pour chaque question, coche la bonne réponse.
-
-::: {.qcm-q data-correct="2"}
-**(a)** Que vaut $\displaystyle\int_0^2 r(t)\,dt$ ?
-
-::: {.qcm-choix}
-- $200\,(e - 1)$
-- $400\,(e - 1)$
-- $100\,(e - 1)$
-- $400\,e$
-:::
-:::
-
-::: {.qcm-q data-correct="3"}
-**(b)** Que représente ce nombre ?
-
-::: {.qcm-choix}
-- Le nombre de bactéries au temps $t = 2$.
-- La vitesse de croissance moyenne entre $0$ et $2$ heures.
-- Le nombre de bactéries apparues entre $0$ et $2$ heures.
-- La vitesse de croissance au temps $t = 2$.
-:::
-:::
-
-:::
-
-:::
-
-::: {.aides}
-::: {.panel-tabset}
-
-## Indice 1
-
-Retourne à la théorie du cours IMSV-11 : *Le facteur de compensation* ; puis à celle du cours IMSV-10 : *Une intégrale calculée : que dit le résultat ?*.
-
-## Indice 2
-
-*Question à te poser.*
-
-(a) Quelle fonction a pour dérivée $e^{t/2}$ ?
-(b) Que mesure l'intégrale d'une vitesse de croissance entre deux instants ?
-
-## Indice 3
-
-*Étape.*
-
-(a) Dérive $e^{t/2}$ : le facteur qui apparaît donne le facteur de compensation. Évalue ensuite la primitive en $2$ et en $0$.
-(b) Regarde l'unité : des bactéries par heure multipliées par des heures.
-
-## Solution
-
-::: {.reponse}
-**Réponse.** (a) $400\,(e - 1)$. (b) Le nombre de bactéries apparues entre $0$ et $2$ heures.
-:::
-
-::: {.details}
-(a) La dérivée de $e^{t/2}$ est $\dfrac{1}{2}e^{t/2}$ : une primitive de $200\,e^{t/2}$ est donc $400\,e^{t/2}$, avec le facteur de compensation $2$. Ainsi, $\displaystyle\int_0^2 200\,e^{t/2}\,dt = \left[400\,e^{t/2}\right]_0^2 = 400\,e - 400 = 400\,(e - 1)$.
-
-(b) L'intégrale de la vitesse de croissance mesure la variation du nombre de bactéries entre $0$ et $2$ heures : avec $e \approx 2{,}7$, environ $680$ bactéries sont apparues. Pour connaître le nombre de bactéries en $t = 2$, il faudrait y ajouter le nombre de bactéries au départ.
-:::
-
-## Piège
-
-En (a), une erreur fréquente consiste à oublier le facteur de compensation, ce qui donne $200\,(e - 1)$, ou à multiplier par $\dfrac{1}{2}$ au lieu de diviser, ce qui donne $100\,(e - 1)$. Vérifie ta primitive par dérivation.
-
-En (b), une autre erreur consiste à lire l'intégrale comme le nombre de bactéries en $t = 2$ : elle donne combien de bactéries sont apparues, pas combien il y en a.
-:::
-:::
-
-::: {.callout-note appearance="simple"}
-L'exercice **T.3** est à faire si tu as le temps ; sinon, fais-le à la maison.
-:::
-
-<!-- T.3 (si tu as le temps) — QCM. p − m = 8 − 2t. Réponses : (a) t = 4 ; (b) ∫_0^4 (p(t) − m(t)) dt ; (c) 12 t/ha ; (d) 20 t/ha.
+<!-- T.1 — QCM. p − m = 8 − 2t. Réponses : (a) t = 4 ; (b) ∫_0^4 (p(t) − m(t)) dt ; (c) 12 t/ha ; (d) 20 t/ha.
      Erreurs visées : (a) maximum de p (t = 0), accumulation supposée toujours croissante (t = 6), pertes oubliées (t = 10) ;
      (b) pertes oubliées, taux lu comme une accumulation, ordre inversé ; (c) aire entre les courbes (20), bilan arrêté en t = 4 (16),
      ordre inversé (−12) ; (d) bilan signé (12), une seule phase (16 ou 4). -->
@@ -244,5 +109,138 @@ Retourne à la théorie du cours IMSV-10 : *Additivité : découper l'accumulati
 En (a), une erreur fréquente consiste à placer le maximum de la biomasse là où la production est maximale, en $t = 0$ : la biomasse croît tant que la production dépasse les pertes.
 
 En (c) et (d), une autre erreur consiste à confondre le bilan net et l'aire entre les courbes : le bilan compte la phase de perte négativement ($12$ t/ha), l'aire la compte positivement ($20$ t/ha).
+:::
+:::
+
+<!-- T.2 — QCM. Primitive de r : 400 e^{t/2} (facteur de compensation). Réponses : (a) 400(e − 1) ; (b) le nombre de bactéries apparues
+     entre 0 et 2 h.
+     Erreurs visées : (a) facteur de compensation oublié (200(e − 1)) ou multiplié au lieu de divisé (100(e − 1)), borne inférieure
+     oubliée (400e) ; (b) variation lue comme une valeur, intégrale lue comme un taux. -->
+
+::: {.qcm}
+
+::: {.callout-caution .exo title="Exercice|Transfert|2|O1 · O11"}
+Une culture de bactéries croît à la vitesse $r(t) = 200\,e^{t/2}$, en bactéries par heure, où $t$ est le temps en heures. Pour chaque question, coche la bonne réponse.
+
+::: {.qcm-q data-correct="2"}
+**(a)** Que vaut $\displaystyle\int_0^2 r(t)\,dt$ ?
+
+::: {.qcm-choix}
+- $200\,(e - 1)$
+- $400\,(e - 1)$
+- $100\,(e - 1)$
+- $400\,e$
+:::
+:::
+
+::: {.qcm-q data-correct="3"}
+**(b)** Que représente ce nombre ?
+
+::: {.qcm-choix}
+- Le nombre de bactéries au temps $t = 2$.
+- La vitesse de croissance moyenne entre $0$ et $2$ heures.
+- Le nombre de bactéries apparues entre $0$ et $2$ heures.
+- La vitesse de croissance au temps $t = 2$.
+:::
+:::
+
+:::
+
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-11 : *Le facteur de compensation* ; puis à celle du cours IMSV-10 : *Une intégrale calculée : que dit le résultat ?*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelle fonction a pour dérivée $e^{t/2}$ ?
+(b) Que mesure l'intégrale d'une vitesse de croissance entre deux instants ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Dérive $e^{t/2}$ : le facteur qui apparaît donne le facteur de compensation. Évalue ensuite la primitive en $2$ et en $0$.
+(b) Regarde l'unité : des bactéries par heure multipliées par des heures.
+
+## Solution
+
+::: {.reponse}
+**Réponse.** (a) $400\,(e - 1)$. (b) Le nombre de bactéries apparues entre $0$ et $2$ heures.
+:::
+
+::: {.details}
+(a) La dérivée de $e^{t/2}$ est $\dfrac{1}{2}e^{t/2}$ : une primitive de $200\,e^{t/2}$ est donc $400\,e^{t/2}$, avec le facteur de compensation $2$. Ainsi, $\displaystyle\int_0^2 200\,e^{t/2}\,dt = \left[400\,e^{t/2}\right]_0^2 = 400\,e - 400 = 400\,(e - 1)$.
+
+(b) L'intégrale de la vitesse de croissance mesure la variation du nombre de bactéries entre $0$ et $2$ heures : avec $e \approx 2{,}7$, environ $680$ bactéries sont apparues. Pour connaître le nombre de bactéries en $t = 2$, il faudrait y ajouter le nombre de bactéries au départ.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à oublier le facteur de compensation, ce qui donne $200\,(e - 1)$, ou à multiplier par $\dfrac{1}{2}$ au lieu de diviser, ce qui donne $100\,(e - 1)$. Vérifie ta primitive par dérivation.
+
+En (b), une autre erreur consiste à lire l'intégrale comme le nombre de bactéries en $t = 2$ : elle donne combien de bactéries sont apparues, pas combien il y en a.
+:::
+:::
+
+<!-- T.3 — Réponses : (a) u = t² + 1, du = 2t dt, bornes 1 et 10 : ∫_1^10 2/u² du = [−2/u]_1^10 = 2 − 1/5 = 9/5 mg·h/L ;
+     (b) C_m = (9/5)/3 = 3/5 mg/L ; C(1) = 1 mg/L > 3/5 : la concentration monte puis redescend, et les valeurs faibles du début
+     et de la fin de l'intervalle tirent la moyenne vers le bas. -->
+
+::: {.callout-caution .exo title="Exercice|Transfert|3|O11 · O13"}
+Après une prise orale, la concentration sanguine d'un médicament vaut
+$$C(t) = \frac{4t}{(t^2 + 1)^2},$$
+en mg/L, où $t$ est le temps en heures.
+
+(a) Calcule l'exposition cumulée $\displaystyle\int_0^3 C(t)\,dt$, en mg·h/L, par un changement de variable, en adaptant les bornes de l'intégrale.
+(b) Déduis-en la concentration moyenne $C_{\mathrm{m}}$ sur les trois premières heures, puis compare-la à $C(1)$. Comment expliques-tu l'écart à partir de l'évolution de la concentration ?
+:::
+
+::: {.callout-note appearance="simple"}
+L'exercice **T.3** est corrigé ensemble en séance, juste après le temps consacré au transfert. Cherche-le seul·e et repère l'endroit exact où tu bloques. Les coups de pouce ci-dessous donnent les indices et les réponses finales ; les détails seront donnés lors de la correction.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice 1
+
+Retourne à la théorie du cours IMSV-11 : *Quelle exposition au médicament ?*, *Quel changement de variable effectuer ?*, *Intégrale définie : comment gérer les bornes ?* et *Valeur moyenne : quelle hauteur pour une aire équivalente ?*.
+
+## Indice 2
+
+*Question à te poser.*
+
+(a) Quelle expression intérieure voit-on au dénominateur, et sa dérivée apparaît-elle, à un facteur près, au numérateur ?
+(b) Par quelle durée faut-il diviser l'exposition cumulée ? La concentration reste-t-elle proche de $C(1)$ sur toute la durée $[0,\,3]$ ?
+
+## Indice 3
+
+*Étape.*
+
+(a) Pose $u = t^2 + 1$, écris $du$, puis exprime $4t\,dt$ à l'aide de $du$ ; transforme les bornes en $u(0)$ et $u(3)$.
+(b) Divise le résultat de (a) par $3 - 0$. Calcule ensuite $C(0)$, $C(1)$ et $C(3)$, puis compare-les à $C_{\mathrm{m}}$.
+
+## Solution
+
+::: {.reponse}
+**Réponse (a).** $\displaystyle\int_0^3 C(t)\,dt = \int_1^{10} \dfrac{2}{u^2}\,du = \dfrac{9}{5}$ mg·h/L.
+:::
+
+::: {.reponse}
+**Réponse (b).** $C_{\mathrm{m}} = \dfrac{3}{5}$ mg/L. $C(1) = 1$ mg/L est plus grand que $C_{\mathrm{m}}$ : la concentration monte puis redescend, et ses valeurs faibles au début et à la fin de l'intervalle font baisser la moyenne.
+:::
+
+## Piège
+
+En (a), une erreur fréquente consiste à garder les bornes $0$ et $3$ après le passage en $u$ : on mélange alors $u$ et $t$. Une autre erreur consiste à oublier le facteur $2$ qui vient de $4t\,dt = 2\,du$.
+
+En (b), une autre erreur consiste à donner à $C_{\mathrm{m}}$ l'unité de l'exposition cumulée : une valeur moyenne a l'unité de la fonction, ici des mg/L.
 :::
 :::

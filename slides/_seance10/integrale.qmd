@@ -1,7 +1,7 @@
 ---
 title: "Séance 10 — Intégrale : accumulation, calcul et applications"
 subtitle: "IMSV · Introduction Mathématique aux Sciences de la Vie — séance d'exercices"
-description: "Déroulé complet de la séance — échauffement, corrections de S.5 et de T.1, deux méthodes"
+description: "Déroulé complet de la séance — échauffement, corrections de S.7 et de T.3, deux méthodes"
 date: 12/14/2026
 author: "Quentin Lambotte - FMPB"
 date-format: "D MMMM YYYY"
@@ -80,7 +80,7 @@ Code : XXXXXXX
 ```
 
 ::: notes
-Cinq minutes sur papier, puis le vote (les choix sont dans wooclap-echauffement.md). Les trois questions portent sur des prérequis de la séance : la dérivée d'une composée (changement de variable, S.5 (a), T.1), la règle de Leibniz (intégration par parties, S.5 (b)) et la dérivation d'une primitive pour la vérifier (O10).
+Cinq minutes sur papier, puis le vote (les choix sont dans wooclap-echauffement.md). Les trois questions portent sur des prérequis de la séance : la dérivée d'une composée (changement de variable, S.7 (a), T.3), la règle de Leibniz (intégration par parties, S.7 (b)) et la dérivation d'une primitive pour la vérifier (O10).
 :::
 
 ## Q1 [[Rappel]{.obj}]{style="float:right"}
@@ -94,7 +94,7 @@ On dérive la puissance, $3\,(x^{2} + 1)^{2}$, puis on multiplie par la dérivé
 :::
 
 ::: notes
-Erreurs classiques : $3\,(x^{2} + 1)^{2}$ (facteur $2x$ oublié), $6x\,(x^{2} + 1)^{3}$ (exposant non abaissé), $6x$. Lien avec la séance : c'est la structure de S.5 (a), où $2x$ apparaît en facteur dans l'intégrale.
+Erreurs classiques : $3\,(x^{2} + 1)^{2}$ (facteur $2x$ oublié), $6x\,(x^{2} + 1)^{3}$ (exposant non abaissé), $6x$. Lien avec la séance : c'est la structure de S.7 (a), où $2x$ apparaît en facteur dans l'intégrale.
 :::
 
 ## Q2 [[Rappel]{.obj}]{style="float:right"}
@@ -122,7 +122,7 @@ $(\cos)'(x) = -\sin(x)$, donc $F'(x) = \sin(x)$ : $-\cos$ est une primitive de $
 :::
 
 ::: notes
-Erreurs classiques : $\cos(x)$ (signe retiré sans dériver), $-\sin(x)$ (signe devant $\cos$ oublié), $-\cos(x)$ (aucune dérivation). Lien avec la séance : $v(x) = -\cos(x)$ en S.5 (b).
+Erreurs classiques : $\cos(x)$ (signe retiré sans dériver), $-\sin(x)$ (signe devant $\cos$ oublié), $-\cos(x)$ (aucune dérivation). Lien avec la séance : $v(x) = -\cos(x)$ en S.7 (b).
 :::
 
 ## Socle — 45 minutes {.travail .sur-fond .sans-jauge data-minutes="45" background-color="#14304a"}
@@ -130,10 +130,10 @@ Erreurs classiques : $\cos(x)$ (signe retiré sans dériver), $-\sin(x)$ (signe 
 {{< include ../seance01/_travail.md >}}
 
 ::: notes
-Lancer le socle. Annoncer que l'exercice S.5 sera corrigé ensemble juste après le socle : chacun doit l'avoir cherché seul et repérer l'endroit exact où il bloque.
+Lancer le socle. Les QCM S.1 à S.4 ont été préparés à la maison (message Moodle) : qui ne l'a pas fait commence par eux, les autres passent à S.5. Annoncer que l'exercice S.7 sera corrigé ensemble juste après le socle : chacun doit l'avoir cherché seul et repérer l'endroit exact où il bloque.
 :::
 
-# Exercice S.5 : correction, puis méthode {.divider background-color="#1f5fbf"}
+# Exercice S.7 : correction, puis méthode {.divider background-color="#1f5fbf"}
 
 ::: notes
 Quinze minutes : environ 8 minutes de correction, puis 7 minutes pour la carte « Choisir et mener un calcul d'intégrale ».
@@ -169,7 +169,7 @@ Code : XXXXXXX
 Une question Wooclap pour les bornes de (a), une pour la valeur de (a) et une pour la valeur de (b) (les choix sont dans wooclap-S5.md). Erreurs attendues : bornes gardées en $x$ après le passage en $u$ en (a), primitive de $\sin(x)$ prise égale à $\cos(x)$ en (b).
 :::
 
-## S.5 (a) [[O11]{.obj}]{style="float:right"}
+## S.7 (a) [[O11]{.obj}]{style="float:right"}
 
 [1]{.step} **Choisir** : $x^2 + 1$ est l'expression intérieure, et sa dérivée $2x$ apparaît en facteur : changement de variable.
 
@@ -195,7 +195,7 @@ Une question Wooclap pour les bornes de (a), une pour la valeur de (a) et une po
 Contrôle possible : dériver $\dfrac{(x^2 + 1)^4}{4}$ donne $2x\,(x^2 + 1)^3$, et $\dfrac{16 - 1}{4} = \dfrac{15}{4}$ est bien la différence de cette primitive entre $1$ et $0$.
 :::
 
-## S.5 (b) [[O12]{.obj}]{style="float:right"}
+## S.7 (b) [[O12]{.obj}]{style="float:right"}
 
 [1]{.step} **Choisir** : un produit sans lien de dérivation entre les facteurs : intégration par parties.
 
@@ -291,10 +291,10 @@ Cette fiche rejoint ta **boîte à outils** sur le site.
 {{< include ../seance01/_travail.md >}}
 
 ::: notes
-Commencer par T.1, qui sera corrigé ensemble à la fin du transfert : chacun doit l'avoir cherché seul. Puis T.2, court, le seul exercice de la séance qui travaille O1. T.3 se fait si le temps le permet, sinon à la maison, avec les coups de pouce du site.
+T.1 a été préparé à la maison (message Moodle). Faire d'abord T.2, court : c'est le seul exercice de la séance qui travaille O1. Puis T.3, qui sera corrigé ensemble à la fin du transfert : chacun doit l'avoir cherché seul.
 :::
 
-# Exercice T.1 : correction, puis méthode {.divider background-color="#1f5fbf"}
+# Exercice T.3 : correction, puis méthode {.divider background-color="#1f5fbf"}
 
 ::: notes
 Huit minutes : environ 5 minutes de correction, puis 3 minutes pour la carte « Calculer une valeur moyenne ou une aire entre deux courbes ».
@@ -330,7 +330,7 @@ Code : XXXXXXX
 Trois questions Wooclap : une pour (a), deux pour (b) (les choix sont dans wooclap-T1.md). Erreurs attendues : facteur $2$ oublié ou bornes gardées en (a) ; division par $3 - 0$ oubliée, unité de l'intégrale gardée ou sens de variation de $C$ mal lu en (b).
 :::
 
-## T.1 (a) [[O11]{.obj}]{style="float:right"}
+## T.3 (a) [[O11]{.obj}]{style="float:right"}
 
 [1]{.step} **Unité** : dans $C(t)\,dt$, on multiplie des mg/L par des heures : l'exposition cumulée s'exprime en **mg·h/L**.
 
@@ -352,7 +352,7 @@ Trois questions Wooclap : une pour (a), deux pour (b) (les choix sont dans woocl
 **Pièges** : garder les bornes $0$ et $3$ après le passage en $u$ ; oublier le facteur $2$ qui vient de $4t\,dt = 2\,du$.
 :::
 
-## T.1 (b) [[O13]{.obj}]{style="float:right"}
+## T.3 (b) [[O13]{.obj}]{style="float:right"}
 
 [5]{.step} **Valeur moyenne** : $C_{\mathrm{m}} = \dfrac{1}{3 - 0}\cdot\dfrac{9}{5} = \dfrac{3}{5}$ mg/L, qui a l'unité de $C$, pas celle de l'exposition cumulée.
 

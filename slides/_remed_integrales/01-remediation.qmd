@@ -99,15 +99,15 @@ Tu as fait les deux QCM. Choisis la partie, puis va directement à ce dont tu as
 ## QCM A : où aller selon les résultats {#nav-a}
 
 <table class="deroule" style="font-size:.6em"><thead><tr><th>QCM</th><th>Correction</th><th>Exercices</th></tr></thead><tbody>
-<tr><td class="ph">A1</td><td><a href="#/q-A1">Une somme d'effets locaux</a></td><td><a href="#/ex-e-S1">S.1 (a)</a> · <a href="#/ex-e-R1">R.1</a></td></tr>
-<tr><td class="ph">A2</td><td><a href="#/q-A2">Sous-estimation ou surestimation</a></td><td><a href="#/ex-e-S1">S.1 (a)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
-<tr><td class="ph">A3</td><td><a href="#/q-A3">Aire signée</a></td><td><a href="#/ex-e-S2">S.2 (b)</a> · <a href="#/ex-e-R3">R.3</a></td></tr>
-<tr><td class="ph">A4</td><td><a href="#/q-A4">Bilan signé et unités</a></td><td><a href="#/ex-e-S2">S.2 (c)</a> · <a href="#/ex-e-R3">R.3</a> · <a href="#/ex-e-T2">T.2 (b)</a></td></tr>
-<tr><td class="ph">A5</td><td><a href="#/q-A5">Orientation, additivité, linéarité</a></td><td><a href="#/ex-e-S6">S.6</a> · <a href="#/ex-e-R4">R.4</a></td></tr>
-<tr><td class="ph">A6</td><td><a href="#/q-A6">Signe du taux et variations de l'accumulation</a></td><td><a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-R5">R.5</a> · <a href="#/ex-e-T3">T.3 (a)</a></td></tr>
-<tr><td class="ph">A7</td><td><a href="#/q-A7">Dériver une accumulation</a></td><td><a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-S8">S.8 (b)</a> · <a href="#/ex-e-R5">R.5</a></td></tr>
-<tr><td class="ph">A8</td><td><a href="#/q-A8">Condition initiale</a></td><td><a href="#/ex-e-S3">S.3 (a)</a> · <a href="#/ex-e-S8">S.8 (a)</a> · <a href="#/ex-e-R6">R.6</a></td></tr>
-<tr><td class="ph">A9</td><td><a href="#/q-A9">Associer une fonction à son intégrale</a></td><td><a href="#/ex-e-S7">S.7 (b)</a> · <a href="#/ex-e-R5">R.5</a></td></tr>
+<tr><td class="ph">A1</td><td><a href="#/q-A1">Une somme d'effets locaux</a></td><td><a href="#/ex-e-S5">S.5 (a)</a> · <a href="#/ex-e-R1">R.1</a></td></tr>
+<tr><td class="ph">A2</td><td><a href="#/q-A2">Sous-estimation ou surestimation</a></td><td><a href="#/ex-e-S5">S.5 (a)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
+<tr><td class="ph">A3</td><td><a href="#/q-A3">Aire signée</a></td><td><a href="#/ex-e-S1">S.1 (b)</a> · <a href="#/ex-e-R3">R.3</a></td></tr>
+<tr><td class="ph">A4</td><td><a href="#/q-A4">Bilan signé et unités</a></td><td><a href="#/ex-e-S1">S.1 (c)</a> · <a href="#/ex-e-R3">R.3</a> · <a href="#/ex-e-T2">T.2 (b)</a></td></tr>
+<tr><td class="ph">A5</td><td><a href="#/q-A5">Orientation, additivité, linéarité</a></td><td><a href="#/ex-e-S8">S.8</a> · <a href="#/ex-e-R4">R.4</a></td></tr>
+<tr><td class="ph">A6</td><td><a href="#/q-A6">Signe du taux et variations de l'accumulation</a></td><td><a href="#/ex-e-S3">S.3 (a)</a> · <a href="#/ex-e-R5">R.5</a> · <a href="#/ex-e-T1">T.1 (a)</a></td></tr>
+<tr><td class="ph">A7</td><td><a href="#/q-A7">Dériver une accumulation</a></td><td><a href="#/ex-e-S3">S.3 (a)</a> · <a href="#/ex-e-S9">S.9 (b)</a> · <a href="#/ex-e-R5">R.5</a></td></tr>
+<tr><td class="ph">A8</td><td><a href="#/q-A8">Condition initiale</a></td><td><a href="#/ex-e-S6">S.6 (a)</a> · <a href="#/ex-e-S9">S.9 (a)</a> · <a href="#/ex-e-R6">R.6</a></td></tr>
+<tr><td class="ph">A9</td><td><a href="#/q-A9">Associer une fonction à son intégrale</a></td><td><a href="#/ex-e-S3">S.3 (b)</a> · <a href="#/ex-e-R5">R.5</a></td></tr>
 </tbody></table>
 
 ## A1 · Une somme d'effets locaux {#q-A1}
@@ -152,7 +152,7 @@ Le débit varie pendant chaque intervalle de $2$ minutes : la somme n'est qu'une
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S1">S.1 (a)</a> · <a href="#/ex-e-R1">R.1</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S5">S.5 (a)</a> · <a href="#/ex-e-R1">R.1</a></span></div>
 
 ## A2 · Sous-estimation ou surestimation {#q-A2}
 
@@ -196,7 +196,7 @@ Le sens de variation de $v$ suffit pour situer l'estimation.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S1">S.1 (a)</a> · <a href="#/ex-e-R2">R.2</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S5">S.5 (a)</a> · <a href="#/ex-e-R2">R.2</a></span></div>
 
 ## A3 · Aire signée {#q-A3}
 
@@ -240,7 +240,7 @@ Seul le triangle sur $[0,\,2]$ a été compté.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S2">S.2 (b)</a> · <a href="#/ex-e-R3">R.3</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S1">S.1 (b)</a> · <a href="#/ex-e-R3">R.3</a></span></div>
 
 ## A4 · Bilan signé et unités {#q-A4}
 
@@ -284,7 +284,7 @@ Le bilan est signé : des naissances et des morts peuvent se compenser. Il donne
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S2">S.2 (c)</a> · <a href="#/ex-e-R3">R.3</a> · <a href="#/ex-e-T2">T.2 (b)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S1">S.1 (c)</a> · <a href="#/ex-e-R3">R.3</a> · <a href="#/ex-e-T2">T.2 (b)</a></span></div>
 
 ## A5 · Orientation, additivité, linéarité {#q-A5}
 
@@ -328,7 +328,7 @@ On a additionné $6$ et $2$ au lieu de soustraire, et oublié l'inversion des bo
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S6">S.6</a> · <a href="#/ex-e-R4">R.4</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S8">S.8</a> · <a href="#/ex-e-R4">R.4</a></span></div>
 
 ## A6 · Signe du taux et variations de l'accumulation {#q-A6}
 
@@ -372,7 +372,7 @@ Après $4$, $m'(t) > 0$ : la masse y augmente.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-R5">R.5</a> · <a href="#/ex-e-T3">T.3 (a)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S3">S.3 (a)</a> · <a href="#/ex-e-R5">R.5</a> · <a href="#/ex-e-T1">T.1 (a)</a></span></div>
 
 ## A7 · Dériver une accumulation {#q-A7}
 
@@ -416,7 +416,7 @@ $A$ n'est pas un nombre fixé : elle dépend de sa borne supérieure $x$.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-S8">S.8 (b)</a> · <a href="#/ex-e-R5">R.5</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S3">S.3 (a)</a> · <a href="#/ex-e-S9">S.9 (b)</a> · <a href="#/ex-e-R5">R.5</a></span></div>
 
 ## A8 · Condition initiale {#q-A8}
 
@@ -460,7 +460,7 @@ On a dérivé $F'$ au lieu de chercher une primitive.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S3">S.3 (a)</a> · <a href="#/ex-e-S8">S.8 (a)</a> · <a href="#/ex-e-R6">R.6</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S6">S.6 (a)</a> · <a href="#/ex-e-S9">S.9 (a)</a> · <a href="#/ex-e-R6">R.6</a></span></div>
 
 ## A9 · Associer une fonction à son intégrale {#q-A9}
 
@@ -504,7 +504,7 @@ $A$ serait constante si $f$ était nulle.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S7">S.7 (b)</a> · <a href="#/ex-e-R5">R.5</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-a">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S3">S.3 (b)</a> · <a href="#/ex-e-R5">R.5</a></span></div>
 
 ## Partie A : notions clés {#cles-a}
 
@@ -684,15 +684,15 @@ Choisir une fonction et une méthode, puis demander avant de lire la note : sure
 ## Partie A : exercices pour consolider {#ex-a}
 
 <table class="deroule" style="font-size:.55em"><thead><tr><th>QCM</th><th>Sujet</th><th>Exercices</th></tr></thead><tbody>
-<tr><td class="ph">A1</td><td>Une somme d'effets locaux</td><td><a href="#/ex-e-S1">S.1 (a)</a> · <a href="#/ex-e-R1">R.1</a></td></tr>
-<tr><td class="ph">A2</td><td>Sous-estimation ou surestimation</td><td><a href="#/ex-e-S1">S.1 (a)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
-<tr><td class="ph">A3</td><td>Aire signée</td><td><a href="#/ex-e-S2">S.2 (b)</a> · <a href="#/ex-e-R3">R.3</a></td></tr>
-<tr><td class="ph">A4</td><td>Bilan signé et unités</td><td><a href="#/ex-e-S2">S.2 (c)</a> · <a href="#/ex-e-R3">R.3</a> · <a href="#/ex-e-T2">T.2 (b)</a></td></tr>
-<tr><td class="ph">A5</td><td>Orientation, additivité, linéarité</td><td><a href="#/ex-e-S6">S.6</a> · <a href="#/ex-e-R4">R.4</a></td></tr>
-<tr><td class="ph">A6</td><td>Signe du taux et variations de l'accumulation</td><td><a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-R5">R.5</a> · <a href="#/ex-e-T3">T.3 (a)</a></td></tr>
-<tr><td class="ph">A7</td><td>Dériver une accumulation</td><td><a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-S8">S.8 (b)</a> · <a href="#/ex-e-R5">R.5</a></td></tr>
-<tr><td class="ph">A8</td><td>Condition initiale</td><td><a href="#/ex-e-S3">S.3 (a)</a> · <a href="#/ex-e-S8">S.8 (a)</a> · <a href="#/ex-e-R6">R.6</a></td></tr>
-<tr><td class="ph">A9</td><td>Associer une fonction à son intégrale</td><td><a href="#/ex-e-S7">S.7 (b)</a> · <a href="#/ex-e-R5">R.5</a></td></tr>
+<tr><td class="ph">A1</td><td>Une somme d'effets locaux</td><td><a href="#/ex-e-S5">S.5 (a)</a> · <a href="#/ex-e-R1">R.1</a></td></tr>
+<tr><td class="ph">A2</td><td>Sous-estimation ou surestimation</td><td><a href="#/ex-e-S5">S.5 (a)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
+<tr><td class="ph">A3</td><td>Aire signée</td><td><a href="#/ex-e-S1">S.1 (b)</a> · <a href="#/ex-e-R3">R.3</a></td></tr>
+<tr><td class="ph">A4</td><td>Bilan signé et unités</td><td><a href="#/ex-e-S1">S.1 (c)</a> · <a href="#/ex-e-R3">R.3</a> · <a href="#/ex-e-T2">T.2 (b)</a></td></tr>
+<tr><td class="ph">A5</td><td>Orientation, additivité, linéarité</td><td><a href="#/ex-e-S8">S.8</a> · <a href="#/ex-e-R4">R.4</a></td></tr>
+<tr><td class="ph">A6</td><td>Signe du taux et variations de l'accumulation</td><td><a href="#/ex-e-S3">S.3 (a)</a> · <a href="#/ex-e-R5">R.5</a> · <a href="#/ex-e-T1">T.1 (a)</a></td></tr>
+<tr><td class="ph">A7</td><td>Dériver une accumulation</td><td><a href="#/ex-e-S3">S.3 (a)</a> · <a href="#/ex-e-S9">S.9 (b)</a> · <a href="#/ex-e-R5">R.5</a></td></tr>
+<tr><td class="ph">A8</td><td>Condition initiale</td><td><a href="#/ex-e-S6">S.6 (a)</a> · <a href="#/ex-e-S9">S.9 (a)</a> · <a href="#/ex-e-R6">R.6</a></td></tr>
+<tr><td class="ph">A9</td><td>Associer une fonction à son intégrale</td><td><a href="#/ex-e-S3">S.3 (b)</a> · <a href="#/ex-e-R5">R.5</a></td></tr>
 </tbody></table>
 
 <p style="font-size:.5em">R.n : renforcement de la séance 10 ; S.n : socle ; T.n : transfert.</p>
@@ -707,13 +707,13 @@ Choisir une fonction et une méthode, puis demander avant de lire la note : sure
 ## QCM B : où aller selon les résultats {#nav-b}
 
 <table class="deroule" style="font-size:.6em"><thead><tr><th>QCM</th><th>Correction</th><th>Exercices</th></tr></thead><tbody>
-<tr><td class="ph">B1</td><td><a href="#/q-B1">Vérifier une primitive</a></td><td><a href="#/ex-e-S3">S.3 (c)</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
-<tr><td class="ph">B2</td><td><a href="#/q-B2">Choisir une stratégie</a></td><td><a href="#/ex-e-S4">S.4</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
-<tr><td class="ph">B3</td><td><a href="#/q-B3">Changement de variable et bornes</a></td><td><a href="#/ex-e-S5">S.5 (a)</a> · <a href="#/ex-e-R8">R.8</a> · <a href="#/ex-e-T1">T.1 (a)</a></td></tr>
-<tr><td class="ph">B4</td><td><a href="#/q-B4">Intégration par parties : le choix</a></td><td><a href="#/ex-e-S4">S.4 (d)</a> · <a href="#/ex-e-S5">S.5 (b)</a> · <a href="#/ex-e-R9">R.9</a></td></tr>
-<tr><td class="ph">B5</td><td><a href="#/q-B5">Valeur moyenne</a></td><td><a href="#/ex-e-S9">S.9 (a)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T1">T.1 (b)</a></td></tr>
-<tr><td class="ph">B6</td><td><a href="#/q-B6">Aire entre deux courbes qui se croisent</a></td><td><a href="#/ex-e-S9">S.9 (b)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T3">T.3 (d)</a></td></tr>
-<tr><td class="ph">B7</td><td><a href="#/q-B7">Méthode des trapèzes</a></td><td><a href="#/ex-e-S1">S.1 (b)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
+<tr><td class="ph">B1</td><td><a href="#/q-B1">Vérifier une primitive</a></td><td><a href="#/ex-e-S6">S.6 (c)</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
+<tr><td class="ph">B2</td><td><a href="#/q-B2">Choisir une stratégie</a></td><td><a href="#/ex-e-S2">S.2</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
+<tr><td class="ph">B3</td><td><a href="#/q-B3">Changement de variable et bornes</a></td><td><a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-R8">R.8</a> · <a href="#/ex-e-T3">T.3 (a)</a></td></tr>
+<tr><td class="ph">B4</td><td><a href="#/q-B4">Intégration par parties : le choix</a></td><td><a href="#/ex-e-S2">S.2 (d)</a> · <a href="#/ex-e-S7">S.7 (b)</a> · <a href="#/ex-e-R9">R.9</a></td></tr>
+<tr><td class="ph">B5</td><td><a href="#/q-B5">Valeur moyenne</a></td><td><a href="#/ex-e-S4">S.4 (a)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T3">T.3 (b)</a></td></tr>
+<tr><td class="ph">B6</td><td><a href="#/q-B6">Aire entre deux courbes qui se croisent</a></td><td><a href="#/ex-e-S4">S.4 (b)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T1">T.1 (d)</a></td></tr>
+<tr><td class="ph">B7</td><td><a href="#/q-B7">Méthode des trapèzes</a></td><td><a href="#/ex-e-S5">S.5 (b)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
 </tbody></table>
 
 ## B1 · Vérifier une primitive {#q-B1}
@@ -758,7 +758,7 @@ On a intégré chaque facteur et l'exposant : une primitive ne se calcule pas mo
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S3">S.3 (c)</a> · <a href="#/ex-e-R7">R.7</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S6">S.6 (c)</a> · <a href="#/ex-e-R7">R.7</a></span></div>
 
 ## B2 · Choisir une stratégie {#q-B2}
 
@@ -802,7 +802,7 @@ Aucune simplification algébrique ne fait disparaître la composée.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S4">S.4</a> · <a href="#/ex-e-R7">R.7</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S2">S.2</a> · <a href="#/ex-e-R7">R.7</a></span></div>
 
 ## B3 · Changement de variable et bornes {#q-B3}
 
@@ -846,7 +846,7 @@ Seule la borne supérieure a été transformée : $u(0) = 1$.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S5">S.5 (a)</a> · <a href="#/ex-e-R8">R.8</a> · <a href="#/ex-e-T1">T.1 (a)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-R8">R.8</a> · <a href="#/ex-e-T3">T.3 (a)</a></span></div>
 
 ## B4 · Intégration par parties : le choix {#q-B4}
 
@@ -890,7 +890,7 @@ Il reste un facteur $x$ qui ne s'écrit pas avec $du$ seul : il faut une intégr
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S4">S.4 (d)</a> · <a href="#/ex-e-S5">S.5 (b)</a> · <a href="#/ex-e-R9">R.9</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S2">S.2 (d)</a> · <a href="#/ex-e-S7">S.7 (b)</a> · <a href="#/ex-e-R9">R.9</a></span></div>
 
 ## B5 · Valeur moyenne {#q-B5}
 
@@ -934,7 +934,7 @@ C'est le débit final $q(3)$.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S9">S.9 (a)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T1">T.1 (b)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S4">S.4 (a)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T3">T.3 (b)</a></span></div>
 
 ## B6 · Aire entre deux courbes qui se croisent {#q-B6}
 
@@ -978,7 +978,7 @@ On a additionné les aires sous chacune des courbes, au lieu d'intégrer « haut
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S9">S.9 (b)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T3">T.3 (d)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S4">S.4 (b)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T1">T.1 (d)</a></span></div>
 
 ## B7 · Méthode des trapèzes {#q-B7}
 
@@ -1022,7 +1022,7 @@ C'est l'estimation par des rectangles mesurés à droite.
 :::
 :::::
 
-<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S1">S.1 (b)</a> · <a href="#/ex-e-R2">R.2</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/nav-b">← Où aller selon les résultats</a> <span class="muted">Exercices : <a href="#/ex-e-S5">S.5 (b)</a> · <a href="#/ex-e-R2">R.2</a></span></div>
 
 ## Partie B : notions clés {#cles-b}
 
@@ -1087,13 +1087,13 @@ La valeur moyenne a l'**unité de $f$**, pas celle de l'intégrale. Une aire est
 ## Partie B : exercices pour consolider {#ex-b}
 
 <table class="deroule" style="font-size:.55em"><thead><tr><th>QCM</th><th>Sujet</th><th>Exercices</th></tr></thead><tbody>
-<tr><td class="ph">B1</td><td>Vérifier une primitive</td><td><a href="#/ex-e-S3">S.3 (c)</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
-<tr><td class="ph">B2</td><td>Choisir une stratégie</td><td><a href="#/ex-e-S4">S.4</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
-<tr><td class="ph">B3</td><td>Changement de variable et bornes</td><td><a href="#/ex-e-S5">S.5 (a)</a> · <a href="#/ex-e-R8">R.8</a> · <a href="#/ex-e-T1">T.1 (a)</a></td></tr>
-<tr><td class="ph">B4</td><td>Intégration par parties : le choix</td><td><a href="#/ex-e-S4">S.4 (d)</a> · <a href="#/ex-e-S5">S.5 (b)</a> · <a href="#/ex-e-R9">R.9</a></td></tr>
-<tr><td class="ph">B5</td><td>Valeur moyenne</td><td><a href="#/ex-e-S9">S.9 (a)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T1">T.1 (b)</a></td></tr>
-<tr><td class="ph">B6</td><td>Aire entre deux courbes qui se croisent</td><td><a href="#/ex-e-S9">S.9 (b)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T3">T.3 (d)</a></td></tr>
-<tr><td class="ph">B7</td><td>Méthode des trapèzes</td><td><a href="#/ex-e-S1">S.1 (b)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
+<tr><td class="ph">B1</td><td>Vérifier une primitive</td><td><a href="#/ex-e-S6">S.6 (c)</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
+<tr><td class="ph">B2</td><td>Choisir une stratégie</td><td><a href="#/ex-e-S2">S.2</a> · <a href="#/ex-e-R7">R.7</a></td></tr>
+<tr><td class="ph">B3</td><td>Changement de variable et bornes</td><td><a href="#/ex-e-S7">S.7 (a)</a> · <a href="#/ex-e-R8">R.8</a> · <a href="#/ex-e-T3">T.3 (a)</a></td></tr>
+<tr><td class="ph">B4</td><td>Intégration par parties : le choix</td><td><a href="#/ex-e-S2">S.2 (d)</a> · <a href="#/ex-e-S7">S.7 (b)</a> · <a href="#/ex-e-R9">R.9</a></td></tr>
+<tr><td class="ph">B5</td><td>Valeur moyenne</td><td><a href="#/ex-e-S4">S.4 (a)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T3">T.3 (b)</a></td></tr>
+<tr><td class="ph">B6</td><td>Aire entre deux courbes qui se croisent</td><td><a href="#/ex-e-S4">S.4 (b)</a> · <a href="#/ex-e-R10">R.10</a> · <a href="#/ex-e-T1">T.1 (d)</a></td></tr>
+<tr><td class="ph">B7</td><td>Méthode des trapèzes</td><td><a href="#/ex-e-S5">S.5 (b)</a> · <a href="#/ex-e-R2">R.2</a></td></tr>
 </tbody></table>
 
 <p style="font-size:.5em">R.n : renforcement de la séance 10 ; S.n : socle ; T.n : transfert.</p>
@@ -1231,23 +1231,7 @@ Calcule par parties :
 
 <div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-R10">annexe — R.10 (séance 10)</a></span></div>
 
-## Exercice S.1 (séance 10, socle) <span class="obj">O2 · O15</span> {#ex-e-S1 .smaller .scrollable}
-
-Dans une jeune forêt, on mesure tous les cinq ans la vitesse $r(t)$ à laquelle la biomasse s'accumule, en tonnes par hectare et par an, où $t$ est le temps en années.
-
-| $t$ (années) | $0$ | $5$ | $10$ | $15$ | $20$ |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| $r(t)$ (t/ha par an) | $10$ | $8$ | $6$ | $5$ | $4$ |
-
-On admet que $r$ est décroissante sur $[0,\,20]$.
-
-\(a) Estime la biomasse accumulée entre $0$ et $20$ ans à l'aide de rectangles mesurés à gauche. Est-ce une surestimation ou une sous-estimation ? Justifie.
-
-\(b) Estime la même biomasse par la méthode des trapèzes.
-
-<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a> <a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S1">annexe — S.1 (séance 10, socle)</a></span></div>
-
-## Exercice S.2 (séance 10, socle) <span class="obj">O3 · O4</span> {#ex-e-S2 .smaller .scrollable}
+## Exercice S.1 (séance 10, socle) <span class="obj">O3 · O4</span> {#ex-e-S1 .smaller .scrollable}
 
 Le graphe ci-dessous représente le débit net $q(t)$ d'eau entrant dans un bassin, en L/min, pour $t \in [0,\,6]$ en minutes : un débit négatif correspond à une sortie d'eau. Pour chaque question, coche la bonne réponse.
 
@@ -1269,19 +1253,9 @@ Le graphe ci-dessous représente le débit net $q(t)$ d'eau entrant dans un bass
 
 **A.** $2$ L · **B.** $6$ L · **C.** $8$ L · **D.** $10$ L
 
-<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S2">annexe — S.2 (séance 10, socle)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S1">annexe — S.1 (séance 10, socle)</a></span></div>
 
-## Exercice S.3 (séance 10, socle) <span class="obj">O8 · O10</span> {#ex-e-S3 .smaller .scrollable}
-
-\(a) Détermine $\displaystyle\int (3x^2 - 4x + 1)\,dx$.
-
-\(b) Calcule $\displaystyle\int_1^4 \sqrt{x}\,dx$.
-
-\(c) Vérifie par dérivation que $F(x) = x\ln(x) - x$ est une primitive de $f(x) = \ln(x)$ sur $\mathbb{R}^{+}_{0}$.
-
-<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a> <a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S3">annexe — S.3 (séance 10, socle)</a></span></div>
-
-## Exercice S.4 (séance 10, socle) <span class="obj">O10 · O12</span> {#ex-e-S4 .smaller .scrollable}
+## Exercice S.2 (séance 10, socle) <span class="obj">O10 · O12</span> {#ex-e-S2 .smaller .scrollable}
 
 Sans calculer, choisis la stratégie qui permet de trouver une primitive.
 
@@ -1301,29 +1275,9 @@ Sans calculer, choisis la stratégie qui permet de trouver une primitive.
 
 **A.** $u(x) = x$ et $v'(x) = \sin(x)$ · **B.** $u(x) = \sin(x)$ et $v'(x) = x$ · **C.** $u(x) = x\sin(x)$ et $v'(x) = 1$ · **D.** $u(x) = 1$ et $v'(x) = x\sin(x)$
 
-<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S4">annexe — S.4 (séance 10, socle)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S2">annexe — S.2 (séance 10, socle)</a></span></div>
 
-## Exercice S.5 (séance 10, socle) <span class="obj">O11 · O12</span> {#ex-e-S5 .smaller .scrollable}
-
-\(a) Calcule $\displaystyle\int_0^1 2x\,(x^2 + 1)^3\,dx$ par un changement de variable, en adaptant les bornes de l'intégrale.
-
-\(b) Calcule $\displaystyle\int_0^{\pi} x \sin(x)\,dx$ par parties.
-
-<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S5">annexe — S.5 (séance 10, socle)</a></span></div>
-
-## Exercice S.6 (séance 10, socle) <span class="obj">O5</span> {#ex-e-S6 .smaller .scrollable}
-
-On sait que $\displaystyle\int_0^2 f(x)\,dx = 3$, $\displaystyle\int_2^5 f(x)\,dx = -1$. Calcule :
-
-\(a) $\displaystyle\int_0^5 f(x)\,dx$ ;
-
-\(b) $\displaystyle\int_5^2 f(x)\,dx$ ;
-
-\(c) $\displaystyle\int_0^2 \bigl(f(x) + 1\bigr)\,dx$.
-
-<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S6">annexe — S.6 (séance 10, socle)</a></span></div>
-
-## Exercice S.7 (séance 10, socle) <span class="obj">O6 · O9</span> {#ex-e-S7 .smaller .scrollable}
+## Exercice S.3 (séance 10, socle) <span class="obj">O6 · O9</span> {#ex-e-S3 .smaller .scrollable}
 
 Le graphe ci-dessous est celui de $f(t) = 2 - t$ sur $[0,\,4]$. On note $A(x) = \displaystyle\int_0^x f(t)\,dt$, pour $x \in [0,\,4]$.
 
@@ -1343,19 +1297,9 @@ Le graphe ci-dessous est celui de $f(t) = 2 - t$ sur $[0,\,4]$. On note $A(x) = 
 
 **A.** $0$ · **B.** $2$ · **C.** $-2$ · **D.** $4$
 
-<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S7">annexe — S.7 (séance 10, socle)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S3">annexe — S.3 (séance 10, socle)</a></span></div>
 
-## Exercice S.8 (séance 10, socle) <span class="obj">O7 · O8</span> {#ex-e-S8 .smaller .scrollable}
-
-La concentration sanguine $C(t)$ d'un médicament, en mg/L, varie à la vitesse $C'(t) = 4 - 2t$, en mg/L par heure, pour $t \in [0,\,4]$ en heures. Au départ, $C(0) = 1$ mg/L.
-
-\(a) Détermine $C(t)$.
-
-\(b) Calcule $\displaystyle\int_0^3 C'(t)\,dt$ et compare-le à $C(3)$. Pourquoi ces deux nombres sont-ils différents ?
-
-<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S8">annexe — S.8 (séance 10, socle)</a></span></div>
-
-## Exercice S.9 (séance 10, socle) <span class="obj">O13 · O14</span> {#ex-e-S9 .smaller .scrollable}
+## Exercice S.4 (séance 10, socle) <span class="obj">O13 · O14</span> {#ex-e-S4 .smaller .scrollable}
 
 Pour chaque question, coche la bonne réponse.
 
@@ -1367,35 +1311,65 @@ Pour chaque question, coche la bonne réponse.
 
 **A.** $-\dfrac{4}{3}$ · **B.** $4$ · **C.** $\dfrac{8}{3}$ · **D.** $\dfrac{4}{3}$
 
-<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S9">annexe — S.9 (séance 10, socle)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S4">annexe — S.4 (séance 10, socle)</a></span></div>
 
-## Exercice T.1 (séance 10, transfert) <span class="obj">O11 · O13</span> {#ex-e-T1 .smaller .scrollable}
+## Exercice S.5 (séance 10, socle) <span class="obj">O2 · O15</span> {#ex-e-S5 .smaller .scrollable}
 
-Après une prise orale, la concentration sanguine d'un médicament vaut
-$$C(t) = \frac{4t}{(t^2 + 1)^2},$$
-en mg/L, où $t$ est le temps en heures.
+Dans une jeune forêt, on mesure tous les cinq ans la vitesse $r(t)$ à laquelle la biomasse s'accumule, en tonnes par hectare et par an, où $t$ est le temps en années.
 
-\(a) Calcule l'exposition cumulée $\displaystyle\int_0^3 C(t)\,dt$, en mg·h/L, par un changement de variable, en adaptant les bornes de l'intégrale.
+| $t$ (années) | $0$ | $5$ | $10$ | $15$ | $20$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| $r(t)$ (t/ha par an) | $10$ | $8$ | $6$ | $5$ | $4$ |
 
-\(b) Déduis-en la concentration moyenne $C_{\mathrm{m}}$ sur les trois premières heures, puis compare-la à $C(1)$. Comment expliques-tu l'écart à partir de l'évolution de la concentration ?
+On admet que $r$ est décroissante sur $[0,\,20]$.
 
-<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-T1">annexe — T.1 (séance 10, transfert)</a></span></div>
+\(a) Estime la biomasse accumulée entre $0$ et $20$ ans à l'aide de rectangles mesurés à gauche. Est-ce une surestimation ou une sous-estimation ? Justifie.
 
-## Exercice T.2 (séance 10, transfert) <span class="obj">O1 · O11</span> {#ex-e-T2 .smaller .scrollable}
+\(b) Estime la même biomasse par la méthode des trapèzes.
 
-Une culture de bactéries croît à la vitesse $r(t) = 200\,e^{t/2}$, en bactéries par heure, où $t$ est le temps en heures. Pour chaque question, coche la bonne réponse.
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a> <a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S5">annexe — S.5 (séance 10, socle)</a></span></div>
 
-**(a)** Que vaut $\displaystyle\int_0^2 r(t)\,dt$ ?
+## Exercice S.6 (séance 10, socle) <span class="obj">O8 · O10</span> {#ex-e-S6 .smaller .scrollable}
 
-**A.** $200\,(e - 1)$ · **B.** $400\,(e - 1)$ · **C.** $100\,(e - 1)$ · **D.** $400\,e$
+\(a) Détermine $\displaystyle\int (3x^2 - 4x + 1)\,dx$.
 
-**(b)** Que représente ce nombre ?
+\(b) Calcule $\displaystyle\int_1^4 \sqrt{x}\,dx$.
 
-**A.** Le nombre de bactéries au temps $t = 2$. · **B.** La vitesse de croissance moyenne entre $0$ et $2$ heures. · **C.** Le nombre de bactéries apparues entre $0$ et $2$ heures. · **D.** La vitesse de croissance au temps $t = 2$.
+\(c) Vérifie par dérivation que $F(x) = x\ln(x) - x$ est une primitive de $f(x) = \ln(x)$ sur $\mathbb{R}^{+}_{0}$.
 
-<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-T2">annexe — T.2 (séance 10, transfert)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a> <a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S6">annexe — S.6 (séance 10, socle)</a></span></div>
 
-## Exercice T.3 (séance 10, transfert) <span class="obj">O6 · O14</span> {#ex-e-T3 .smaller .scrollable}
+## Exercice S.7 (séance 10, socle) <span class="obj">O11 · O12</span> {#ex-e-S7 .smaller .scrollable}
+
+\(a) Calcule $\displaystyle\int_0^1 2x\,(x^2 + 1)^3\,dx$ par un changement de variable, en adaptant les bornes de l'intégrale.
+
+\(b) Calcule $\displaystyle\int_0^{\pi} x \sin(x)\,dx$ par parties.
+
+<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S7">annexe — S.7 (séance 10, socle)</a></span></div>
+
+## Exercice S.8 (séance 10, socle) <span class="obj">O5</span> {#ex-e-S8 .smaller .scrollable}
+
+On sait que $\displaystyle\int_0^2 f(x)\,dx = 3$, $\displaystyle\int_2^5 f(x)\,dx = -1$. Calcule :
+
+\(a) $\displaystyle\int_0^5 f(x)\,dx$ ;
+
+\(b) $\displaystyle\int_5^2 f(x)\,dx$ ;
+
+\(c) $\displaystyle\int_0^2 \bigl(f(x) + 1\bigr)\,dx$.
+
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S8">annexe — S.8 (séance 10, socle)</a></span></div>
+
+## Exercice S.9 (séance 10, socle) <span class="obj">O7 · O8</span> {#ex-e-S9 .smaller .scrollable}
+
+La concentration sanguine $C(t)$ d'un médicament, en mg/L, varie à la vitesse $C'(t) = 4 - 2t$, en mg/L par heure, pour $t \in [0,\,4]$ en heures. Au départ, $C(0) = 1$ mg/L.
+
+\(a) Détermine $C(t)$.
+
+\(b) Calcule $\displaystyle\int_0^3 C'(t)\,dt$ et compare-le à $C(3)$. Pourquoi ces deux nombres sont-ils différents ?
+
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-S9">annexe — S.9 (séance 10, socle)</a></span></div>
+
+## Exercice T.1 (séance 10, transfert) <span class="obj">O6 · O14</span> {#ex-e-T1 .smaller .scrollable}
 
 Dans une forêt, la biomasse est produite à la vitesse $p(t) = 10 - t$ et elle est perdue (respiration, mortalité) à la vitesse $m(t) = t + 2$, en tonnes par hectare et par an, pour $t \in [0,\,6]$ en années. Pour chaque question, coche la bonne réponse.
 
@@ -1415,7 +1389,33 @@ Dans une forêt, la biomasse est produite à la vitesse $p(t) = 10 - t$ et elle 
 
 **A.** $12$ t/ha · **B.** $20$ t/ha · **C.** $16$ t/ha · **D.** $4$ t/ha
 
-<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a> <a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-T3">annexe — T.3 (séance 10, transfert)</a></span></div>
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a> <a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-T1">annexe — T.1 (séance 10, transfert)</a></span></div>
+
+## Exercice T.2 (séance 10, transfert) <span class="obj">O1 · O11</span> {#ex-e-T2 .smaller .scrollable}
+
+Une culture de bactéries croît à la vitesse $r(t) = 200\,e^{t/2}$, en bactéries par heure, où $t$ est le temps en heures. Pour chaque question, coche la bonne réponse.
+
+**(a)** Que vaut $\displaystyle\int_0^2 r(t)\,dt$ ?
+
+**A.** $200\,(e - 1)$ · **B.** $400\,(e - 1)$ · **C.** $100\,(e - 1)$ · **D.** $400\,e$
+
+**(b)** Que représente ce nombre ?
+
+**A.** Le nombre de bactéries au temps $t = 2$. · **B.** La vitesse de croissance moyenne entre $0$ et $2$ heures. · **C.** Le nombre de bactéries apparues entre $0$ et $2$ heures. · **D.** La vitesse de croissance au temps $t = 2$.
+
+<div class="qfoot"><a class="back-btn" href="#/ex-a">← Exercices A</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-T2">annexe — T.2 (séance 10, transfert)</a></span></div>
+
+## Exercice T.3 (séance 10, transfert) <span class="obj">O11 · O13</span> {#ex-e-T3 .smaller .scrollable}
+
+Après une prise orale, la concentration sanguine d'un médicament vaut
+$$C(t) = \frac{4t}{(t^2 + 1)^2},$$
+en mg/L, où $t$ est le temps en heures.
+
+\(a) Calcule l'exposition cumulée $\displaystyle\int_0^3 C(t)\,dt$, en mg·h/L, par un changement de variable, en adaptant les bornes de l'intégrale.
+
+\(b) Déduis-en la concentration moyenne $C_{\mathrm{m}}$ sur les trois premières heures, puis compare-la à $C(1)$. Comment expliques-tu l'écart à partir de l'évolution de la concentration ?
+
+<div class="qfoot"><a class="back-btn" href="#/ex-b">← Exercices B</a><span class="muted">Solution rédigée : <a href="02-annexe.html#/sol-e-T3">annexe — T.3 (séance 10, transfert)</a></span></div>
 
 ## Pour la suite
 

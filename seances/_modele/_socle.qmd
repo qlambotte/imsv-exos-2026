@@ -17,7 +17,7 @@
        - choix 2 …
        :::
        :::
-     exercice.lua ajoute les boutons sur le site (js/qcm.js) et imprime (A)–(D) en PDF. Les coups de pouce
+     exercice.lua ajoute les boutons sur le site (js/qcm.js) et précède chaque choix d'une case à cocher en PDF. Les coups de pouce
      restent sous l'encadré, hors du bloc .qcm.
      Dupliquer le couple ci-dessous pour chaque exercice. -->
 

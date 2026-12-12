@@ -1,7 +1,7 @@
-# Wooclap — Correction de T.1 (QCM)
+# Wooclap — Correction de T.3 (QCM)
 
 Un événement Wooclap, trois questions **QCM à réponse unique**, posées juste après le temps consacré
-au transfert. L'énoncé de T.1 est projeté pendant le vote (slide « Quelles réponses as-tu trouvées ? »).
+au transfert. L'énoncé de T.3 est projeté pendant le vote (slide « Quelles réponses as-tu trouvées ? »).
 Les résultats disent par où commencer la correction.
 
 ---

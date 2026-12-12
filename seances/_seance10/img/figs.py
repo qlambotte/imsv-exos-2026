@@ -3,7 +3,7 @@
 
     python3 figs.py      # écrit les SVG à côté du script
 
-Socle : s2-debit (S.2, débit affine par morceaux) ; s7-taux et s7-candidats (S.7, graphe de f et quatre graphes candidats pour A).
+Socle : s2-debit (S.1, débit affine par morceaux) ; s7-taux et s7-candidats (S.3, graphe de f et quatre graphes candidats pour A).
 Pas de gris (photocopie) : noir et bleu.
 """
 import os
@@ -65,14 +65,14 @@ def save(fig, nom, slides=False):
 
 
 
-# --- S.2 : débit net q(t), affine par morceaux : (0 ; 4), (2 ; 0), (4 ; -2), (6 ; -2) -------------
+# --- S.1 : débit net q(t), affine par morceaux : (0 ; 4), (2 ; 0), (4 ; -2), (6 ; -2) -------------
 fig, ax = plt.subplots(figsize=(6.4, 4.2))
 ax.plot([0, 2, 4, 6], [4, 0, -2, -2], color=BLUE, lw=LW)
 axes(ax, (-0.3, 6.6), (-3.2, 4.8), range(0, 7), range(-3, 5), xlabel="$t$", ylabel="$q(t)$")
 fig.tight_layout()
 save(fig, "s2-debit.svg")
 
-# --- S.7 : f(t) = 2 - t sur [0, 4], puis quatre candidats pour A(x) = 2x - x²/2 -------------------
+# --- S.3 : f(t) = 2 - t sur [0, 4], puis quatre candidats pour A(x) = 2x - x²/2 -------------------
 fig, ax = plt.subplots(figsize=(4.6, 3.6))
 ts = np.linspace(0, 4, 200)
 ax.plot(ts, 2 - ts, color=BLUE, lw=LW)

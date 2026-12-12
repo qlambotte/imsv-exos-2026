@@ -1,7 +1,7 @@
-# Wooclap — Correction de S.5 (QCM)
+# Wooclap — Correction de S.7 (QCM)
 
 Un événement Wooclap, trois questions **QCM à réponse unique**, posées juste après le temps consacré
-au socle. L'énoncé de S.5 est projeté pendant le vote (slide « Quelles réponses as-tu trouvées ? »).
+au socle. L'énoncé de S.7 est projeté pendant le vote (slide « Quelles réponses as-tu trouvées ? »).
 Les résultats disent par où commencer la correction : on insiste sur la sous-question où les votes
 sont les plus partagés.
 

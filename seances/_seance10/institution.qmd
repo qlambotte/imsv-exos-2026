@@ -5,14 +5,14 @@ subtitle: "Séance 10 · ce qu'on retient"
 
 ## Les méthodes qu'on dégage ensemble
 
-À la fin du socle, la confrontation puis la correction de l'exercice S.5 dégagent la méthode pour **choisir et mener un calcul d'intégrale** :
+À la fin du socle, la confrontation puis la correction de l'exercice S.7 dégagent la méthode pour **choisir et mener un calcul d'intégrale** :
 
 - **choisir** : la table, éventuellement après simplification, un changement de variable pour une composée, ou une intégration par parties pour un produit ;
 - **mener** un changement de variable en transformant aussi les bornes, sans mélanger $u$ et $x$ ;
 - **mener** une intégration par parties en choisissant pour $u(x)$ le facteur qui se simplifie en le dérivant ;
 - **vérifier** la primitive obtenue par dérivation.
 
-En fin de séance, la confrontation puis la correction de l'exercice de transfert T.1 dégagent la méthode pour **calculer une valeur moyenne ou une aire entre deux courbes** :
+En fin de séance, la confrontation puis la correction de l'exercice de transfert T.3 dégagent la méthode pour **calculer une valeur moyenne ou une aire entre deux courbes** :
 
 - **calculer** l'intégrale, puis **diviser** par la longueur de l'intervalle pour la valeur moyenne ;
 - **donner** à la valeur moyenne l'unité de la fonction, et à l'intégrale l'unité de la fonction multipliée par celle de la variable ;

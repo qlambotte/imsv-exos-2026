@@ -18,7 +18,7 @@
 --      en gras coloré (« Indice 1 », pas « INDICE 1 »). En HTML, les onglets
 --      (.panel-tabset) sont laissés intacts.
 --  (5) QCM : un exercice entouré de « ::: {.qcm} » devient cochable sur le site (js/qcm.js, chargé
---      automatiquement, boutons ajoutés) ; en PDF, ses choix sont imprimés en liste (A), (B), (C), (D).
+--      automatiquement, boutons ajoutés) ; en PDF, chaque choix est précédé d'une case à cocher.
 
 local SYMBOLE = "✎"
 local counters = {}   -- compteur par préfixe, pour la durée d'un rendu de document
@@ -85,7 +85,7 @@ local function aide_color(label)
 end
 
 -- QCM (structure de js/qcm.js : .qcm > encadré « Exercice » > .qcm-q[data-correct=k] > .qcm-choix > liste) :
---  - en PDF, les choix deviennent une liste (A), (B), (C), (D) ;
+--  - en PDF, chaque choix est précédé d'une case à cocher ;
 --  - sur le site, un bloc .qcm sans boutons reçoit « Valider » / « Recommencer » / score, et la page charge
 --    js/qcm.js (sauf si elle le charge déjà, comme les pages de la récap).
 local ACTIONS = '<div class="qcm-actions"><button type="button" class="qcm-valider">Valider</button>' ..
@@ -99,12 +99,19 @@ end
 
 local function qcm_div(el)
   if has_class(el, "qcm-choix") and quarto.doc.is_format("typst") then
-    for i, b in ipairs(el.content) do
+    -- choix précédés d'une case à cocher : la liste est placée dans un bloc typst où le marqueur est une case
+    local out = pandoc.Blocks({})
+    for _, b in ipairs(el.content) do
       if b.t == "BulletList" then
-        el.content[i] = pandoc.OrderedList(b.content,
-          pandoc.ListAttributes(1, "UpperAlpha", "TwoParens"))
+        out:insert(pandoc.RawBlock("typst",
+          "#[#set list(marker: box(width: 0.75em, height: 0.75em, stroke: 0.6pt, baseline: 0.05em), body-indent: 0.6em)"))
+        out:insert(b)
+        out:insert(pandoc.RawBlock("typst", "]"))
+      else
+        out:insert(b)
       end
     end
+    el.content = out
     return el
   end
   if has_class(el, "qcm") and quarto.doc.is_format("html") then
