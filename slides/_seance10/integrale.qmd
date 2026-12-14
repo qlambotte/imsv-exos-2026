@@ -46,7 +46,7 @@ On corrige ensemble ensuite.
 **Questionnaire sur Wooclap**
 
 ::: wc-lien
-Code : XXXXXXX
+Code : BSXTFTQ
 :::
 ::::
 
@@ -170,7 +170,7 @@ Quinze minutes : environ 8 minutes de correction, puis 7 minutes pour la carte �
 **Vote sur Wooclap**.
 
 ::: wc-lien
-Code : XXXXXXX
+Code : BSMCTQH
 :::
 ::::
 
@@ -331,7 +331,7 @@ Après une prise orale, la concentration sanguine d'un médicament vaut $C(t) = 
 **Vote sur Wooclap**.
 
 ::: wc-lien
-Code : XXXXXXX
+Code : UKHTMMD
 :::
 ::::
 

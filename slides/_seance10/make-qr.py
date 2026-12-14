@@ -14,9 +14,9 @@ from pathlib import Path
 A_COMPLETER = "XXXXXXX"
 
 CODES = {
-    "qr-echauffement": "XXXXXXX",   # wooclap-echauffement.md
-    "qr-socle": "XXXXXXX",          # wooclap-S5.md
-    "qr-transf": "XXXXXXX",         # wooclap-T1.md
+    "qr-echauffement": "BSXTFTQ",   # wooclap-echauffement.md
+    "qr-socle": "BSMCTQH",          # wooclap-S5.md
+    "qr-transf": "UKHTMMD",         # wooclap-T1.md
 }
 OUT = Path(__file__).parent / "img"
 OUT.mkdir(exist_ok=True)
