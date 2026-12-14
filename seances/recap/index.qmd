@@ -20,7 +20,7 @@ Note sur ta feuille chaque erreur et la séance dont elle vient : c'est ta liste
 ## Le parcours de la séance
 
 1. **[Récap S5–S8](series.qmd)** — les exercices de la séance, en QCM à cocher : tu les refais à tête reposée et tu vois tout de suite si ta réponse est juste.
-2. **[Défis](defis.qmd)** — un parcours optionnel, en autonomie : un seul modèle suivi à travers les séances 5 à 8.
+2. **[Défis](defis.qmd)** — un parcours optionnel, en autonomie : un seul modèle suivi à travers les séances 1 à 10.
 
 ## Après la séance
 

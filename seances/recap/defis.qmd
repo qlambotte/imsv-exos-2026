@@ -1,6 +1,6 @@
 ---
 title: "Défis"
-subtitle: "Séance récapitulative · un modèle à travers les séances 5 à 8"
+subtitle: "Séance récapitulative · un modèle à travers les séances 1 à 10"
 filters:
   - ../../exercice.lua
 ---

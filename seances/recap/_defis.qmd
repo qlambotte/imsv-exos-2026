@@ -1,12 +1,12 @@
-<!-- PARCOURS DÉFI DE LA SÉANCE RÉCAPITULATIVE : un seul modèle (iode 131) suivi à travers les séances 5 à 8, en autonomie.
+<!-- PARCOURS DÉFI DE LA SÉANCE RÉCAPITULATIVE : un seul modèle (iode 131) suivi à travers les séances 1 à 10, en autonomie.
      Format des défis (voir seances/seance08/_defis.qmd) : titre « Exercice|Défi|niveau|séance(s) » (numéro D.1, D.2… automatique),
      un onglet « Indice » (une phrase complète), puis « Réponse ». Difficulté croissante : D.1 et D.3 accessibles,
      D.2, D.4 et D.5 corsés (méthode non indiquée, cas général). Faisable SANS calculatrice.
-     Hors notions d'IMSV-9 (variations sur un intervalle, optimisation, approximation) : seulement taux, limite, tangente, dérivée.
+     Ordre des séances : S1 · S2, S3 · S4, puis S5 à S8, puis S9 et S10 (ces deux derniers reprennent la tangente du défi S7 · S8).
      Source de la demi-vie : fiche INRS ED 4300 (note de bas de page). -->
 
 ::: {.callout-note appearance="simple"}
-Ce parcours est **optionnel**. Il suit un seul modèle à travers les séances 5 à 8 : chaque défi reprend les outils d'une séance et les applique à la même situation. Les premiers défis sont accessibles, les derniers demandent un choix de méthode que l'énoncé n'indique pas. Chaque défi propose un seul indice et la réponse finale, sans solution rédigée : c'est à toi de construire le raisonnement et de contrôler ta réponse.
+Ce parcours est **optionnel**. Il suit un seul modèle à travers les séances 1 à 10 : chaque défi reprend les outils d'une séance et les applique à la même situation. Les premiers défis sont accessibles, les derniers demandent un choix de méthode que l'énoncé n'indique pas. Chaque défi propose un seul indice et la réponse finale, sans solution rédigée : c'est à toi de construire le raisonnement et de contrôler ta réponse.
 :::
 
 ## Le modèle
@@ -18,6 +18,52 @@ $$
 où $t$ est le temps écoulé depuis l'administration, en jours.
 
 [^iode131]: INRS, fiche radioprotection « Iode 131 » (ED 4300) : période radioactive de $8{,}02$ jours, arrondie ici à $8$ jours. https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-4300.pdf (consulté le 30 novembre 2026). L'activité administrée est une valeur choisie.
+
+::: {.callout-caution .exo title="Exercice|Défi|1|S1 · S2"}
+(a) L'affirmation « $\forall\, t \in [0,\,+\infty[,\ A(t + 8) = \dfrac{A(t)}{2}$ » est-elle vraie ou fausse ? Justifie par une preuve ou un contre-exemple, puis traduis-la en français dans le contexte.
+(b) Même question pour « $\exists\, t \in [0,\,+\infty[,\ A(t) = 0$ ».
+(c) Écris la contraposée de l'implication « si $t > 32$, alors $A(t) < 50$ ».
+(d) Calcule la valeur exacte de $A(4)$, puis une valeur approchée avec $\sqrt{2} \approx 1{,}41$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice
+
+Pour (a) et (d), utilise les propriétés des puissances : $2^{-(t + 8)/8} = 2^{-t/8} \cdot 2^{-1}$ et $2^{-1/2} = \dfrac{1}{\sqrt{2}}$.
+
+## Réponse
+
+(a) Vraie : pour tout $t \geq 0$, $A(t + 8) = 800 \cdot 2^{-t/8} \cdot 2^{-1} = \dfrac{A(t)}{2}$. En français : quel que soit l'instant, l'activité est divisée par $2$ huit jours plus tard.
+(b) Fausse : pour tout $t$, $2^{-t/8} > 0$, donc $A(t) > 0$. L'activité ne s'annule jamais.
+(c) « Si $A(t) \geq 50$, alors $t \leq 32$. »
+(d) $A(4) = 800 \cdot 2^{-1/2} = \dfrac{800}{\sqrt{2}} = 400\sqrt{2} \approx 564$ MBq.
+
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Défi|1|S3 · S4"}
+On note $P(0\,;\,800)$, $Q(8\,;\,400)$ et $R(16\,;\,200)$ trois points du graphe de $A$.
+
+(a) Écris l'équation de la droite $PQ$. Si l'activité suivait cette droite, à quel instant s'annulerait-elle ? Compare avec $A(16)$.
+(b) Calcule $\overrightarrow{PQ}$ et $\overrightarrow{QR}$. Ces vecteurs sont-ils colinéaires ? Qu'en déduis-tu sur le graphe de $A$ ?
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice
+
+Pour (b), deux vecteurs sont colinéaires si l'un est un multiple de l'autre : compare leurs premières composantes, puis leurs secondes.
+
+## Réponse
+
+(a) La pente vaut $\dfrac{400 - 800}{8 - 0} = -50$ MBq/jour, d'où $y = 800 - 50\,t$. Cette droite s'annule en $t = 16$ jours, alors que $A(16) = 200$ MBq : le modèle linéaire ne convient pas à long terme.
+(b) $\overrightarrow{PQ} = (8,\ -400)$ et $\overrightarrow{QR} = (8,\ -200)$. Les premières composantes sont égales, les secondes non : les vecteurs ne sont pas colinéaires. Les points $P$, $Q$ et $R$ ne sont pas alignés, donc le graphe de $A$ n'est pas une droite.
+
+:::
+:::
 
 ::: {.callout-caution .exo title="Exercice|Défi|1|S5 · S6"}
 (a) Calcule $A(0)$, $A(8)$ et $A(24)$.
@@ -123,6 +169,52 @@ Dans l'équation de la tangente, mets $A(t_0)$ en évidence.
 
 (a) $A'(0) = -100\ln(2) \approx -69$ MBq/jour, donc la tangente a pour équation $y = 800 - 100\ln(2)\,t \approx 800 - 69\,t$. Elle coupe l'axe du temps en $t = \dfrac{8}{\ln(2)} \approx 11{,}6$ jours.
 (b) La tangente a pour équation $y = A(t_0)\left(1 - \dfrac{\ln(2)}{8}(t - t_0)\right)$, qui s'annule pour $t - t_0 = \dfrac{8}{\ln(2)}$. Si l'activité continuait à diminuer au rythme de l'instant $t_0$, elle s'annulerait environ $11{,}6$ jours plus tard, quel que soit $t_0$.
+
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Défi|3|S9"}
+(a) Calcule $A''(t)$ et montre que $A$ est convexe sur $[0,\,+\infty[$.
+(b) Au défi précédent, tu as obtenu la tangente au graphe de $A$ au point d'abscisse $0$. Sans calcul, l'approximation affine $L_{A,0}(1)$ est-elle une surestimation ou une sous-estimation de $A(1)$ ?
+(c) Montre que l'erreur absolue de cette approximation est inférieure à $4$ MBq. Utilise $\ln(2) < 0{,}7$.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice
+
+Pour (c), cherche le maximum de $|A''(t)|$ sur $[0,\,1]$ : $A''$ a le même sens de variation que $A$.
+
+## Réponse
+
+(a) $A''(t) = \left(\dfrac{\ln(2)}{8}\right)^{2} \cdot A(t) > 0$ pour tout $t$ : $A$ est convexe sur $[0,\,+\infty[$.
+(b) Comme $A$ est convexe, son graphe est au-dessus de ses tangentes : $L_{A,0}(1) = 800 - 100\ln(2)$ est une sous-estimation de $A(1)$.
+(c) $A''$ est décroissante, donc $|A''(t)| \leq A''(0) = 12{,}5 \cdot \bigl(\ln(2)\bigr)^{2} < 12{,}5 \cdot 0{,}49 = 6{,}125$ sur $[0,\,1]$. L'erreur est au plus $\dfrac{6{,}125}{2} \cdot 1^{2} \approx 3{,}06$ MBq, donc inférieure à $4$ MBq.
+
+:::
+:::
+
+::: {.callout-caution .exo title="Exercice|Défi|2|S10"}
+On donne $\ln(2) \approx 0{,}69$.
+
+(a) Calcule la valeur exacte de l'activité cumulée $\displaystyle\int_0^8 A(t)\,dt$, puis une valeur approchée. Quelle est son unité ?
+(b) Déduis-en la valeur moyenne de l'activité sur les huit premiers jours.
+(c) Estime la même intégrale par un seul trapèze, de $t = 0$ à $t = 8$. Est-ce une surestimation ou une sous-estimation ? Justifie à l'aide du défi précédent.
+:::
+
+::: {.aides}
+::: {.panel-tabset}
+
+## Indice
+
+Écris $2^{-t/8} = e^{-\frac{\ln(2)}{8}t}$, puis cherche une primitive avec le facteur de compensation.
+
+## Réponse
+
+(a) Une primitive de $A$ est $-\dfrac{6400}{\ln(2)} \cdot 2^{-t/8}$, donc $\displaystyle\int_0^8 A(t)\,dt = \dfrac{6400}{\ln(2)}\left(1 - \dfrac{1}{2}\right) = \dfrac{3200}{\ln(2)} \approx 4600$ MBq·jour.
+(b) La valeur moyenne vaut $\dfrac{1}{8} \cdot \dfrac{3200}{\ln(2)} = \dfrac{400}{\ln(2)} \approx 580$ MBq.
+(c) Le trapèze donne $8 \cdot \dfrac{800 + 400}{2} = 4800$ MBq·jour. Comme $A$ est convexe, le segment qui joint $(0\,;\,800)$ et $(8\,;\,400)$ est au-dessus du graphe : c'est une surestimation.
 
 :::
 :::
