@@ -4,6 +4,7 @@
     python3 figs.py      # écrit les SVG à côté du script
 
 Socle : s2-debit (S.1, débit affine par morceaux) ; s7-taux et s7-candidats (S.3, graphe de f et quatre graphes candidats pour A).
+Deck : q1-aire-signee et q5-aire-entre-courbes (corrections des questions Q1 et Q5 de l'échauffement), copiée aussi dans slides/seance10/img.
 Pas de gris (photocopie) : noir et bleu.
 """
 import os
@@ -93,5 +94,43 @@ for ax, (lab, g) in zip(axs.flat, cands):
     ax.set_title(lab, fontsize=15, color=BLUE)
 fig.tight_layout()
 save(fig, "s7-candidats.svg")
+
+# --- Deck, correction de l'échauffement Q1 : aire signée de 2 - x sur [0, 4] -----------------------
+fig, ax = plt.subplots(figsize=(6.4, 4.2))
+xs = np.linspace(0, 4, 200)
+ax.fill_between([0, 2], [2, 0], 0, facecolor="none", edgecolor=BLUE, hatch="///", lw=0)
+ax.fill_between([2, 4], [0, -2], 0, facecolor="none", edgecolor=ORANGE, hatch="\\\\\\", lw=0)
+ax.plot(xs, 2 - xs, color=BLACK, lw=LW)
+ax.text(0.65, 0.55, "$+2$", fontsize=18, color=BLUE, ha="center", va="center",
+        bbox=dict(facecolor="white", edgecolor="none", pad=1))
+ax.text(3.35, -0.55, "$-2$", fontsize=18, color=ORANGE, ha="center", va="center",
+        bbox=dict(facecolor="white", edgecolor="none", pad=1))
+ax.annotate("$y = 2 - x$", xy=(0.4, 1.6), xytext=(1.2, 2.2), fontsize=15,
+            arrowprops=dict(arrowstyle="-", color=BLACK, lw=0.8))
+axes(ax, (-0.3, 4.6), (-2.6, 2.8), range(0, 5), range(-2, 3))
+fig.tight_layout()
+save(fig, "q1-aire-signee.svg", slides=True)
+
+# --- Deck, correction de l'échauffement Q5 : aire entre y = 2x et y = x² sur [0, 3] ----------------
+fig, ax = plt.subplots(figsize=(6.4, 4.2))
+x1, x2 = np.linspace(0, 2, 200), np.linspace(2, 3, 100)
+ax.fill_between(x1, 2 * x1, x1 ** 2, facecolor="none", edgecolor=BLUE, hatch="///", lw=0)
+ax.fill_between(x2, x2 ** 2, 2 * x2, facecolor="none", edgecolor=ORANGE, hatch="\\\\\\", lw=0)
+xs = np.linspace(0, 3.2, 200)
+ax.plot(xs, 2 * xs, color=BLACK, lw=LW)
+ax.plot(xs, xs ** 2, color=BLACK, lw=LW, ls=(0, (5, 3)))
+ax.plot([3, 3], [0, 9], color=BLACK, lw=0.8, ls=(0, (2, 2)))
+plein(ax, 2, 4)
+ax.annotate(r"$\frac{4}{3}$", xy=(1.0, 1.5), xytext=(1.55, 0.7), fontsize=20, color=BLUE, va="center",
+            arrowprops=dict(arrowstyle="-", color=BLUE, lw=0.8))
+ax.annotate(r"$\frac{4}{3}$", xy=(2.75, 6.6), xytext=(3.3, 5.2), fontsize=20, color=ORANGE, va="center",
+            arrowprops=dict(arrowstyle="-", color=ORANGE, lw=0.8))
+ax.annotate("$y = 2x$", xy=(1.5, 3), xytext=(0.35, 5.2), fontsize=15,
+            arrowprops=dict(arrowstyle="-", color=BLACK, lw=0.8))
+ax.annotate("$y = x^{2}$", xy=(2.9, 8.41), xytext=(1.85, 8.6), fontsize=15,
+            arrowprops=dict(arrowstyle="-", color=BLACK, lw=0.8))
+axes(ax, (-0.3, 3.9), (-0.6, 10.2), range(0, 4), range(0, 11, 2))
+fig.tight_layout()
+save(fig, "q5-aire-entre-courbes.svg", slides=True)
 
 print("figures écrites dans", OUT)

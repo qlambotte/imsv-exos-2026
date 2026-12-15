@@ -83,9 +83,16 @@ Questionnaire en autonomie sur Wooclap, sept minutes au minuteur, puis correctio
 
 ## Q1 · Aire signée [[O3]{.obj}]{style="float:right"}
 
+:::: columns
+::: {.column width="55%"}
+![](img/q1-aire-signee.svg){width="100%"}
+:::
+::: {.column width="45%"}
 ::: aretenir
 Un triangle au-dessus de l'axe sur $[0,\,2]$, d'aire $2$, et un triangle sous l'axe sur $[2,\,4]$, d'aire $2$ : l'aire signée vaut $2 - 2 = 0$.
 :::
+:::
+::::
 
 ::: notes
 Erreurs classiques : $4$ (aires additionnées sans signe), $2$ ou $-2$ (un seul triangle). Variante de S.1.
@@ -123,9 +130,16 @@ Erreurs classiques : « $A$ croissante » (sens de variation de $f$ lu à la pla
 
 ## Q5 · Aire entre deux courbes qui se croisent [[O14]{.obj}]{style="float:right"}
 
+:::: columns
+::: {.column width="55%"}
+![](img/q5-aire-entre-courbes.svg){width="100%"}
+:::
+::: {.column width="45%"}
 ::: aretenir
 Les courbes se croisent en $0$ et en $2$ : $\displaystyle\int_0^2 (2x - x^{2})\,dx + \int_2^3 (x^{2} - 2x)\,dx = \dfrac{4}{3} + \dfrac{4}{3} = \dfrac{8}{3}$. Sans changer l'ordre au croisement, on obtient le bilan signé, $0$.
 :::
+:::
+::::
 
 ::: notes
 Erreurs classiques : $0$ (ordre non changé), $\dfrac{4}{3}$ (seulement $[0,\,2]$), $9$ (aire sous la droite seule). Variante de S.4 (b) et de T.1 (d).
