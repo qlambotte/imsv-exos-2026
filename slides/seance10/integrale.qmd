@@ -482,3 +482,12 @@ Oublier de diviser par $b - a$, ou donner à la valeur moyenne l'unité de l'int
 ::: footer-note
 Cette fiche rejoint ta **boîte à outils** sur le site.
 :::
+
+## Cadeaux de fin de quadri
+
+Deux récaps en QCM t'attendent sur le site, pour t'entraîner pendant le blocus :
+
+- [**Récap S9–S10**](../../seances/recap/s9-s10.html) : les séances 9 et 10, en QCM.
+- [**Récap globale**](../../seances/recap/globale.html) : des questions mélangées sur toutes les séances, en QCM.
+
+Pour chaque question, coche une réponse, sans calculatrice, puis valide : tu vois tout de suite si ta réponse est juste.
