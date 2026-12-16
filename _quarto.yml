@@ -91,8 +91,8 @@ book:
       chapters:
         - seances/recap/series.qmd
         - seances/recap/s1-s4.qmd
-        #OFFR910# - seances/recap/s9-s10.qmd
-        #OFFRG# - seances/recap/globale.qmd
+        - seances/recap/s9-s10.qmd
+        - seances/recap/globale.qmd
         - seances/recap/defis.qmd
     - part: seances/methode.qmd
       chapters:
