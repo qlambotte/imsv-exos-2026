@@ -22,6 +22,7 @@
 #   ./deploy.sh slides 5           slides de la séance 5 seulement
 #   ./deploy.sh seance 5 tout      fichiers ET slides de la séance 5
 #   ./deploy.sh seance 4 5         plusieurs séances (« slides 4 5 », « seance 4 5 tout » : idem)
+#   ./deploy.sh outils             outils du prof seulement (outils/*.qmd -> /prof/outils/) ; combinable
 #   --force                        tout reconstruire, cache ignoré en lecture (en cas de doute)
 # Une publication ciblée ne touche, sur gh-pages, que les fichiers de la/des séance(s) demandée(s) ;
 # menu, accueil et recherche ne sont mis à jour que par « ./deploy.sh tout ».
@@ -34,12 +35,13 @@ die_usage(){ echo "✗ $1" >&2; echo "  (voir ./deploy.sh --help)" >&2; exit 2; 
 norm(){ printf '%02d' "$((10#$1))"; }
 
 # Grammaire : [seance|slides] N… [tout]   ou   tout   ou   (rien)
-KIND=""; ALL=0; NUMS=()
+KIND=""; ALL=0; NUMS=(); OUTILS=0
 for a in "$@"; do
   case "$a" in
     --force) export IMSV_FORCE=1 ;;
     -h|--help) usage; exit 0 ;;
     tout|tous|all) ALL=1 ;;
+    outils|outil) OUTILS=1 ;;
     seance|séance|seances|séances|s)
       [ -z "$KIND" ] || [ "$KIND" = seance ] || die_usage "« seance » et « slides » ne se combinent pas : utilise « seance N tout »."
       KIND=seance ;;
@@ -67,7 +69,7 @@ done
 FULL=0; FILES_N=(); SLIDES_N=()
 if [ "${#NUMS[@]}" -eq 0 ]; then
   [ -z "$KIND" ] || die_usage "numéro de séance manquant : ./deploy.sh $KIND N"
-  FULL=1
+  [ "$OUTILS" = 1 ] && [ "$ALL" = 0 ] || FULL=1   # « ./deploy.sh outils » seul : pas de déploiement complet
 else
   mapfile -t NUMS < <(printf '%s\n' "${NUMS[@]}" | sort -u)
   for n in "${NUMS[@]}"; do
@@ -75,8 +77,8 @@ else
     if [ "$KIND" = slides ] || [ "$ALL" = 1 ]; then SLIDES_N+=("$n"); fi
   done
 fi
-DO_SITE=0; DO_SLIDES=0
-if [ "$FULL" = 1 ]; then DO_SITE=1; DO_SLIDES=1; fi
+DO_SITE=0; DO_SLIDES=0; DO_OUTILS="$OUTILS"
+if [ "$FULL" = 1 ]; then DO_SITE=1; DO_SLIDES=1; DO_OUTILS=1; fi
 if [ "${#FILES_N[@]}" -gt 0 ]; then DO_SITE=1; fi
 if [ "${#SLIDES_N[@]}" -gt 0 ]; then DO_SLIDES=1; fi
 export IMSV_CACHE="${IMSV_CACHE:-$ROOT/.deploy-cache}"   # le MÊME cache pour tous les worktrees
@@ -186,6 +188,16 @@ if [ "$DO_SLIDES" = 1 ]; then
   build_slides prof    "$STAGE/prof/slides"
 fi
 
+# outils/ : outils du prof (diapos d'examen…), projet Quarto indépendant comme slides/ ->
+# /prof/outils/<nom>.html + index généré. Vue prof seulement, non référencé ailleurs.
+if [ "$DO_OUTILS" = 1 ] && git cat-file -e HEAD:outils 2>/dev/null; then
+  wt="$(mktemp -d)"; WTS+=("$wt")
+  echo "→ outils (prof)"
+  git worktree add --detach "$wt" HEAD >/dev/null
+  ( cd "$wt" && python3 incremental.py outils --dest "$STAGE/prof/outils" )
+  git worktree remove --force "$wt"
+fi
+
 # Publication ciblée : sur gh-pages, on remplace uniquement les fichiers de la séance (supprimés
 # s'ils n'existent plus dans le stage : gh-pages reste le reflet du stage pour ces chemins).
 sync_path(){   # $1 = chemin relatif (stage -> gh-pages)
@@ -230,6 +242,7 @@ else
   if [ "${#SLIDES_N[@]}" -gt 0 ]; then
     for b in "" "prof/"; do sync_path "${b}slides/index.html"; done
   fi
+  if [ "$DO_OUTILS" = 1 ]; then sync_path "prof/outils"; PARTS+=("outils"); fi
   MSG="Deploy ciblé : $(IFS=', '; echo "${PARTS[*]}")"
 fi
 touch "$WGH/.nojekyll"
@@ -246,7 +259,9 @@ if [ "$FULL" = 1 ]; then
   echo "   étudiants : $BASE_URL/"
   echo "   prof      : $BASE_URL/prof/"
   [ -d "$ROOT/slides" ] && echo "   slides    : $BASE_URL/slides   (prof : $BASE_URL/prof/slides)"
+  [ -d "$ROOT/outils" ] && echo "   outils    : $BASE_URL/prof/outils/"
 else
+  [ "$DO_OUTILS" = 1 ] && echo "   outils    : $BASE_URL/prof/outils/"
   for n in ${FILES_N[@]+"${FILES_N[@]}"}; do
     echo "   séance $n : $BASE_URL/seances/seance$n/   (prof : $BASE_URL/prof/seances/seance$n/)"
   done

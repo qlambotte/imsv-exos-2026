@@ -1,0 +1,334 @@
+---
+pagetitle: "Examen — consignes"
+lang: fr
+format:
+  revealjs:
+    theme: [default, examen.scss]
+    width: 1280
+    height: 800
+    margin: 0.04
+    center: false
+    transition: none
+    background-transition: none
+    slide-number: false
+    controls: true
+    progress: false
+    hash: true
+    history: false
+    embed-resources: true
+    menu: false
+    include-before-body: _examen-sprite.html
+---
+
+## Avant de commencer
+
+::: {.cards}
+
+::: {.row}
+
+::: {.card .ko}
+<svg class="ico" viewBox="0 0 100 100"><use href="#i-calc"/><use href="#i-ban"/></svg>
+<div class="lbl">Pas de calculatrice</div>
+:::
+
+::: {.card .ko}
+<svg class="ico" viewBox="0 0 100 100"><use href="#i-phone"/><use href="#i-ban"/></svg>
+<div class="lbl">Appareils dans le sac</div>
+:::
+
+::: {.card .ko}
+<svg class="ico" viewBox="0 0 100 100"><use href="#i-food"/><use href="#i-ban"/></svg>
+<div class="lbl">Pas de nourriture</div>
+:::
+
+:::
+
+::: {.row}
+
+::: {.card .ok}
+<svg class="badge"><use href="#i-check"/></svg>
+<svg class="ico" viewBox="0 0 100 100"><use href="#i-pen"/></svg>
+<div class="lbl">Bic bleu/noir + Tipp-Ex</div>
+:::
+
+::: {.card .ok}
+<svg class="badge"><use href="#i-check"/></svg>
+<svg class="ico" viewBox="0 0 100 100"><use href="#i-id"/></svg>
+<div class="lbl">Carte d'étudiant ou d'identité</div>
+:::
+
+::: {.card .ok}
+<svg class="badge"><use href="#i-check"/></svg>
+<div class="duo">
+<svg class="ico" viewBox="0 0 100 100"><use href="#i-bottle"/></svg>
+<svg class="ico" viewBox="0 0 100 100"><use href="#i-cup"/><use href="#i-ban"/></svg>
+</div>
+<div class="lbl">Eau uniquement</div>
+:::
+
+::: {.card .ok}
+<svg class="badge"><use href="#i-check"/></svg>
+<svg class="ico" viewBox="0 0 100 100"><use href="#i-hourglass"/></svg>
+<div class="lbl">Attendez le signal</div>
+:::
+
+:::
+
+:::
+
+::: notes
+- Prenez du matériel pour écrire : un bic bleu ou noir est conseillé, ainsi que du Tipp-Ex.
+- Prenez votre carte d'étudiant ou d'identité.
+- Pas de calculatrice.
+- Tout appareil électronique doit être dans le sac et éteint.
+- De l'eau est autorisée ; toute autre boisson est interdite.
+- Pas de nourriture.
+- Attendez le signal avant de commencer.
+:::
+
+## Fraude
+
+<div class="fraude">
+<div class="fr-box">
+<div class="fr-t">Suspicion de fraude</div>
+<div class="fr-txt">Un PV est dressé et transmis au Doyen, qui jugera des conséquences. <b>L'examen n'est pas interrompu.</b></div>
+</div>
+<div class="fr-box ko">
+<svg class="ico" viewBox="0 0 100 100"><use href="#i-phone"/><use href="#i-ban"/></svg>
+<div>
+<div class="fr-t">Exception : appareil connecté ou connectable</div>
+<div class="fr-txt">L'utilisation ou le port d'un tel appareil, <b>même éteint</b>, entraîne l'arrêt immédiat de l'épreuve et une note de <b>0/20</b>.</div>
+</div>
+</div>
+</div>
+
+::: notes
+Modification du règlement. En cas de suspicion de fraude, un PV est dressé et transmis au Doyen, qui jugera des conséquences ; l'examen n'est pas interrompu. Exception : l'utilisation ou le port d'un appareil connecté ou connectable (même éteint) entraîne l'arrêt immédiat de l'épreuve et une note de 0/20.
+:::
+
+---
+
+```{=html}
+<svg class="sheet" viewBox="0 0 1126 336">
+  <g font-family="Roboto, Helvetica, Arial, sans-serif">
+    <g font-family="Latin Modern Roman, CMU Serif, Georgia, Times New Roman, serif">
+        <rect x="14" y="22" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="41" y="40" font-size="19" fill="#24313d">0</text>
+        <rect x="14" y="52" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="41" y="70" font-size="19" fill="#24313d">1</text>
+        <rect x="14" y="82" width="22" height="22" rx="2" fill="#000" stroke="#000" stroke-width="2"/><text x="41" y="100" font-size="19" fill="#24313d">2</text>
+        <rect x="14" y="112" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="41" y="130" font-size="19" fill="#24313d">3</text>
+        <rect x="14" y="142" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="41" y="160" font-size="19" fill="#24313d">4</text>
+        <rect x="14" y="172" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="41" y="190" font-size="19" fill="#24313d">5</text>
+        <rect x="14" y="202" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="41" y="220" font-size="19" fill="#24313d">6</text>
+        <rect x="14" y="232" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="41" y="250" font-size="19" fill="#24313d">7</text>
+        <rect x="14" y="262" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="41" y="280" font-size="19" fill="#24313d">8</text>
+        <rect x="14" y="292" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="41" y="310" font-size="19" fill="#24313d">9</text>
+        <rect x="72" y="22" width="22" height="22" rx="2" fill="#000" stroke="#000" stroke-width="2"/><text x="99" y="40" font-size="19" fill="#24313d">0</text>
+        <rect x="72" y="52" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="99" y="70" font-size="19" fill="#24313d">1</text>
+        <rect x="72" y="82" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="99" y="100" font-size="19" fill="#24313d">2</text>
+        <rect x="72" y="112" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="99" y="130" font-size="19" fill="#24313d">3</text>
+        <rect x="72" y="142" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="99" y="160" font-size="19" fill="#24313d">4</text>
+        <rect x="72" y="172" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="99" y="190" font-size="19" fill="#24313d">5</text>
+        <rect x="72" y="202" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="99" y="220" font-size="19" fill="#24313d">6</text>
+        <rect x="72" y="232" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="99" y="250" font-size="19" fill="#24313d">7</text>
+        <rect x="72" y="262" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="99" y="280" font-size="19" fill="#24313d">8</text>
+        <rect x="72" y="292" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="99" y="310" font-size="19" fill="#24313d">9</text>
+        <rect x="130" y="22" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="157" y="40" font-size="19" fill="#24313d">0</text>
+        <rect x="130" y="52" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="157" y="70" font-size="19" fill="#24313d">1</text>
+        <rect x="130" y="82" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="157" y="100" font-size="19" fill="#24313d">2</text>
+        <rect x="130" y="112" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="157" y="130" font-size="19" fill="#24313d">3</text>
+        <rect x="130" y="142" width="22" height="22" rx="2" fill="#000" stroke="#000" stroke-width="2"/><text x="157" y="160" font-size="19" fill="#24313d">4</text>
+        <rect x="130" y="172" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="157" y="190" font-size="19" fill="#24313d">5</text>
+        <rect x="130" y="202" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="157" y="220" font-size="19" fill="#24313d">6</text>
+        <rect x="130" y="232" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="157" y="250" font-size="19" fill="#24313d">7</text>
+        <rect x="130" y="262" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="157" y="280" font-size="19" fill="#24313d">8</text>
+        <rect x="130" y="292" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="157" y="310" font-size="19" fill="#24313d">9</text>
+        <rect x="188" y="22" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="215" y="40" font-size="19" fill="#24313d">0</text>
+        <rect x="188" y="52" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="215" y="70" font-size="19" fill="#24313d">1</text>
+        <rect x="188" y="82" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="215" y="100" font-size="19" fill="#24313d">2</text>
+        <rect x="188" y="112" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="215" y="130" font-size="19" fill="#24313d">3</text>
+        <rect x="188" y="142" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="215" y="160" font-size="19" fill="#24313d">4</text>
+        <rect x="188" y="172" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="215" y="190" font-size="19" fill="#24313d">5</text>
+        <rect x="188" y="202" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="215" y="220" font-size="19" fill="#24313d">6</text>
+        <rect x="188" y="232" width="22" height="22" rx="2" fill="#000" stroke="#000" stroke-width="2"/><text x="215" y="250" font-size="19" fill="#24313d">7</text>
+        <rect x="188" y="262" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="215" y="280" font-size="19" fill="#24313d">8</text>
+        <rect x="188" y="292" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="215" y="310" font-size="19" fill="#24313d">9</text>
+        <rect x="246" y="22" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="273" y="40" font-size="19" fill="#24313d">0</text>
+        <rect x="246" y="52" width="22" height="22" rx="2" fill="#000" stroke="#000" stroke-width="2"/><text x="273" y="70" font-size="19" fill="#24313d">1</text>
+        <rect x="246" y="82" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="273" y="100" font-size="19" fill="#24313d">2</text>
+        <rect x="246" y="112" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="273" y="130" font-size="19" fill="#24313d">3</text>
+        <rect x="246" y="142" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="273" y="160" font-size="19" fill="#24313d">4</text>
+        <rect x="246" y="172" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="273" y="190" font-size="19" fill="#24313d">5</text>
+        <rect x="246" y="202" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="273" y="220" font-size="19" fill="#24313d">6</text>
+        <rect x="246" y="232" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="273" y="250" font-size="19" fill="#24313d">7</text>
+        <rect x="246" y="262" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="273" y="280" font-size="19" fill="#24313d">8</text>
+        <rect x="246" y="292" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="273" y="310" font-size="19" fill="#24313d">9</text>
+        <rect x="304" y="22" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="331" y="40" font-size="19" fill="#24313d">0</text>
+        <rect x="304" y="52" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="331" y="70" font-size="19" fill="#24313d">1</text>
+        <rect x="304" y="82" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="331" y="100" font-size="19" fill="#24313d">2</text>
+        <rect x="304" y="112" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="331" y="130" font-size="19" fill="#24313d">3</text>
+        <rect x="304" y="142" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="331" y="160" font-size="19" fill="#24313d">4</text>
+        <rect x="304" y="172" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="331" y="190" font-size="19" fill="#24313d">5</text>
+        <rect x="304" y="202" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="331" y="220" font-size="19" fill="#24313d">6</text>
+        <rect x="304" y="232" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="331" y="250" font-size="19" fill="#24313d">7</text>
+        <rect x="304" y="262" width="22" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="2"/><text x="331" y="280" font-size="19" fill="#24313d">8</text>
+        <rect x="304" y="292" width="22" height="22" rx="2" fill="#000" stroke="#000" stroke-width="2"/><text x="331" y="310" font-size="19" fill="#24313d">9</text>
+    </g>
+    <!-- 2 : matricule codé -->
+    <circle cx="398" cy="52" r="26" fill="#1f5fbf"/><text x="398" y="62" font-size="30" font-weight="700" fill="#fff" text-anchor="middle" font-family="Roboto Slab, serif">2</text>
+    <text x="440" y="48" font-size="31" font-weight="700" fill="#14304a">Matricule codé :</text>
+    <text x="440" y="86" font-size="31" font-weight="700" fill="#14304a">1 chiffre noirci</text>
+    <text x="440" y="124" font-size="31" font-weight="700" fill="#14304a">par colonne</text>
+    <path d="M430 160 h-70 m14 -14 l-14 14 l14 14" fill="none" stroke="#14304a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- 1 : cases à remplir -->
+    <circle cx="718" cy="26" r="26" fill="#1f5fbf"/><text x="718" y="36" font-size="30" font-weight="700" fill="#fff" text-anchor="middle" font-family="Roboto Slab, serif">1</text>
+    <text x="758" y="36" font-size="31" font-weight="700" fill="#14304a">Nom, prénom, section</text>
+    <g fill="none" stroke="#14304a" stroke-width="2.5">
+      <rect x="690" y="66" width="426" height="108" rx="3"/>
+      <rect x="690" y="184" width="426" height="52" rx="3"/>
+      <rect x="690" y="246" width="426" height="82" rx="3"/>
+    </g>
+    <g fill="#24313d" font-size="20">
+      <text x="702" y="90">Nom et prénom en MAJUSCULES :</text>
+      <text x="702" y="208">Matricule :</text>
+      <text x="702" y="270">Entourez votre section :</text>
+    </g>
+    <g stroke="#24313d" stroke-width="2" stroke-dasharray="2 5"><line x1="702" y1="128" x2="1104" y2="128"/><line x1="702" y1="160" x2="1104" y2="160"/></g>
+    <g font-family="Roboto Slab, serif" font-style="italic" font-weight="600" font-size="30" fill="#1f5fbf">
+      <text x="716" y="124">DUPONT</text><text x="716" y="156">MARIE</text><text x="816" y="228">204719</text>
+    </g>
+    <g font-size="24" fill="#24313d" font-variant="small-caps"><text x="740" y="312">Bio</text><text x="860" y="312">Biomed</text><text x="1000" y="312">Pharma</text></g>
+    <ellipse cx="1036" cy="304" rx="52" ry="22" fill="none" stroke="#1f5fbf" stroke-width="4"/>
+  </g>
+</svg>
+
+<div class="amc second">
+  <div class="panel">
+    <div class="t"><span class="step">3</span> Noircir complètement <small>(encre bleue ou noire)</small></div>
+    <div class="fig"><svg viewBox="0 0 620 150"><use href="#g-cochage"/></svg></div>
+  </div>
+  <div class="panel">
+    <div class="t"><span class="step">4</span> Erreur ? Tipp-Ex</div>
+    <div class="fig"><svg viewBox="0 0 620 160"><use href="#g-tippex"/></svg></div>
+  </div>
+</div>
+```
+
+::: notes
+Le visuel reprend la feuille de réponses réelle (grille.pdf). 1. Nom et prénom en majuscules, matricule écrit, section entourée. 2. Matricule : coder le n-ème chiffre dans la n-ème colonne. 3. Pour répondre : colorier complètement la case à l'encre bleue ou noire (pas de coche, croix, case à moitié remplie ni rature). Une seule réponse correcte ; plusieurs propositions cochées = zéro à la question. 4. En cas d'erreur : Tipp-Ex pour effacer la case complètement, puis ne pas la redessiner ; noircir la bonne case. Les réponses données sur les feuilles précédentes ne sont pas prises en compte.
+:::
+
+---
+
+```{=html}
+<div id="cdbox" class="cd-box s">
+  <div class="sent">
+    Il est <b id="clock">--h--</b>
+    <span id="restwrap">et il reste <span id="setwrap"><button id="minus" class="adj" type="button" aria-label="Diminuer la durée" title="−5 min">−</button><input id="cdin" class="cdin" type="text" inputmode="numeric" maxlength="3" value="120" aria-label="Durée en minutes" title="Taper la durée en minutes"><b> min</b><button id="plus" class="adj" type="button" aria-label="Augmenter la durée" title="+5 min">+</button></span><b id="cd" hidden>120 min</b></span><span id="donewrap" hidden>: <b>temps écoulé&nbsp;!</b></span>
+  </div>
+  <div id="endinfo" class="endinfo2">Fin à <b id="endtime">--h--</b></div>
+  <button id="cdbtn" class="play" type="button" aria-label="Démarrer" title="Démarrer / arrêter">
+    <svg class="pl" viewBox="0 0 40 40"><path d="M13 8 L32 20 L13 32 Z" fill="#fff"/></svg>
+    <svg class="st" viewBox="0 0 40 40"><rect x="11" y="11" width="18" height="18" rx="2" fill="#c0281c"/></svg>
+  </button>
+</div>
+
+<div class="panel wide">
+  <div class="t">Noircir complètement</div>
+  <div class="fig"><svg viewBox="0 12 620 128"><use href="#g-cochage"/></svg></div>
+</div>
+
+<div class="instr">
+  <svg class="ico" viewBox="0 0 100 100"><use href="#i-hand"/></svg>
+  <div class="txt">Levez la main pour <b>remettre votre copie</b> ou <b>demander une nouvelle feuille de réponses</b> <span class="warn">(attention&nbsp;! 2 par personne)</span></div>
+</div>
+<div class="instr small">
+  <svg class="ico" viewBox="0 0 100 100"><use href="#i-chair"/></svg>
+  <div class="txt">Ne bougez pas de votre place sans autorisation.</div>
+</div>
+
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var STEP = 5, KEY = 'examen-fin', KEYD = 'examen-duree';
+  var MIN = parseFloat(q.get('min')) || 120;          // durée initiale ; ?min=2 pour tester avec une durée courte
+  var DUR, LOW;
+  function setMin(m) { MIN = m; DUR = MIN * 60000; LOW = Math.min(10, MIN / 2) * 60000; }
+  setMin(MIN);
+  var $ = function (i) { return document.getElementById(i); };
+  var clock = $('clock'), cd = $('cd'), box = $('cdbox'), btn = $('cdbtn'), info = $('endinfo'), et = $('endtime'),
+      rest = $('restwrap'), done = $('donewrap'), minus = $('minus'), plus = $('plus'), inp = $('cdin'), setw = $('setwrap');
+  var end = null;                                       // instant de fin (ms) ; null = arrêté
+  var p2 = function (n) { return (n < 10 ? '0' : '') + n; };
+  var hm = function (d) { return d.getHours() + 'h' + p2(d.getMinutes()); };
+  var fmt = function (ms) {                             // arrondi vers le haut ; secondes sous 10 min
+    var s = Math.ceil(ms / 1000);
+    return s > 600 ? Math.ceil(s / 60) + ' min' : Math.floor(s / 60) + ' min ' + p2(s % 60) + ' s';
+  };
+  function store(v) {
+    try { if (v) localStorage.setItem(KEY, String(v)); else localStorage.removeItem(KEY); localStorage.setItem(KEYD, String(MIN)); } catch (e) {}
+  }
+  function setBtn(run) {
+    btn.className = 'play' + (run ? ' run' : '');
+    btn.setAttribute('aria-label', run ? 'Arrêter et réinitialiser' : 'Démarrer');
+    setw.hidden = run; cd.hidden = !run;               // durée réglable seulement avant le départ
+    minus.disabled = MIN <= 1;
+  }
+  function render() {
+    var now = Date.now();
+    clock.textContent = hm(new Date(now));
+    if (end === null) {
+      if (document.activeElement !== inp) inp.value = MIN;   // ne pas écraser la saisie en cours
+      rest.hidden = false; done.hidden = true; box.className = 'cd-box s';
+      setBtn(false); info.className = 'endinfo2'; return;
+    }
+    var left = Math.max(0, end - now);                  // toujours calculé depuis Date.now()
+    et.textContent = hm(new Date(end)); info.className = 'endinfo2 on'; setBtn(true);
+    if (left <= 0) { rest.hidden = true; done.hidden = false; box.className = 'cd-box s done'; }
+    else { cd.textContent = fmt(left); rest.hidden = false; done.hidden = true; box.className = 'cd-box s' + (left <= LOW ? ' low' : ''); }
+  }
+  function adjust(d) { return function () { if (end === null) { setMin(Math.max(1, MIN + d)); store(null); } this.blur(); render(); }; }
+  inp.addEventListener('keydown', function (e) {       // la frappe ne doit pas piloter reveal
+    e.stopPropagation();
+    if (e.key === 'Enter' || e.key === 'Escape') inp.blur();
+  });
+  inp.addEventListener('change', function () {        // validé par Entrée ou en quittant le champ
+    var m = parseInt(inp.value, 10);
+    if (m > 0 && end === null) { setMin(Math.min(m, 600)); store(null); }
+    render();
+  });
+  inp.addEventListener('focus', function () { inp.select(); });
+  minus.addEventListener('click', adjust(-STEP));
+  plus.addEventListener('click', adjust(STEP));
+  btn.addEventListener('click', function () {
+    if (end === null) { end = Date.now() + DUR; store(end); } else { end = null; store(null); }
+    btn.blur();                                         // évite qu'Espace/Entrée (navigation reveal) rebascule le chrono
+    render();
+  });
+  // Reprise : l'heure de fin est absolue (localStorage), donc juste après fermeture, plantage ou arrêt du PC.
+  var STALE = 3 * 3600000;                              // fin dépassée de plus de 3 h : chrono d'un examen précédent
+  function load() {
+    try {
+      var st = parseInt(localStorage.getItem(KEY), 10), sd = parseFloat(localStorage.getItem(KEYD));
+      if (sd > 0 && !q.get('min')) setMin(sd);
+      if (st && Date.now() - st > STALE) { localStorage.removeItem(KEY); st = 0; }
+      end = st || null;
+    } catch (e) {}
+  }
+  load();
+  window.addEventListener('storage', function (e) {     // autre fenêtre (vue présentateur, 2e onglet) : synchronisation
+    if (e.key === KEY || e.key === KEYD) { load(); render(); }
+  });
+  window.addEventListener('load', function () {       // chrono en cours : rouvrir directement sur cette diapo
+    if (end === null || !window.Reveal) return;         // (au chargement : reveal.js est chargé en bas de page)
+    var go = function () { var i = Reveal.getIndices(box.closest('section')); Reveal.slide(i.h, i.v); };
+    if (Reveal.isReady()) go(); else Reveal.on('ready', go);
+  });
+  render();
+  setInterval(render, 200);
+})();
+</script>
+```
+
+::: notes
+Avant le départ, on tape la durée en minutes (Entrée pour valider) ou on la règle par pas de 5 min avec − et + (120 min par défaut ; la durée choisie est retenue au rechargement). Cliquer sur « Démarrer » lance le chrono et affiche l'heure de fin ; le même bouton arrête et réinitialise. Le chrono continue quand on change de slide, et reprend au bon instant si la page est fermée, rechargée ou si l'ordinateur s'éteint : à la réouverture, la présentation saute directement au minuteur (même navigateur, même ordinateur). Rouge sous 10 min. Lever la main pour remettre la copie ou demander une nouvelle feuille de réponses (2 par personne). Ne pas bouger de sa place sans autorisation.
+:::

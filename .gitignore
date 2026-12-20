@@ -58,3 +58,6 @@ scrcpy/
 # PDF, decks et sites déjà construits, rangés par empreinte de contenu. Se vide avec
 # `python3 incremental.py clean` ; `./deploy.sh --force` reconstruit tout.
 /.deploy-cache/
+
+# ---- Outils du prof : rendus locaux (publiés par deploy.sh dans /prof/outils) ----
+/outils/[!_]*.html

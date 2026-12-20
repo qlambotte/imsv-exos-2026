@@ -43,6 +43,7 @@ import argparse
 import filecmp
 import functools
 import hashlib
+import html
 import json
 import os
 import re
@@ -60,7 +61,8 @@ SKIP_DIRS = {".git", ".quarto", "__pycache__", "_book", ".deploy-cache", "node_m
 STATS = {"cache": 0, "build": 0}
 UNITS: list[dict] = []     # un enregistrement par produit traité (pour le résumé et le récapitulatif)
 VIEW = "local"             # étiquette de la vue en cours (student / prof / local)
-CATS = {"pdf": "PDF", "feuille": "feuilles", "methodes": "méthodes", "slide": "slides", "site": "site"}
+CATS = {"pdf": "PDF", "feuille": "feuilles", "methodes": "méthodes", "slide": "slides", "site": "site",
+        "outil": "outils"}
 
 
 # --------------------------------------------------------------------------------------- affichage
@@ -948,8 +950,55 @@ def slides(cache: Cache, dest: Path) -> None:
     print(f"  ✓ index   slides/index.html ({len(decks)} deck(s) listés)", flush=True)
 
 
+# ------------------------------------------------------------------------------------------ outils
+def outils(cache: Cache, dest: Path) -> None:
+    """Outils du prof : chaque outils/<nom>.qmd (hors fragments _*) → <dest>/<nom>.html, + un index.
+    Projet Quarto autonome (son _quarto.yml fait écran au livre), rendus autonomes (embed-resources)."""
+    od = ROOT / "outils"
+    if not od.is_dir():
+        return
+    dest.mkdir(parents=True, exist_ok=True)
+    docs = sorted(q for q in od.glob("*.qmd") if not q.name.startswith("_"))
+    stems = {q.stem for q in docs}
+
+    def ignore(rel: str) -> bool:   # rendus locaux : pas des sources
+        sub = rel[len("outils/"):]
+        return (sub.endswith(".html") and sub[:-5] in stems) or rel.endswith(("_files/", ".quarto_ipynb"))
+
+    titles = []
+    for i, q in enumerate(docs, 1):
+        k = Key("outil", q.name)
+        k.tree(od, ignore)                       # tous les outils partagent le dossier : prudence
+        tag = f"outils [{i}/{len(docs)}] {q.stem}"
+
+        def collect(q=q) -> list:
+            out = [f"{q.stem}.html"] if (od / f"{q.stem}.html").is_file() else []
+            aux = od / f"{q.stem}_files"
+            if aux.is_dir():
+                out += sorted(p.relative_to(od).as_posix() for p in aux.rglob("*") if p.is_file())
+            return out
+
+        cached_unit(cache, "outil-" + q.stem, tag, k.digest(), build_base=od, dest_base=dest,
+                    collect=collect, announce=tag,
+                    build=lambda q=q: build_cmd(["quarto", "render", q.name], od,
+                                                f"quarto render outils/{q.name}"))
+        m = re.search(r"^(?:pagetitle|title):\s*[\"']?(.+?)[\"']?\s*$", q.read_text(encoding="utf-8"), re.M)
+        titles.append((q.stem, m.group(1) if m else q.stem))
+    items = "\n".join(f'<li><a href="{html.escape(st)}.html">{html.escape(t)}</a></li>' for st, t in titles)
+    (dest / "index.html").write_text(
+        '<!DOCTYPE html>\n<html lang="fr"><head><meta charset="utf-8">'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">'
+        '<meta name="robots" content="noindex"><title>IMSV — Outils du prof</title>'
+        '<style>body{font-family:Roboto,system-ui,sans-serif;color:#24313d;max-width:40em;margin:3em auto;'
+        'padding:0 1em}h1{font-family:"Roboto Slab",Georgia,serif;color:#14304a;border-bottom:3px solid #1f5fbf;'
+        'padding-bottom:.2em}a{color:#1f5fbf;text-decoration:none}a:hover{text-decoration:underline}'
+        'li{margin:.4em 0;font-size:1.15em}</style></head><body>\n<h1>Outils du prof</h1>\n<ul>\n'
+        f'{items}\n</ul>\n</body></html>\n', encoding="utf-8")
+    print(f"  ✓ index   outils/index.html ({len(titles)} outil(s) listé(s))", flush=True)
+
+
 # -------------------------------------------------------------------------------------------- site
-BOOK_IGNORE_TOP = {"slides", "a_supprimer", "Claude outputs", "scrcpy", ".git", ".quarto",
+BOOK_IGNORE_TOP = {"slides", "outils", "a_supprimer", "Claude outputs", "scrcpy", ".git", ".quarto",
                    ".deploy-cache", "__pycache__"}
 BOOK_IGNORE_FILES = {"CLAUDE.md", "GUIDE-SEANCES.md", "TAXONOMIE.md", "purge-history.sh",
                      "git-filter-repo.py", "new-seance.sh"}
@@ -1025,11 +1074,11 @@ def print_summary() -> None:
         c = by.setdefault(u["cat"], {"cache": 0, "build": 0, "secs": 0.0})
         c[u["status"]] += 1
         c["secs"] += u["secs"]
-    for cat in ("PDF", "feuilles", "méthodes", "slides", "site"):
+    for cat in ("PDF", "feuilles", "méthodes", "slides", "outils", "site"):
         if cat in by:
             c = by[cat]
             n = c["cache"] + c["build"]
-            unit = "deck(s)" if cat == "slides" else "produit(s)"
+            unit = "deck(s)" if cat in ("slides", "outils") else "produit(s)"
             secs = f" ({c['secs']:.0f} s)" if c["build"] else ""
             print(f"  → {cat:<9} {n} {unit} : {c['cache']} en cache, {c['build']} reconstruit(s){secs}",
                   flush=True)
@@ -1089,6 +1138,10 @@ def recap() -> None:
                                                   else "cache"))
         mark = "⚙" if any(x["status"] == "build" for x in d.values()) else "✓"
         print(f"      {mark} {name:<42} " + " · ".join(parts))
+    tools = [u for u in units if u["cat"] == "outils"]
+    if tools:
+        nb = sum(1 for u in tools if u["status"] == "build")
+        print(f"  outils (prof) : {len(tools)} outil(s) — {nb} reconstruit(s)")
 
 
 def show_deps(cache: Cache, prefix: str) -> None:
@@ -1129,10 +1182,12 @@ def main() -> None:
     pl = sub.add_parser("slides")
     pl.add_argument("--dest", required=True)
     pl.add_argument("--view", default="local", choices=["student", "prof", "local"])
+    po = sub.add_parser("outils")
+    po.add_argument("--dest", required=True)
     for p in (pa, ps):
         p.add_argument("--warn-orphans", action="store_true",
                        help="signale les PDF de séances hors ligne qui seraient publiés")
-    for p in (pa, ps, pl):
+    for p in (pa, ps, pl, po):
         p.add_argument("--force", action="store_true", help="ignorer le cache en lecture")
     sub.add_parser("status")
     sub.add_parser("clean")
@@ -1167,6 +1222,9 @@ def main() -> None:
         site(cache, args.view, dest, args.warn_orphans)
     elif args.cmd == "slides":
         slides(cache, dest)
+    elif args.cmd == "outils":
+        VIEW = "prof"
+        outils(cache, dest)
     print_summary()
     flush_stats(args.cmd)
 

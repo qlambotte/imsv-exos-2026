@@ -1,0 +1,7 @@
+project:
+  title: "IMSV — Outils du prof"
+  # Projet indépendant du livre (comme slides/). Chaque outils/<nom>.qmd (hors fragments _*)
+  # est publié par deploy.sh dans /prof/outils/<nom>.html, avec un index généré.
+  # Rendre un outil : depuis ce dossier, `quarto render examen.qmd`
+
+lang: fr
