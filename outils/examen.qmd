@@ -32,7 +32,10 @@ format:
 :::
 
 ::: {.card .ko}
+<div class="duo">
 <svg class="ico" viewBox="0 0 100 100"><use href="#i-phone"/><use href="#i-ban"/></svg>
+<svg class="ico" viewBox="0 0 100 100"><use href="#i-watch"/><use href="#i-ban"/></svg>
+</div>
 <div class="lbl">Appareils dans le sac</div>
 :::
 
@@ -80,7 +83,7 @@ format:
 - Prenez du matériel pour écrire : un bic bleu ou noir est conseillé, ainsi que du Tipp-Ex.
 - Prenez votre carte d'étudiant ou d'identité.
 - Pas de calculatrice.
-- Tout appareil électronique doit être dans le sac et éteint.
+- Tout appareil électronique ou connecté (smartphone, smartwatch, écouteurs, lunettes connectées, etc.) doit être dans le sac et éteint.
 - De l'eau est autorisée ; toute autre boisson est interdite.
 - Pas de nourriture.
 - Attendez le signal avant de commencer.
@@ -96,14 +99,14 @@ format:
 <div class="fr-box ko">
 <svg class="ico" viewBox="0 0 100 100"><use href="#i-phone"/><use href="#i-ban"/></svg>
 <div>
-<div class="fr-t">Exception : appareil connecté ou connectable</div>
+<div class="fr-t">Exception : appareil connecté ou connectable <span class="fr-ex">(smartphone, smartwatch, écouteurs, lunettes connectées, etc.)</span></div>
 <div class="fr-txt">L'utilisation ou le port d'un tel appareil, <b>même éteint</b>, entraîne l'arrêt immédiat de l'épreuve et une note de <b>0/20</b>.</div>
 </div>
 </div>
 </div>
 
 ::: notes
-Modification du règlement. En cas de suspicion de fraude, un PV est dressé et transmis au Doyen, qui jugera des conséquences ; l'examen n'est pas interrompu. Exception : l'utilisation ou le port d'un appareil connecté ou connectable (même éteint) entraîne l'arrêt immédiat de l'épreuve et une note de 0/20.
+Modification du règlement. En cas de suspicion de fraude, un PV est dressé et transmis au Doyen, qui jugera des conséquences ; l'examen n'est pas interrompu. Exception : l'utilisation ou le port d'un appareil connecté ou connectable (smartphone, smartwatch, écouteurs, lunettes connectées, etc.), même éteint, entraîne l'arrêt immédiat de l'épreuve et une note de 0/20.
 :::
 
 ---
@@ -223,7 +226,7 @@ Le visuel reprend la feuille de réponses réelle (grille.pdf). 1. Nom et préno
 <div id="cdbox" class="cd-box s">
   <div class="sent">
     Il est <b id="clock">--h--</b>
-    <span id="restwrap">et il reste <span id="setwrap"><button id="minus" class="adj" type="button" aria-label="Diminuer la durée" title="−5 min">−</button><input id="cdin" class="cdin" type="text" inputmode="numeric" maxlength="3" value="120" aria-label="Durée en minutes" title="Taper la durée en minutes"><b> min</b><button id="plus" class="adj" type="button" aria-label="Augmenter la durée" title="+5 min">+</button></span><b id="cd" hidden>120 min</b></span><span id="donewrap" hidden>: <b>temps écoulé&nbsp;!</b></span>
+    <span id="restwrap">et il reste <span id="setwrap"><input id="cdin" class="cdin" type="text" inputmode="numeric" maxlength="3" value="120" aria-label="Durée en minutes" title="Taper la durée en minutes"><b> min</b></span><b id="cd" hidden>120 min</b></span><span id="donewrap" hidden>: <b>temps écoulé&nbsp;!</b></span>
   </div>
   <div id="endinfo" class="endinfo2">Fin à <b id="endtime">--h--</b></div>
   <button id="cdbtn" class="play" type="button" aria-label="Démarrer" title="Démarrer / arrêter">
@@ -249,14 +252,14 @@ Le visuel reprend la feuille de réponses réelle (grille.pdf). 1. Nom et préno
 <script>
 (function () {
   var q = new URLSearchParams(location.search);
-  var STEP = 5, KEY = 'examen-fin', KEYD = 'examen-duree';
+  var KEY = 'examen-fin', KEYD = 'examen-duree';
   var MIN = parseFloat(q.get('min')) || 120;          // durée initiale ; ?min=2 pour tester avec une durée courte
   var DUR, LOW;
   function setMin(m) { MIN = m; DUR = MIN * 60000; LOW = Math.min(10, MIN / 2) * 60000; }
   setMin(MIN);
   var $ = function (i) { return document.getElementById(i); };
   var clock = $('clock'), cd = $('cd'), box = $('cdbox'), btn = $('cdbtn'), info = $('endinfo'), et = $('endtime'),
-      rest = $('restwrap'), done = $('donewrap'), minus = $('minus'), plus = $('plus'), inp = $('cdin'), setw = $('setwrap');
+      rest = $('restwrap'), done = $('donewrap'), inp = $('cdin'), setw = $('setwrap');
   var end = null;                                       // instant de fin (ms) ; null = arrêté
   var p2 = function (n) { return (n < 10 ? '0' : '') + n; };
   var hm = function (d) { return d.getHours() + 'h' + p2(d.getMinutes()); };
@@ -271,7 +274,6 @@ Le visuel reprend la feuille de réponses réelle (grille.pdf). 1. Nom et préno
     btn.className = 'play' + (run ? ' run' : '');
     btn.setAttribute('aria-label', run ? 'Arrêter et réinitialiser' : 'Démarrer');
     setw.hidden = run; cd.hidden = !run;               // durée réglable seulement avant le départ
-    minus.disabled = MIN <= 1;
   }
   function render() {
     var now = Date.now();
@@ -286,7 +288,6 @@ Le visuel reprend la feuille de réponses réelle (grille.pdf). 1. Nom et préno
     if (left <= 0) { rest.hidden = true; done.hidden = false; box.className = 'cd-box s done'; }
     else { cd.textContent = fmt(left); rest.hidden = false; done.hidden = true; box.className = 'cd-box s' + (left <= LOW ? ' low' : ''); }
   }
-  function adjust(d) { return function () { if (end === null) { setMin(Math.max(1, MIN + d)); store(null); } this.blur(); render(); }; }
   inp.addEventListener('keydown', function (e) {       // la frappe ne doit pas piloter reveal
     e.stopPropagation();
     if (e.key === 'Enter' || e.key === 'Escape') inp.blur();
@@ -297,8 +298,6 @@ Le visuel reprend la feuille de réponses réelle (grille.pdf). 1. Nom et préno
     render();
   });
   inp.addEventListener('focus', function () { inp.select(); });
-  minus.addEventListener('click', adjust(-STEP));
-  plus.addEventListener('click', adjust(STEP));
   btn.addEventListener('click', function () {
     if (end === null) { end = Date.now() + DUR; store(end); } else { end = null; store(null); }
     btn.blur();                                         // évite qu'Espace/Entrée (navigation reveal) rebascule le chrono
@@ -330,5 +329,5 @@ Le visuel reprend la feuille de réponses réelle (grille.pdf). 1. Nom et préno
 ```
 
 ::: notes
-Avant le départ, on tape la durée en minutes (Entrée pour valider) ou on la règle par pas de 5 min avec − et + (120 min par défaut ; la durée choisie est retenue au rechargement). Cliquer sur « Démarrer » lance le chrono et affiche l'heure de fin ; le même bouton arrête et réinitialise. Le chrono continue quand on change de slide, et reprend au bon instant si la page est fermée, rechargée ou si l'ordinateur s'éteint : à la réouverture, la présentation saute directement au minuteur (même navigateur, même ordinateur). Rouge sous 10 min. Lever la main pour remettre la copie ou demander une nouvelle feuille de réponses (2 par personne). Ne pas bouger de sa place sans autorisation.
+Avant le départ, on clique sur la durée et on la tape en minutes (Entrée pour valider) (120 min par défaut ; la durée choisie est retenue au rechargement). Cliquer sur « Démarrer » lance le chrono et affiche l'heure de fin ; le même bouton arrête et réinitialise. Le chrono continue quand on change de slide, et reprend au bon instant si la page est fermée, rechargée ou si l'ordinateur s'éteint : à la réouverture, la présentation saute directement au minuteur (même navigateur, même ordinateur). Rouge sous 10 min. Lever la main pour remettre la copie ou demander une nouvelle feuille de réponses (2 par personne). Ne pas bouger de sa place sans autorisation.
 :::

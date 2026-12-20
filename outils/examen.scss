@@ -406,16 +406,9 @@ $ko:  #c0281c;
 .fr-box.ko .fr-txt b { color:$ko; }
 
 // ---------- Minuteur : réglage de la durée avant le départ ----------
-.reveal button.adj {
-  display:inline-flex; align-items:center; justify-content:center; vertical-align:middle;
-  width:46px; height:46px; padding:0; margin:0 6px; border-radius:50%;
-  border:3px solid $accent; background:#fff; color:$accent;
-  font-family:"Roboto",sans-serif; font-size:34px; font-weight:700; line-height:1; cursor:pointer;
-}
-.reveal button.adj:hover { background:$tip-bg; }
-.reveal button.adj[hidden] { display:none; }
 .reveal input.cdin {
   width:2.1em; padding:0 .05em; margin:0; border:none; border-bottom:3px dashed rgba($accent,.5); border-radius:0;
   background:transparent; font:inherit; font-weight:700; color:$accent; text-align:center; vertical-align:baseline;
 }
 .reveal input.cdin:focus { outline:none; border-bottom-style:solid; border-bottom-color:$accent; background:$tip-bg; }
+.fr-t .fr-ex { font-size:30px; font-weight:500; }
